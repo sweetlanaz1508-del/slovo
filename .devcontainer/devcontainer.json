@@ -1,9 +1,18 @@
 {
   "name": "SLOVO",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
-  "forwardPorts": [4173],
+  "forwardPorts": [
+    4173
+  ],
   "portsAttributes": {
-    "4173": { "label": "Платформа SLOVO", "onAutoForward": "openBrowser", "visibility": "private" }
+    "4173": {
+      "label": "Платформа SLOVO",
+      "onAutoForward": "openBrowser",
+      "visibility": "private"
+    }
   },
-  "postStartCommand": "(git pull --ff-only || true) && (nohup npm start > /tmp/slovo.log 2>&1 &)"
+  "postStartCommand": "(git pull --ff-only || true) && (nohup npm start > /tmp/slovo.log 2>&1 &)",
+  "containerEnv": {
+    "SLOVO_ACCESS_CODE": "Slovo-75c838-2026"
+  }
 }
