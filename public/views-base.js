@@ -62,7 +62,7 @@ export function createBaseView(ctx) {
       <div class="bs-tools">
         <button class="btn" data-tool="methodic">Источники и фрагменты</button>
         <button class="btn" data-tool="library">Личные материалы${ov.unassigned ? ` · без раздела: ${ov.unassigned}` : ''}</button>
-        <button class="btn" data-tool="intellect">Учебный контур</button>
+        <button class="btn" data-tool="intellect">Навыки и повторение</button>
       </div></div>`;
     const redraw = () => renderBase();
     bindFilters(redraw);

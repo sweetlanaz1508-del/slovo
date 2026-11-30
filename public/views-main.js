@@ -1,6 +1,8 @@
 // Главная преподавателя: неделя на 7 дней (сегодня и следующие шесть) и единый блок «Актуальные задачи».
 // Полные списки учеников, домашних заданий и финансов здесь не дублируются: у каждой записи есть переход к ученику, занятию или заданию.
 
+import { createSignalView } from './views-signal.js';
+
 export function createMainView(ctx) {
   const { api, esc, view, toast, state, openRoom, openLessonDialog, openStudentDialog, renderStudentCardView, home } = ctx;
   const { dayStart, addDays, sameDay, hhmm, DAYS, MONTHS_GEN, money } = home;
@@ -87,13 +89,26 @@ export function createMainView(ctx) {
       </span></li>`).join('')}</ul>`;
   }
 
+
+  function statsHtml(d) {
+    const t = Date.now();
+    const today = d.lessons.filter((l) => live(l) && sameDay(l.startsAt, new Date()));
+    const wkEnd = addDays(dayStart(new Date()), 7).getTime();
+    const week = d.lessons.filter((l) => live(l) && new Date(l.startsAt).getTime() >= dayStart(new Date()).getTime() && new Date(l.startsAt).getTime() < wkEnd);
+    const sum = week.reduce((a, l) => a + (Number(l.price) || 0), 0);
+    const stat = (n, t2, id) => `<button class="mn-stat" ${id ? `data-go="${id}"` : ''}><b>${n}</b><span>${t2}</span></button>`;
+    return `<div class="mn-stats">${stat(today.length, pl(today.length, 'занятие сегодня', 'занятия сегодня', 'занятий сегодня'), 'schedule')}${stat(week.length, 'на неделе', 'schedule')}${stat(d.toCheck ? d.toCheck.length : 0, 'работ на проверку', 'assignments')}${stat(d.students.filter((x) => x.status !== 'archived').length, 'учеников', 'students')}${sum ? `<div class="mn-stat static"><b>${money(sum)}</b><span>за неделю</span></div>` : ''}</div>`;
+  }
+
   async function renderMain() {
     const d = await load();
     const items = buildItems(d);
     const dateStr = new Date().toLocaleDateString('ru-RU', { weekday: 'long', day: 'numeric', month: 'long' });
     view.innerHTML = `<div class="mn">
-      <div class="page-head"><div><h1 class="page-title">Главная</h1><p class="page-sub">${esc(dateStr)}</p></div>
+      <div class="page-head"><div><p class="page-sub mn-date">${esc(dateStr)}</p></div>
         <div class="toolbar" style="margin:0"><button class="btn" id="mn-st">+ Ученик</button><button class="btn primary" id="mn-ls">+ Занятие</button></div></div>
+      <div id="mn-signal"></div>
+      ${statsHtml(d)}
       <section class="mn-sec"><h2>Актуальные задачи ${items.length ? `<span class="mn-cnt">${items.length}</span>` : ''}</h2>
         <form class="mn-add" id="mn-form"><input class="input" id="mn-new" placeholder="Новая задача или напоминание для себя" aria-label="Новая задача" maxlength="200" /><button class="btn" type="submit">Добавить</button></form>
         ${items.length ? tasksHtml(items) : '<p class="small mn-empty">Срочного нет: занятия отмечены, проверять нечего.</p>'}
@@ -101,6 +116,9 @@ export function createMainView(ctx) {
       <section class="mn-sec"><h2>Неделя <span class="small">сегодня и шесть следующих дней</span></h2>${weekHtml(d)}</section>
     </div>`;
 
+    { const holder = view.querySelector('#mn-signal'); if (holder) { const sv = createSignalView({ ...ctx, view: holder }, { home: true }); sv.renderPrep({}).catch((e) => { holder.innerHTML = `<p class="small">${esc(e.message)}</p>`; }); } }
+    view.querySelectorAll('[data-go]').forEach((b) => { b.onclick = () => ctx.navigate(b.dataset.go); });
+    view.querySelectorAll('[data-hero="new"]').forEach((b) => { b.onclick = () => openLessonDialog(); });
     view.querySelector('#mn-ls').onclick = () => openLessonDialog();
     view.querySelector('#mn-st').onclick = () => openStudentDialog(null, () => renderMain());
     view.querySelector('#mn-form').onsubmit = async (e) => {

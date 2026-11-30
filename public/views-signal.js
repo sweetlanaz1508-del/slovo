@@ -3,9 +3,9 @@
 // Данные берутся из платформы. Сцена урока подбирается по теме (scenes.js).
 import { sceneFor, sceneHtml } from './scenes.js';
 
-export function createSignalView(ctx) {
+export function createSignalView(ctx, opts = {}) {
   const { api, esc, view, toast, state, openRoom, modal, openLessonDialog, openStudentDialog, renderStudentCardView, LESSON_STATUS } = ctx;
-  const ui = { sel: null, step: 0, edit: false, bell: false, rem: false, timer: null, day: 0, wk: 0, foc: null };
+  const ui = { home: Boolean(opts.home), sel: null, step: 0, edit: false, bell: false, rem: false, timer: null, day: 0, wk: 0, foc: null };
   const DAY = 864e5;
   const sod = (d) => { const x = new Date(d); x.setHours(0, 0, 0, 0); return x; };
   const offOf = (d) => Math.round((sod(d) - sod(new Date())) / DAY);
@@ -107,7 +107,7 @@ export function createSignalView(ctx) {
     const count = attention().length + data.reminders.length;
     const dateStr = new Date().toLocaleDateString('ru-RU', { weekday: 'long', day: 'numeric', month: 'long' });
     const dayList = data.lessons.filter((x) => x.status !== 'moved' && offOf(x.startsAt) === ui.day).sort(byStart);
-    const bar = `<div class="sg-bar"><button class="sg-b2" data-back>← К расписанию</button><span class="sg-date">Подготовка урока</span></div>`;
+    const bar = ui.home ? `<div class="sg-bar"><span class="sg-date">${esc(dateStr)}</span></div>` : `<div class="sg-bar"><button class="sg-b2" data-back>← К расписанию</button><span class="sg-date">Подготовка урока</span></div>`;
     if (!l) {
       view.innerHTML = `<div class="sg"><div class="sg-wrap">${bar}<h1 class="sg-h">Уроков пока нет</h1>
         <p class="sg-mu">Нажмите «+ Урок» или «+ Ученик» — всё появится здесь.</p><div class="sg-row"><button class="sg-b1" data-add>+ Урок</button><button class="sg-b2" data-addst>+ Ученик</button></div></div></div>`;
@@ -129,14 +129,14 @@ export function createSignalView(ctx) {
         <div class="sg-row"><button class="sg-b1" data-room="${l.id}" ${l.status === 'cancelled' ? 'disabled' : ''}>${l.status === 'done' ? 'Открыть урок' : 'Начать урок'}</button>${l.status === 'planned' || l.status === 'done' ? `<button class="sg-b2" data-close="${l.id}">${l.status === 'done' ? 'Итоги урока' : 'Закрыть урок'}</button>` : ''}${plan ? `<button class="sg-b2" data-approve ${plan.status === 'approved' ? 'disabled' : ''}>${plan.status === 'approved' ? '✓ Ход утверждён' : 'Утвердить ход'}</button>` : ''}</div>
         <div class="sg-row sub"><button class="sg-tx" data-mv>Перенести</button><button class="sg-tx" data-cn>${l.status === 'cancelled' ? 'Вернуть урок' : 'Отменить урок'}</button>${l.studentId ? `<button class="sg-tx" data-copy="${l.studentId}">Скопировать ссылку для ученика</button>` : ''}</div></div>
         <div class="sg-stage" id="sg-stage"><div class="sg-tilt">${sceneHtml(sc, active, esc)}</div></div></section>
-      ${data.prep ? `<section><h2 class="sg-sec">Подготовка к уроку <span>сводка по прошлым занятиям ${esc(first(l.studentName))}</span></h2>${ctx.workView.prepHtml(data.prep)}</section>` : ''}
+      ${data.prep && !ui.home ? `<section><h2 class="sg-sec">Подготовка к уроку <span>сводка по прошлым занятиям ${esc(first(l.studentName))}</span></h2>${ctx.workView.prepHtml(data.prep)}</section>` : ''}
       <section>${studentCard(l)}</section>
-      <section><h2 class="sg-sec">Ход урока</h2><div class="sg-flow">
+      ${ui.home ? '' : `<section><h2 class="sg-sec">Ход урока</h2><div class="sg-flow">
         <div class="sg-fh"><div><div class="sg-eye">${esc(first(l.studentName))}</div><h3>${plan ? (plan.status === 'approved' ? 'Ход утверждён' : 'Черновик ждёт вашей проверки') : 'Сценария пока нет'}</h3></div>
           <div class="sg-row">${l.studentId ? `<button class="sg-b2" data-ai>${plan ? 'Смоделировать заново (ИИ)' : 'Смоделировать (ИИ)'}</button>` : ''}${l.studentId ? `<button class="sg-b2" data-tpl-apply>Из шаблона</button>` : ''}${plan ? `<button class="sg-b2" data-tpl-save>Сохранить как шаблон</button>` : ''}${plan ? `<button class="sg-b2" data-edit>${ui.edit ? 'Сохранить названия' : 'Править шаги'}</button>` : ''}</div></div>
         ${steps.length ? `<div class="sg-track" style="--p:${steps.length > 1 ? c / (steps.length - 1) * 100 : 0}">${steps.map((s, j) => `<div role="button" tabindex="0" class="sg-sn" data-step="${j}" ${j === c ? 'aria-current="true"' : ''}><i>${j < c ? '✓' : j + 1}</i>${ui.edit ? `<input data-noact aria-label="Шаг ${j + 1}" data-title="${j}" value="${esc(s.title)}">` : `<b>${esc(s.title)}</b>`}<small>${s.minutes} мин · ${j < c ? 'пройден' : j === c ? 'сейчас' : 'дальше'}</small></div>`).join('')}</div>
         <div class="sg-detail"><div class="sg-pane"><h5>Шаг ${c + 1}</h5><p>${esc(stepObj.description || 'Описание не заполнено.')}</p>${stepObj.materials?.length ? `<div class="sg-mat">${stepObj.materials.slice(0, 3).map((m) => `<span class="sg-chip">📄 ${esc(m.title)}</span>`).join('')}</div>` : '<div class="sg-mat none">Материал пока не добавлен <button class="sg-tx" data-lib>Выбрать в базе</button></div>'}</div><div class="sg-pane tea"><h5>🔒 Только для вас · ученик этого не видит</h5><p>${esc(plan.objective || 'Цель урока не задана.')}</p></div></div>`
-          : '<p class="sg-mu">Нажмите «Смоделировать (ИИ)»: черновик построится по уровню ученика, вы проверите и утвердите.</p>'}</div></section>
+          : '<p class="sg-mu">Нажмите «Смоделировать (ИИ)»: черновик построится по уровню ученика, вы проверите и утвердите.</p>'}</div></section>`}
       ${ui.rem ? `<div class="sg-pop left" role="dialog" aria-label="Важное"><h4>Ближайшее</h4>${data.lessons.filter((x) => live(x) && new Date(x.startsAt) > Date.now() && offOf(x.startsAt) === 0).sort(byStart).slice(0, 5).map((x) => `<button class="sg-it" data-sel="${x.id}">${hm(new Date(x.startsAt))} · ${esc(first(x.studentName))}</button>`).join('') || '<p class="sg-mu">Больше уроков сегодня нет.</p>'}</div>` : ''}
     </div></div>`;
     view.querySelector('.sg').style.setProperty('--hs', hs);
@@ -281,7 +281,7 @@ export function createSignalView(ctx) {
   }
 
   view.addEventListener('click', async (e) => {
-    if (state.route !== 'prep') return;
+    if (state.route !== (ui.home ? 'overview' : 'prep')) return;
     const t = e.target; const g = (s) => t.closest(s);
     try {
       if (g('[data-bell]')) { ui.bell = !ui.bell; ui.rem = false; render(); return; }
@@ -345,14 +345,14 @@ export function createSignalView(ctx) {
     } catch (err) { toast(err.message); }
   });
   view.addEventListener('change', async (e) => {
-    if (state.route !== 'prep') return;
+    if (state.route !== (ui.home ? 'overview' : 'prep')) return;
     const p = e.target.closest?.('[data-price]'); if (!p) return;
     const v = Number(p.value);
     if (!(v >= 0)) { toast('Цена должна быть числом'); return; }
     try { await api(`/api/students/${p.dataset.price}`, { method: 'PATCH', body: { defaultRate: v } }); toast(`Цена урока сохранена: ${money(v) || '0 ₽'}. Для новых занятий`); await reload(); } catch (err) { toast(err.message); }
   });
   document.addEventListener('keydown', async (e) => {
-    if (state.route !== 'prep') return;
+    if (state.route !== (ui.home ? 'overview' : 'prep')) return;
     if (e.key === 'Escape' && (ui.bell || ui.rem)) { ui.bell = false; ui.rem = false; render(); return; }
     const sn = e.target.closest?.('.sg-sn'); if (sn && (e.key === 'Enter' || e.key === ' ') && !e.target.matches('input')) { e.preventDefault(); sn.click(); return; }
     const lb = e.target.closest?.('.sg-ls');
@@ -371,7 +371,7 @@ export function createSignalView(ctx) {
     clearInterval(ui.timer);
     if (opts.lessonId) { ui.sel = opts.lessonId; ui.step = 0; ui.edit = false; ui.foc = null; }
     await load(); render();
-    ui.timer = setInterval(() => { if (state.route !== 'prep') { clearInterval(ui.timer); return; } tick(); }, 1000);
+    ui.timer = setInterval(() => { if (state.route !== (ui.home ? 'overview' : 'prep')) { clearInterval(ui.timer); return; } tick(); }, 1000);
   }
   return { renderPrep };
 }

@@ -39,8 +39,8 @@ export function createIntellectView(ctx) {
     view.innerHTML = `
       <div class="page-head">
         <div>
-          <h1 class="page-title">Учебный контур</h1>
-          <p class="page-sub">связи навыков, освоение и сценарии занятий</p>
+          <h1 class="page-title">Навыки и повторение</h1>
+          <p class="page-sub">какие навыки у ученика освоены, что пора повторить, сценарии занятий</p>
         </div>
       </div>
 
