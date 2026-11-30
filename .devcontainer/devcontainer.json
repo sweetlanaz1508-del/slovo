@@ -11,7 +11,7 @@
       "visibility": "private"
     }
   },
-  "postStartCommand": "(git pull --ff-only || true) && (nohup npm start > /tmp/slovo.log 2>&1 &)",
+  "postStartCommand": "bash scripts/autoupdate.sh",
   "containerEnv": {
     "SLOVO_ACCESS_CODE": "Slovo-75c838-2026"
   }
