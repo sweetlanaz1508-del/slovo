@@ -1,0 +1,131 @@
+{
+  "contract": {
+    "name": "openclass.diagnostic-snapshot",
+    "version": 1
+  },
+  "generatedAt": "2026-11-18T12:00:00.000Z",
+  "source": {
+    "module": "openclass-diagnostic-ai",
+    "moduleVersion": "0.1.1",
+    "modelSchemaVersion": 1,
+    "sessionIds": [
+      "sess_2026_10_01",
+      "sess_2026_11_10"
+    ]
+  },
+  "methodology": {
+    "validated": false,
+    "note": "Пороги и эвристики предварительные: не калибровались и не валидировались на реальных данных. Это инструмент поддержки решения преподавателя, а не научно подтверждённое педагогическое заключение.",
+    "preliminary": true
+  },
+  "owner": {
+    "teacherId": "teacher_demo_A"
+  },
+  "student": {
+    "studentId": "student_demo_01"
+  },
+  "skills": [
+    {
+      "skillId": "s_check",
+      "topicId": "t_unstressed",
+      "status": "partial",
+      "level": 0.63,
+      "confidence": 1,
+      "evidenceCount": 9,
+      "lastCheckedAt": "2026-11-10T10:00:00.000Z",
+      "pendingTeacherReview": 0,
+      "confirmedDifficulties": [
+        {
+          "misconceptionId": "m_by_ear",
+          "kind": "rule_misapplied",
+          "status": "recurring",
+          "distinctTasks": 2
+        }
+      ],
+      "hypotheses": []
+    },
+    {
+      "skillId": "s_testword",
+      "topicId": "t_unstressed",
+      "status": "forming",
+      "level": 0.3,
+      "confidence": 0.63,
+      "evidenceCount": 5,
+      "lastCheckedAt": "2026-11-10T10:00:00.000Z",
+      "pendingTeacherReview": 0,
+      "confirmedDifficulties": [
+        {
+          "misconceptionId": "m_same_word",
+          "kind": "rule_not_understood",
+          "status": "systematic",
+          "distinctTasks": 3
+        }
+      ],
+      "hypotheses": []
+    },
+    {
+      "skillId": "s_find",
+      "topicId": "t_unstressed",
+      "status": "insufficient_data",
+      "level": 1,
+      "confidence": 0.25,
+      "evidenceCount": 2,
+      "lastCheckedAt": "2026-11-10T10:00:00.000Z",
+      "pendingTeacherReview": 0,
+      "confirmedDifficulties": [],
+      "hypotheses": []
+    },
+    {
+      "skillId": "s_explain",
+      "topicId": "t_unstressed",
+      "status": "insufficient_data",
+      "level": 1,
+      "confidence": 0.25,
+      "evidenceCount": 2,
+      "lastCheckedAt": "2026-11-10T10:00:00.000Z",
+      "pendingTeacherReview": 0,
+      "confirmedDifficulties": [],
+      "hypotheses": []
+    }
+  ],
+  "approvedRecommendations": [
+    {
+      "skillId": "s_check",
+      "action": "application_task",
+      "rationale": "Подтверждённое повторяющееся затруднение «m_by_ear» (в 2 разных заданиях).",
+      "suggestedTaskIds": [
+        "x1",
+        "x2"
+      ],
+      "decidedAt": "2026-11-18T12:30:00Z"
+    }
+  ],
+  "excludedTaskIds": [
+    "t1",
+    "t10",
+    "t11",
+    "t12",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t7",
+    "t8",
+    "t9",
+    "u1",
+    "u2",
+    "u3",
+    "u4",
+    "u5",
+    "u6",
+    "u7"
+  ],
+  "notIncluded": [
+    "ответы учеников",
+    "правильные ответы",
+    "критерии оценки",
+    "заметки преподавателя",
+    "неутверждённые рекомендации"
+  ]
+}

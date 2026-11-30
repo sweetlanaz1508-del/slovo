@@ -1,0 +1,15 @@
+{
+  "subject": "Русский язык (синтетический пример)",
+  "grade": 5,
+  "topics": [{ "id": "t_unstressed", "name": "Безударные гласные в корне слова", "section": "Орфография" }],
+  "skills": [
+    { "id": "s_check", "name": "Проверка безударной гласной", "topicId": "t_unstressed" },
+    { "id": "s_testword", "name": "Подбор проверочного слова", "topicId": "t_unstressed" },
+    { "id": "s_find", "name": "Нахождение безударной гласной", "topicId": "t_unstressed" },
+    { "id": "s_explain", "name": "Объяснение выбора буквы", "topicId": "t_unstressed" }
+  ],
+  "misconceptions": [
+    { "id": "m_by_ear", "label": "Пишет по слуху, без проверки", "kind": "rule_misapplied", "studentHint": "Прежде чем писать букву, подбери слово, где гласная под ударением." },
+    { "id": "m_same_word", "label": "Вместо проверочного слова повторяет исходное", "kind": "rule_not_understood", "studentHint": "Проверочное слово — это другая форма слова или родственное слово, где гласная стала ударной." }
+  ]
+}

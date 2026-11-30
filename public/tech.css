@@ -1,0 +1,158 @@
+/* Тема «Строгий» v3: тёмное рабочее место. Сетка времени, тонкие линии, плотные списки.
+   Красный — действие и «сейчас». Золото — только живое: линия текущего времени, идущий урок, знак бренда. */
+
+html[data-theme="tech"] {
+  --bg: #0e1014;
+  --panel: #161920;
+  --raised: #1d212a;
+  --ink: #e6e8ed;
+  --muted: #8b93a3;
+  --line: #262b36;
+  --line-strong: #353b49;
+  --red: #d03a37;
+  --red-deep: #a3201f;
+  --red-soft: rgba(208, 58, 55, .16);
+  --accent: #d03a37;
+  --accent-soft: rgba(208, 58, 55, .16);
+  --ok: #4cc38a; --warn: #e0b04a; --danger: #ff6b66;
+  --radius: 6px;
+  --shadow: none;
+  --nav-bg: #0a0b0e;
+  --nav-ink: #9aa1b0;
+  --font: "Bahnschrift", "Segoe UI Variable Text", "Segoe UI", "Inter", system-ui, sans-serif;
+  color-scheme: dark;
+}
+html[data-theme="tech"] body { font-feature-settings: "tnum" 1, "cv11" 1; }
+
+/* Общие поверхности */
+html[data-theme="tech"] .card,
+html[data-theme="tech"] .modal,
+html[data-theme="tech"] .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: none; color: var(--ink); }
+html[data-theme="tech"] .row { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; }
+html[data-theme="tech"] .row:hover { border-color: var(--line-strong); background: var(--raised); }
+html[data-theme="tech"] .sidebar { background: var(--nav-bg); border-right: 1px solid var(--line); }
+html[data-theme="tech"] .nav-btn { border-radius: 4px; color: var(--nav-ink); }
+html[data-theme="tech"] .nav-btn:hover { background: var(--raised); color: var(--ink); }
+html[data-theme="tech"] .nav-btn.active { background: var(--red-soft); color: #fff; box-shadow: inset 2px 0 0 var(--red); }
+html[data-theme="tech"] .page-title { font-weight: 600; letter-spacing: -.2px; }
+html[data-theme="tech"] .small, html[data-theme="tech"] .page-sub, html[data-theme="tech"] .row-sub { color: var(--muted); }
+html[data-theme="tech"] hr { border-color: var(--line); }
+
+/* Поля и кнопки */
+html[data-theme="tech"] .input, html[data-theme="tech"] .select, html[data-theme="tech"] .textarea,
+html[data-theme="tech"] input:not([type=checkbox]):not([type=radio]), html[data-theme="tech"] select, html[data-theme="tech"] textarea {
+  background: var(--bg); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 4px; }
+html[data-theme="tech"] input::placeholder, html[data-theme="tech"] textarea::placeholder { color: #666d7c; }
+html[data-theme="tech"] input:focus, html[data-theme="tech"] select:focus, html[data-theme="tech"] textarea:focus { outline: 2px solid var(--red); outline-offset: 0; border-color: var(--red); }
+html[data-theme="tech"] .btn { background: var(--raised); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 4px; }
+html[data-theme="tech"] .btn:hover { border-color: #55607a; }
+html[data-theme="tech"] .btn.primary { background: var(--red); border-color: var(--red); color: #fff; }
+html[data-theme="tech"] .btn.primary:hover { background: #e0443f; }
+html[data-theme="tech"] .btn.danger { color: var(--danger); border-color: #5a2a29; background: transparent; }
+html[data-theme="tech"] .btn:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+html[data-theme="tech"] .overlay, html[data-theme="tech"] .modal-backdrop { background: rgba(4, 5, 8, .72); }
+html[data-theme="tech"] .pill { background: var(--raised); color: var(--muted); border: 1px solid var(--line); }
+html[data-theme="tech"] .ai-box { background: var(--bg); border: 1px solid var(--line); color: var(--ink); }
+html[data-theme="tech"] .ai-label { color: var(--muted); }
+html[data-theme="tech"] .toast { background: var(--raised); color: var(--ink); border: 1px solid var(--line-strong); }
+
+/* ---------- Главный экран ---------- */
+html[data-theme="tech"] .home { grid-template-columns: 250px 1fr; gap: 20px; }
+html[data-theme="tech"] .home-bar { padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 0; }
+html[data-theme="tech"] .home-title { font-size: 17px; font-weight: 600; }
+html[data-theme="tech"] .home-sum { font-variant-numeric: tabular-nums; }
+html[data-theme="tech"] .seg { border-color: var(--line-strong); border-radius: 4px; }
+html[data-theme="tech"] .seg button.on { background: var(--raised); color: #fff; box-shadow: inset 0 -2px 0 var(--red); }
+
+/* «Важное» — плотный список без рамок-карточек */
+html[data-theme="tech"] .att { background: transparent; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 10px 0 0; gap: 0; }
+html[data-theme="tech"] .att-item { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; padding: 8px 0 8px 14px; position: relative; }
+html[data-theme="tech"] .att-item::before { content: ""; position: absolute; left: 0; top: 14px; width: 6px; height: 6px; border-radius: 50%; background: var(--muted); }
+html[data-theme="tech"] .att-item.now::before { background: var(--gold-2); box-shadow: 0 0 0 3px rgba(216, 178, 90, .2); }
+html[data-theme="tech"] .att-item.warn::before { background: var(--red); }
+html[data-theme="tech"] .att-item.warn, html[data-theme="tech"] .att-item.now, html[data-theme="tech"] .att-item.info { background: transparent; border-left: 0; }
+html[data-theme="tech"] .att-item:hover { background: var(--raised); }
+html[data-theme="tech"] .att-item span { color: var(--muted); }
+html[data-theme="tech"] .att-head { margin-bottom: 6px; }
+html[data-theme="tech"] .h-student { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 7px 4px; flex-direction: row; justify-content: space-between; align-items: baseline; gap: 8px; }
+html[data-theme="tech"] .h-student:hover { background: var(--raised); }
+html[data-theme="tech"] .h-students { gap: 0; }
+html[data-theme="tech"] .h-student small { white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* Сетка времени */
+.tg { display: none; }
+html[data-theme="tech"] .tg { display: block; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 6px 6px; background: var(--panel); overflow: hidden; }
+html[data-theme="tech"] .home-days.agenda { display: none; }
+.tg-head { display: grid; grid-template-columns: 52px repeat(var(--cols), minmax(0, 1fr)); border-bottom: 1px solid var(--line); background: var(--bg); }
+.tg-day { padding: 8px 10px; display: flex; align-items: baseline; gap: 8px; color: var(--muted); border-left: 1px solid var(--line); }
+.tg-day b { font-size: 20px; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.tg-day.today b { color: #fff; background: var(--red); border-radius: 4px; padding: 0 7px; }
+.tg-body { display: grid; grid-template-columns: 52px 1fr; max-height: calc(100vh - 190px); overflow: auto; }
+.tg-hours span { display: block; font-size: 11.5px; color: var(--muted); text-align: right; padding: 2px 8px 0 0; font-variant-numeric: tabular-nums; }
+.tg-cols { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); height: calc(var(--rows) * var(--hour)); background-image: linear-gradient(to bottom, var(--line) 1px, transparent 1px); background-size: 100% var(--hour); }
+.tg-col { position: relative; border-left: 1px solid var(--line); }
+.tg-col.today { background: linear-gradient(rgba(208, 58, 55, .05), rgba(208, 58, 55, .05)); }
+.tg-now { position: absolute; left: 0; right: 0; height: 0; border-top: 1px solid var(--gold-2); z-index: 3; pointer-events: none; }
+.tg-now::before { content: ""; position: absolute; left: -4px; top: -4px; width: 7px; height: 7px; border-radius: 50%; background: var(--gold-2); }
+.tb { position: absolute; overflow: hidden; background: rgba(208, 58, 55, .14); border: 1px solid rgba(208, 58, 55, .5); border-left: 3px solid var(--red); border-radius: 4px; padding: 4px 6px 4px 7px; cursor: pointer; z-index: 2; display: flex; flex-direction: column; gap: 1px; }
+.tb:hover { background: rgba(208, 58, 55, .24); }
+.tb.is-live { border-color: var(--gold-2); border-left-color: var(--gold-2); background: rgba(216, 178, 90, .14); box-shadow: 0 0 0 1px rgba(216, 178, 90, .25); }
+.tb.is-done { background: rgba(139, 147, 163, .12); border-color: var(--line-strong); border-left-color: var(--muted); opacity: .8; }
+.tb.is-cancelled { opacity: .4; text-decoration: line-through; }
+.tb-top { display: flex; justify-content: space-between; gap: 6px; font-size: 11.5px; font-variant-numeric: tabular-nums; color: var(--muted); }
+.tb-price { color: var(--ink); font-weight: 600; }
+.tb-name { border: 0; background: none; padding: 0; text-align: left; font: inherit; font-weight: 600; font-size: 13.5px; color: var(--ink); cursor: pointer; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; width: fit-content; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tb-name:hover, .tb-name:focus-visible { text-decoration-color: currentColor; outline: none; }
+.tb-name.plain { color: var(--muted); cursor: default; }
+.tb-topic { font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tb.short .tb-topic { display: none; }
+.tb-go { position: absolute; right: 5px; bottom: 5px; width: 24px; height: 24px; border-radius: 50%; border: 0; background: var(--red); color: #fff; font-size: 10px; cursor: pointer; display: grid; place-items: center; padding: 0 0 0 2px; }
+.tb-go:hover { background: #e0443f; }
+.tb-go:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+.tb.short .tb-go { top: 3px; bottom: auto; width: 20px; height: 20px; }
+.tg.one .tb-topic { font-size: 13px; }
+
+/* Узкие экраны: список вместо сетки */
+@media (max-width: 800px) {
+  html[data-theme="tech"] .tg { display: none; }
+  html[data-theme="tech"] .home-days.agenda { display: flex; }
+  html[data-theme="tech"] .home { grid-template-columns: 1fr; }
+}
+html[data-theme="tech"] .lc { background: var(--panel); border-color: var(--line); border-left-color: var(--red); border-radius: 4px; }
+html[data-theme="tech"] .lc-student { color: var(--ink); }
+html[data-theme="tech"] .hd { border-color: var(--line); }
+html[data-theme="tech"] .lc-warn { background: rgba(224, 176, 74, .14); color: var(--warn); }
+
+/* Баннер звонка */
+html[data-theme="tech"] .call-banner { background: var(--raised); border: 1px solid var(--gold-2); color: var(--ink); border-radius: 6px; }
+
+/* Тёмные поверхности для компонентов со светлой заливкой в styles.css */
+html[data-theme="tech"] .empty { background: transparent; border: 1px dashed var(--line-strong); color: var(--muted); border-radius: 4px; }
+html[data-theme="tech"] .week-day, html[data-theme="tech"] .assign-row, html[data-theme="tech"] .answer-card,
+html[data-theme="tech"] .answer-row, html[data-theme="tech"] .student-tab, html[data-theme="tech"] .board-tool,
+html[data-theme="tech"] .board-size, html[data-theme="tech"] .step { background: var(--panel); border-color: var(--line); color: var(--ink); }
+html[data-theme="tech"] .q-editor, html[data-theme="tech"] .answer-text { background: var(--bg); border-color: var(--line); }
+html[data-theme="tech"] .bubble.assistant { background: var(--raised); color: var(--ink); }
+html[data-theme="tech"] .step.done { background: rgba(76, 195, 138, .08); }
+html[data-theme="tech"] .step-main, html[data-theme="tech"] .step-side { background: var(--panel); color: var(--ink); border-color: var(--line); }
+html[data-theme="tech"] .student-tab.active, html[data-theme="tech"] .board-tool.active, html[data-theme="tech"] .board-size.active { background: var(--red); border-color: var(--red); color: #fff; }
+html[data-theme="tech"] .pill.warn { background: rgba(224, 176, 74, .14); color: var(--warn); border-color: transparent; }
+html[data-theme="tech"] .pill.muted { background: var(--raised); color: var(--muted); }
+html[data-theme="tech"] .pill.danger { background: rgba(255, 107, 102, .12); color: var(--danger); border-color: transparent; }
+html[data-theme="tech"] .pill.ok { background: rgba(76, 195, 138, .12); color: var(--ok); border-color: transparent; }
+html[data-theme="tech"] .week-slot { background: var(--raised); color: var(--ink); }
+html[data-theme="tech"] .week-slot.cancelled { background: var(--bg); color: var(--muted); }
+html[data-theme="tech"] .login-note code { background: var(--raised); }
+html[data-theme="tech"] .btn.dark, html[data-theme="tech"] .btn.solid { background: var(--raised); color: var(--ink); border-color: var(--line-strong); }
+html[data-theme="tech"] canvas.board { background: #fff; }
+
+/* Узкие полосы пересекающихся занятий: только главное */
+.tb.narrow .tb-go, .tb.narrow .tb-topic { display: none; }
+.tb.narrow .tb-top { flex-direction: column; gap: 0; }
+.tb.narrow .tb-name { font-size: 12.5px; }
+.tb-time { font-weight: 600; color: var(--ink); white-space: nowrap; }
+.tb-price { white-space: nowrap; }
+.tb-topic { padding-right: 26px; }
+.tb-go { width: 22px; height: 22px; right: 4px; bottom: 4px; }
+.tb.narrow .tb-top { flex-direction: row; }
+.tb.narrow .tb-price { display: none; }

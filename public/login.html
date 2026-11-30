@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#14161c" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Слово" />
+  <title>Слово — вход</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%237c4dff'/%3E%3Ctext x='16' y='23' font-family='Segoe UI,sans-serif' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EС%3C/text%3E%3C/svg%3E" />
+</head>
+<body class="login-body">
+  <div class="login-card">
+    <div class="brand-mark big">С</div>
+    <h1>Слово</h1>
+    <p class="small">Рабочая среда преподавателя. Введите код доступа, который задан на компьютере.</p>
+    <form id="login-form" autocomplete="off">
+      <div class="field">
+        <label for="code">Код доступа</label>
+        <input class="input code-input" id="code" name="code" type="password"
+               inputmode="numeric" autocomplete="current-password"
+               placeholder="••••" required autofocus />
+      </div>
+      <button class="btn primary wide" type="submit" id="go">Войти</button>
+      <p class="login-error hidden" id="err"></p>
+    </form>
+    <p class="small login-note">
+      Код задаётся на компьютере командой <code>node scripts/set-code.mjs</code>.
+      Забыли — задайте новый там же.
+    </p>
+  </div>
+  <script type="module">
+    const form = document.getElementById('login-form');
+    const err = document.getElementById('err');
+    const go = document.getElementById('go');
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      err.classList.add('hidden');
+      go.disabled = true;
+      go.textContent = 'Проверяю…';
+      try {
+        const res = await fetch('/api/login', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ code: document.getElementById('code').value }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || 'Не удалось войти');
+        location.replace('/');
+      } catch (e) {
+        err.textContent = e.message;
+        err.classList.remove('hidden');
+        go.disabled = false;
+        go.textContent = 'Войти';
+      }
+    });
+  </script>
+</body>
+</html>

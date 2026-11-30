@@ -1,0 +1,15 @@
+{
+  "name": "openclass-diagnostic-ai",
+  "version": "0.1.1",
+  "description": "OpenClass Diagnostic AI: детерминированное диагностическое ядро (автономный модуль, без зависимостей)",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/run-example.js"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

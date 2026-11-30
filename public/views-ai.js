@@ -1,0 +1,133 @@
+/* ИИ-помощник преподавателя в карточке ученика: анализ, черновик занятия, подсказки.
+   Всё, что показывает ИИ, — предложения. Гипотезы подписаны как гипотезы; решение за преподавателем. */
+
+export function createAiView(ctx) {
+  const { api, esc, modal, toast, pill, emptyState } = ctx;
+
+  const list = (items, render) => (items.length ? `<ul>${items.map(render).join('')}</ul>` : '');
+
+  function analysisHtml(r) {
+    const a = r.analysis;
+    if (!a) return emptyState('Анализ недоступен.');
+    return `
+      <p>${esc(a.summary)}</p>
+      <div class="ai-label">Что наблюдалось (факты)</div>
+      ${list(a.facts, (f) => `<li>${esc(f.claim)} <span class="small">· наблюдений: ${f.evidenceRefs.length}</span></li>`) || '<p class="small">Фактов нет.</p>'}
+      <div class="ai-label">Гипотезы — это не факты и не диагноз</div>
+      ${a.hypotheses.map((h) => `
+        <div class="ai-hyp">
+          <div>${esc(h.claim)} ${pill(`уверенность: ${{ low: 'низкая', medium: 'средняя', high: 'высокая' }[h.confidence] || h.confidence}`, 'muted')}</div>
+          <div class="small">Основание: ${esc(h.confidenceBasis)}</div>
+          <div class="small">Другие объяснения: ${esc(h.alternatives.join(' · '))}</div>
+          <div class="small">Что опровергло бы: ${esc(h.whatWouldDisconfirm)}</div>
+        </div>`).join('') || '<p class="small">Гипотез нет.</p>'}
+      <div class="ai-label">Как это проверить на занятии</div>
+      ${list(a.probes, (p) => `<li>${esc(p.prompt)} <span class="small">— ${esc(p.purpose)}</span></li>`) || '<p class="small">—</p>'}
+      <div class="ai-label">Предложения (решаете вы)</div>
+      ${list(a.recommendations, (x) => `<li>${esc(x.action)} <span class="small">· ${esc(x.rationale)}</span></li>`) || '<p class="small">—</p>'}
+      <div class="ai-label">Ограничения</div>
+      ${list(a.limitations, (l) => `<li class="small">${esc(l)}</li>`)}`;
+  }
+
+  async function showAnalysis(studentId, out) {
+    out.innerHTML = '<div class="small">Анализирую…</div>';
+    try {
+      const r = await api(`/api/students/${studentId}/ai/analysis`);
+      out.innerHTML = r.observationCount
+        ? analysisHtml(r)
+        : emptyState('Попыток ученика с привязкой к навыку пока нет. Внесите их в «Освоение навыков» или через задания — ИИ не выдумывает данные.');
+    } catch (e) { out.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+  }
+
+  function copilotHtml(c) {
+    const items = (c.knownFacts ?? c.facts ?? []);
+    return `
+      ${c.note ? `<p>${esc(c.note)}</p>` : ''}
+      ${items.length ? `<div class="ai-label">Известно</div>${list(items, (f) => `<li>${esc(f.claim)}</li>`)}` : ''}
+      ${(c.openQuestions ?? []).length ? `<div class="ai-label">Что выяснить</div>${list(c.openQuestions, (q) => `<li>${esc(q.question)}</li>`)}` : ''}
+      ${(c.suggestedProbes ?? c.nextQuestionSuggestions ?? []).length ? `<div class="ai-label">Вопросы и проверки</div>${list(c.suggestedProbes ?? c.nextQuestionSuggestions, (p) => `<li>${esc(p.prompt ?? p)}</li>`)}` : ''}
+      ${(c.alternativeExplanations ?? []).length ? `<div class="ai-label">Другие способы объяснить</div>${list(c.alternativeExplanations, (x) => `<li>${esc(x)}</li>`)}` : ''}
+      ${(c.nextStepSuggestions ?? []).length ? `<div class="ai-label">Следующий шаг</div>${list(c.nextStepSuggestions, (x) => `<li>${esc(x.action)}</li>`)}` : ''}
+      ${(c.dataWarnings ?? []).length ? `<div class="ai-label">Предупреждения</div>${list(c.dataWarnings, (x) => `<li class="small">${esc(x)}</li>`)}` : ''}`;
+  }
+
+  async function showCopilot(studentId, phase, out) {
+    out.innerHTML = '<div class="small">Готовлю подсказки…</div>';
+    try {
+      const c = await api(`/api/students/${studentId}/ai/copilot/${phase}`, { method: 'POST', body: {} });
+      out.innerHTML = copilotHtml(c) || emptyState('Подсказок пока нет.');
+    } catch (e) { out.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+  }
+
+  async function openDraftDialog(studentId, onDone) {
+    const [student, skills, status] = await Promise.all([
+      api(`/api/students/${studentId}`), api('/api/skills').catch(() => []), api('/api/ai/status').catch(() => ({ frames: {} })),
+    ]);
+    const topicList = await api(`/api/topics?grade=${student.grade || ''}`).catch(() => []);
+    const html = `
+      <datalist id="d-topics">${topicList.map((t) => `<option value="${esc(t.name)}"></option>`).join('')}</datalist>
+      <div class="field"><label>Цель занятия</label><textarea class="textarea" id="d-goal" rows="2">${esc(student.goals || '')}</textarea>
+        <p class="small" style="margin:6px 0 0">По умолчанию — цель ученика. Урок подстраивается под неё.</p></div>
+      <div class="field"><label>Критерий достижения (как поймём, что получилось)</label>
+        <input class="input" id="d-crit" placeholder="например: верно выполняет 2 новых задания без подсказок и объясняет ход" /></div>
+      <div class="form-row">
+        <div class="field"><label>Тема</label><input class="input" id="d-topic" list="d-topics" placeholder="выберите из базы тем или впишите свою" /></div>
+        <div class="field"><label>Длительность</label>
+          <select class="select" id="d-dur"><option>30</option><option selected>45</option><option>60</option><option>90</option></select></div>
+      </div>
+      <div class="field"><label>Целевое умение (можно несколько)</label>
+        <select class="select" id="d-skill" multiple size="4">${skills.map((s) => `<option value="${s.id}">${esc(s.name)}</option>`).join('')}</select></div>
+      <div class="field"><label>Методическая рамка</label>
+        <select class="select" id="d-frame"><option value="">Определить по теме</option>
+          ${Object.entries(status.frames || {}).map(([k, v]) => `<option value="${k}">${esc(v.label)}</option>`).join('')}</select></div>
+      <div id="d-out"></div>
+      <div class="modal-actions"><button class="btn" id="d-cancel">Закрыть</button><button class="btn primary" id="d-go">Составить черновик</button></div>`;
+    modal('Черновик занятия (ИИ)', html, (dialog, close) => {
+      dialog.querySelector('#d-cancel').onclick = close;
+      dialog.querySelector('#d-go').onclick = async () => {
+        const out = dialog.querySelector('#d-out');
+        out.innerHTML = '<div class="small">Составляю…</div>';
+        try {
+          const r = await api(`/api/students/${studentId}/ai/lesson`, { method: 'POST', body: {
+            goal: dialog.querySelector('#d-goal').value.trim(),
+            successCriterion: dialog.querySelector('#d-crit').value.trim(),
+            topic: dialog.querySelector('#d-topic').value.trim(),
+            durationMin: Number(dialog.querySelector('#d-dur').value),
+            skillIds: [...dialog.querySelector('#d-skill').selectedOptions].map((o) => o.value),
+            frame: dialog.querySelector('#d-frame').value || undefined,
+          } });
+          if (r.status !== 'draft_ready') {
+            out.innerHTML = `<p>${esc(r.message || 'Данных недостаточно.')}</p>${list(r.teacherQuestions || [], (q) => `<li>${esc(q)}</li>`)}${list(r.probes || [], (p) => `<li>${esc(p.prompt)}</li>`)}`;
+            return;
+          }
+          out.innerHTML = `
+            <p>${pill('черновик, не опубликован', 'muted')} Рамка: <b>${esc(r.frame.label)}</b></p>
+            <p class="small">${esc(r.frame.source)}</p>
+            <div class="list">${r.steps.map((s) => `<div class="row"><div class="row-main"><div class="row-title">${esc(s.title)}</div><div class="row-sub">${s.minutes} мин</div></div></div>`).join('')}</div>
+            ${r.sources.length ? `<div class="ai-label">Первоисточники (дословно)</div>${list(r.sources, (x) => `<li class="small">${esc(x.citation)}</li>`)}` : ''}
+            <div class="ai-label">Ограничения</div>${list(r.limitations, (l) => `<li class="small">${esc(l)}</li>`)}
+            <div class="modal-actions"><button class="btn primary" id="d-open">Открыть сценарий</button></div>`;
+          out.querySelector('#d-open').onclick = async () => { close(); const plan = await api(`/api/plans/${r.planId}`); onDone?.(plan); };
+        } catch (e) { out.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+      };
+    });
+  }
+
+  async function renderAiBox(studentId, box, onPlan) {
+    const st = await api('/api/ai/status').catch(() => ({ mode: 'rules' }));
+    box.innerHTML = `
+      <p class="small" style="margin:0 0 8px">Режим: ${st.localModel ? 'правила + локальная модель на этом компьютере' : 'правила (без нейросети)'}. ИИ предлагает — вы решаете.</p>
+      <div class="toolbar" style="margin:0 0 8px">
+        <button class="btn sm" id="ai-an">Что видно по данным</button>
+        <button class="btn sm" id="ai-before">Подсказки к занятию</button>
+        <button class="btn sm primary" id="ai-draft">Составить черновик занятия</button>
+      </div>
+      <div id="ai-out" class="ai-box"></div>`;
+    const out = box.querySelector('#ai-out');
+    box.querySelector('#ai-an').onclick = () => showAnalysis(studentId, out);
+    box.querySelector('#ai-before').onclick = () => showCopilot(studentId, 'before', out);
+    box.querySelector('#ai-draft').onclick = () => openDraftDialog(studentId, onPlan).catch((e) => toast(e.message));
+  }
+
+  return { renderAiBox, openDraftDialog, showCopilot, copilotHtml };
+}

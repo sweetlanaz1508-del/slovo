@@ -1,0 +1,250 @@
+// Мост между платформой и ИИ-ядром (src/ai). ИИ ничего не пишет в данные ученика сам:
+// он читает попытки, строит анализ и ЧЕРНОВИК занятия; утверждает и правит преподаватель.
+// Личность и права берутся только отсюда (teacherId() сервера), а не из запроса.
+import { getDb } from './db.js';
+import { badRequest, notFound } from './util.js';
+import { id as newId, now as nowIso } from './util.js';
+import { teacherId } from './repo.js';
+import { Orchestrator } from './ai/orchestrator.js';
+import { ModelGateway } from './ai/gateway.js';
+import { findApprovedMethodicFragments } from './methodicSources.js';
+
+/* ---- Необязательная локальная модель (LM Studio / Ollama, только этот компьютер) ---- */
+function localOpenAiProvider() {
+  const base = process.env.SLOVO_LLM_URL; // например http://127.0.0.1:1234/v1/chat/completions
+  if (!base) return null;
+  const url = new URL(base);
+  if (!['127.0.0.1', 'localhost', '::1', '[::1]'].includes(url.hostname)) {
+    console.error('[slovo] SLOVO_LLM_URL должен быть адресом этого компьютера; локальная модель не включена');
+    return null;
+  }
+  const model = process.env.SLOVO_LLM_MODEL || 'local';
+  return {
+    name: 'local-openai', kind: 'local', modelId: model,
+    async complete(req, { signal }) {
+      const res = await fetch(url, {
+        method: 'POST', signal, headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ model, temperature: 0.2, messages: [{ role: 'user', content: req.prompt }] }),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      return { text: String(data?.choices?.[0]?.message?.content ?? '') };
+    },
+  };
+}
+const provider = localOpenAiProvider();
+const orchestrator = new Orchestrator({
+  gateway: provider ? new ModelGateway({ providers: [provider], timeoutMs: 60000 }) : null,
+});
+export const aiStatus = () => ({ mode: provider ? 'rules+local-model' : 'rules', localModel: Boolean(provider) });
+
+/* ---- Данные платформы → наблюдения ---- */
+function loadStudent(studentId) {
+  const s = getDb().prepare('SELECT * FROM students WHERE id = ? AND teacher_id = ?').get(studentId, teacherId());
+  if (!s) throw notFound('Ученик не найден');
+  return s;
+}
+const trustedFor = (studentId) => ({ role: 'teacher', teacherRef: teacherId(), studentRef: studentId });
+
+export function observationsFor(studentId, { skillId } = {}) {
+  const rows = getDb().prepare(
+    `SELECT a.*, s.name AS skill_name FROM practice_attempts a LEFT JOIN skills s ON s.id = a.skill_id
+     WHERE a.student_id = ? AND a.teacher_id = ? AND a.skill_id IS NOT NULL AND (? IS NULL OR a.skill_id = ?)
+     ORDER BY a.created_at ASC LIMIT 500`,
+  ).all(studentId, teacherId(), skillId ?? null, skillId ?? null);
+  return rows.map((a) => ({
+    schemaVersion: '1.0',
+    observationId: a.id,
+    studentRef: studentId,
+    taskRef: a.question_id || a.assignment_id || a.id,
+    skillRef: a.skill_id,
+    attemptRef: a.id,
+    sessionRef: String(a.created_at).slice(0, 10),
+    observedAt: a.created_at,
+    taskType: 'familiar',
+    outcome: a.correct ? 'correct' : 'incorrect',
+    independenceLevel: a.hints_used > 0 || a.hint_level > 0 ? 'prompted' : 'independent',
+    hintUsage: { used: a.hints_used > 0, hintRefs: a.hints_used > 0 ? [`hint-${a.hint_level || 1}`] : [] },
+    answerRevealed: false,
+    // Текст ответа ребёнка в ИИ-контекст не передаём.
+    response: { kind: 'text', value: '' },
+    qualityFlags: [],
+    provenance: { source: 'platform', version: 'practice_attempts' },
+  }));
+}
+
+function skillNames(ids) {
+  const db = getDb();
+  const out = {};
+  for (const id of ids) out[id] = db.prepare('SELECT name FROM skills WHERE id = ?').get(id)?.name ?? id;
+  return out;
+}
+
+async function run(studentId, type, payload, options) {
+  const res = await orchestrator.handle({ type, trusted: trustedFor(studentId), payload, options });
+  if (!res.ok) throw badRequest(`${res.error.message}${res.error.details ? ' ' + JSON.stringify(res.error.details).slice(0, 300) : ''}`);
+  return res.result;
+}
+
+/* ---- Анализ ---- */
+export async function analyzeStudent(studentId, { skillId } = {}) {
+  loadStudent(studentId);
+  const observations = observationsFor(studentId, { skillId });
+  const result = await run(studentId, 'analyze_answer', { observations }, { useLlm: Boolean(provider) });
+  const names = skillNames([...new Set(observations.map((o) => o.skillRef))]);
+  // В тексте вывода идентификаторы навыков заменяем на названия: преподавателю нужны слова, не коды.
+  const humanize = (v) => {
+    if (typeof v === 'string') return Object.entries(names).reduce((t, [k, n]) => t.replaceAll(k, `«${n}»`), v);
+    if (Array.isArray(v)) return v.map(humanize);
+    if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, humanize(x)]));
+    return v;
+  };
+  const analysis = result.analysis ? { ...result.analysis, summary: humanize(result.analysis.summary), facts: humanize(result.analysis.facts), hypotheses: humanize(result.analysis.hypotheses), probes: humanize(result.analysis.probes), recommendations: humanize(result.analysis.recommendations), limitations: humanize(result.analysis.limitations) } : result.analysis;
+  return { ...result, analysis, skillNames: names, observationCount: observations.length, ai: aiStatus() };
+}
+
+/* ---- Методическая рамка урока (по документам методической базы, черновик) ----
+   Русский язык: наблюдение → сопоставление → правило → алгоритм → комментированное действие → самостоятельное → перенос → повторение.
+   Литература: целостное восприятие → факты → эпизод → образ/язык → интерпретация с опорой на текст → выразительное исполнение → самостоятельное читательское действие. */
+const FRAMES = {
+  russian_rule: {
+    label: 'Русский язык: от наблюдения к правилу и переносу',
+    source: 'Методическая база, док. 04 §5 (синтез по Ладыженской и др.); статус: черновик, не утверждён преподавателем',
+    steps: {
+      diagnostic_probe: 'Входная микродиагностика: наблюдение материала',
+      warmup_recall: 'Повторение: вспомнить правило и способ',
+      teacher_explanation: 'Наблюдение → сопоставление → формулирование закономерности',
+      guided_practice: 'Алгоритм и комментированное действие',
+      faded_practice: 'Комментированное действие с постепенным снятием опоры',
+      independent_application: 'Самостоятельное действие',
+      transfer: 'Перенос на новый материал',
+      own_text_application: 'Применение в собственном тексте',
+      extension: 'Углубление',
+      understanding_check: 'Проверка понимания: ученик объясняет ход рассуждения',
+      reflection: 'Самоконтроль и план повторения',
+    },
+  },
+  literature_reading: {
+    label: 'Литература: от целостного восприятия к интерпретации',
+    source: 'Методическая база, док. 04 §6 и §12; статус: черновик, не утверждён преподавателем',
+    steps: {
+      diagnostic_probe: 'Входная проверка: целостное восприятие и уточнение фактов',
+      warmup_recall: 'Возвращение к тексту: что уже известно',
+      teacher_explanation: 'Целостное восприятие и уточнение фактов текста',
+      guided_practice: 'Работа с эпизодом: анализ образа и языка с опорой на текст',
+      faded_practice: 'Анализ образа и языка с постепенным снятием опоры',
+      independent_application: 'Интерпретация с опорой на текст',
+      transfer: 'Самостоятельное читательское действие на новом тексте',
+      own_text_application: 'Собственное высказывание по тексту',
+      extension: 'Углубление',
+      understanding_check: 'Проверка понимания: обоснование выводов текстом',
+      reflection: 'Итог: что понято, что остаётся вопросом',
+    },
+  },
+};
+export const METHOD_FRAMES = Object.fromEntries(Object.entries(FRAMES).map(([k, v]) => [k, { label: v.label, source: v.source }]));
+
+function pickFrame(requested, topicHint) {
+  if (requested && FRAMES[requested]) return requested;
+  return /литератур|произведен|рассказ|стих|басн|повест|чтени/i.test(String(topicHint ?? '')) ? 'literature_reading' : 'russian_rule';
+}
+
+/* ---- Черновик занятия ---- */
+const STEP_KIND = {
+  diagnostic_probe: 'diagnostic', warmup_recall: 'warmup', teacher_explanation: 'explain', guided_practice: 'practice',
+  faded_practice: 'practice', independent_application: 'practice', transfer: 'transfer', own_text_application: 'transfer',
+  extension: 'practice', understanding_check: 'practice', reflection: 'reflection',
+};
+
+export async function designLessonDraft(studentId, body = {}) {
+  const student = loadStudent(studentId);
+  const durationMin = Number.parseInt(body.durationMin, 10) || 45;
+  const goalText = String(body.goal ?? '').trim() || String(student.goals ?? '').trim();
+  const observations = observationsFor(studentId);
+  const skillRefs = Array.isArray(body.skillIds) ? body.skillIds.filter(Boolean) : [];
+  const topic = String(body.topic ?? '').trim();
+  const goal = {
+    statement: goalText,
+    skillRefs,
+    successCriterion: String(body.successCriterion ?? '').trim() || undefined,
+  };
+
+  // Точные фрагменты из методической библиотеки (только сверенные и разрешённые).
+  const approved = findApprovedMethodicFragments({ grade: student.grade, topic: topic || undefined, limit: 8 });
+  const materials = approved.map((f) => ({
+    id: f.id, title: f.title ?? f.topic ?? 'фрагмент', kind: 'methodic',
+    ownerTeacherRef: teacherId(), rights: { verified: true }, studentPublishAllowed: false,
+  }));
+
+  const designed = await run(studentId, 'design_lesson', { goal, grade: student.grade, topic, durationMin, observations, materials });
+  if (designed.status !== 'draft_ready') {
+    // Недостаточно данных/цели: возвращаем вопросы преподавателю, ничего не выдумывая.
+    return { status: designed.status, message: designed.message, probes: designed.probes ?? [], teacherQuestions: designed.teacherQuestions ?? [] };
+  }
+
+  const lesson = designed.lesson;
+  const frameKey = pickFrame(body.frame, topic || goalText);
+  const frame = FRAMES[frameKey];
+  const names = skillNames([...new Set(lesson.goal.skillRefs.concat(Object.keys(lesson.learnerState.bySkill)))]);
+  const sources = approved.map((f) => ({ fragmentId: f.id, citation: f.citation, excerpt: String(f.content).slice(0, 600) }));
+
+  const steps = lesson.stages.map((st, i) => ({
+    position: i,
+    kind: STEP_KIND[st.kind] ?? 'custom',
+    title: frame.steps[st.kind] ?? st.title,
+    minutes: st.minutes,
+    skillIds: Object.keys(lesson.learnerState.bySkill),
+    skills: Object.keys(lesson.learnerState.bySkill).map((k) => names[k] ?? k),
+    description: [st.purpose, st.activity, st.teacherPrompts.length ? `Спросить: ${st.teacherPrompts.join(' ')}` : ''].filter(Boolean).join(' '),
+    materials: [],
+    sources: ['guided_practice', 'faded_practice', 'transfer', 'own_text_application', 'teacher_explanation'].includes(st.kind) ? sources.slice(0, 3) : [],
+    branch: {
+      ifStrong: lesson.alternativePath[0] ? `${lesson.alternativePath[0].when}: ${lesson.alternativePath[0].then}` : '',
+      ifWeak: lesson.alternativePath[1] ? `${lesson.alternativePath[1].when}: ${lesson.alternativePath[1].then}` : '',
+    },
+    ai: { stageKind: st.kind, supportLevel: st.supportLevel, basis: st.basis, contentSource: st.contentSource },
+  }));
+
+  const objective = goal.statement + (goal.successCriterion ? ` Критерий: ${goal.successCriterion}` : '');
+  const db = getDb();
+  const planId = newId('pln');
+  db.prepare(
+    `INSERT INTO lesson_plans (id, teacher_id, lesson_id, student_id, objective, status, steps, current_step, log, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, 'draft', ?, 0, ?, ?, ?)`,
+  ).run(planId, teacherId(), body.lessonId || null, studentId, objective, JSON.stringify(steps),
+    JSON.stringify([{ at: nowIso(), event: 'ИИ-черновик создан', pattern: lesson.learnerState.pattern, frame: frameKey }]), nowIso(), nowIso());
+
+  return {
+    status: 'draft_ready',
+    planId,
+    pattern: lesson.learnerState.pattern,
+    frame: { key: frameKey, label: frame.label, source: frame.source },
+    learnerState: lesson.learnerState,
+    steps,
+    alternativePath: lesson.alternativePath,
+    checkpoints: lesson.checkpoints,
+    sources,
+    limitations: [
+      ...lesson.limitations,
+      'Это черновик: утвердите или измените его на странице сценариев. Ничего не опубликовано ученику.',
+      ...(sources.length ? [] : ['Сверенных фрагментов первоисточников по теме нет: упражнения и правила нужно взять из вашей методической базы вручную.']),
+    ],
+    qualityIssues: designed.qualityIssues ?? [],
+  };
+}
+
+/* ---- Подсказки до / во время / после занятия ---- */
+export async function copilot(studentId, phase, body = {}) {
+  const student = loadStudent(studentId);
+  const observations = observationsFor(studentId);
+  const goal = { statement: String(body.goal ?? student.goals ?? '').trim() || null };
+  const type = { before: 'copilot_before', during: 'copilot_during', after: 'copilot_after' }[phase];
+  if (!type) throw badRequest('Фаза: before, during или after');
+  const latest = body.latestObservationId || observations.at(-1)?.observationId;
+  if (phase === 'during' && !latest) return { stage: 'during', note: 'Наблюдений пока нет: внесите первую попытку ученика.' };
+  const payload = phase === 'before' ? { observations, goal }
+    : phase === 'during' ? { observations, latestObservationId: latest }
+    : { observations, decisions: [] }; // решения преподавателя вносятся только отдельным подтверждённым действием
+  const result = await run(studentId, type, payload);
+  return { ...result, ai: aiStatus() };
+}

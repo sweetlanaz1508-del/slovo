@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex" />
+<title>Отчёт о занятиях · Слово</title>
+<style>
+:root{--bg:#F3F5F9;--sf:#fff;--ink:#0E1524;--mu:#69748A;--ln:#DCE1EA;--ac:#FF4D2E;--bl:#2F5BFF;--blt:#E6EBFF;--ok:#0E8F6B}
+@media (prefers-color-scheme:dark){:root{--bg:#090D15;--sf:#121926;--ink:#EDF1F7;--mu:#8D99AE;--ln:#252F44;--ac:#FF6A4D;--bl:#7B96FF;--blt:#1B2850;--ok:#38C79A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:24px max(16px,env(safe-area-inset-right)) 48px max(16px,env(safe-area-inset-left))}
+main{max-width:640px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:22px}
+.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#2F5BFF,#6F8BFF);color:#fff;display:grid;place-items:center}
+h1{font-size:clamp(26px,6vw,34px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mu);margin:0 0 22px;font-size:14.5px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:24px;padding:18px 20px;margin-bottom:14px}
+.card h2{font-size:13px;font-weight:500;color:var(--mu);margin:0 0 10px;font-family:ui-monospace,Consolas,monospace}
+.msg{white-space:pre-wrap;font-size:17px}
+ul{margin:0;padding-left:20px}li{margin:4px 0}
+.stats{display:flex;gap:28px;flex-wrap:wrap}.stats b{font-size:28px;font-weight:600;display:block;letter-spacing:-.02em}.stats span{color:var(--mu);font-size:13.5px}
+.lv{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--ln)}.lv:first-of-type{border-top:0}
+.pill{border-radius:99px;padding:2px 11px;font-size:13px;white-space:nowrap;align-self:start;background:var(--blt);color:var(--bl)}
+.pill.sure{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}.pill.gap{background:color-mix(in srgb,var(--ac) 14%,transparent);color:var(--ac)}
+.err{padding:40px 0;text-align:center;color:var(--mu)}
+.foot{color:var(--mu);font-size:12.5px;margin-top:22px}
+</style>
+</head>
+<body>
+<main id="app"><p class="err">Загружаю отчёт…</p></main>
+<script>
+const esc=(s)=>String(s??'').replace(/[&<>"]/g,(c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=(d)=>d?new Date(d).toLocaleDateString('ru-RU',{day:'numeric',month:'long'}):'';
+const list=(a)=>`<ul>${a.map((x)=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+(async()=>{
+  const app=document.getElementById('app');
+  try{
+    const token=location.pathname.split('/').filter(Boolean)[1];
+    const r=await fetch('/api/student/report/'+encodeURIComponent(token));
+    const d=await r.json();
+    if(!r.ok) throw new Error(d.error||'Отчёт недоступен');
+    document.title=d.title+' · Слово';
+    let h=`<div class="brand"><span class="mark">С</span>Слово</div><h1>${esc(d.studentName||d.title)}</h1><p class="sub">${esc(d.grade?d.grade+' класс · ':'')}${fmt(d.from)} — ${fmt(d.to)}${d.teacher?' · преподаватель '+esc(d.teacher):''}</p>`;
+    if(d.message) h+=`<div class="card"><h2>От преподавателя</h2><div class="msg">${esc(d.message)}</div></div>`;
+    if(d.lessons) h+=`<div class="card"><h2>Занятия</h2><div class="stats"><div><b>${d.lessons.held}</b><span>проведено</span></div>${d.lessons.missed?`<div><b>${d.lessons.missed}</b><span>не состоялось</span></div>`:''}</div></div>`;
+    if(d.topics?.length) h+=`<div class="card"><h2>Темы</h2>${list(d.topics)}</div>`;
+    if(d.learned?.length) h+=`<div class="card"><h2>Что получилось</h2>${list(d.learned)}</div>`;
+    if(d.solved?.length) h+=`<div class="card"><h2>Проблемы, которые удалось закрыть</h2>${list(d.solved)}</div>`;
+    if(d.levels?.length) h+=`<div class="card"><h2>Где ученик сейчас</h2>${d.levels.map((x)=>`<div class="lv"><span>${esc(x.skill)}</span><span class="pill ${x.label==='делает уверенно'?'sure':x.label==='пока не освоено'?'gap':''}">${esc(x.label)}</span></div>`).join('')}</div>`;
+    if(d.focus?.length) h+=`<div class="card"><h2>Над чем работаем дальше</h2>${list(d.focus)}</div>`;
+    h+=`<p class="foot">Отчёт подготовил преподаватель${d.publishedAt?' · '+fmt(d.publishedAt):''}. Ссылка личная, пожалуйста, не пересылайте её посторонним.</p>`;
+    app.innerHTML=h;
+  }catch(e){app.innerHTML=`<div class="brand"><span class="mark">С</span>Слово</div><p class="err">${esc(e.message)}</p>`}
+})();
+</script>
+</body>
+</html>

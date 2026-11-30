@@ -1,0 +1,11 @@
+{
+  "tasks": [
+    { "id": "x1", "type": "single_choice", "skillId": "s_check", "difficulty": 1, "purpose": "basic", "prompt": "Выберите верное написание:", "options": [{ "id": "a", "text": "река" }, { "id": "b", "text": "рика" }], "correct": "a" },
+    { "id": "x2", "type": "short_text", "skillId": "s_check", "difficulty": 3, "purpose": "transfer", "prompt": "Впишите пропущенную букву: «с_довод» (проверьте по слову «сады»).", "accepted": ["а", "садовод"] },
+    { "id": "x3", "type": "short_text", "skillId": "s_testword", "difficulty": 1, "purpose": "basic", "prompt": "Проверочное слово для «р_ка».", "accepted": ["руки", "ручка"] },
+    { "id": "x4", "type": "short_text", "skillId": "s_testword", "difficulty": 3, "purpose": "transfer", "prompt": "Проверочное слово для «пр_красный».", "accepted": ["красота", "красный", "краса"] },
+    { "id": "x5", "type": "numeric", "skillId": "s_find", "difficulty": 1, "purpose": "basic", "prompt": "Сколько безударных гласных в слове «собака»?", "correct": 2 },
+    { "id": "x6", "type": "numeric", "skillId": "s_find", "difficulty": 2, "purpose": "application", "prompt": "Сколько безударных гласных в слове «капуста»?", "correct": 2 },
+    { "id": "x7", "type": "explanation", "skillId": "s_explain", "difficulty": 1, "purpose": "explanation", "prompt": "Почему в слове «гора» пишется «о»?", "criteria": [{ "id": "c1", "label": "проверочное слово", "anyOf": ["горы", "горн"] }, { "id": "c2", "label": "ударение", "anyOf": ["ударн"] }] }
+  ]
+}

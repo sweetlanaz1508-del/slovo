@@ -1,0 +1,15 @@
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+const dir = join(dirname(fileURLToPath(import.meta.url)), '..', 'examples');
+export const load = (f) => JSON.parse(readFileSync(join(dir, f), 'utf8'));
+export const catalog = load('catalog.json');
+export const work1 = load('work-1-initial.json');
+export const work2 = load('work-2-recheck.json');
+export const sub1 = load('submission-1.json');
+export const sub2 = load('submission-2.json');
+export const extra = load('bank-extra.json').tasks;
+export const bank = [...work1.tasks, ...work2.tasks, ...extra];
+export const clone = (x) => structuredClone(x);
+export const miscs = new Map(catalog.misconceptions.map((m) => [m.id, m]));
+export const SECRET = 'test-secret-0123456789abcdef';

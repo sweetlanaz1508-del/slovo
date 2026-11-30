@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#14161c" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Слово" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Слово — рабочая среда преподавателя</title>
+  <meta name="description" content="Рабочая среда преподавателя русского языка и литературы: ученики, занятия, диагностика, маршруты, методическая библиотека." />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/theme.css" />
+  <link rel="stylesheet" href="/tech.css" />
+  <link rel="stylesheet" href="/signal.css" />
+  <link rel="stylesheet" href="/shell.css" />
+  <script type="module" src="/theme.js"></script>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' fill='%237c4dff'/%3E%3Ctext x='90' y='124' font-family='Segoe UI,sans-serif' font-size='98' font-weight='700' fill='white' text-anchor='middle'%3EС%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%237c4dff'/%3E%3Ctext x='16' y='23' font-family='Segoe UI,sans-serif' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3EС%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="tb-brand" href="/" aria-label="SLOVO, на главную"><i></i>SLOVO</a>
+    <button class="tb-search" id="tb-search" type="button"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span class="tb-ph">Найти ученика или действие</span><kbd>Ctrl K</kbd></button>
+    <div class="tb-tools">
+      <button class="tb-ib" id="tb-theme" type="button" aria-label="Сменить тему: светлая или тёмная"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg></button>
+      <button class="tb-out hidden" id="logout" type="button">Выйти</button>
+    </div>
+  </header>
+  <div class="app">
+    <aside class="sidebar" aria-label="Основные разделы">
+      <button class="nav-btn active" data-route="overview"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg></span><span class="nav-text">Главная</span></button>
+      <button class="nav-btn" data-route="lessons"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></span><span class="nav-text">Расписание</span></button>
+      <button class="nav-btn" data-route="students"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M16 6.2a3 3 0 0 1 0 5.6M18 14.6c1.6.6 2.5 2 2.8 4.4"/></svg></span><span class="nav-text">Ученики</span></button>
+      <button class="nav-btn" data-route="assignments"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L9 18z"/><path d="M14.5 6.5l3 3"/></svg></span><span class="nav-text">Домашние задания</span></button>
+      <button class="nav-btn" data-route="base"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5.5A2.5 2.5 0 0 1 7.5 3H19v15H7.5A2.5 2.5 0 0 0 5 20.5z"/><path d="M5 20.5A2.5 2.5 0 0 0 7.5 23H19"/></svg></span><span class="nav-text">Учебная база</span></button>
+      <button class="nav-btn" data-route="diagnostic"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M12 12h8.5" /><circle cx="12" cy="12" r="1.2"/></svg></span><span class="nav-text">Диагностика</span></button>
+      <button class="nav-btn" data-route="settings"><span class="nav-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8"/></svg></span><span class="nav-text">Настройки</span></button>
+    </aside>
+    <main class="main" id="view"></main>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

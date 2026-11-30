@@ -1,0 +1,29 @@
+{
+  "id": "w_unstressed_2", "title": "Повторная диагностика: безударные гласные", "teacherId": "teacher_demo_A",
+  "tasks": [
+    { "id": "u1", "type": "single_choice", "skillId": "s_check", "difficulty": 1, "purpose": "basic",
+      "prompt": "Выберите верное написание слова:",
+      "options": [{ "id": "a", "text": "сосна" }, { "id": "b", "text": "сасна" }, { "id": "c", "text": "сисна" }],
+      "correct": "a", "distractorMisconceptions": { "b": "m_by_ear" } },
+    { "id": "u2", "type": "single_choice", "skillId": "s_check", "difficulty": 2, "purpose": "application",
+      "prompt": "В каком слове пропущена буква «е»?",
+      "options": [{ "id": "a", "text": "в_сна" }, { "id": "b", "text": "г_ра" }, { "id": "c", "text": "тр_ва" }],
+      "correct": "a", "distractorMisconceptions": { "b": "m_by_ear" } },
+    { "id": "u3", "type": "error_correction", "skillId": "s_check", "difficulty": 2, "purpose": "application",
+      "prompt": "Исправьте ошибку: «На лугу растёт зилёная трава».",
+      "accepted": ["зелёная"], "knownWrong": [{ "text": "зилёная", "misconceptionId": "m_by_ear" }] },
+    { "id": "u4", "type": "short_text", "skillId": "s_testword", "difficulty": 1, "purpose": "basic",
+      "prompt": "Напишите проверочное слово для «л_са».",
+      "accepted": ["леса", "лесной", "лес"], "slipDistance": 1, "knownWrong": [{ "text": "лиса", "misconceptionId": "m_same_word" }] },
+    { "id": "u5", "type": "short_text", "skillId": "s_testword", "difficulty": 2, "purpose": "application",
+      "prompt": "Напишите проверочное слово для «гр_зы».",
+      "accepted": ["гроза", "грозовой", "грозный"], "knownWrong": [{ "text": "грозы", "misconceptionId": "m_same_word" }] },
+    { "id": "u6", "type": "numeric", "skillId": "s_find", "difficulty": 1, "purpose": "basic",
+      "prompt": "Сколько безударных гласных в слове «корова»?", "correct": 2 },
+    { "id": "u7", "type": "explanation", "skillId": "s_explain", "difficulty": 2, "purpose": "explanation",
+      "prompt": "Объясните, как проверить букву в слове «вода».",
+      "criteria": [
+        { "id": "c1", "label": "называет проверочное слово", "anyOf": ["воды", "водн", "водян"] },
+        { "id": "c2", "label": "ссылается на ударение", "anyOf": ["ударн", "ударени"] }] }
+  ]
+}

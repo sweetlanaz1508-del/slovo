@@ -1,0 +1,148 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+
+process.env.SLOVO_DB = join(mkdtempSync(join(tmpdir(), 'slovo-diag-')), 't.db');
+const { getDb } = await import('../src/db.js');
+const d = await import('../src/diagLive.js');
+const { createStudent } = await import('../src/repo.js');
+
+const st = createStudent({ fullName: 'Тест Тестович', grade: 3 });
+
+test('шаблон: 62 базовых и 5 дополнительных баллов', () => {
+  const t = d.listTemplates()[0];
+  assert.equal(t.max, 62); assert.equal(t.extraMax, 5);
+});
+
+test('ученик не получает ключей', () => {
+  const s = d.createSession(st.id, {});
+  const v = JSON.stringify(d.studentView(s.token));
+  for (const bad of ['"key"', 'expected', 'teacherNote', 'rubric']) assert.ok(!v.includes(bad), bad);
+});
+
+test('автопроверка и итог', () => {
+  const s = d.createSession(st.id, {}); // та же незавершённая сессия
+  d.studentSync(s.token, { answers: { 's6.fam': 'B', 's12.gen': 'A', 's13.pref': ['A', 'B'], 's14.imp': 'B', 's9.ord': ['B', 'G', 'D', 'A', 'V'] } });
+  const g = d.teacherGet(s.id);
+  assert.equal(g.scores.s6.score, 3); assert.equal(g.scores.s12.score, 2); assert.equal(g.scores.s13.score, 2);
+  assert.equal(g.scores.s14.score, 2); assert.equal(g.scores.s9.score, 2);
+  d.studentSync(s.token, { answers: { 's13.pref': ['A', 'B', 'V'] } });
+  assert.equal(d.teacherGet(s.id).scores.s13.score, 1, 'лишний выбор снижает балл');
+});
+
+test('чужие ключи и неверный токен отклоняются', () => {
+  const s = d.createSession(st.id, {});
+  d.studentSync(s.token, { answers: { 'nope.x': 'A', 's6.fam': 'A' } });
+  assert.equal(d.teacherGet(s.id).state.answers['nope.x'], undefined);
+  assert.throws(() => d.studentView('x'.repeat(20)));
+});
+
+test('устные баллы, статус «И», завершение строит запись и маршрут', () => {
+  const s = d.createSession(st.id, {});
+  d.teacherUpdate(s.id, { eval: { s3: { oral: { q1: 2, q2: 1, q3: 0 }, status: 'С' }, s16: { status: 'И' }, s5: { errors: ['невнимательность', 'выдумка'] } } });
+  const g = d.teacherGet(s.id);
+  assert.equal(g.scores.s3.score, 3);
+  assert.deepEqual(g.state.eval.s5.errors, ['невнимательность']);
+  const f = d.finishSession(s.id, {});
+  assert.equal(f.session.status, 'finished');
+  assert.ok(f.session.diagnosticId && f.session.routeId);
+  assert.throws(() => d.teacherUpdate(s.id, { follow: true }));
+  assert.ok(d.protocolCsv(s.id).includes('ИТОГО'));
+  const n = getDb().prepare('SELECT COUNT(*) c FROM diagnostics WHERE student_id = ?').get(st.id).c;
+  assert.equal(n, 1);
+});
+
+test('4 класс: 130 баллов, направления совпадают с реестром', () => {
+  const t = d.listTemplates().find((x) => x.id === 'ru-4-primary');
+  assert.equal(t.max, 130);
+  const g4 = createStudent({ fullName: 'Четвероклассник', grade: 4 });
+  const s = d.createSession(g4.id, { template: 'ru-4-primary' });
+  const sum = d.teacherGet(s.id).summary;
+  assert.deepEqual(Object.fromEntries(sum.byArea.map((a) => [a.area, a.max])),
+    { 'Чтение и понимание': 13, 'Письменная речь': 10, 'Орфография': 23, 'Морфология': 50, 'Морфемика': 5, 'Синтаксис и пунктуация': 18, 'Фонетика': 6, 'Лексика': 5 });
+});
+
+test('4 класс: текстовые ответы и запятые проверяются, диктант не уходит ученику', () => {
+  const g4 = createStudent({ fullName: 'Ещё один', grade: 4 });
+  const s = d.createSession(g4.id, { template: 'ru-4-primary' });
+  d.studentSync(s.token, { answers: {
+    's7.ed': { r1: 'Высокой', r2: 'е', r3: 'старый', r4: 'ого', r5: 'бросился', r6: 'пытается', r7: 'спрятатся', r8: 'слышишь', r9: 'боится' },
+    's12.forms': { r9: 'бережешь', r1: 'защищаешь' },
+    's18.c1': [2], 's18.c2': [1, 2], 's18.c3': [3] } });
+  const g = d.teacherGet(s.id);
+  assert.equal(g.scores.s7.score, 8, 'ё и регистр не важны, опечатка не засчитана');
+  assert.equal(g.scores.s12.score, 2);
+  assert.equal(g.scores.s18.auto.c1.score, 1); assert.equal(g.scores.s18.auto.c2.score, 0); assert.equal(g.scores.s18.auto.c3.score, 1);
+  const v = JSON.stringify(d.studentView(s.token));
+  assert.ok(!v.includes('Ранним утром охотник'), 'диктант виден ученику');
+  assert.ok(!v.includes('Объясняет'), 'формулировки для учителя видны ученику');
+  assert.ok(!v.includes('"key"'));
+});
+
+test('скан страницы: только где разрешено, ученик получает его', () => {
+  const s = d.createSession(st.id, {});
+  const jpg = 'data:image/jpeg;base64,/9j/4AAQSkZJRg==';
+  assert.throws(() => d.teacherUpdate(s.id, { scan: { slideId: 's5', data: jpg } }));
+  assert.throws(() => d.teacherUpdate(s.id, { scan: { slideId: 's2', data: 'data:text/html;base64,AAAA' } }));
+  d.teacherUpdate(s.id, { scan: { slideId: 's2', data: jpg } });
+  assert.equal(d.studentView(s.token).scans.s2, jpg);
+  assert.equal(d.teacherGet(s.id).state.scans.s2, true, 'учителю в общем ответе не гоняем картинку');
+});
+
+test('5 класс: 150 баллов, автопроверка, диктант и ключи не уходят ученику', () => {
+  const t = d.listTemplates().find((x) => x.id === 'ru-5-primary');
+  assert.equal(t.max, 150);
+  const g5 = createStudent({ fullName: 'Пятиклассник', grade: 5 });
+  const s = d.createSession(g5.id, { template: 'ru-5-primary' });
+  d.studentSync(s.token, { answers: {
+    's14.hi': { r1: 'Шёпот', r2: 'черный', r3: 'цирк', r4: 'цыплёнок', r5: 'подъезд', r6: 'объявление', r7: 'вьюга', r8: 'семья' },
+    's17.adj': ['a', 'c', 'd'], 's17.adj2': { r1: 'b', r2: 'a', r3: 'tv', r4: 'rod' },
+    's16.noun': { r1: '0', r2: '1' } } });
+  const g = d.teacherGet(s.id);
+  assert.equal(g.scores.s14.score, 8);
+  assert.equal(g.scores.s17.auto.adj.score, 1);
+  assert.equal(g.scores.s17.auto.adj2.score, 3);
+  assert.equal(g.scores.s16.score, 2);
+  const v = JSON.stringify(d.studentView(s.token));
+  assert.ok(!v.includes('На следующее утро ребята'), 'диктант виден ученику');
+  assert.ok(!v.includes('Целевая'), 'критерии видны ученику');
+});
+
+test('6 класс: 150 баллов, ступенчатая оценка, строгое множественное', () => {
+  const t = d.listTemplates().find((x) => x.id === 'ru-6-primary');
+  assert.equal(t.max, 150);
+  const g6 = createStudent({ fullName: 'Шестиклассник', grade: 6 });
+  const s = d.createSession(g6.id, { template: 'ru-6-primary' });
+  d.studentSync(s.token, { answers: {
+    's13.deg': { r1: 'Выше', r2: 'быстрее', r3: 'красивый' },
+    's13.nn': { r1: 'кожаный', r2: 'серебряный', r3: 'ветреный', r4: 'стеклянная' },
+    's8.g1': ['a', 'b'], 's8.g2': ['c', 'd'] } });
+  const g = d.teacherGet(s.id);
+  assert.equal(g.scores.s13.auto.deg.score, 1);
+  assert.equal(g.scores.s13.auto.nn.score, 2);
+  assert.equal(g.scores.s8.auto.g1.score, 1);
+  assert.equal(g.scores.s8.auto.g2.score, 0);
+  const v = JSON.stringify(d.studentView(s.token));
+  assert.ok(!v.includes('Двадцать четыре школьника'));
+  assert.ok(!v.includes('Целевая'));
+});
+
+test('запрос через туннель не считается локальным', async () => {
+  const { isLoopback } = await import('../src/auth.js');
+  const mk = (headers, addr = '127.0.0.1') => ({ socket: { remoteAddress: addr }, headers });
+  assert.equal(isLoopback(mk({ host: 'localhost:4173' })), true);
+  assert.equal(isLoopback(mk({ host: '127.0.0.1:4173' })), true);
+  assert.equal(isLoopback(mk({ host: 'abc.trycloudflare.com', 'x-forwarded-for': '5.5.5.5' })), false);
+  assert.equal(isLoopback(mk({ host: 'abc.lhr.life' })), false);
+  assert.equal(isLoopback(mk({ host: 'localhost' }, '192.168.1.5')), false);
+});
+
+test('журнал действий пишет старт и завершение диагностики', () => {
+  const st = createStudent({ fullName: 'Журнал', grade: 4 });
+  const s = d.createSession(st.id, { template: 'ru-4-primary' });
+  d.finishSession(s.id, {});
+  const actions = d.listAudit(50).map((a) => a.action);
+  assert.ok(actions.includes('diag.start') && actions.includes('diag.finish'));
+});

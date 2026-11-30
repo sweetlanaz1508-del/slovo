@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#7d1517" />
+  <meta name="robots" content="noindex" />
+  <title>Позвонить преподавателю</title>
+  <style>
+    :root { --red:#a3201f; --red-deep:#7d1517; --gold1:#8f6b1c; --gold2:#d8b25a; --gold3:#f0dc9b; --bg:#f3f1ed; --ink:#1d1f24; --muted:#666b76; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#17181c; --ink:#f1efe9; --muted:#a3a7b0; } }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body { background: var(--bg); color: var(--ink); font-family: system-ui, "Segoe UI", Roboto, sans-serif; display: grid; place-items: center; padding: 24px; }
+    main { text-align: center; width: min(420px, 100%); }
+    h1 { font-size: 26px; margin: 0 0 6px; font-weight: 650; }
+    p { margin: 0; color: var(--muted); font-size: 16px; min-height: 1.5em; }
+    .stage { position: relative; width: 220px; height: 220px; margin: 36px auto 28px; }
+    .ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--gold2); opacity: 0; }
+    .calling .ring { animation: wave 1.8s ease-out infinite; }
+    .calling .ring:nth-child(2) { animation-delay: .6s; }
+    .calling .ring:nth-child(3) { animation-delay: 1.2s; }
+    @keyframes wave { 0% { transform: scale(.7); opacity: .8; } 100% { transform: scale(1.35); opacity: 0; } }
+    #bell { position: absolute; inset: 20px; border-radius: 50%; border: 0; cursor: pointer; color: #fff;
+      background: radial-gradient(circle at 30% 24%, var(--gold3) 0 10%, transparent 38%), linear-gradient(145deg, var(--red), var(--red-deep));
+      box-shadow: 0 0 0 5px var(--gold2), 0 14px 34px rgba(125,21,23,.4); display: grid; place-items: center; transition: transform .15s; }
+    #bell:hover { transform: scale(1.03); } #bell:active { transform: scale(.97); }
+    #bell:focus-visible { outline: 3px solid var(--ink); outline-offset: 6px; }
+    #bell:disabled { cursor: default; }
+    #bell svg { width: 84px; height: 84px; transform-origin: 50% 8%; }
+    .calling #bell svg { animation: swing .7s ease-in-out infinite; }
+    @keyframes swing { 0%,100% { transform: rotate(-12deg); } 50% { transform: rotate(12deg); } }
+    .btn { display: inline-block; border: 1px solid var(--muted); background: transparent; color: var(--ink); border-radius: 12px; padding: 10px 18px; font: inherit; cursor: pointer; margin-top: 14px; }
+    .btn.primary { background: var(--red); border-color: var(--red); color: #fff; }
+    video { width: 100%; border-radius: 16px; background: #000; }
+    #video { display: none; }
+    #video .local { position: fixed; right: 14px; bottom: 14px; width: 28%; max-width: 140px; border: 2px solid var(--gold2); }
+    body.in-video main { width: min(960px, 100%); }
+    body.in-video .stage, body.in-video h1, body.in-video #msg, body.in-video #actions { display: none; }
+    body.in-video #video { display: block; }
+    @media (prefers-reduced-motion: reduce) { .calling .ring, .calling #bell svg { animation: none; } }
+  </style>
+</head>
+<body>
+  <main id="root">
+    <h1 id="title">Загрузка…</h1>
+    <p id="msg"></p>
+    <div class="stage" id="stage">
+      <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+      <button id="bell" aria-label="Позвонить преподавателю" disabled>
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M32 8c-9 0-15 7-15 16v8c0 4-2 7-5 10h40c-3-3-5-6-5-10v-8c0-9-6-16-15-16z" fill="rgba(255,255,255,.14)"/>
+          <path d="M32 8V5M26 50a6 6 0 0 0 12 0"/>
+        </svg>
+      </button>
+    </div>
+    <div id="actions"></div>
+    <div id="video"></div>
+  </main>
+  <script type="module" src="/call.js"></script>
+</body>
+</html>

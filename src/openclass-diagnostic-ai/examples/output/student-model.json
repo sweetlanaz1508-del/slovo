@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "studentId": "student_demo_01",
+  "teacherId": "teacher_demo_A",
+  "sessions": [
+    {
+      "sessionId": "sess_2026_10_01",
+      "workId": "w_unstressed_1",
+      "submittedAt": "2026-10-01T10:00:00Z"
+    },
+    {
+      "sessionId": "sess_2026_11_10",
+      "workId": "w_unstressed_2",
+      "submittedAt": "2026-11-10T10:00:00Z"
+    }
+  ],
+  "attempts": [
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t1",
+      "skillId": "s_check",
+      "type": "single_choice",
+      "difficulty": 1,
+      "purpose": "basic",
+      "answered": true,
+      "valid": true,
+      "correct": false,
+      "score": 0,
+      "provisional": false,
+      "errorTags": [
+        {
+          "kind": "rule_misapplied",
+          "hypothesis": false,
+          "misconceptionId": "m_by_ear"
+        }
+      ],
+      "criteriaMissed": [],
+      "answerRecord": "b",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t2",
+      "skillId": "s_check",
+      "type": "single_choice",
+      "difficulty": 1,
+      "purpose": "basic",
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "score": 1,
+      "provisional": false,
+      "errorTags": [],
+      "criteriaMissed": [],
+      "answerRecord": "b",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t3",
+      "skillId": "s_check",
+      "type": "multi_choice",
+      "difficulty": 2,
+      "purpose": "application",
+      "answered": true,
+      "valid": true,
+      "correct": false,
+      "score": 0.25,
+      "provisional": false,
+      "errorTags": [
+        {
+          "kind": "unclassified",
+          "hypothesis": false
+        }
+      ],
+      "criteriaMissed": [],
+      "answerRecord": [
+        "a",
+        "b",
+        "c"
+      ],
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t4",
+      "skillId": "s_testword",
+      "type": "short_text",
+      "difficulty": 1,
+      "purpose": "basic",
+      "answered": true,
+      "valid": true,
+      "correct": false,
+      "score": 0,
+      "provisional": false,
+      "errorTags": [
+        {
+          "kind": "rule_not_understood",
+          "hypothesis": false,
+          "misconceptionId": "m_same_word"
+        }
+      ],
+      "criteriaMissed": [],
+      "answerRecord": "вода",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t5",
+      "skillId": "s_testword",
+      "type": "short_text",
+      "difficulty": 2,
+      "purpose": "application",
+      "answered": true,
+      "valid": true,
+      "correct": false,
+      "score": 0,
+      "provisional": false,
+      "errorTags": [
+        {
+          "kind": "rule_not_understood",
+          "hypothesis": false,
+          "misconceptionId": "m_same_word"
+        }
+      ],
+      "criteriaMissed": [],
+      "answerRecord": "трава",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t6",
+      "skillId": "s_find",
+      "type": "numeric",
+      "difficulty": 1,
+      "purpose": "basic",
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "score": 1,
+      "provisional": false,
+      "errorTags": [],
+      "criteriaMissed": [],
+      "answerRecord": "2",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t7",
+      "skillId": "s_testword",
+      "type": "matching",
+      "difficulty": 2,
+      "purpose": "discrimination",
+      "answered": true,
+      "valid": true,
+      "correct": false,
+      "score": 0.667,
+      "provisional": false,
+      "errorTags": [
+        {
+          "kind": "unclassified",
+          "hypothesis": false
+        }
+      ],
+      "criteriaMissed": [],
+      "answerRecord": {
+        "l1": "r3",
+        "l2": "r4",
+        "l3": "r1"
+      },
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t8",
+      "skillId": "s_check",
+      "type": "classification",
+      "difficulty": 2,
+      "purpose": "discrimination",
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "score": 1,
+      "provisional": false,
+      "errorTags": [],
+      "criteriaMissed": [],
+      "answerRecord": {
+        "i1": "c1",
+        "i2": "c2",
+        "i3": "c1",
+        "i4": "c2"
+      },
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t9",
+      "skillId": "s_check",
+      "type": "sequence",
+      "difficulty": 2,
+      "purpose": "application",
+      "answered": true,
+      "valid": true,
+      "correct": false,
+      "score": 0.5,
+      "provisional": false,
+      "errorTags": [
+        {
+          "kind": "unclassified",
+          "hypothesis": false
+        }
+      ],
+      "criteriaMissed": [],
+      "answerRecord": [
+        "s1",
+        "s3",
+        "s2",
+        "s4"
+      ],
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t10",
+      "skillId": "s_check",
+      "type": "error_correction",
+      "difficulty": 2,
+      "purpose": "application",
+      "answered": true,
+      "valid": true,
+      "correct": false,
+      "score": 0,
+      "provisional": false,
+      "errorTags": [
+        {
+          "kind": "rule_misapplied",
+          "hypothesis": false,
+          "misconceptionId": "m_by_ear"
+        }
+      ],
+      "criteriaMissed": [],
+      "answerRecord": "С вадой.",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t11",
+      "skillId": "s_explain",
+      "type": "explanation",
+      "difficulty": 2,
+      "purpose": "explanation",
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "score": 1,
+      "provisional": false,
+      "errorTags": [],
+      "criteriaMissed": [],
+      "answerRecord": "Потому что есть слово травы, там ударная а",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "workId": "w_unstressed_1",
+      "taskId": "t12",
+      "skillId": "s_explain",
+      "type": "extended",
+      "difficulty": 3,
+      "purpose": "transfer",
+      "answered": false,
+      "valid": true,
+      "correct": false,
+      "score": 0,
+      "provisional": false,
+      "errorTags": [
+        {
+          "kind": "omission",
+          "hypothesis": false
+        }
+      ],
+      "criteriaMissed": [],
+      "answerRecord": null,
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_11_10",
+      "submittedAt": "2026-11-10T10:00:00Z",
+      "workId": "w_unstressed_2",
+      "taskId": "u1",
+      "skillId": "s_check",
+      "type": "single_choice",
+      "difficulty": 1,
+      "purpose": "basic",
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "score": 1,
+      "provisional": false,
+      "errorTags": [],
+      "criteriaMissed": [],
+      "answerRecord": "a",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_11_10",
+      "submittedAt": "2026-11-10T10:00:00Z",
+      "workId": "w_unstressed_2",
+      "taskId": "u2",
+      "skillId": "s_check",
+      "type": "single_choice",
+      "difficulty": 2,
+      "purpose": "application",
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "score": 1,
+      "provisional": false,
+      "errorTags": [],
+      "criteriaMissed": [],
+      "answerRecord": "a",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_11_10",
+      "submittedAt": "2026-11-10T10:00:00Z",
+      "workId": "w_unstressed_2",
+      "taskId": "u3",
+      "skillId": "s_check",
+      "type": "error_correction",
+      "difficulty": 2,
+      "purpose": "application",
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "score": 1,
+      "provisional": false,
+      "errorTags": [],
+      "criteriaMissed": [],
+      "answerRecord": "зелёная",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_11_10",
+      "submittedAt": "2026-11-10T10:00:00Z",
+      "workId": "w_unstressed_2",
+      "taskId": "u4",
+      "skillId": "s_testword",
+      "type": "short_text",
+      "difficulty": 1,
+      "purpose": "basic",
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "score": 1,
+      "provisional": false,
+      "errorTags": [],
+      "criteriaMissed": [],
+      "answerRecord": "леса",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_11_10",
+      "submittedAt": "2026-11-10T10:00:00Z",
+      "workId": "w_unstressed_2",
+      "taskId": "u5",
+      "skillId": "s_testword",
+      "type": "short_text",
+      "difficulty": 2,
+      "purpose": "application",
+      "answered": true,
+      "valid": true,
+      "correct": false,
+      "score": 0,
+      "provisional": false,
+      "errorTags": [
+        {
+          "kind": "rule_not_understood",
+          "hypothesis": false,
+          "misconceptionId": "m_same_word"
+        }
+      ],
+      "criteriaMissed": [],
+      "answerRecord": "грозы",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_11_10",
+      "submittedAt": "2026-11-10T10:00:00Z",
+      "workId": "w_unstressed_2",
+      "taskId": "u6",
+      "skillId": "s_find",
+      "type": "numeric",
+      "difficulty": 1,
+      "purpose": "basic",
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "score": 1,
+      "provisional": false,
+      "errorTags": [],
+      "criteriaMissed": [],
+      "answerRecord": "2",
+      "reviewed": null
+    },
+    {
+      "sessionId": "sess_2026_11_10",
+      "submittedAt": "2026-11-10T10:00:00Z",
+      "workId": "w_unstressed_2",
+      "taskId": "u7",
+      "skillId": "s_explain",
+      "type": "explanation",
+      "difficulty": 2,
+      "purpose": "explanation",
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "score": 1,
+      "provisional": false,
+      "errorTags": [],
+      "criteriaMissed": [],
+      "answerRecord": "Нужно изменить слово: воды. Там ударная гласная.",
+      "reviewed": null
+    }
+  ],
+  "reviews": []
+}

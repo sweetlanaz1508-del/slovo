@@ -1,0 +1,734 @@
+{
+  "reportVersion": 1,
+  "audience": "teacher",
+  "methodology": {
+    "validated": false,
+    "note": "Пороги и эвристики предварительные: не калибровались и не валидировались на реальных данных. Это инструмент поддержки решения преподавателя, а не научно подтверждённое педагогическое заключение."
+  },
+  "generatedAt": "2026-11-18T12:00:00.000Z",
+  "work": {
+    "id": "w_unstressed_2",
+    "title": "Повторная диагностика: безударные гласные"
+  },
+  "student": {
+    "id": "student_demo_01"
+  },
+  "session": {
+    "id": "sess_2026_11_10",
+    "submittedAt": "2026-11-10T10:00:00Z"
+  },
+  "overall": {
+    "tasks": 7,
+    "answered": 7,
+    "unanswered": 0,
+    "invalid": 0,
+    "correct": 6,
+    "pendingTeacherReview": 0,
+    "scoreSum": 6,
+    "byDifficulty": {
+      "d1": {
+        "tasks": 3,
+        "answered": 3,
+        "correct": 3,
+        "scoreSum": 3
+      },
+      "d2": {
+        "tasks": 4,
+        "answered": 4,
+        "correct": 3,
+        "scoreSum": 3
+      }
+    },
+    "byType": {
+      "single_choice": {
+        "tasks": 2,
+        "answered": 2,
+        "correct": 2,
+        "scoreSum": 2
+      },
+      "error_correction": {
+        "tasks": 1,
+        "answered": 1,
+        "correct": 1,
+        "scoreSum": 1
+      },
+      "short_text": {
+        "tasks": 2,
+        "answered": 2,
+        "correct": 1,
+        "scoreSum": 1
+      },
+      "numeric": {
+        "tasks": 1,
+        "answered": 1,
+        "correct": 1,
+        "scoreSum": 1
+      },
+      "explanation": {
+        "tasks": 1,
+        "answered": 1,
+        "correct": 1,
+        "scoreSum": 1
+      }
+    },
+    "bySkill": {
+      "s_check": {
+        "tasks": 3,
+        "answered": 3,
+        "correct": 3,
+        "scoreSum": 3
+      },
+      "s_testword": {
+        "tasks": 2,
+        "answered": 2,
+        "correct": 1,
+        "scoreSum": 1
+      },
+      "s_find": {
+        "tasks": 1,
+        "answered": 1,
+        "correct": 1,
+        "scoreSum": 1
+      },
+      "s_explain": {
+        "tasks": 1,
+        "answered": 1,
+        "correct": 1,
+        "scoreSum": 1
+      }
+    },
+    "note": "Единого процента нет намеренно: смотрите разрезы по сложности, типам заданий и навыкам. Ответы «ждут проверки» не входят в уровни навыков."
+  },
+  "topics": [
+    {
+      "topicId": "t_unstressed",
+      "skillIds": [
+        "s_check",
+        "s_testword",
+        "s_find",
+        "s_explain"
+      ],
+      "skillsWithLevel": 2,
+      "level": 0.51,
+      "coverage": "2/4",
+      "note": "Часть навыков темы не имеет достаточно данных; уровень темы неполный.",
+      "topicName": "Безударные гласные в корне слова"
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "s_check",
+      "skillName": "Проверка безударной гласной",
+      "status": "partial",
+      "statusLabel": "освоено частично",
+      "statusReason": null,
+      "level": 0.63,
+      "confidence": 1,
+      "confidenceLabel": "высокая",
+      "evidenceCount": 9,
+      "correct": 5,
+      "incorrect": 4,
+      "omitted": 0,
+      "invalid": 0,
+      "pendingReview": 0,
+      "lastCheckedAt": "2026-11-10T10:00:00.000Z",
+      "taskIds": [
+        "t1",
+        "t2",
+        "t3",
+        "t8",
+        "t9",
+        "t10",
+        "u1",
+        "u2",
+        "u3"
+      ]
+    },
+    {
+      "skillId": "s_testword",
+      "skillName": "Подбор проверочного слова",
+      "status": "forming",
+      "statusLabel": "формируется",
+      "statusReason": null,
+      "level": 0.3,
+      "confidence": 0.63,
+      "confidenceLabel": "средняя",
+      "evidenceCount": 5,
+      "correct": 1,
+      "incorrect": 4,
+      "omitted": 0,
+      "invalid": 0,
+      "pendingReview": 0,
+      "lastCheckedAt": "2026-11-10T10:00:00.000Z",
+      "taskIds": [
+        "t4",
+        "t5",
+        "t7",
+        "u4",
+        "u5"
+      ]
+    },
+    {
+      "skillId": "s_find",
+      "skillName": "Нахождение безударной гласной",
+      "status": "insufficient_data",
+      "statusLabel": "недостаточно данных",
+      "statusReason": "проверяемых ответов 2, нужно не меньше 3",
+      "level": 1,
+      "confidence": 0.25,
+      "confidenceLabel": "низкая",
+      "evidenceCount": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "omitted": 0,
+      "invalid": 0,
+      "pendingReview": 0,
+      "lastCheckedAt": "2026-11-10T10:00:00.000Z",
+      "taskIds": [
+        "t6",
+        "u6"
+      ]
+    },
+    {
+      "skillId": "s_explain",
+      "skillName": "Объяснение выбора буквы",
+      "status": "insufficient_data",
+      "statusLabel": "недостаточно данных",
+      "statusReason": "проверяемых ответов 2, нужно не меньше 3",
+      "level": 1,
+      "confidence": 0.25,
+      "confidenceLabel": "низкая",
+      "evidenceCount": 2,
+      "correct": 2,
+      "incorrect": 0,
+      "omitted": 1,
+      "invalid": 0,
+      "pendingReview": 0,
+      "lastCheckedAt": "2026-11-10T10:00:00.000Z",
+      "taskIds": [
+        "t11",
+        "t12",
+        "u7"
+      ]
+    }
+  ],
+  "strengths": [],
+  "contradictions": [],
+  "confirmedDifficulties": [
+    {
+      "skillId": "s_check",
+      "skillName": "Проверка безударной гласной",
+      "misconceptionId": "m_by_ear",
+      "kind": "rule_misapplied",
+      "status": "recurring",
+      "distinctTasks": 2,
+      "evidence": [
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t1",
+          "prompt": "Выберите верное написание слова:",
+          "studentAnswer": "b",
+          "expected": "a",
+          "score": null
+        },
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t10",
+          "prompt": "Исправьте ошибку: «Мальчик нёс ведро с вадой».",
+          "studentAnswer": "С вадой.",
+          "expected": [
+            "водой"
+          ],
+          "score": null
+        }
+      ]
+    },
+    {
+      "skillId": "s_testword",
+      "skillName": "Подбор проверочного слова",
+      "misconceptionId": "m_same_word",
+      "kind": "rule_not_understood",
+      "status": "systematic",
+      "distinctTasks": 3,
+      "evidence": [
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t4",
+          "prompt": "Напишите проверочное слово для слова «в_да».",
+          "studentAnswer": "вода",
+          "expected": [
+            "воды",
+            "водный",
+            "водяной",
+            "водица"
+          ],
+          "score": null
+        },
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t5",
+          "prompt": "Напишите проверочное слово для слова «тр_ва».",
+          "studentAnswer": "трава",
+          "expected": [
+            "травы",
+            "траву",
+            "травка",
+            "травяной"
+          ],
+          "score": null
+        },
+        {
+          "sessionId": "sess_2026_11_10",
+          "taskId": "u5",
+          "prompt": "Напишите проверочное слово для «гр_зы».",
+          "studentAnswer": "грозы",
+          "expected": [
+            "гроза",
+            "грозовой",
+            "грозный"
+          ],
+          "score": 0
+        }
+      ]
+    }
+  ],
+  "suspectedDifficulties": [
+    {
+      "skillId": "s_find",
+      "skillName": "Нахождение безударной гласной",
+      "hypothesis": false,
+      "type": "insufficient_data",
+      "note": "проверяемых ответов 2, нужно не меньше 3",
+      "evidence": []
+    },
+    {
+      "skillId": "s_explain",
+      "skillName": "Объяснение выбора буквы",
+      "hypothesis": false,
+      "type": "insufficient_data",
+      "note": "проверяемых ответов 2, нужно не меньше 3",
+      "evidence": []
+    }
+  ],
+  "recurringErrors": [
+    {
+      "skillId": "s_check",
+      "skillName": "Проверка безударной гласной",
+      "misconceptionId": "m_by_ear",
+      "kind": "rule_misapplied",
+      "status": "recurring",
+      "distinctTasks": 2,
+      "evidence": [
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t1",
+          "prompt": "Выберите верное написание слова:",
+          "studentAnswer": "b",
+          "expected": "a",
+          "score": null
+        },
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t10",
+          "prompt": "Исправьте ошибку: «Мальчик нёс ведро с вадой».",
+          "studentAnswer": "С вадой.",
+          "expected": [
+            "водой"
+          ],
+          "score": null
+        }
+      ]
+    },
+    {
+      "skillId": "s_testword",
+      "skillName": "Подбор проверочного слова",
+      "misconceptionId": "m_same_word",
+      "kind": "rule_not_understood",
+      "status": "systematic",
+      "distinctTasks": 3,
+      "evidence": [
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t4",
+          "prompt": "Напишите проверочное слово для слова «в_да».",
+          "studentAnswer": "вода",
+          "expected": [
+            "воды",
+            "водный",
+            "водяной",
+            "водица"
+          ],
+          "score": null
+        },
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t5",
+          "prompt": "Напишите проверочное слово для слова «тр_ва».",
+          "studentAnswer": "трава",
+          "expected": [
+            "травы",
+            "траву",
+            "травка",
+            "травяной"
+          ],
+          "score": null
+        },
+        {
+          "sessionId": "sess_2026_11_10",
+          "taskId": "u5",
+          "prompt": "Напишите проверочное слово для «гр_зы».",
+          "studentAnswer": "грозы",
+          "expected": [
+            "гроза",
+            "грозовой",
+            "грозный"
+          ],
+          "score": 0
+        }
+      ]
+    }
+  ],
+  "pendingTeacherReview": [],
+  "comparison": {
+    "available": true,
+    "previousSessionId": "sess_2026_10_01",
+    "currentSessionId": "sess_2026_11_10",
+    "skills": {
+      "s_check": {
+        "previous": {
+          "level": 0.45,
+          "status": "forming",
+          "evidenceCount": 6
+        },
+        "current": {
+          "level": 0.63,
+          "status": "partial",
+          "evidenceCount": 9
+        },
+        "delta": 0.18,
+        "trend": "улучшение",
+        "recheckSuggested": false
+      },
+      "s_testword": {
+        "previous": {
+          "level": 0.25,
+          "status": "forming",
+          "evidenceCount": 3
+        },
+        "current": {
+          "level": 0.3,
+          "status": "forming",
+          "evidenceCount": 5
+        },
+        "delta": 0.05,
+        "trend": "без существенных изменений",
+        "recheckSuggested": false
+      },
+      "s_find": {
+        "previous": {
+          "level": 1,
+          "status": "insufficient_data",
+          "evidenceCount": 1
+        },
+        "current": {
+          "level": 1,
+          "status": "insufficient_data",
+          "evidenceCount": 2
+        },
+        "delta": null,
+        "trend": "недостаточно данных для сравнения",
+        "recheckSuggested": false
+      },
+      "s_explain": {
+        "previous": {
+          "level": 1,
+          "status": "insufficient_data",
+          "evidenceCount": 1
+        },
+        "current": {
+          "level": 1,
+          "status": "insufficient_data",
+          "evidenceCount": 2
+        },
+        "delta": null,
+        "trend": "недостаточно данных для сравнения",
+        "recheckSuggested": false
+      }
+    }
+  },
+  "history": [
+    {
+      "sessionId": "sess_2026_10_01",
+      "submittedAt": "2026-10-01T10:00:00Z",
+      "skills": {
+        "s_check": {
+          "level": 0.45,
+          "status": "forming",
+          "evidenceCount": 6
+        },
+        "s_testword": {
+          "level": 0.25,
+          "status": "forming",
+          "evidenceCount": 3
+        },
+        "s_find": {
+          "level": 1,
+          "status": "insufficient_data",
+          "evidenceCount": 1
+        },
+        "s_explain": {
+          "level": 1,
+          "status": "insufficient_data",
+          "evidenceCount": 1
+        }
+      }
+    },
+    {
+      "sessionId": "sess_2026_11_10",
+      "submittedAt": "2026-11-10T10:00:00Z",
+      "skills": {
+        "s_check": {
+          "level": 0.63,
+          "status": "partial",
+          "evidenceCount": 9
+        },
+        "s_testword": {
+          "level": 0.3,
+          "status": "forming",
+          "evidenceCount": 5
+        },
+        "s_find": {
+          "level": 1,
+          "status": "insufficient_data",
+          "evidenceCount": 2
+        },
+        "s_explain": {
+          "level": 1,
+          "status": "insufficient_data",
+          "evidenceCount": 2
+        }
+      }
+    }
+  ],
+  "recommendations": [
+    {
+      "teacherId": "teacher_demo_A",
+      "skillId": "s_check",
+      "skillName": "Проверка безударной гласной",
+      "action": "application_task",
+      "actionLabel": "Дать задание на применение",
+      "rationale": "Подтверждённое повторяющееся затруднение «m_by_ear» (в 2 разных заданиях).",
+      "evidence": [
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t1"
+        },
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t10"
+        }
+      ],
+      "suggestedTaskIds": [
+        "x1",
+        "x2"
+      ],
+      "note": null,
+      "status": "proposed",
+      "requiresTeacherApproval": true,
+      "preliminary": true
+    },
+    {
+      "teacherId": "teacher_demo_A",
+      "skillId": "s_testword",
+      "skillName": "Подбор проверочного слова",
+      "action": "repeat_rule",
+      "actionLabel": "Повторить правило",
+      "rationale": "Подтверждённое повторяющееся затруднение «m_same_word» (в 3 разных заданиях).",
+      "evidence": [
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t4"
+        },
+        {
+          "sessionId": "sess_2026_10_01",
+          "taskId": "t5"
+        },
+        {
+          "sessionId": "sess_2026_11_10",
+          "taskId": "u5"
+        }
+      ],
+      "suggestedTaskIds": [
+        "x3",
+        "x4"
+      ],
+      "note": null,
+      "status": "proposed",
+      "requiresTeacherApproval": true,
+      "preliminary": true
+    },
+    {
+      "teacherId": "teacher_demo_A",
+      "skillId": "s_testword",
+      "skillName": "Подбор проверочного слова",
+      "action": "easier_task",
+      "actionLabel": "Дать более простое задание",
+      "rationale": "Уровень 0.3 ниже порога; навык формируется.",
+      "evidence": [
+        {
+          "taskId": "t4"
+        },
+        {
+          "taskId": "t5"
+        },
+        {
+          "taskId": "t7"
+        },
+        {
+          "taskId": "u4"
+        },
+        {
+          "taskId": "u5"
+        }
+      ],
+      "suggestedTaskIds": [
+        "x3",
+        "x4"
+      ],
+      "note": null,
+      "status": "proposed",
+      "requiresTeacherApproval": true,
+      "preliminary": true
+    },
+    {
+      "teacherId": "teacher_demo_A",
+      "skillId": "s_find",
+      "skillName": "Нахождение безударной гласной",
+      "action": "collect_more_data",
+      "actionLabel": "Собрать больше данных по навыку",
+      "rationale": "Данных мало (2 из 3 проверяемых ответов); выводы о навыке преждевременны.",
+      "evidence": [
+        {
+          "taskId": "t6"
+        },
+        {
+          "taskId": "u6"
+        }
+      ],
+      "suggestedTaskIds": [
+        "x5",
+        "x6"
+      ],
+      "note": null,
+      "status": "proposed",
+      "requiresTeacherApproval": true,
+      "preliminary": true
+    },
+    {
+      "teacherId": "teacher_demo_A",
+      "skillId": "s_explain",
+      "skillName": "Объяснение выбора буквы",
+      "action": "collect_more_data",
+      "actionLabel": "Собрать больше данных по навыку",
+      "rationale": "Данных мало (2 из 3 проверяемых ответов); выводы о навыке преждевременны.",
+      "evidence": [
+        {
+          "taskId": "t11"
+        },
+        {
+          "taskId": "t12"
+        },
+        {
+          "taskId": "u7"
+        }
+      ],
+      "suggestedTaskIds": [
+        "x7"
+      ],
+      "note": null,
+      "status": "proposed",
+      "requiresTeacherApproval": true,
+      "preliminary": true
+    }
+  ],
+  "aiHypotheses": [],
+  "evidenceTasks": [
+    {
+      "taskId": "u1",
+      "skillId": "s_check",
+      "type": "single_choice",
+      "difficulty": 1,
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "provisional": false,
+      "score": 1
+    },
+    {
+      "taskId": "u2",
+      "skillId": "s_check",
+      "type": "single_choice",
+      "difficulty": 2,
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "provisional": false,
+      "score": 1
+    },
+    {
+      "taskId": "u3",
+      "skillId": "s_check",
+      "type": "error_correction",
+      "difficulty": 2,
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "provisional": false,
+      "score": 1
+    },
+    {
+      "taskId": "u4",
+      "skillId": "s_testword",
+      "type": "short_text",
+      "difficulty": 1,
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "provisional": false,
+      "score": 1
+    },
+    {
+      "taskId": "u5",
+      "skillId": "s_testword",
+      "type": "short_text",
+      "difficulty": 2,
+      "answered": true,
+      "valid": true,
+      "correct": false,
+      "provisional": false,
+      "score": 0
+    },
+    {
+      "taskId": "u6",
+      "skillId": "s_find",
+      "type": "numeric",
+      "difficulty": 1,
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "provisional": false,
+      "score": 1
+    },
+    {
+      "taskId": "u7",
+      "skillId": "s_explain",
+      "type": "explanation",
+      "difficulty": 2,
+      "answered": true,
+      "valid": true,
+      "correct": true,
+      "provisional": false,
+      "score": 1
+    }
+  ]
+}
