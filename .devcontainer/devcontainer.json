@@ -1,0 +1,9 @@
+{
+  "name": "SLOVO",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [4173],
+  "portsAttributes": {
+    "4173": { "label": "Платформа SLOVO", "onAutoForward": "openBrowser", "visibility": "private" }
+  },
+  "postStartCommand": "(git pull --ff-only || true) && (nohup npm start > /tmp/slovo.log 2>&1 &)"
+}
