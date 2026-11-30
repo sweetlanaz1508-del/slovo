@@ -14,7 +14,7 @@ import {
   unlinkSync,
   writeFileSync,
 } from 'node:fs';
-import { basename, join, resolve } from 'node:path';
+import { basename, dirname, join, resolve } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { getDb, openDb } from './db.js';
 import { badRequest, notFound } from './util.js';
@@ -75,7 +75,7 @@ export function safeBackupName(name) {
 }
 
 export function backupDir() {
-  const dir = resolve(process.cwd(), 'data', 'backups');
+  const dir = process.env.SLOVO_DB ? resolve(dirname(process.env.SLOVO_DB), 'backups') : resolve(process.cwd(), 'data', 'backups');
   mkdirSync(dir, { recursive: true });
   return dir;
 }

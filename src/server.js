@@ -66,7 +66,7 @@ import {
   updatePlan,
 } from './intellect.js';
 import { openDb } from './db.js';
-import { clearCookie, hasCode, isAuthorized, isLoopback, tryLogin } from './auth.js';
+import { clearCookie, hasCode, isAuthorized, isLoopback, setCode, tryLogin } from './auth.js';
 import {
   backupFile,
   createBackup,
@@ -145,6 +145,10 @@ import { registerBaseRoutes } from './base.js';
 import { registerStudentConnectRoutes } from './studentConnect.js';
 import { registerExtraRoutes, setupExtras } from './extras.js';
 
+// Хостинг: первый код доступа можно задать переменной SLOVO_ACCESS_CODE (только если кода ещё нет).
+if (process.env.SLOVO_ACCESS_CODE && !hasCode()) {
+  try { setCode(process.env.SLOVO_ACCESS_CODE); console.log('Код доступа задан из переменной окружения'); } catch (e) { console.error('Код доступа не задан:', e.message); }
+}
 const PORT = Number(process.env.PORT || 4173);
 const HOST = process.env.HOST || '0.0.0.0';
 const PUBLIC_DIR = resolve(process.cwd(), 'public');

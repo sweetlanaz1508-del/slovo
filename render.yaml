@@ -1,0 +1,23 @@
+# Настройки публикации на Render (render.com). Подробно: docs/HOSTING-RENDER.md
+services:
+  - type: web
+    name: slovo
+    runtime: node
+    plan: starter
+    buildCommand: "true"
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SLOVO_DB
+        value: /var/data/slovo.db
+      - key: SLOVO_ACCESS
+        value: /var/data/access.json
+      - key: SLOVO_ACCESS_CODE
+        sync: false
+    disk:
+      name: slovo-data
+      mountPath: /var/data
+      sizeGB: 1
