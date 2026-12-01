@@ -400,3 +400,5 @@ html[data-theme] .vwin.max .vw-grip { display: none; }
 .mn #mn-signal + .mn-stats{margin-top:8px}
 @media(max-width:760px){.mn{padding:0 16px 48px}.mn #mn-signal{margin:0}}
 .mn{padding-top:64px}.mn .page-head{margin:0 0 -28px;position:relative;z-index:3}
+
+.bs-draft{padding:6px 10px;border-left:3px solid #e0a020;background:#fff8e6;border-radius:6px}
