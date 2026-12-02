@@ -70,8 +70,8 @@ function enumValue(value, allowed, label, fallback) {
 }
 
 function sourceShape(source) {
-  const gradeMin = integerInRange(source.gradeMin, 'Класс от', 4, 11, 4);
-  const gradeMax = integerInRange(source.gradeMax, 'Класс до', 4, 11, 11);
+  const gradeMin = integerInRange(source.gradeMin, 'Класс от', 1, 11, 1);
+  const gradeMax = integerInRange(source.gradeMax, 'Класс до', 1, 11, 11);
   if (gradeMax < gradeMin) throw new MethodicImportError('Диапазон классов источника указан неверно');
 
   const rightsStatus = enumValue(source.rightsStatus, RIGHTS, 'Права использования', 'unknown');
@@ -110,8 +110,8 @@ function fragmentShape(fragment, source, index) {
     );
   }
 
-  const gradeMin = integerInRange(fragment.gradeMin, `Класс от, фрагмент ${index + 1}`, 4, 11, source.gradeMin);
-  const gradeMax = integerInRange(fragment.gradeMax, `Класс до, фрагмент ${index + 1}`, 4, 11, source.gradeMax);
+  const gradeMin = integerInRange(fragment.gradeMin, `Класс от, фрагмент ${index + 1}`, 1, 11, source.gradeMin);
+  const gradeMax = integerInRange(fragment.gradeMax, `Класс до, фрагмент ${index + 1}`, 1, 11, source.gradeMax);
   if (gradeMax < gradeMin || gradeMin < source.gradeMin || gradeMax > source.gradeMax) {
     throw new MethodicImportError(`Фрагмент №${index + 1}: диапазон классов должен входить в диапазон источника`);
   }

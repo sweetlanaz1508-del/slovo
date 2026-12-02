@@ -166,3 +166,35 @@ test('preview rejects a selected source with a different bibliographic identity'
     (error) => error.code === 'METHODIC_IMPORT_SOURCE_MISMATCH',
   );
 });
+
+
+test('literature source packages support grades 1–3 without weakening the upper bound', () => {
+  const primary = packageData({
+    source: {
+      ...valid.source,
+      subject: 'literature',
+      title: 'Литературное чтение. Хрестоматия',
+      gradeMin: 3,
+      gradeMax: 3,
+    },
+    fragments: [{
+      ...valid.fragments[0],
+      subject: 'literature',
+      gradeMin: 3,
+      gradeMax: 3,
+      title: 'Фрагмент для анализа',
+      content: 'Краткий текстовый фрагмент, сверенный с разрешённым источником.',
+    }],
+  });
+  const normalized = validateMethodicSourcePackage(primary);
+  assert.equal(normalized.source.subject, 'literature');
+  assert.equal(normalized.source.gradeMin, 3);
+  assert.equal(normalized.fragments[0].gradeMin, 3);
+  assert.throws(
+    () => validateMethodicSourcePackage(packageData({
+      source: { ...primary.source, gradeMin: 0, gradeMax: 3 },
+      fragments: primary.fragments,
+    })),
+    /от 1 до 11/,
+  );
+});

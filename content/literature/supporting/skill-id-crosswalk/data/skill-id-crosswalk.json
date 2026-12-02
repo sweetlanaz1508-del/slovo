@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageName": "SLOVO_GPT3_skill_id_crosswalk",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "scope": ["RU10 Russian language", "RU11 Russian language"],
+  "status": "DRAFT / IN_REVIEW",
+  "registryDiscovery": {
+    "centralGpt1RegisterStatus": "NOT_LOCATED_IN_INSPECTED_SHARED_FOLDERS",
+    "inspectedLocations": [
+      "/МЕТОДИКА/ОБЩИЕ_КОМПОНЕНТЫ",
+      "/МЕТОДИКА/00_КООРДИНАЦИЯ/03_ОБЩИЕ_КОМПОНЕНТЫ",
+      "/МЕТОДИКА/04_КЛАСС/02_КОДЫ",
+      "/МЕТОДИКА/04_КЛАСС/03_ДИАГНОСТИКА_И_РЕЕСТРЫ",
+      "/МЕТОДИКА/04_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ"
+    ],
+    "evidence": [
+      "The root shared-components folder contains the GPT-3 skills-and-diagnostics architecture Paper, not a GPT-1 global registry snapshot.",
+      "The GPT-1 technical contract describes skills.id as a teacher-scoped runtime primary key and does not define a cross-grade canonical registry.",
+      "The Unified GPT assignment requires comparison with the GPT-1 library and says unresolved IDs must remain PROPOSED."
+    ],
+    "importantDistinction": "A teacher-scoped runtime skills table is not equivalent to a centrally governed cross-grade SLOVO skill-ID registry."
+  },
+  "stableIdsListedByUnifiedAssignment": [
+    { "id": "LIT.COMPREHENSION.RETRIEVE", "kind": "skill", "status": "PRELISTED_STABLE_ID" },
+    { "id": "LIT.INFERENCE.JUSTIFY", "kind": "skill", "status": "PRELISTED_STABLE_ID" },
+    { "id": "LIT.EVIDENCE.EXPLAIN", "kind": "skill", "status": "PRELISTED_STABLE_ID" },
+    { "id": "META.SOURCE.CORROBORATE", "kind": "skill", "status": "PRELISTED_STABLE_ID" },
+    { "id": "META.REASON.EVIDENCE", "kind": "skill", "status": "PRELISTED_STABLE_ID" },
+    { "id": "ROUTE.REASSESS.TRANSFER", "kind": "route", "status": "PRELISTED_STABLE_ID" },
+    { "id": "ROUTE.PROGRESS.MASTERY", "kind": "route", "status": "PRELISTED_STABLE_ID" }
+  ],
+  "architectureCandidates": [
+    { "id": "RU10.ORTHO.PRINCIPLE.ANALYZE", "module": "RU10_ORTHOGRAPHY", "description": "Recognise an orthogram and identify the relevant principle or section", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU10.ORTHO.ROOT.APPLY", "module": "RU10_ORTHOGRAPHY", "description": "Choose spelling of roots under the stated orthographic condition", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU10.ORTHO.PREFIX.APPLY", "module": "RU10_ORTHOGRAPHY", "description": "Apply prefix and separating-sign spelling rules", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU10.ORTHO.SUFFIX_APPLY", "module": "RU10_ORTHOGRAPHY", "description": "Choose suffix spelling, including Н/НН", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU10.ORTHO.NE_NI.APPLY", "module": "RU10_ORTHOGRAPHY", "description": "Choose НЕ/НИ spelling under grammatical and contextual conditions", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU10.ORTHO.ENDINGS.APPLY", "module": "RU10_ORTHOGRAPHY", "description": "Choose spelling of nominal and verbal endings", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU10.ORTHO.WORD_BOUNDARY.APPLY", "module": "RU10_ORTHOGRAPHY", "description": "Choose joined, hyphenated or separate spelling", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU10.ORTHO.DICTIONARY.USE", "module": "RU10_ORTHOGRAPHY", "description": "Find and apply orthographic dictionary information", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU10.ORTHO.EDIT.TEXT", "module": "RU10_ORTHOGRAPHY", "description": "Detect and correct orthographic errors in own and others' texts", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.SYN.STRUCTURE.ANALYZE", "module": "RU11_SYNTAX", "description": "Analyse syntax structure of word combinations and sentences", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.SYN.EXPRESSIVE.IDENTIFY", "module": "RU11_SYNTAX", "description": "Identify and explain functions of expressive syntax devices", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.SYN.NORM.COORDINATION", "module": "RU11_SYNTAX", "description": "Choose normative predicate-subject agreement", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.SYN.NORM.GOVERNMENT", "module": "RU11_SYNTAX", "description": "Choose normative governed case and prepositional form", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.SYN.NORM.HOMOGENEOUS", "module": "RU11_SYNTAX", "description": "Construct grammatically parallel homogeneous members", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.SYN.NORM.PARTICIPLE", "module": "RU11_SYNTAX", "description": "Use participial and adverbial participial constructions correctly", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.SYN.NORM.COMPLEX", "module": "RU11_SYNTAX", "description": "Construct complex sentences with correct syntax relations", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.SYN.REFERENCE.USE", "module": "RU11_SYNTAX", "description": "Verify normative choice by grammar dictionary/reference", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.PUNCT.PRINCIPLE.ANALYZE", "module": "RU11_PUNCTUATION", "description": "Explain purpose of punctuation signs and main principles", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.PUNCT.SIMPLE.APPLY", "module": "RU11_PUNCTUATION", "description": "Choose signs in simple sentences", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.PUNCT.COMPLEX.APPLY", "module": "RU11_PUNCTUATION", "description": "Justify punctuation between parts of complex sentences", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.PUNCT.QUOTED_SPEECH.APPLY", "module": "RU11_PUNCTUATION", "description": "Punctuate direct speech, dialogue and quotations", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.PUNCT.EDIT.TEXT", "module": "RU11_PUNCTUATION", "description": "Analyse and edit punctuation in connected text", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.PUNCT.REFERENCE.USE", "module": "RU11_PUNCTUATION", "description": "Verify punctuation decisions using reference works", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.STYLE.RECOGNIZE", "module": "RU11_STYLISTICS", "description": "Recognise a functional variety from a set of features", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.STYLE.ANALYZE", "module": "RU11_STYLISTICS", "description": "Explain relation of language means to purpose, sphere and addressee", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.STYLE.GENRE.SELECT", "module": "RU11_STYLISTICS", "description": "Select genre for a communicative task", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.STYLE.CREATE", "module": "RU11_STYLISTICS", "description": "Create a text in a required style and genre", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.STYLE.TRANSFORM", "module": "RU11_STYLISTICS", "description": "Transform text for another addressee/sphere/genre without changing facts", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.STYLE.EDIT", "module": "RU11_STYLISTICS", "description": "Edit text for stylistic norm and communicative appropriateness", "status": "PROPOSED_NOT_GPT1_APPROVED" },
+    { "id": "RU11.ECOLOGY.SPEECH_CONTEXT.ANALYZE", "module": "RU11_ECOLOGY", "description": "Analyse speech choice in its communicative context", "status": "PROPOSED_NEW_CANDIDATE" },
+    { "id": "RU11.ECOLOGY.LOANWORD.JUSTIFY", "module": "RU11_ECOLOGY", "description": "Justify appropriateness of a borrowing from contextual and reference evidence", "status": "PROPOSED_NEW_CANDIDATE" },
+    { "id": "RU11.ECOLOGY.ETIQUETTE.AND.EDIT", "module": "RU11_ECOLOGY", "description": "Assess speech etiquette and edit expression for audience and ethical context", "status": "PROPOSED_NEW_CANDIDATE" }
+  ],
+  "moduleCrosswalk": [
+    { "module": "RU10_ORTHOGRAPHY", "package": "SLOVO_GPT3_RU10_orthography_module_v0.1.0.zip", "packageSkillIds": ["PROPOSED.RU10.ORTHOGRAPHY.PRINCIPLE_ANALYSIS","PROPOSED.RU10.ORTHOGRAPHY.MORPHEME_LOCATION","PROPOSED.RU10.ORTHOGRAPHY.RULE_SELECTION","PROPOSED.RU10.ORTHOGRAPHY.DICTIONARY_VERIFICATION","PROPOSED.RU10.ORTHOGRAPHY.TEXT_EDITING","PROPOSED.RU10.ORTHOGRAPHY.TRANSFER"], "proposedLinks": [ {"packageSkillId":"PROPOSED.RU10.ORTHOGRAPHY.PRINCIPLE_ANALYSIS","candidateIds":["RU10.ORTHO.PRINCIPLE.ANALYZE"],"relation":"close_semantic_match","action":"preserve_package_id; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU10.ORTHOGRAPHY.MORPHEME_LOCATION","candidateIds":["RU10.ORTHO.ROOT.APPLY","RU10.ORTHO.PREFIX.APPLY","RU10.ORTHO.SUFFIX_APPLY","RU10.ORTHO.ENDINGS.APPLY","RU10.ORTHO.WORD_BOUNDARY.APPLY"],"relation":"one_to_many_micro-skill_decomposition","action":"keep package ID as broad micro-skill group; do not replace automatically"}, {"packageSkillId":"PROPOSED.RU10.ORTHOGRAPHY.RULE_SELECTION","candidateIds":["RU10.ORTHO.ROOT.APPLY","RU10.ORTHO.PREFIX.APPLY","RU10.ORTHO.SUFFIX_APPLY","RU10.ORTHO.NE_NI.APPLY","RU10.ORTHO.ENDINGS.APPLY","RU10.ORTHO.WORD_BOUNDARY.APPLY"],"relation":"cross_cutting_action","action":"consider as shared micro-skill; not a separate canonical skill until review"}, {"packageSkillId":"PROPOSED.RU10.ORTHOGRAPHY.DICTIONARY_VERIFICATION","candidateIds":["RU10.ORTHO.DICTIONARY.USE"],"relation":"close_semantic_match","action":"preserve package ID; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU10.ORTHOGRAPHY.TEXT_EDITING","candidateIds":["RU10.ORTHO.EDIT.TEXT"],"relation":"close_semantic_match","action":"preserve package ID; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU10.ORTHOGRAPHY.TRANSFER","candidateIds":["ROUTE.REASSESS.TRANSFER"],"relation":"cross_taxonomy_route_link","action":"model as route link, not duplicate skill"} ]},
+    { "module": "RU11_SYNTAX", "package": "SLOVO_GPT3_RU11_syntax_norms_module_v0.1.0.zip", "packageSkillIds": ["PROPOSED.RU11.SYNTAX.STRUCTURE_ANALYSIS","PROPOSED.RU11.SYNTAX.EXPRESSIVE_DEVICES","PROPOSED.RU11.SYNTAX.AGREEMENT","PROPOSED.RU11.SYNTAX.GOVERNMENT","PROPOSED.RU11.SYNTAX.CONSTRUCTION_NORMS","PROPOSED.RU11.SYNTAX.EDITING_AND_TRANSFER"], "proposedLinks": [ {"packageSkillId":"PROPOSED.RU11.SYNTAX.STRUCTURE_ANALYSIS","candidateIds":["RU11.SYN.STRUCTURE.ANALYZE"],"relation":"close_semantic_match","action":"preserve_package_id; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU11.SYNTAX.EXPRESSIVE_DEVICES","candidateIds":["RU11.SYN.EXPRESSIVE.IDENTIFY"],"relation":"close_semantic_match","action":"preserve_package_id; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU11.SYNTAX.AGREEMENT","candidateIds":["RU11.SYN.NORM.COORDINATION"],"relation":"close_semantic_match","action":"preserve_package_id; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU11.SYNTAX.GOVERNMENT","candidateIds":["RU11.SYN.NORM.GOVERNMENT"],"relation":"close_semantic_match","action":"preserve_package_id; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU11.SYNTAX.CONSTRUCTION_NORMS","candidateIds":["RU11.SYN.NORM.HOMOGENEOUS","RU11.SYN.NORM.PARTICIPLE","RU11.SYN.NORM.COMPLEX"],"relation":"one_to_many_norm_clusters","action":"package ID remains umbrella; link child candidates after review"}, {"packageSkillId":"PROPOSED.RU11.SYNTAX.EDITING_AND_TRANSFER","candidateIds":["META.REASON.EVIDENCE","ROUTE.REASSESS.TRANSFER"],"relation":"cross_cutting_method_and_route","action":"retain package-local umbrella; consider shared reasoning and route links separately"} ]},
+    { "module": "RU11_PUNCTUATION", "package": "SLOVO_GPT3_RU11_punctuation_module_v0.1.0.zip", "packageSkillIds": ["PROPOSED.RU11.PUNCTUATION.STRUCTURAL_ANALYSIS","PROPOSED.RU11.PUNCTUATION.RULE_CONDITION_SELECTION","PROPOSED.RU11.PUNCTUATION.COMBINATION_OF_SIGNS","PROPOSED.RU11.PUNCTUATION.REFERENCE_VERIFICATION","PROPOSED.RU11.PUNCTUATION.TEXT_EDITING","PROPOSED.RU11.PUNCTUATION.TRANSFER"], "proposedLinks": [ {"packageSkillId":"PROPOSED.RU11.PUNCTUATION.STRUCTURAL_ANALYSIS","candidateIds":["RU11.SYN.STRUCTURE.ANALYZE","RU11.PUNCT.PRINCIPLE.ANALYZE"],"relation":"shared_structural_prerequisite_and_punctuation_focus","action":"not the same skill; retain punctuation focus and link syntax prerequisite"}, {"packageSkillId":"PROPOSED.RU11.PUNCTUATION.RULE_CONDITION_SELECTION","candidateIds":["RU11.PUNCT.SIMPLE.APPLY","RU11.PUNCT.COMPLEX.APPLY","RU11.PUNCT.QUOTED_SPEECH.APPLY"],"relation":"one_to_many_rule_families","action":"package umbrella; link child candidates after review"}, {"packageSkillId":"PROPOSED.RU11.PUNCTUATION.COMBINATION_OF_SIGNS","candidateIds":["RU11.PUNCT.COMPLEX.APPLY"],"relation":"partial_semantic_overlap","action":"keep distinct until subject expert determines whether this is a separate micro-skill"}, {"packageSkillId":"PROPOSED.RU11.PUNCTUATION.REFERENCE_VERIFICATION","candidateIds":["RU11.PUNCT.REFERENCE.USE"],"relation":"close_semantic_match","action":"preserve package ID; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU11.PUNCTUATION.TEXT_EDITING","candidateIds":["RU11.PUNCT.EDIT.TEXT"],"relation":"close_semantic_match","action":"preserve package ID; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU11.PUNCTUATION.TRANSFER","candidateIds":["ROUTE.REASSESS.TRANSFER"],"relation":"cross_taxonomy_route_link","action":"model as route link, not duplicate skill"} ]},
+    { "module": "RU11_STYLISTICS", "package": "SLOVO_GPT3_RU11_functional_stylistics_module_v0.1.0.zip", "packageSkillIds": ["PROPOSED.RU11.STYLE.COMMUNICATIVE_SITUATION","PROPOSED.RU11.STYLE.CLASSIFY_AND_JUSTIFY","PROPOSED.RU11.STYLE.MULTILEVEL_FEATURE_ANALYSIS","PROPOSED.RU11.STYLE.GENRE_DESIGN","PROPOSED.RU11.STYLE.TEXT_CREATION","PROPOSED.RU11.STYLE.TRANSFORM_AND_EDIT"], "proposedLinks": [ {"packageSkillId":"PROPOSED.RU11.STYLE.COMMUNICATIVE_SITUATION","candidateIds":["RU11.STYLE.ANALYZE"],"relation":"prerequisite_dimension","action":"retain as micro-skill within analysis skill unless distinct evidence shows otherwise"}, {"packageSkillId":"PROPOSED.RU11.STYLE.CLASSIFY_AND_JUSTIFY","candidateIds":["RU11.STYLE.RECOGNIZE"],"relation":"close_semantic_match","action":"preserve package ID; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU11.STYLE.MULTILEVEL_FEATURE_ANALYSIS","candidateIds":["RU11.STYLE.ANALYZE"],"relation":"close_semantic_match","action":"preserve package ID; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU11.STYLE.GENRE_DESIGN","candidateIds":["RU11.STYLE.GENRE.SELECT"],"relation":"close_semantic_match","action":"preserve package ID; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU11.STYLE.TEXT_CREATION","candidateIds":["RU11.STYLE.CREATE"],"relation":"close_semantic_match","action":"preserve package ID; await GPT1 registry"}, {"packageSkillId":"PROPOSED.RU11.STYLE.TRANSFORM_AND_EDIT","candidateIds":["RU11.STYLE.TRANSFORM","RU11.STYLE.EDIT"],"relation":"one_to_many_composite_skill_group","action":"umbrella may split into two child IDs after review"} ]},
+    { "module": "RU11_ECOLOGY", "package": "SLOVO_GPT3_RU11_language_ecology_module_v0.1.0.zip", "packageSkillIds": ["PROPOSED.RU11.ECOLOGY.CONTEXTUAL_SPEECH_ANALYSIS","PROPOSED.RU11.ECOLOGY.LOANWORD_JUSTIFICATION","PROPOSED.RU11.ECOLOGY.SPEECH_ETIQUETTE_AND_EDITING"], "proposedLinks": [ {"packageSkillId":"PROPOSED.RU11.ECOLOGY.CONTEXTUAL_SPEECH_ANALYSIS","candidateIds":["RU11.ECOLOGY.SPEECH_CONTEXT.ANALYZE"],"relation":"new_candidate_alignment"}, {"packageSkillId":"PROPOSED.RU11.ECOLOGY.LOANWORD_JUSTIFICATION","candidateIds":["RU11.ECOLOGY.LOANWORD.JUSTIFY"],"relation":"new_candidate_alignment"}, {"packageSkillId":"PROPOSED.RU11.ECOLOGY.SPEECH_ETIQUETTE_AND_EDITING","candidateIds":["RU11.ECOLOGY.ETIQUETTE.AND.EDIT"],"relation":"new_candidate_alignment"} ]},
+    { "module": "RU11_REVISION", "package": "SLOVO_GPT3_RU11_revision_module_v0.1.0.zip", "packageSkillIds": [], "proposedLinks": [{"packageSkillId":null,"candidateIds":["ROUTE.REASSESS.TRANSFER","ROUTE.PROGRESS.MASTERY"],"relation":"course_level_routes_not_new_subject_skills","action":"use only as route references; do not invent revision skill family"}]},
+    { "module": "RU11_FINAL_CONTROL", "package": "SLOVO_GPT3_RU11_final_control_module_v0.1.1.zip", "packageSkillIds": [], "proposedLinks": [{"packageSkillId":null,"candidateIds":["META.REASON.EVIDENCE","ROUTE.PROGRESS.MASTERY"],"relation":"assessment_evidence_and_course_mastery_routes_not_new_skills","action":"retain as assessment blueprint; do not create redundant skill IDs"}]}
+  ],
+  "migrationPolicy": {
+    "doNotRenameExistingPackageIds": true,
+    "doNotRemoveProposedPrefixBeforeApproval": true,
+    "doNotTreatArchitectureCandidatesAsGPT1Approved": true,
+    "preserveCurrentModuleSkillIds": true,
+    "requiresGPT1RegistrySnapshotOrWrittenConfirmation": true,
+    "requiresSubjectExpertReviewBeforeSplittingOrMerging": true
+  },
+  "openActions": [
+    "GPT-1: provide a current, explicit cross-grade registry snapshot or identify where the approved registry is maintained.",
+    "GPT-1: confirm collisions and reusable canonical IDs for RU10 orthography and RU11 syntax/punctuation/stylistics/ecology.",
+    "Subject expert: confirm whether composite syntax/punctuation/stylistics IDs should stay as umbrellas or split into atomic skills.",
+    "After confirmation, create a new versioned module release with explicit legacy/proposed aliases; never mutate old ZIPs."
+  ]
+}
