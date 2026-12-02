@@ -1,0 +1,51 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_language_ecology_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "russian_language",
+  "level": "basic",
+  "status": "DRAFT / IN_REVIEW",
+  "moduleId": "PROPOSED.RU11.LANGUAGE_ECOLOGY.SPEECH_CULTURE",
+  "hours": 2,
+  "thematicPlanCodes": [
+    "1.1"
+  ],
+  "subjectResultCodes": [
+    "1.1",
+    "1.2"
+  ],
+  "contentElementCodes": [
+    "1.1",
+    "1.2"
+  ],
+  "normativeSource": {
+    "title": "ФРП СОО «Русский язык», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_russkij-yazyk_10_11.pdf",
+    "thematicPlanningPrintedPage": 49,
+    "subjectResultsPrintedPage": 81,
+    "contentElementsPrintedPages": [
+      82,
+      83
+    ]
+  },
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 10,
+    "failed": 0
+  },
+  "skillIds": [
+    "PROPOSED.RU11.ECOLOGY.CONTEXTUAL_SPEECH_ANALYSIS",
+    "PROPOSED.RU11.ECOLOGY.LOANWORD_JUSTIFICATION",
+    "PROPOSED.RU11.ECOLOGY.SPEECH_ETIQUETTE_AND_EDITING"
+  ],
+  "copyrightPolicy": "No protected full text or long quotations embedded.",
+  "openQuestions": [
+    "Subject expert review of examples and scoring guidance",
+    "Candidate skill ID comparison with common GPT-1 library",
+    "Classroom piloting"
+  ]
+}

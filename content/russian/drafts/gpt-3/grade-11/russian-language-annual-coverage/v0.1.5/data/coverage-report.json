@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "1.0.0",
+  "version": "0.1.5",
+  "grade": 11,
+  "subject": "russian_language",
+  "level": "basic",
+  "annualHours": 68,
+  "areas": [
+    {
+      "key": "languageEcology",
+      "hours": 2,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_language_ecology_module_v0.1.0.zip",
+      "thematicPlanCodes": [
+        "1.1"
+      ],
+      "subjectResultCodes": [
+        "1.1",
+        "1.2"
+      ],
+      "contentElementCodes": [
+        "1.1",
+        "1.2"
+      ],
+      "artifactIntegrity": {
+        "sizeBytes": 11969,
+        "sha256": "60c1bbf030e9fb66fe1f4e085025812d411b033b290b16000afb0c08146014d1"
+      }
+    },
+    {
+      "key": "syntax",
+      "hours": 17,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_syntax_norms_module_v0.1.0.zip",
+      "thematicPlanCodes": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8"
+      ],
+      "subjectResultCodes": [
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4"
+      ],
+      "contentElementCodes": [
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.1.5",
+        "2.1.6",
+        "2.1.7",
+        "2.1.8",
+        "2.1.9",
+        "2.1.10"
+      ],
+      "artifactIntegrity": {
+        "sizeBytes": 15171,
+        "sha256": "e205d787e9dc79e38e4085ed0b58c949d1e768549aacb942e99a0f3a3f2150c8"
+      }
+    },
+    {
+      "key": "punctuation",
+      "hours": 17,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_punctuation_module_v0.1.0.zip",
+      "thematicPlanCodes": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9"
+      ],
+      "subjectResultCodes": [
+        "2.2.1",
+        "2.2.2",
+        "2.2.3"
+      ],
+      "contentElementCodes": [
+        "2.2.1",
+        "2.2.2",
+        "2.2.3",
+        "2.2.4",
+        "2.2.5",
+        "2.2.6",
+        "2.2.7",
+        "2.2.8",
+        "2.2.9",
+        "2.2.10",
+        "2.2.11",
+        "2.2.12"
+      ],
+      "artifactIntegrity": {
+        "sizeBytes": 15646,
+        "sha256": "3ee2fc2a856f571c3a7a97273922d082ec652c6d7bb727d437d4f3f68863f7ab"
+      }
+    },
+    {
+      "key": "functionalStylistics",
+      "hours": 21,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_functional_stylistics_module_v0.1.0.zip",
+      "thematicPlanCodes": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9"
+      ],
+      "subjectResultCodes": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "contentElementCodes": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7"
+      ],
+      "artifactIntegrity": {
+        "sizeBytes": 16026,
+        "sha256": "dec3d653bf9fd629b9278e05910ff00dbd3d6a3c93f0201a64313c617340c121"
+      }
+    },
+    {
+      "key": "revision",
+      "hours": 6,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_revision_module_v0.1.0.zip",
+      "thematicPlanCodes": [
+        "REVISION"
+      ],
+      "subjectResultCodes": [],
+      "contentElementCodes": [],
+      "artifactIntegrity": {
+        "sizeBytes": 11225,
+        "sha256": "aa195efdc0c046a42ab11a6e5dafa9ddddff90d403f1ef3f22487b42c7897a4a"
+      }
+    },
+    {
+      "key": "finalControl",
+      "hours": 5,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_final_control_module_v0.1.1.zip",
+      "thematicPlanCodes": [
+        "FINAL_CONTROL"
+      ],
+      "subjectResultCodes": [
+        "1.1",
+        "1.2",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.2.1",
+        "2.2.2",
+        "2.2.3",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "contentElementCodes": [
+        "1.1",
+        "1.2",
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.1.5",
+        "2.1.6",
+        "2.1.7",
+        "2.1.8",
+        "2.1.9",
+        "2.1.10",
+        "2.2.1",
+        "2.2.2",
+        "2.2.3",
+        "2.2.4",
+        "2.2.5",
+        "2.2.6",
+        "2.2.7",
+        "2.2.8",
+        "2.2.9",
+        "2.2.10",
+        "2.2.11",
+        "2.2.12",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7"
+      ],
+      "artifactIntegrity": {
+        "sizeBytes": 44818,
+        "sha256": "5f68740c4931f0c02a6e109ddae742f0a39c9d176c2ab3f5a01fac6ec42ab74b"
+      }
+    }
+  ],
+  "plannedHoursCheck": "2 + 17 + 17 + 21 + 6 + 5 = 68",
+  "packagedDraftHours": 68,
+  "unpackagedHours": 0,
+  "courseMastery": "PENDING_HUMAN_REVIEW_AND_CLASSROOM_PILOT",
+  "statusBoundary": "Registered draft packages are not approved, integrated or proof of learner mastery.",
+  "unpackagedAreas": []
+}

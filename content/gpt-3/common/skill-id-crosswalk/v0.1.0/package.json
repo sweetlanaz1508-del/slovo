@@ -1,0 +1,12 @@
+{
+  "name": "slovo-gpt3-skill-id-crosswalk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SLOVO GPT-3 crosswalk from module-local proposed IDs to GPT-3 architecture candidates",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check src/skillIdCrosswalk.js && node --check tests/skillIdCrosswalk.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
