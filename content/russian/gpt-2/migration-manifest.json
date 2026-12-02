@@ -223,5 +223,81 @@
     "tests": "Validator tests were not rerun in this migration step",
     "sha256": "SHA256SUMS files in each archive version were preserved but not recalculated",
     "subjectReview": "No new independent subject-matter review or field pilot performed"
-  }
+  },
+  "literatureCoverageFiles": [
+    {
+      "grade": 7,
+      "path": "content/literature/grade-07.json",
+      "schemaVersion": "1.0.0",
+      "status": "DRAFT / FWP_CONTENT_IMPORTED",
+      "approvalStatus": "OFFICIAL_CONTENT_BLOCKS_IMPORTED / THEMATIC_HOURS_AND_CODIFIER_REVIEW_PENDING / NOT_EXPERT_APPROVED",
+      "contentAxes": 7,
+      "readerSkills": 5,
+      "historicalGPT2ContentAxes": 7,
+      "historicalGPT2ReaderSkills": 7,
+      "contentElements": 7,
+      "openTasks": 5,
+      "source": {
+        "title": "Федеральная рабочая программа ООО «Литература. 5–9 классы»",
+        "year": 2025,
+        "pages": {
+          "content": "10–11",
+          "thematic": "68–88",
+          "lessons": "144–149",
+          "codifier": "172–176"
+        }
+      }
+    },
+    {
+      "grade": 8,
+      "path": "content/literature/grade-08.json",
+      "schemaVersion": "1.0.0",
+      "status": "DRAFT / FWP_CONTENT_IMPORTED",
+      "approvalStatus": "OFFICIAL_CONTENT_BLOCKS_IMPORTED / THEMATIC_HOURS_AND_CODIFIER_REVIEW_PENDING / NOT_EXPERT_APPROVED",
+      "contentAxes": 7,
+      "readerSkills": 5,
+      "historicalGPT2ContentAxes": 9,
+      "historicalGPT2ReaderSkills": 7,
+      "contentElements": 7,
+      "openTasks": 5,
+      "source": {
+        "title": "Федеральная рабочая программа ООО «Литература. 5–9 классы»",
+        "year": 2025,
+        "pages": {
+          "content": "12–13",
+          "thematic": "89–112",
+          "lessons": "150–155",
+          "codifier": "177–181"
+        }
+      }
+    },
+    {
+      "grade": 9,
+      "path": "content/literature/grade-09.json",
+      "schemaVersion": "1.0.0",
+      "status": "DRAFT / FWP_CONTENT_IMPORTED",
+      "approvalStatus": "OFFICIAL_CONTENT_BLOCKS_IMPORTED / THEMATIC_HOURS_AND_CODIFIER_REVIEW_PENDING / NOT_EXPERT_APPROVED",
+      "contentAxes": 8,
+      "readerSkills": 5,
+      "historicalGPT2ContentAxes": 8,
+      "historicalGPT2ReaderSkills": 7,
+      "contentElements": 8,
+      "openTasks": 5,
+      "additionalCurrentResources": {
+        "methodicalLetter2026_27": true,
+        "poetryPurlanningAmendments": 1
+      },
+      "source": {
+        "title": "Федеральная рабочая программа ООО «Литература. 5–9 классы»",
+        "year": 2025,
+        "pages": {
+          "content": "13–14",
+          "thematic": "113–129",
+          "lessons": "156–161",
+          "codifier": "182–188"
+        }
+      }
+    }
+  ],
+  "literatureInventorySource": "content/literature/INVENTORY_GPT1_GPT2.md"
 }
