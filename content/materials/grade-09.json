@@ -560,14 +560,15 @@
         "Права на публичное распространение скана и больших фрагментов не подтверждены."
       ],
       "sectionCoverage": {
-        "paragraphRange": "§§ 202–220",
-        "pages": "с. 252–280",
+        "paragraphRange": "§§ 202–222",
+        "pages": "с. 252–284",
         "mainSections": [
           "Сложное предложение: общие виды и ССП (§§ 202–204)",
           "СПП: строение, союзы, союзные слова, несколько придаточных (§§ 205–209)",
           "Виды придаточных (§§ 210–215)",
           "Бессоюзное сложное предложение (§ 216)",
-          "Передача чужой речи, прямая и косвенная речь, цитирование (§§ 217–220)"
+          "Передача чужой речи, прямая и косвенная речь, цитирование (§§ 217–220)",
+          "Общие сведения о языке (§§ 221–222)"
         ],
         "curriculumTopics": [
           {
@@ -627,14 +628,18 @@
             "title": "Комплексный анализ и применение языковых норм"
           }
         ],
-        "mappingStatus": "TOC_MAPPED; individual rules still require source-level verification"
+        "mappingStatus": "TOC_MAPPED; individual rules still require source-level verification; §§ 221–222 expanded from accessible digital text, local PDF edition unverified"
       },
       "importedPracticeCount": 0,
       "note": "Это только теоретический том. Упражнения и практические карточки из него не импортируются; практика будет переноситься из отдельных пособий и учебников «Практика».",
       "originallyAuthoredRuleCount": 7,
       "mappedParagraphsCount": 21,
       "authoredTheoryCardsAdded": 2,
-      "mappedTheoryCardCount": 12
+      "mappedTheoryCardCount": 12,
+      "currentSourceLinkedTheoryCardCount": 37,
+      "currentOtherTheoryCardCount": 13,
+      "currentExerciseCount": 0,
+      "currentInventoryNote": "Текущая инвентаризация всех карточек этого класса на 2026-12-03. Поле importedTheoryRuleCount сохраняет историческое значение первичного импорта и не равно текущему числу карточек с ссылкой на источник."
     }
   ]
 }
