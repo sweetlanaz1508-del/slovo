@@ -822,7 +822,11 @@
       "originallyAuthoredRuleCount": 8,
       "mappedParagraphsCount": 24,
       "authoredTheoryCardsAdded": 1,
-      "mappedTheoryCardCount": 13
+      "mappedTheoryCardCount": 13,
+      "currentSourceLinkedTheoryCardCount": 38,
+      "currentOtherTheoryCardCount": 29,
+      "currentExerciseCount": 0,
+      "currentInventoryNote": "Текущая инвентаризация всех карточек этого класса на 2026-12-03. Поле importedTheoryRuleCount сохраняет историческое значение первичного импорта и не равно текущему числу карточек с ссылкой на источник."
     },
     {
       "sourceId": "RU-GRIGORYAN-DIDACTIC-6-1983",
