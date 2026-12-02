@@ -273,5 +273,6 @@ test('литература и литературное чтение доступ
     assert.ok(Array.isArray(plan.data.contentElements));
     assert.ok(plan.data.contentElements.length > 0);
     assert.ok(Array.isArray(plan.data.readerSkills));
+    assert.ok(plan.data.readerSkills.length > 0);
   }
 });
