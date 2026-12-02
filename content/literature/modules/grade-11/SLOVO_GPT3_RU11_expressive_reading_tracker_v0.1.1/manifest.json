@@ -1,0 +1,35 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_expressive_reading_tracker",
+  "version": "0.1.1",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "subjectResultCode": "8",
+  "status": "DRAFT / IN_REVIEW",
+  "targetDistinctWorksOrFragments": 10,
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "printedPage": 122,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf"
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11ExpressiveReadingTracker.js",
+    "tests/grade11ExpressiveReadingTracker.test.mjs",
+    "docs/RU11-expressive-reading-tracker.md",
+    "data/record-schema.example.json"
+  ],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "dependencies": [],
+  "privacyPolicy": "Use an opaque learnerRef; do not store direct learner identifiers, complete copyrighted texts, raw audio/video or sensitive personal data in this package. Store bibliographic metadata and external evidence references only.",
+  "countingPolicy": "A distinct work or independently located fragment counts once after teacher verification. Repeated performances of the same item do not increase the annual count. Memorization is optional; expressive oral reading is required.",
+  "testResult": {
+    "status": "passed",
+    "passed": 11,
+    "failed": 0
+  }
+}

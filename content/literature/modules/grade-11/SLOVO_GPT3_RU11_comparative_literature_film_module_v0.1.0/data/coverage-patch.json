@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.RESULT10.PLATONOV_BRADBURY_TRUFFAUT",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "subjectResult": {
+    "code": "10",
+    "printedPage": 122,
+    "description": "Independently compare Russian and foreign literary works and compare them with artistic interpretations in other art forms."
+  },
+  "contentElements": [
+    {"code": "2.11", "printedPage": 124, "work": "A.P. Platonov, one prose work by choice; The Foundation Pit is an FPR example."},
+    {"code": "5.1", "printedPage": 126, "work": "One foreign prose work of the twentieth century by choice; Ray Bradbury's Fahrenheit 451 is an FPR example."}
+  ],
+  "filmInterpretation": {
+    "title": "Fahrenheit 451",
+    "director": "François Truffaut",
+    "year": 1966,
+    "adaptedFrom": "Ray Bradbury, Fahrenheit 451",
+    "notAdaptationOf": "A.P. Platonov, The Foundation Pit"
+  },
+  "module": {
+    "package": "SLOVO_GPT3_RU11_comparative_literature_film_module_v0.1.0",
+    "moduleId": "PROPOSED.LIT11.COMPARATIVE.PLATONOV_BRADBURY_TRUFFAUT",
+    "status": "DRAFT / IN_REVIEW",
+    "integrationStatus": "NOT_INTEGRATED"
+  },
+  "coverageMeaning": "Provides a structured learning and assessment opportunity for subject result 10 on one selected pair of literary works and one film adaptation. It does not establish that the full course-level result is achieved or fully covered.",
+  "openChecks": [
+    "Subject expert review of textual passages and alternative interpretations",
+    "Verify exact editions, translations, film version and scene timecodes",
+    "Review film rights and authorized access",
+    "Compare candidate ID against the common skill library",
+    "Course-level coverage mapping and classroom piloting"
+  ]
+}

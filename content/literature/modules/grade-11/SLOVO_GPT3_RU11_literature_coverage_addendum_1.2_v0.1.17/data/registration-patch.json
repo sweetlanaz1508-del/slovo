@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.1.2.ANDREEV_SELECTED_WORK",
+  "developer": "GPT-3",
+  "operation": "ADD_CONTENT_SPECIFIC_MODULE",
+  "contentCode": "1.2",
+  "grade": 11,
+  "subject": "literature",
+  "baseIndex": {
+    "package": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+    "version": "0.1.11",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGCg",
+    "dropboxContentHash": "a8a0730715664e2d2747cc34695e80f16567ae5601549ed8988ae48f4b44a456"
+  },
+  "requiredPriorPatches": [
+    {
+      "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.10_v0.1.12.zip",
+      "contentCode": "2.10",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGFQ",
+      "dropboxContentHash": "d01af589f30926fc07d4a297022b42a2fa398aaa75657449643ce3960badc53e"
+    },
+    {
+      "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.11_v0.1.13.zip",
+      "contentCode": "2.11",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGGQ",
+      "dropboxContentHash": "9cd256daf793e54adfce8bfbb0db21850f808bc29195dca8481d98b76d8570d8"
+    },
+    {
+      "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.12_v0.1.14.zip",
+      "contentCode": "2.12",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGGw",
+      "dropboxContentHash": "d271a8d7a249bfa91c042955863614fec8b0675ee62deb5e7fbe6b88204626ef"
+    },
+    {
+      "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.13_v0.1.15.zip",
+      "contentCode": "2.13",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGHg",
+      "dropboxContentHash": "9d8b9ba18f34eb52098cdead3bff8f6b98d85ea91c54d88a23ad5eff29ffa668"
+    },
+    {
+      "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_1.1_v0.1.16.zip",
+      "contentCode": "1.1",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGSQ",
+      "dropboxContentHash": "47b4f27302ea60b605add7269568fbf8a5985e07f4e25fc2ba22e9f37b82cf35"
+    }
+  ],
+  "module": {
+    "id": "PROPOSED.LIT11.ANDREEV.SELECTED_WORK.TRAGIC_WORLDVIEW",
+    "title": "Л.Н. Андреев. Рассказы и повести: одно произведение по выбору",
+    "version": "0.1.0",
+    "hours": 2,
+    "sourcePackage": "SLOVO_GPT3_RU11_andreev_selected_work_module_v0.1.0.zip",
+    "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_andreev_selected_work_module_v0.1.0.zip",
+    "size": 16931,
+    "dropboxContentHash": "72ad525839502f35eb0d02d789e3c31ce1603a99b3fb756b9a4b3faf8e3f6d2e",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGSg",
+    "status": "REGISTERED_DRAFT_IN_REVIEW",
+    "selectionRule": "ONE_WORK_BY_CHOICE",
+    "minimumWorks": 1,
+    "examplesAreClosedList": false,
+    "pilotWorks": {
+      "primary": "Большой шлем",
+      "alternative": "Иуда Искариот",
+      "bothRequired": false
+    },
+    "coreLessonNumbers": [
+      3,
+      4
+    ],
+    "coreDurationMinutes": 120,
+    "normativeTraceability": {
+      "planningCode": "1.2",
+      "planningPrintedPages": [
+        53,
+        54
+      ],
+      "codifierCode": "1.2",
+      "codifierPrintedPage": 123,
+      "lessonPlanNumbers": [
+        3,
+        4
+      ],
+      "lessonPlanPrintedPage": 108
+    },
+    "note": "ФРП requires one selected work. Большой шлем is the primary pilot because the lesson plan explicitly names it at lesson 4; Иуда Искариот is an alternative route. Neither the sample list nor the SLOVO pilot requires both works."
+  },
+  "expectedTotalsAfterPatchSequence": {
+    "contentElements": 34,
+    "plannedContentHours": 83,
+    "crossSectionHours": 19,
+    "annualHours": 102,
+    "registeredDraftContentSpecificModules": 21,
+    "completedContentSpecificModules": 0,
+    "unregisteredContentSpecificModules": 13
+  },
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "patchKind": "REGISTRATION_DELTA_NOT_FULL_INDEX_REBUILD",
+  "builtOn": "2026-11-23"
+}

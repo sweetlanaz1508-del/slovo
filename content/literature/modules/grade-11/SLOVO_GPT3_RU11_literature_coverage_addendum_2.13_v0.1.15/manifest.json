@@ -1,0 +1,37 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_literature_coverage_index_patch_2_13",
+  "version": "0.1.15",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "baseIndex": {
+    "package": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+    "version": "0.1.11",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGCg",
+    "dropboxContentHash": "a8a0730715664e2d2747cc34695e80f16567ae5601549ed8988ae48f4b44a456"
+  },
+  "requiredPriorPatches": ["2.10-v0.1.12", "2.11-v0.1.13", "2.12-v0.1.14"],
+  "addedContentCode": "2.13",
+  "registeredDraftModulesAfterSequence": 19,
+  "completedModulesAfterSequence": 0,
+  "unregisteredContentElementsAfterSequence": 15,
+  "contentElements": 34,
+  "annualHours": 102,
+  "sourceConflict": {
+    "status": "CONFLICT_IN_OFFICIAL_FWP",
+    "thematicPlanMinimumWriters": 3,
+    "codifierMinimumWriters": 2,
+    "implementationUntilClarification": 3
+  },
+  "status": "DRAFT / IN_REVIEW",
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "patchKind": "REGISTRATION_DELTA_NOT_FULL_INDEX_REBUILD",
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {"status": "passed", "passed": 12, "failed": 0},
+  "sourceModule": "SLOVO_GPT3_RU11_wartime_prose_multi_author_module_v0.1.0.zip",
+  "sourceModuleDropboxFileId": "id:GeLKtLAWXVIAAAAAAAAGHQ",
+  "sourceModuleDropboxContentHash": "5d0791f825d31b31cf78c2917115dda2bca79a7b00bfa1e380633232cc9e5f08",
+  "builtOn": "2026-11-23"
+}

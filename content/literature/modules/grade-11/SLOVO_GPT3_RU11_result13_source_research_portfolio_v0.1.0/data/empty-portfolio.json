@@ -1,0 +1,8 @@
+{
+  "portfolioId": "portfolio-opaque-id",
+  "learnerRef": "learner-opaque-id",
+  "grade": 11,
+  "subjectResultCode": "13",
+  "records": [],
+  "courseDecision": "PENDING_HUMAN_COURSE_REVIEW"
+}

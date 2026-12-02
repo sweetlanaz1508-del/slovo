@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.13.WARTIME_PROSE_THREE_AUTHORS",
+  "developer": "GPT-3",
+  "baseIndex": {
+    "package": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+    "version": "0.1.11",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGCg",
+    "dropboxContentHash": "a8a0730715664e2d2747cc34695e80f16567ae5601549ed8988ae48f4b44a456"
+  },
+  "requiredPriorPatches": [
+    {
+      "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.10_v0.1.12.zip",
+      "contentCode": "2.10",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGFQ",
+      "dropboxContentHash": "d01af589f30926fc07d4a297022b42a2fa398aaa75657449643ce3960badc53e"
+    },
+    {
+      "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.11_v0.1.13.zip",
+      "contentCode": "2.11",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGGQ",
+      "dropboxContentHash": "9cd256daf793e54adfce8bfbb0db21850f808bc29195dca8481d98b76d8570d8"
+    },
+    {
+      "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.12_v0.1.14.zip",
+      "contentCode": "2.12",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGGw",
+      "dropboxContentHash": "d271a8d7a249bfa91c042955863614fec8b0675ee62deb5e7fbe6b88204626ef"
+    }
+  ],
+  "registryPath": "data/package-registry.json",
+  "operation": "ADD_CONTENT_SPECIFIC_MODULE",
+  "contentCode": "2.13",
+  "module": {
+    "id": "PROPOSED.LIT11.WARTIME_PROSE.THREE_AUTHORS.HISTORICAL_TRUTH_AND_HUMAN_CHOICE",
+    "title": "Проза о Великой Отечественной войне: одно произведение не менее чем трёх писателей по выбору",
+    "version": "0.1.0",
+    "hours": 3,
+    "sourcePackage": "SLOVO_GPT3_RU11_wartime_prose_multi_author_module_v0.1.0.zip",
+    "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_wartime_prose_multi_author_module_v0.1.0.zip",
+    "size": 30485,
+    "dropboxContentHash": "5d0791f825d31b31cf78c2917115dda2bca79a7b00bfa1e380633232cc9e5f08",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGHQ",
+    "status": "REGISTERED_DRAFT_IN_REVIEW",
+    "selectionRule": "ONE_WORK_EACH_FROM_AT_LEAST_THREE_DIFFERENT_WRITERS",
+    "minimumDistinctWriters": 3,
+    "minimumWorks": 3,
+    "examplesAreClosedList": false,
+    "sourceConflict": {
+      "status": "CONFLICT_IN_OFFICIAL_FWP",
+      "thematicPlanMinimumWriters": 3,
+      "codifierMinimumWriters": 2,
+      "implementationUntilClarification": 3
+    },
+    "pilotWorks": [
+      { "author": "Ю.В. Бондарев", "work": "«Горячий снег»" },
+      { "author": "В.В. Быков", "work": "«Сотников»" },
+      { "author": "Б.Л. Васильев", "work": "«А зори здесь тихие…»" }
+    ],
+    "coreLessonNumbers": [59, 60, 61],
+    "coreDurationMinutes": 180,
+    "completePriorReadingExpected": true,
+    "classroomExcerptsReplaceFullReading": false,
+    "numericPageOrExcerptMinimum": null,
+    "lieutenantProseIsUniversalLabel": false,
+    "note": "Тематический план требует не менее трёх писателей; кодификатор — не менее двух. До официального разъяснения проектирование идёт по трём авторам. Пилотный корпус открыт; учитель может заменить тексты произведениями из ФРП при сохранении трёх разных авторов. Три урока — аналитическая работа по выбранным эпизодам после полного чтения, а не замена чтения полных произведений. Исторические документы не доказывают автоматически каждое художественное событие."
+  },
+  "expectedTotalsAfterPatchSequence": {
+    "contentElements": 34,
+    "plannedContentHours": 83,
+    "crossSectionHours": 19,
+    "annualHours": 102,
+    "registeredDraftContentSpecificModules": 19,
+    "completedContentSpecificModules": 0,
+    "unregisteredContentSpecificModules": 15
+  },
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "patchKind": "REGISTRATION_DELTA_NOT_FULL_INDEX_REBUILD",
+  "builtOn": "2026-11-23"
+}

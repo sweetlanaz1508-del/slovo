@@ -1,0 +1,62 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_comparative_literature_film_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "status": "DRAFT / IN_REVIEW",
+  "moduleId": "PROPOSED.LIT11.COMPARATIVE.PLATONOV_BRADBURY_TRUFFAUT",
+  "subjectResultCode": "10",
+  "contentElements": [
+    "2.11",
+    "5.1"
+  ],
+  "courseLevelResult": true,
+  "additionalFederalHours": 0,
+  "anchors": {
+    "platonovLessons": [
+      54,
+      55
+    ],
+    "foreignProseLessons": [
+      96,
+      97
+    ]
+  },
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "subjectResultPrintedPage": 122,
+    "platonovContentPrintedPage": 124,
+    "foreignProseContentPrintedPage": 126
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11ComparativeLiteratureFilmModule.js",
+    "tests/grade11ComparativeLiteratureFilmModule.test.mjs",
+    "docs/RU11-comparative-literature-film-module.md",
+    "data/coverage-patch.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 14,
+    "failed": 0
+  },
+  "copyrightPolicy": "No complete protected novels, long quotations, film files, or film clips embedded; teacher uses legally accessible editions and authorized screening.",
+  "openQuestions": [
+    "Subject expert review of the selected passages from Platonov and Bradbury",
+    "Verify school/library editions and Bradbury translation used in the class",
+    "Verify authorized access to the selected Truffaut film edition and stable scene timecodes",
+    "Expert review of comparative axes, alternative interpretations and assessment rubric",
+    "Map the course-level subject result 10 across remaining grade 11 units and align ID with GPT-1 common library",
+    "Classroom pilot"
+  ],
+  "builtOn": "2026-11-23"
+}
