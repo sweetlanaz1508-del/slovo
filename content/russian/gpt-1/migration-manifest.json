@@ -313,16 +313,6 @@
       "name": "README_GPT1_06_CLASS.paper",
       "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/06_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ/",
       "reason": "source path no longer resolves; exact-title search returned no result"
-    },
-    {
-      "name": "SKILL_ID_AND_METHODIC_BACKUP_CONTRACT-GPT-1.paper",
-      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/04_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ/",
-      "reason": "referenced by migration journal but source path does not resolve; details partially appear in old journal copy"
-    },
-    {
-      "name": "README — методическая база GPT-1 — классы 4–6.paper",
-      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/00_КООРДИНАЦИЯ/04_ПЕРЕДАЧА_И_ПРИЕМКА/",
-      "reason": "referenced by migration journal but source path does not resolve"
     }
   ],
   "existingGithubArchive": "content/russian/archive/gpt-1/grade-05/methodology-qa/",
@@ -334,5 +324,49 @@
     "tests/methodic-import.test.mjs",
     "docs/METHODIC_SOURCE_PACKAGE_SCHEMA.json"
   ],
-  "migrationPolicy": "Original code packages are preserved under a versioned archive; current platform source files are not overwritten. The logs and stubs do not confer VERIFIED/APPROVED status."
+  "migrationPolicy": "Original code packages are preserved under a versioned archive; current platform source files are not overwritten. The logs and stubs do not confer VERIFIED/APPROVED status.",
+  "recoveredDocuments": [
+    {
+      "file": "content/russian/gpt-1/coordination/workspace-transfer-readme.md",
+      "dropboxId": "id:Ko5P6sk8rpYAAAAAAAAAXQ",
+      "title": "README — методическая база GPT-1 — классы 4–6",
+      "chars": 4885,
+      "status": "recovered from transfer/acceptance folder; original Dropbox Paper text preserved"
+    },
+    {
+      "file": "content/russian/gpt-1/technical/SKILL_ID_AND_METHODIC_BACKUP_CONTRACT-GPT-1.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAFgQ",
+      "title": "SKILL_ID_AND_METHODIC_BACKUP_CONTRACT-GPT-1",
+      "chars": 28181,
+      "status": "recovered; original Dropbox Paper text preserved"
+    },
+    {
+      "file": "content/russian/gpt-1/coordination/detailed-task-specification-pdf-text.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAADjw",
+      "title": "06_ТЗ_GPT1_МЕТОДИКА.pdf",
+      "chars": 8142,
+      "status": "text extracted and preserved; extraction contains replacement glyphs in numbered-list markers; original remains in Dropbox"
+    }
+  ],
+  "legacyImporterCandidate": {
+    "sourceFolder": "/Репетиторская платформа/07_Разработка кода платформы/Единая база разработки платформы/01_Основной проект/SLOVO/platform/src/integration-candidates/methodical-importer/",
+    "status": "archived_not_integrated",
+    "fileCount": 10,
+    "destination": "content/russian/archive/gpt-1/integration-candidates/methodical-importer/",
+    "warning": "GPT-1 detailed specification explicitly says not to transfer this implementation into the application as-is; validator JSON-path defects are noted and its separate methodical_* tables conflict with the canonical methodic_sources/methodic_fragments model.",
+    "testsRun": false,
+    "files": [
+      "ARCHIVE_STATUS.md",
+      "upstream-README.md",
+      "package.json",
+      "src/validator.js",
+      "src/importer.js",
+      "src/sqlite-adapter.js",
+      "src/constants.js",
+      "src/index.js",
+      "examples/valid-package.json",
+      "test/importer.test.js",
+      "sql/schema.sql"
+    ]
+  }
 }
