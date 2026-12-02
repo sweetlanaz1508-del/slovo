@@ -17,7 +17,13 @@ export function planDoc(grade) {
   if (!(g >= 1 && g <= 11)) return null;
   const f = `${PLAN_DIR}grade-${String(g).padStart(2, '0')}.json`;
   if (!existsSync(f)) return null;
-  try { const d = JSON.parse(readFileSync(f, 'utf-8')); d.commonSources = commonSources(g); return d; } catch { return null; }
+  try { const d = JSON.parse(readFileSync(f, 'utf-8')); d.commonSources = commonSources(g); d.materials = materialsDoc(g); return d; } catch { return null; }
+}
+// Правила и упражнения класса (content/materials/grade-NN.json): у каждой записи указан источник и пометка «пересказ/черновик».
+export function materialsDoc(grade) {
+  const f = `${PLAN_DIR}../materials/grade-${String(Number(grade)).padStart(2, '0')}.json`;
+  if (!existsSync(f)) return null;
+  try { return JSON.parse(readFileSync(f, 'utf-8')); } catch { return null; }
 }
 // Нормативные сведения экзаменов: только то, что проверено по официальным документам ФИПИ (с адресами).
 export function examInfo(id) {

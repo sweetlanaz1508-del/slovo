@@ -20,6 +20,14 @@ const examDemo = (d, esc) => {
   const t27 = d.task27 ? `<details class="card bs-unit"><summary><b>Задание 27 · сочинение</b> <span class="small">${d.task27.points} б.</span></summary><p>${esc(d.task27.text)}</p></details>` : '';
   return `<h2 class="bs-h">Официальные задания демоверсии</h2><p class="small">${esc(d.status)} ${esc(d.source)}</p>${texts}${tasks}${t27}${es}<p class="small">${esc(d.note)}</p>`;
 };
+const topicMaterials = (m, n, esc) => {
+  const t = m && (m.topics || []).find((x) => x.n === n);
+  if (!t) return '';
+  const tag = (v) => (v ? '<span class="small">· дословно из источника</span>' : '<span class="small bs-draft">· пересказ ИИ, не проверено</span>');
+  const rules = (t.rules || []).map((r) => `<div class="bs-rule"><h5>${esc(r.title)} ${tag(r.verbatim)}</h5><p>${esc(r.text)}</p>${r.example ? `<p class="small"><i>Примеры:</i> ${esc(r.example)}</p>` : ''}<p class="small">Источник: ${esc(r.src)}</p></div>`).join('');
+  const ex = (t.exercises || []).map((e, i) => `<details class="bs-unit"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small">${esc(e.level || '')}</span> ${tag(e.verbatim)}</summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details><p class="small">Источник: ${esc(e.src)}</p></details>`).join('');
+  return `${rules ? `<details class="bs-unit"><summary><b>Правила</b> <span class="small">${t.rules.length}</span></summary>${rules}</details>` : ''}${ex ? `<details class="bs-unit"><summary><b>Упражнения</b> <span class="small">${t.exercises.length}</span></summary>${ex}</details>` : ''}`;
+};
 const examMap = (m, esc) => `<h2 class="bs-h">Разбор заданий</h2><p class="small bs-draft">${esc(m.status)}</p>${Object.keys(m.tasks).map((n) => { const t = m.tasks[n]; return `<details class="card bs-unit"><summary><b>Задание ${esc(n)}</b> <span class="small">${esc(t.what)}</span></summary><h4>Опора из школьной программы</h4><ul>${t.school.map((x) => `<li>${x[0]} класс — ${esc(x[2])}</li>`).join('')}</ul><h4>Как решать</h4><ol>${t.algo.map((a) => `<li>${esc(a)}</li>`).join('')}</ol><h4>Типичные ловушки</h4><ul>${t.traps.map((a) => `<li>${esc(a)}</li>`).join('')}</ul>${t.check ? `<p class="small">${esc(t.check)}</p>` : ''}</details>`; }).join('')}`;
 
 export function createBaseView(ctx) {
@@ -134,7 +142,7 @@ export function createBaseView(ctx) {
     const list = (arr) => `<ul>${arr.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
     const topics = d.topics.map((t) => `<article class="card bs-topic"><h3><span class="bs-n">${t.n}</span> ${esc(t.title)}</h3>
       <div class="bs-kc"><div><h4>Знать</h4>${t.knowList ? list(t.knowList) : `<p>${esc(t.know)}</p>`}</div>
-      <div><h4>Уметь</h4>${t.canList ? list(t.canList) : `<p>${esc(t.can || 'в документе не указано')}</p>`}</div></div></article>`).join('');
+      <div><h4>Уметь</h4>${t.canList ? list(t.canList) : `<p>${esc(t.can || 'в документе не указано')}</p>`}</div></div>${topicMaterials(d.materials, t.n, esc)}</article>`).join('');
     const src = (d.sources || []).map((x) => `<li>${esc(x.replace(/\*\*/g, ''))}</li>`).join('');
     view.innerHTML = `<div class="bs"><div class="page-head"><div><button class="btn sm" id="bs-back">← ${g} класс</button><h1 class="page-title" style="margin-top:8px">Тематическое планирование · ${g} класс</h1>
       <p class="page-sub">Тем: ${d.topics.length}. Без часов и дат: темп и порядок определяет преподаватель.</p></div></div>
