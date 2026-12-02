@@ -313,6 +313,11 @@
       "name": "README_GPT1_06_CLASS.paper",
       "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/06_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ/",
       "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "SL04_Полный_пакет_с_исходным_кодом_v1.0.zip",
+      "pathHint": "Referenced by SL04_04_КОД_СПЕЦИФИКАЦИЯ.paper",
+      "reason": "legacy archive referenced by specification; exact-title Dropbox search and checked grade-04 code folder did not find it"
     }
   ],
   "existingGithubArchive": "content/russian/archive/gpt-1/grade-05/methodology-qa/",
@@ -432,6 +437,41 @@
       "workflowStatus": "DRAFT",
       "githubPath": "content/russian/gpt-1/grade-05/methodic-package-draft-rev34.json",
       "copyValidation": "two Dropbox copies are byte-identical; JSON.parse succeeded; runtime import and subject review not run"
+    }
+  ],
+  "diagnosticSpecifications": [
+    {
+      "grade": 4,
+      "diagnosticCode": "SL-RU-04-PRI-001",
+      "file": "content/russian/gpt-1/grade-04/diagnostic-app-specification.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAGbw",
+      "title": "SL04_04_КОД_СПЕЦИФИКАЦИЯ",
+      "chars": 5583,
+      "maxScore": 130,
+      "taskDesign": "21 main tasks plus optional direct-speech probe",
+      "status": "NOT_TESTED; legacy master ZIP referenced but not found"
+    },
+    {
+      "grade": 5,
+      "diagnosticCode": "SL-RU-05-PRI-001",
+      "file": "content/russian/gpt-1/grade-05/diagnostic-technical-specification.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAGiQ",
+      "title": "Диагностика 5 класса — техническая спецификация",
+      "chars": 10747,
+      "maxScore": 150,
+      "taskDesign": "22 scored tasks; two sessions",
+      "status": "DATA_SPEC_DRAFT; executable app not created or tested"
+    },
+    {
+      "grade": 6,
+      "diagnosticCode": "SL-RU-06-PRI-001",
+      "file": "content/russian/gpt-1/grade-06/diagnostic-technical-specification.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAGlw",
+      "title": "SL06_04_КОД_СПЕЦИФИКАЦИЯ",
+      "chars": 6730,
+      "maxScore": 150,
+      "taskDesign": "18 scored tasks; two sessions",
+      "status": "DATA_SPEC_DRAFT; executable app and master ZIP not created"
     }
   ]
 }
