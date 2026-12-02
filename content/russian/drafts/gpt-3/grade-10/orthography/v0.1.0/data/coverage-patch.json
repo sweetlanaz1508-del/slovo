@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.RU10.COVERAGE.ORTHOGRAPHY_7_1_TO_7_8",
+  "developer": "GPT-3",
+  "grade": 10,
+  "subject": "russian_language",
+  "module": {
+    "moduleId": "PROPOSED.RU10.ORTHOGRAPHY.ANALYSIS_AND_EDITING",
+    "package": "SLOVO_GPT3_RU10_orthography_module_v0.1.0",
+    "status": "DRAFT / IN_REVIEW",
+    "integrationStatus": "NOT_INTEGRATED"
+  },
+  "normativeTraceability": {
+    "thematicPlan": { "codes": ["7.1", "7.2", "7.3", "7.4", "7.5", "7.6", "7.7", "7.8"], "hours": 14, "printedPages": [23, 48] },
+    "subjectResults": { "codes": ["2.6.1", "2.6.2", "2.6.3"], "printedPages": [73, 80] },
+    "contentElements": { "codes": ["2.6.1", "2.6.2", "2.6.3", "2.6.4", "2.6.5", "2.6.6", "2.6.7", "2.6.8", "2.6.9", "2.6.10", "2.6.11"], "printedPages": [73, 80] },
+    "codeLayersAreDistinct": true
+  },
+  "coverageMeaning": "A draft subject-specific module exists for the 14-hour grade 10 orthography block. Its diagnostics and tools do not establish learner mastery or programme-level acceptance.",
+  "openChecks": [
+    "subject-expert review of examples, keys and acceptable variants",
+    "candidate skill ID comparison against common GPT-1 library",
+    "rubric calibration and classroom piloting",
+    "local review of the selected normative dictionary resource"
+  ]
+}

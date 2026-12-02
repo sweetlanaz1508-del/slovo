@@ -1,0 +1,18 @@
+{
+  "package": "SLOVO GPT-2 RU7 registry and validator",
+  "version": "0.8.3",
+  "date": "2026-11-23",
+  "change_type": "content-audit-and-editorial-corrections",
+  "schemaVersion": "1.1",
+  "registry_records": 9,
+  "diagnostic_item_ids": 238,
+  "statuses": "all PARTIAL",
+  "globalSkillId": "null for all records",
+  "changes": [
+    "Added source-grounded content audit for RU7-DRAFT-007 and 008",
+    "Recorded separate score scales for base, A/B and additional blocks; no unsupported score conversions",
+    "Clarified partial normative coverage and item-to-score crosswalk requirements",
+    "Corrected Paper passport typo 0-12.5 to 0-12 and included normative codes 4.29 and 6.19",
+    "No schema, registry ID, production ID, or globalSkillId changes"
+  ]
+}

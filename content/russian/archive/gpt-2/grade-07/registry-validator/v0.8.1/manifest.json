@@ -1,0 +1,16 @@
+{
+  "package": "SLOVO GPT-2 RU7 registry and validator",
+  "version": "0.8.1",
+  "date": "2026-11-23",
+  "change_type": "editorial-audit-only",
+  "schemaVersion": "1.1",
+  "registry_records": 9,
+  "diagnostic_item_ids": 238,
+  "statuses": "all PARTIAL",
+  "globalSkillId": "null for all records",
+  "changes": [
+    "Added item-to-criterion applicability crosswalk for RU7-DRAFT-002 and RU7-DRAFT-003",
+    "No unsupported item-level score weights invented",
+    "No schema or registry ID changes"
+  ]
+}
