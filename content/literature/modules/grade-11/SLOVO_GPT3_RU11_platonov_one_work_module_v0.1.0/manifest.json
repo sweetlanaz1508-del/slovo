@@ -1,0 +1,68 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_platonov_one_work_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.PLATONOV.ONE_WORK.UTOPIA_HERO_PATHOS_LANGUAGE",
+  "normativeElement": "2.11",
+  "planningElement": "2.11",
+  "durationHours": 2,
+  "status": "DRAFT / IN_REVIEW",
+  "selectionRule": "ONE_WORK_ONLY",
+  "workOptions": [
+    "«В прекрасном и яростном мире»",
+    "«Котлован»",
+    "«Возвращение»",
+    "другое произведение А.П. Платонова, выбранное в рамках ФРП"
+  ],
+  "normativeMinimum": {
+    "works": 1,
+    "selection": "one story or novella by A.P. Platonov selected by the teacher/learner",
+    "bothWorksRequired": false,
+    "numericPageOrChapterMinimum": null
+  },
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/frp_literatura_10_11-klassy_baza_2025.pdf",
+    "thematicPlanPrintedPage": 75,
+    "codifierPrintedPage": 124,
+    "lessonPlanPrintedPages": [
+      111,
+      112
+    ],
+    "lessonNumbers": [
+      54,
+      55
+    ]
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11PlatonovOneWorkModule.js",
+    "tests/grade11PlatonovOneWorkModule.test.mjs",
+    "docs/RU11-platonov-one-work-module.md",
+    "data/normative-traceability.json",
+    "data/source-audit.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 18,
+    "failed": 0
+  },
+  "copyrightPolicy": "Do not embed complete copyrighted prose works, long quotations or unlicensed scans. Teacher records the selected legally accessible edition and exact locators.",
+  "openQuestions": [
+    "Teacher/learner must select exactly one Platonov work from the federal programme; examples are not a closed list.",
+    "Teacher-selected edition and text locators must be recorded before classroom use.",
+    "Subject-expert review of diagnostic prompts, answer criteria and alternative readings is required.",
+    "Candidate skill IDs must be reconciled with the GPT-1 central registry.",
+    "Classroom piloting is required before any approval or integration status."
+  ],
+  "builtOn": "2026-11-23"
+}

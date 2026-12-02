@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.1.1.KUPRIN_SELECTED_WORK",
+  "developer": "GPT-3",
+  "operation": "ADD_CONTENT_SPECIFIC_MODULE",
+  "grade": 11,
+  "subject": "literature",
+  "contentCode": "1.1",
+  "baseIndex": {
+    "package": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+    "version": "0.1.11",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGCg"
+  },
+  "requiredPriorPatches": [
+    "2.10-v0.1.12",
+    "2.11-v0.1.13",
+    "2.12-v0.1.14",
+    "2.13-v0.1.15"
+  ],
+  "module": {
+    "id": "PROPOSED.LIT11.KUPRIN.SELECTED_PROSE_WORK",
+    "title": "А.И. Куприн: одно произведение по выбору",
+    "version": "0.1.0",
+    "hours": 2,
+    "sourcePackage": "SLOVO_GPT3_RU11_kuprin_selected_work_module_v0.1.0.zip",
+    "status": "DRAFT_PENDING_PACKAGE_REGISTRATION",
+    "dropboxFileId": null,
+    "dropboxContentHash": null,
+    "size": null
+  },
+  "normativeTrace": {
+    "planningCode": "1.1",
+    "planningPrintedPage": 53,
+    "codifierCode": "1.1",
+    "codifierPrintedPage": 123,
+    "lessonNumbers": [
+      1,
+      2
+    ],
+    "lessonPlanPrintedPage": 108,
+    "hours": 2,
+    "minimumWorks": 1,
+    "examplesAreClosedList": false
+  },
+  "expectedTotalsAfterPatchSequence": {
+    "contentElements": 34,
+    "plannedContentHours": 83,
+    "crossSectionHours": 19,
+    "annualHours": 102,
+    "registeredDraftContentSpecificModules": 20,
+    "completedContentSpecificModules": 0,
+    "unregisteredContentSpecificModules": 14
+  },
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "patchKind": "REGISTRATION_DELTA_NOT_FULL_INDEX_REBUILD"
+}

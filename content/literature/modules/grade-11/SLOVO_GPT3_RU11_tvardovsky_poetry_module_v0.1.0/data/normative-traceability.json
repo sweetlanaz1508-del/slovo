@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "grade": 11,
+  "subject": "Литература",
+  "normativeElement": {
+    "code": "2.12",
+    "printedPage": 124,
+    "exactRequirement": "А.Т. Твардовский. Стихотворения (не менее трех по выбору).",
+    "minimumPoems": 3,
+    "examples": [
+      "«Вся суть в одном-единственном завете…»",
+      "«Памяти матери» / «В краю, куда их вывезли гуртом…»",
+      "«Я знаю, никакой моей вины…»",
+      "«Дробится рваный цоколь монумента...»"
+    ],
+    "examplesAreClosedList": false
+  },
+  "thematicPlan": {
+    "code": "2.12",
+    "printedPage": 77,
+    "hours": 3,
+    "exactRequirement": "А.Т. Твардовский. Стихотворения (не менее трех по выбору).",
+    "contentFocus": [
+      "страницы жизни и творчества А.Т. Твардовского",
+      "тематика и проблематика произведений автора",
+      "основные мотивы лирики Твардовского",
+      "поэт и время",
+      "тема Великой Отечественной войны",
+      "тема памяти",
+      "доверительность и исповедальность лирической интонации Твардовского"
+    ],
+    "minimumPoems": 3,
+    "examplesAreClosedList": false
+  },
+  "lessonPlan": {
+    "printedPages": [111,112],
+    "coreLessons": [
+      {
+        "number": 56,
+        "durationMinutes": 60,
+        "focus": "Страницы жизни и творчества А.Т. Твардовского. Тематика и проблематика произведений автора (не менее трех по выбору)"
+      },
+      {
+        "number": 57,
+        "durationMinutes": 60,
+        "focus": "Поэт и время. Основные мотивы лирики А.Т. Твардовского. Тема Великой Отечественной войны"
+      },
+      {
+        "number": 58,
+        "durationMinutes": 60,
+        "focus": "Тема памяти. Доверительность и исповедальность лирической интонации А.Т. Твардовского"
+      }
+    ],
+    "totalMinutes": 180,
+    "additionalCrossSectionLesson": null
+  },
+  "separation": "The thematic-plan code, content element and lesson numbers are distinct records. The 3-hour thematic allocation is lessons 56–58. The minimum of three poems is normative; the examples are open. No extra speech-development hour is added to this block."
+}

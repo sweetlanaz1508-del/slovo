@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "PRELIMINARY_SOURCE_DOSSIER",
+  "sources": [
+    {
+      "id": "FWP-2025-LIT-2.11",
+      "type": "official_federal_working_programme",
+      "title": "Федеральная рабочая программа СОО «Литература», базовый уровень, 10–11 классы",
+      "publisher": "Минпросвещения России / Институт содержания и методов обучения им. В.С. Леднева",
+      "year": 2025,
+      "url": "https://edsoo.ru/wp-content/uploads/2025/07/frp_literatura_10_11-klassy_baza_2025.pdf",
+      "printedPages": [75, 124, 111, 112],
+      "supports": ["element 2.11", "two thematic hours", "one work by choice", "lessons 54–55", "the five content foci"],
+      "limits": "The programme examples are illustrative and open-ended; it does not prescribe a page/chapter count."
+    },
+    {
+      "id": "LIU-2026-KOTLOVAN",
+      "type": "peer_reviewed_academic_article",
+      "author": "Лю Юэ",
+      "title": "Сказочные архетипы и их трансформация в повести А. П. Платонова «Котлован»",
+      "journal": "Филологические науки. Вопросы теории и практики",
+      "year": 2026,
+      "volumeIssue": "Том 19, выпуск 3",
+      "doi": "10.30853/phil20260131",
+      "url": "https://philology-journal.ru/article/phil20260131/fulltext",
+      "supports": ["fairy-tale archetypes", "utopian myth", "philosophical and critical layers in The Foundation Pit"],
+      "limits": "One scholarly interpretation, not the only correct school reading."
+    },
+    {
+      "id": "SOBOLEVA-2021-KOTLOVAN",
+      "type": "peer_reviewed_academic_article",
+      "author": "М.Е. Соболева",
+      "title": "Модерн bottom-up: социалистический сюрреализм Андрея Платонова",
+      "journal": "Логос",
+      "year": 2021,
+      "volumeIssue": "31 (6), pages 123–148 (DOI metadata gives 123–145)",
+      "doi": "10.22394/0869-5377-2021-6-123-145",
+      "url": "https://www.researchgate.net/publication/394739395_Modern_bottom-up_socialisticeskij_surrealizm_Andrea_Platonova",
+      "supports": ["The Foundation Pit", "language and time", "literary form and socialist modernity"],
+      "limits": "Use as a research perspective; avoid reducing the novella to one political label. Verify final bibliographic pagination against the journal issue."
+    },
+    {
+      "id": "MIKHEEV-2015-RETURN",
+      "type": "peer_reviewed_academic_article",
+      "author": "М.Ю. Михеев",
+      "title": "От «Семьи Иванова» к «Возвращению» А.П. Платонова. Некоторые вопросы текстологии",
+      "journal": "Филологические науки",
+      "year": 2015,
+      "issue": "№ 2, pages 58–73",
+      "doi": "10.20339/PhS.2-15.058",
+      "url": "https://filolnauki.ru/ru/archive/895/3232",
+      "supports": ["textual variants of The Return", "1946 publication as The Ivanov Family", "teacher-side edition verification"],
+      "limits": "Textual history is a research question; choose the classroom edition explicitly and do not mix variants without marking them."
+    },
+    {
+      "id": "MIKHEEV-2008-RETURN",
+      "type": "peer_reviewed_academic_article",
+      "author": "М.Ю. Михеев",
+      "title": "«Возвращение» А. Платонова: поэтика недоговоренности",
+      "journal": "Вопросы литературы",
+      "year": 2008,
+      "issue": "№ 2, pages 115–144",
+      "url": "https://filolnauki.ru/ru/archive/895/3232",
+      "supports": ["narrative under-speech", "subtext", "edition-sensitive interpretation"],
+      "limits": "The bibliographic reference is surfaced in the research record for the 2015 textological article; retrieve the 2008 issue itself before relying on detailed page-level claims."
+    },
+    {
+      "id": "KOLESNIKOVA-2004-RAILWAY",
+      "type": "academic_research_collection",
+      "author": "Е.И. Колесникова",
+      "title": "Исследование рассказа «В прекрасном и яростном мире» в сборнике «Творчество Андрея Платонова. Исследования и материалы. Книга 3»",
+      "year": 2004,
+      "url": "https://ru.djvu.online/file/oHoVHykCJSVvO",
+      "supports": ["master–apprentice relationship", "railway work as an image of artistic mastery", "machine and human relationship"],
+      "limits": "Use as a research perspective. The exact chapter/page range must be checked in the printed collection before teacher citation."
+    }
+  ],
+  "researchUseRule": "Academic sources introduce questions and alternative readings; they are not mandatory interpretation keys or substitutes for the chosen primary text."
+}
