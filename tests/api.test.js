@@ -274,5 +274,13 @@ test('литература и литературное чтение доступ
     assert.ok(plan.data.contentElements.length > 0);
     assert.ok(Array.isArray(plan.data.readerSkills));
     assert.ok(plan.data.readerSkills.length > 0);
+    if (grade <= 4) {
+      assert.match(plan.data.currentMethodicalLetter.url, /nachalnoe-obshhee-obrazovanie\.pdf/);
+      assert.equal(plan.data.readerActivityGuidance.activityLevels.length, 3);
+      assert.ok(plan.data.officialResources.some((item) => item.category === 'Методические пособия'));
+    } else {
+      assert.match(plan.data.currentMethodicalLetter.url, /literatura2-2\.pdf/);
+      assert.equal(plan.data.readerActivityGuidance, null);
+    }
   }
 });
