@@ -26,7 +26,7 @@ const state = {
   lessons: [],
   routes: [],
   studentDetail: null,
-  filters: { studentQuery: '', studentGrade: '', libraryKind: '', libraryQuery: '' },
+  filters: { studentQuery: '', studentGrade: '', libraryKind: '', libraryQuery: '', librarySubject: 'all' },
   chat: [],
   calendar: null,
   assignTab: 'list',
@@ -1125,6 +1125,7 @@ async function renderLibraryMaterials() {
   const params = new URLSearchParams();
   if (state.filters.libraryKind) params.set('kind', state.filters.libraryKind);
   if (state.filters.libraryQuery) params.set('q', state.filters.libraryQuery);
+  if (state.filters.librarySubject && state.filters.librarySubject !== 'all') params.set('subject', state.filters.librarySubject);
   const materials = await api(`/api/materials?${params}`);
   state.materials = materials;
 
@@ -1132,6 +1133,12 @@ async function renderLibraryMaterials() {
   holder.innerHTML = `
     <div class="toolbar">
       <input class="input" id="m-q" placeholder="Поиск по названию, тексту, тегам" value="${esc(state.filters.libraryQuery)}" style="min-width:260px" />
+      <select class="select" id="m-subject">
+        <option value="all" ${(state.filters.librarySubject || 'all') === 'all' ? 'selected' : ''}>Все предметы</option>
+        <option value="russian" ${state.filters.librarySubject === 'russian' ? 'selected' : ''}>Русский язык</option>
+        <option value="literature" ${state.filters.librarySubject === 'literature' ? 'selected' : ''}>Литература</option>
+        <option value="both" ${state.filters.librarySubject === 'both' ? 'selected' : ''}>Оба предмета</option>
+      </select>
       <select class="select" id="m-kind">
         <option value="">Все типы</option>
         ${Object.entries(MATERIAL_KINDS).map(([k, v]) => `<option value="${k}" ${state.filters.libraryKind === k ? 'selected' : ''}>${v}</option>`).join('')}
@@ -1149,7 +1156,7 @@ async function renderLibraryMaterials() {
               <div class="row-title">${esc(m.title)}</div>
               ${pill(MATERIAL_KINDS[m.kind] || m.kind)}
             </div>
-            <div class="row-sub mt">${m.gradeMin}–${m.gradeMax} класс${m.tags.length ? ` · ${m.tags.map((t) => esc(t)).join(', ')}` : ''}</div>
+            <div class="row-sub mt">${m.subject === 'literature' ? 'Литература' : m.subject === 'both' ? 'Русский язык и литература' : 'Русский язык'} · ${m.gradeMin}–${m.gradeMax} класс${m.tags.length ? ` · ${m.tags.map((t) => esc(t)).join(', ')}` : ''}</div>
             ${m.body ? `<p class="small mt" style="white-space:pre-wrap;max-height:120px;overflow:hidden">${esc(m.body)}</p>` : ''}
             ${m.url ? `<p class="small"><a href="${esc(m.url)}" target="_blank" rel="noreferrer">${esc(m.url)}</a></p>` : ''}
             <div class="toolbar" style="margin:10px 0 0">
@@ -1169,6 +1176,10 @@ async function renderLibraryMaterials() {
     state.filters.libraryQuery = q.value;
     clearTimeout(q._t);
     q._t = setTimeout(renderLibraryMaterials, 260);
+  };
+  holder.querySelector('#m-subject').onchange = (e) => {
+    state.filters.librarySubject = e.target.value;
+    renderLibraryMaterials();
   };
   holder.querySelector('#m-kind').onchange = (e) => {
     state.filters.libraryKind = e.target.value;
@@ -1373,6 +1384,13 @@ function openMaterialDialog(material = null) {
   const isEdit = Boolean(material);
   const html = `
     <div class="field"><label>Название</label><input class="input" id="mat-title" value="${esc(material?.title || '')}" /></div>
+    <div class="field"><label>Предмет</label>
+      <select class="select" id="mat-subject">
+        <option value="russian" ${(material?.subject || 'russian') === 'russian' ? 'selected' : ''}>Русский язык</option>
+        <option value="literature" ${material?.subject === 'literature' ? 'selected' : ''}>Литература</option>
+        <option value="both" ${material?.subject === 'both' ? 'selected' : ''}>Оба предмета</option>
+      </select>
+    </div>
     <div class="form-row">
       <div class="field"><label>Тип</label>
         <select class="select" id="mat-kind">
@@ -1381,9 +1399,9 @@ function openMaterialDialog(material = null) {
       </div>
       <div class="field"><label>Классы</label>
         <div style="display:flex;gap:6px;align-items:center">
-          <input class="input" type="number" min="5" max="11" id="mat-gmin" value="${material?.gradeMin || 5}" />
+          <input class="input" type="number" min="1" max="11" id="mat-gmin" value="${material?.gradeMin || 5}" />
           <span class="small">—</span>
-          <input class="input" type="number" min="5" max="11" id="mat-gmax" value="${material?.gradeMax || 11}" />
+          <input class="input" type="number" min="1" max="11" id="mat-gmax" value="${material?.gradeMax || 11}" />
         </div>
       </div>
     </div>
@@ -1407,6 +1425,7 @@ function openMaterialDialog(material = null) {
     dialog.querySelector('#mat-save').onclick = async () => {
       const body = {
         title: dialog.querySelector('#mat-title').value.trim(),
+        subject: dialog.querySelector('#mat-subject').value,
         kind: dialog.querySelector('#mat-kind').value,
         gradeMin: Number(dialog.querySelector('#mat-gmin').value),
         gradeMax: Number(dialog.querySelector('#mat-gmax').value),
