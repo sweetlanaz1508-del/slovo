@@ -1,0 +1,338 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-02",
+  "assistant": "GPT-1",
+  "scope": "Grades 4–6 Russian-language methodology; literature-specific GPT-1 materials not identified in the accessible inventory.",
+  "packages": [
+    {
+      "fileName": "SLOVO_методическая_база_исходники.zip",
+      "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAAFfw",
+      "dropboxPath": "/Репетиторская платформа/07_Разработка кода платформы/Единая база разработки платформы/03_Исходные разработки и резерв/SLOVO_методическая_база_исходники.zip",
+      "originalSizeBytes": 15304,
+      "extraction": "Dropbox text extraction; original ZIP remains in Dropbox",
+      "files": [
+        {
+          "path": "content/russian/gpt-1/technical/source-library-original/src/methodicSources.js",
+          "chars": 33830
+        },
+        {
+          "path": "content/russian/gpt-1/technical/source-library-original/tests/methodic-sources-live.mjs",
+          "chars": 9601
+        },
+        {
+          "path": "content/russian/gpt-1/technical/source-library-original/METHODIC_SOURCES_CONTRACT.md",
+          "chars": 6999
+        }
+      ]
+    },
+    {
+      "fileName": "SLOVO_модуль_импорта_методических_источников.zip",
+      "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAAFgA",
+      "dropboxPath": "/Репетиторская платформа/07_Разработка кода платформы/Единая база разработки платформы/03_Исходные разработки и резерв/SLOVO_модуль_импорта_методических_источников.zip",
+      "originalSizeBytes": 13277,
+      "extraction": "Dropbox text extraction; original ZIP remains in Dropbox",
+      "files": [
+        {
+          "path": "content/russian/gpt-1/technical/import-module-original/src/methodicImport.js",
+          "chars": 15958
+        },
+        {
+          "path": "content/russian/gpt-1/technical/import-module-original/src/methodicImportDb.js",
+          "chars": 2713
+        },
+        {
+          "path": "content/russian/gpt-1/technical/import-module-original/tests/methodic-import.test.mjs",
+          "chars": 8801
+        },
+        {
+          "path": "content/russian/gpt-1/technical/import-module-original/METHODIC_IMPORT_CONTRACT.md",
+          "chars": 4770
+        },
+        {
+          "path": "content/russian/gpt-1/technical/import-module-original/METHODIC_SOURCE_PACKAGE_SCHEMA.json",
+          "chars": 5628
+        }
+      ]
+    }
+  ],
+  "journals": [
+    {
+      "file": "content/russian/gpt-1/history/current-migration-journal.md",
+      "dropboxId": "id:Ko5P6sk8rpYAAAAAAAAAVA",
+      "title": "Журнал GPT-1 — перенос и статус — 22.11.2026",
+      "revision": "184",
+      "status": "historical worklog; newest main journal snapshot available",
+      "chars": 169436
+    },
+    {
+      "file": "content/russian/gpt-1/history/migration-journal-rev55-snapshot.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAFtQ",
+      "title": "GPT1_MIGRATION_JOURNAL_rev55_snapshot",
+      "revision": "55 snapshot in source filename",
+      "status": "historical worklog snapshot",
+      "chars": 72832
+    },
+    {
+      "file": "content/russian/gpt-1/history/old-migration-journal-copy.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAFoQ",
+      "title": "GPT1_MIGRATION_JOURNAL_OLD_COPY",
+      "revision": "not confirmed",
+      "status": "historical code/schema audit; not the current journal",
+      "chars": 14540
+    },
+    {
+      "file": "content/russian/gpt-1/history/unfinished-work-journal.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAFhA",
+      "title": "Журнал незавершённых работ — GPT №1 — SLOVO",
+      "revision": "not confirmed",
+      "status": "open work / blockers / QA history",
+      "chars": 104372
+    },
+    {
+      "file": "content/russian/gpt-1/coordination/role-and-import-specification.md",
+      "dropboxId": "id:Ko5P6sk8rpYAAAAAAAAAGA",
+      "title": "ТЗ GPT-1 — методика, источники и импорт",
+      "revision": "6",
+      "status": "role and controlling task specification",
+      "chars": 13576
+    },
+    {
+      "file": "content/russian/gpt-1/history/migration-log-template.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAFnA",
+      "title": "GPT1_MIGRATION_LOG_template_copy",
+      "revision": "not confirmed",
+      "status": "historic platform overview/template; preserved as-is",
+      "chars": 8021
+    }
+  ],
+  "grade6PaperStubs": [
+    {
+      "code": "RU6-LEX-05",
+      "title": "Фразеологизмы",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQQg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-MORPH-NOUN-01",
+      "title": "Имя существительное: словообразование, нормы и морфологический анализ",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQYA",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-STYLE-01",
+      "title": "Функциональные разновидности языка: официально-деловой и научный стили",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAQLg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-ORTH-01",
+      "title": "Чередование в корне -кас-/-кос- и приставки пре-/-при-",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQXQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-02",
+      "title": "Лексика активного и пассивного запаса",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQNA",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-03",
+      "title": "Морфемный и словообразовательный анализ. Этимология",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAQVw",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-07",
+      "title": "Лексический анализ и лексические словари",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQSQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-TEXT-01",
+      "title": "Текст и его смысловая организация",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQJQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LANG-01",
+      "title": "Русский язык и литературный язык",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQHw",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-06",
+      "title": "Лексические средства выразительности",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAQRg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-04",
+      "title": "Стилистические пласты лексики",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQPQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-TEXT-02",
+      "title": "Информационная переработка текста",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQKA",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-04",
+      "title": "Сложные и сложносокращённые слова",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQWg",
+      "status": "unextractable_file",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-02",
+      "title": "Основные способы образования слов",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQUg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-01",
+      "title": "Морфемы и производящая основа",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQTg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-03",
+      "title": "Лексика по сфере употребления",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQOQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-01",
+      "title": "Лексика по происхождению",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQMQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-TEXT-03",
+      "title": "Описание как функционально-смысловой тип речи",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQKw",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-SPEECH-01",
+      "title": "Язык и речь. Монолог и диалог",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQIg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    }
+  ],
+  "unavailableSources": [
+    {
+      "name": "README_GPT1_04_CLASS.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/04_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ/",
+      "reason": "source path no longer resolves in connected Dropbox; exact-title search returned no result"
+    },
+    {
+      "name": "GPT1_RU4_NORMATIVE_MAP_STATUS.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/04_КЛАСС/03_ДИАГНОСТИКА_И_РЕЕСТРЫ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "GPT1_RU5_METHODIC_CORE_v0_1.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/05_КЛАСС/01_ПРАВИЛА_И_ЗАДАНИЯ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "GPT1_RU5_MODULE_REGISTER_v0_1.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/05_КЛАСС/03_ДИАГНОСТИКА_И_РЕЕСТРЫ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "README_GPT1_05_CLASS.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/05_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "GPT1_RU6_NORMATIVE_MAP_STATUS.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/06_КЛАСС/03_ДИАГНОСТИКА_И_РЕЕСТРЫ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "README_GPT1_06_CLASS.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/06_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "SKILL_ID_AND_METHODIC_BACKUP_CONTRACT-GPT-1.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/04_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ/",
+      "reason": "referenced by migration journal but source path does not resolve; details partially appear in old journal copy"
+    },
+    {
+      "name": "README — методическая база GPT-1 — классы 4–6.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/00_КООРДИНАЦИЯ/04_ПЕРЕДАЧА_И_ПРИЕМКА/",
+      "reason": "referenced by migration journal but source path does not resolve"
+    }
+  ],
+  "existingGithubArchive": "content/russian/archive/gpt-1/grade-05/methodology-qa/",
+  "methodicCodeAlreadyInRepository": [
+    "src/methodicSources.js",
+    "src/methodicImport.js",
+    "src/methodicImportDb.js",
+    "tests/methodic-sources-live.mjs",
+    "tests/methodic-import.test.mjs",
+    "docs/METHODIC_SOURCE_PACKAGE_SCHEMA.json"
+  ],
+  "migrationPolicy": "Original code packages are preserved under a versioned archive; current platform source files are not overwritten. The logs and stubs do not confer VERIFIED/APPROVED status."
+}
