@@ -1052,11 +1052,391 @@
     "В реестре сохранены отдельно универсальные навыковые модули, маршруты по предметным областям, сквозные модули, курсовые реестры свидетельств и предметные модули конкретных авторов/произведений.",
     "Все зарегистрированные предметные модули имеют статус черновика и требуют предметной проверки; автотесты исходных пакетов не заменяют экспертную приёмку.",
     "В элементе 2.13 сохранено расхождение ФРП: тематический план требует не менее трёх писателей, кодификатор — не менее двух. До разъяснения планировать консервативно по трём писателям.",
-    "Примеры произведений и авторов ФРП не считаются закрытым списком, если сама программа задаёт выбор."
+    "Примеры произведений и авторов ФРП не считаются закрытым списком, если сама программа задаёт выбор.",
+    "По последующей инвентаризации GPT-3 в репозиторий импортированы дополнительные тематические пакеты Куприна, Андреева, Булгакова, Платонова, Твардовского и прозы о Великой Отечественной войне, а также литературные модули по зарубежной литературе, литературе народов России, исторической памяти и сопоставлению литературы с кино.",
+    "Регистрационные патчи 2.10, 2.11, 2.12, 2.13, 1.1 и 1.2 импортированы как исходные пакеты, но не применены к базовому registry v0.1.11. Их зависимости и ожидаемые итоги приведены отдельно.",
+    "Исторические версии индекса v0.1.0–v0.1.11, ранние общие пакеты прозы/драматургии/поэзии, прежние версии Бродского и трекера чтения сохранены в archive; они не подменяют текущие версии.",
+    "В импортированном материале по результату 10, 13, литературе народов России и выразительному чтению сохранены статусы самостоятельных поддерживающих пакетов; это не означает интеграцию в ученический кабинет."
   ],
   "repositoryImport": {
-    "packageCount": 15,
-    "sourceFiles": 104,
-    "status": "DRAFT_MODULES_PRESERVED_NOT_EXPERT_APPROVED_NOT_RUNTIME_INTEGRATED"
+    "packageCount": 54,
+    "textFiles": 401,
+    "currentPackages": 34,
+    "historicalPackages": 20,
+    "originalZipFilesModified": 0,
+    "registeredBaseModulesImported": 15,
+    "additionalLiteraturePackagesPendingOrSupplemental": 10,
+    "status": "SOURCE_FILES_IMPORTED / TESTS_NOT_RUN_IN_THIS_ENVIRONMENT / NO_EXPERT_APPROVAL"
+  },
+  "registrationPatches": [
+    {
+      "contentCode": "2.10",
+      "title": "М.А. Булгаков. Один роман по выбору",
+      "version": "0.1.12",
+      "patchId": "GPT3.LIT11.COVERAGE.2.10.BULGAKOV",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.10_v0.1.12/data/registration-patch.json",
+      "patchFolder": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.10_v0.1.12",
+      "modulePath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_bulgakov_novel_module_v0.1.0",
+      "status": "IMPORTED_NOT_APPLIED",
+      "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+      "requiresPriorCodes": [],
+      "expectedRegisteredModulesAfterPatch": 16
+    },
+    {
+      "contentCode": "2.11",
+      "title": "А.П. Платонов. Одно произведение по выбору",
+      "version": "0.1.13",
+      "patchId": "GPT3.LIT11.COVERAGE.2.11.PLATONOV_ONE_WORK",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.11_v0.1.13/data/registration-patch.json",
+      "patchFolder": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.11_v0.1.13",
+      "modulePath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_platonov_one_work_module_v0.1.0",
+      "status": "IMPORTED_NOT_APPLIED",
+      "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+      "requiresPriorCodes": [
+        "2.10"
+      ],
+      "expectedRegisteredModulesAfterPatch": 17
+    },
+    {
+      "contentCode": "2.12",
+      "title": "А.Т. Твардовский. Не менее трёх стихотворений",
+      "version": "0.1.14",
+      "patchId": "GPT3.LIT11.COVERAGE.2.12.TVARDOVSKY_POETRY",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.12_v0.1.14/data/registration-patch.json",
+      "patchFolder": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.12_v0.1.14",
+      "modulePath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_tvardovsky_poetry_module_v0.1.0",
+      "status": "IMPORTED_NOT_APPLIED",
+      "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+      "requiresPriorCodes": [
+        "2.10",
+        "2.11"
+      ],
+      "expectedRegisteredModulesAfterPatch": 18
+    },
+    {
+      "contentCode": "2.13",
+      "title": "Проза о Великой Отечественной войне: три разных автора",
+      "version": "0.1.15",
+      "patchId": "GPT3.LIT11.COVERAGE.2.13.WARTIME_PROSE_THREE_AUTHORS",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.13_v0.1.15/data/registration-patch.json",
+      "patchFolder": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.13_v0.1.15",
+      "modulePath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_wartime_prose_multi_author_module_v0.1.0",
+      "status": "IMPORTED_NOT_APPLIED",
+      "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+      "requiresPriorCodes": [
+        "2.10",
+        "2.11",
+        "2.12"
+      ],
+      "expectedRegisteredModulesAfterPatch": 19,
+      "normativeWarning": "В ФРП расхождение: тематический план требует не менее трёх авторов, кодификатор — не менее двух. До официального разъяснения модуль следует правилу трёх авторов."
+    },
+    {
+      "contentCode": "1.1",
+      "title": "А.И. Куприн: одно произведение по выбору",
+      "version": "0.1.16",
+      "patchId": "GPT3.LIT11.COVERAGE.1.1.KUPRIN.SELECTED_PROSE_WORK",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_1.1_v0.1.16/data/registration-patch.json",
+      "patchFolder": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_1.1_v0.1.16",
+      "modulePath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_kuprin_selected_work_module_v0.1.0",
+      "status": "IMPORTED_NOT_APPLIED",
+      "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+      "requiresPriorCodes": [
+        "2.10",
+        "2.11",
+        "2.12",
+        "2.13"
+      ],
+      "expectedRegisteredModulesAfterPatch": 20
+    },
+    {
+      "contentCode": "1.2",
+      "title": "Л.Н. Андреев: одно произведение по выбору",
+      "version": "0.1.17",
+      "patchId": "GPT3.LIT11.COVERAGE.1.2.ANDREEV_SELECTED_WORK",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_1.2_v0.1.17/data/registration-patch.json",
+      "patchFolder": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_1.2_v0.1.17",
+      "modulePath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_andreev_selected_work_module_v0.1.0",
+      "status": "IMPORTED_NOT_APPLIED",
+      "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+      "requiresPriorCodes": [
+        "2.10",
+        "2.11",
+        "2.12",
+        "2.13",
+        "1.1"
+      ],
+      "expectedRegisteredModulesAfterPatch": 21
+    }
+  ],
+  "pendingContentModules": [
+    {
+      "contentCode": "2.10",
+      "title": "М.А. Булгаков. Один роман по выбору",
+      "version": "0.1.0",
+      "sourcePackage": "SLOVO_GPT3_RU11_bulgakov_novel_module_v0.1.0.zip",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_bulgakov_novel_module_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "registrationStatus": "PATCH_IMPORTED_NOT_APPLIED",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.10_v0.1.12/data/registration-patch.json"
+    },
+    {
+      "contentCode": "2.11",
+      "title": "А.П. Платонов. Одно произведение по выбору",
+      "version": "0.1.0",
+      "sourcePackage": "SLOVO_GPT3_RU11_platonov_one_work_module_v0.1.0.zip",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_platonov_one_work_module_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "registrationStatus": "PATCH_IMPORTED_NOT_APPLIED",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.11_v0.1.13/data/registration-patch.json"
+    },
+    {
+      "contentCode": "2.12",
+      "title": "А.Т. Твардовский. Не менее трёх стихотворений",
+      "version": "0.1.0",
+      "sourcePackage": "SLOVO_GPT3_RU11_tvardovsky_poetry_module_v0.1.0.zip",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_tvardovsky_poetry_module_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "registrationStatus": "PATCH_IMPORTED_NOT_APPLIED",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.12_v0.1.14/data/registration-patch.json"
+    },
+    {
+      "contentCode": "2.13",
+      "title": "Проза о Великой Отечественной войне: три разных автора",
+      "version": "0.1.0",
+      "sourcePackage": "SLOVO_GPT3_RU11_wartime_prose_multi_author_module_v0.1.0.zip",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_wartime_prose_multi_author_module_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "registrationStatus": "PATCH_IMPORTED_NOT_APPLIED",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_2.13_v0.1.15/data/registration-patch.json",
+      "normativeWarning": "В ФРП расхождение: тематический план требует не менее трёх авторов, кодификатор — не менее двух. До официального разъяснения модуль следует правилу трёх авторов."
+    },
+    {
+      "contentCode": "1.1",
+      "title": "А.И. Куприн: одно произведение по выбору",
+      "version": "0.1.0",
+      "sourcePackage": "SLOVO_GPT3_RU11_kuprin_selected_work_module_v0.1.0.zip",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_kuprin_selected_work_module_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "registrationStatus": "PATCH_IMPORTED_NOT_APPLIED",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_1.1_v0.1.16/data/registration-patch.json"
+    },
+    {
+      "contentCode": "1.2",
+      "title": "Л.Н. Андреев: одно произведение по выбору",
+      "version": "0.1.0",
+      "sourcePackage": "SLOVO_GPT3_RU11_andreev_selected_work_module_v0.1.0.zip",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_andreev_selected_work_module_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "registrationStatus": "PATCH_IMPORTED_NOT_APPLIED",
+      "patchPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_coverage_addendum_1.2_v0.1.17/data/registration-patch.json"
+    }
+  ],
+  "supplementalModules": [
+    {
+      "id": "foreign-literature",
+      "title": "Зарубежная литература: жанровые маршруты и интерпретация",
+      "sourcePackage": "SLOVO_GPT3_RU11_foreign_literature_module_v0.1.0.zip",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_foreign_literature_module_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "registryStatus": "NOT_REGISTERED_IN_BASE_INDEX",
+      "note": "Отдельный модульный пакет; нормативные коды, skill IDs и соответствие базовой карте требуют отдельной трассировки."
+    },
+    {
+      "id": "peoples-literature",
+      "title": "Литература народов России: художественный текст и культурный контекст",
+      "sourcePackage": "SLOVO_GPT3_RU11_peoples_literature_module_v0.1.0.zip",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_peoples_literature_module_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "registryStatus": "NOT_REGISTERED_IN_BASE_INDEX",
+      "hours": 2,
+      "normativeElement": "4",
+      "note": "Одно произведение по выбору; требуется предметная и нормативная экспертиза."
+    },
+    {
+      "id": "historical-memory",
+      "title": "Историческая память и литература о Великой Отечественной войне",
+      "sourcePackage": "SLOVO_GPT3_RU11_historical_memory_module_v0.1.0.zip",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_historical_memory_module_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "registryStatus": "CROSS_CUTTING_NOT_SEPARATELY_REGISTERED",
+      "note": "Сквозная поддержка тем 2.13–2.17; часы не добавляются к нормативному плану."
+    },
+    {
+      "id": "comparative-literature-film",
+      "title": "Сопоставление русской и зарубежной литературы и киноинтерпретации",
+      "sourcePackage": "SLOVO_GPT3_RU11_comparative_literature_film_module_v0.1.0.zip",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_comparative_literature_film_module_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "registryStatus": "SUPPLEMENTAL_CROSS_RESULT_MODULE",
+      "note": "Пакет по предметному результату 10, привязки к элементам 2.11 и 5.1; дополнительных федеральных часов не заявлено."
+    }
+  ],
+  "supportingTools": [
+    {
+      "title": "Годовой трекер выразительного чтения",
+      "version": "0.1.1",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_expressive_reading_tracker_v0.1.1",
+      "status": "DRAFT / IN_REVIEW",
+      "note": "Целевой учёт 10 различных произведений/фрагментов по результату 8; не означает, что все тексты нужно заучить."
+    },
+    {
+      "title": "Курсовой портфель самостоятельной работы с источниками (результат 13)",
+      "version": "0.1.0",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_result13_source_research_portfolio_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "note": "Вспомогательный курс-портфель; хранение learnerRef предусмотрено без прямых персональных идентификаторов."
+    },
+    {
+      "title": "Нормативный аудит литературы 11 класса",
+      "version": "0.1.0",
+      "repositoryPath": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_literature_normative_audit_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "note": "Сверка часов, кодов кодификатора и тематического плана, выборов и нормативных конфликтов."
+    },
+    {
+      "title": "Годовой накопительный реестр предметного результата 10",
+      "version": "0.1.0",
+      "repositoryPath": "content/literature/archive/grade-11/supporting-tools/SLOVO_GPT3_RU11_subject_result_10_ledger_v0.1.0",
+      "status": "DRAFT / IN_REVIEW",
+      "note": "Исторический пакет сохранён в архиве; не утверждён и не подключён к кабинету."
+    }
+  ],
+  "historicalPackageVersions": [
+    {
+      "version": "0.1.0",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.0",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.1",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.1",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.2",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.2",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.3",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.3",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.4",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.4",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.5",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.5",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.6",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.6",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.7",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.7",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.8",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.8",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.9",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.9",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.10",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.10",
+      "status": "HISTORICAL_VERSION",
+      "note": "Исторический снимок индекса; использовать для отслеживания изменений, не как актуальную замену версии 0.1.11."
+    },
+    {
+      "version": "0.1.11",
+      "repositoryPath": "content/literature/archive/grade-11/coverage-index-history/SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11",
+      "status": "LATEST_IMPORTED_ARCHIVE_SNAPSHOT",
+      "note": "Базовая версия, по которой сформирована первоначальная карта 11 класса."
+    },
+    {
+      "name": "Общий модуль прозы",
+      "version": "0.1.0",
+      "repositoryPath": "content/literature/archive/grade-11/SLOVO_GPT3_RU11_prose_module_v0.1.0",
+      "status": "HISTORICAL_VERSION"
+    },
+    {
+      "name": "Общий модуль драматургии",
+      "version": "0.1.1",
+      "repositoryPath": "content/literature/archive/grade-11/SLOVO_GPT3_RU11_drama_module_v0.1.1",
+      "status": "HISTORICAL_VERSION"
+    },
+    {
+      "name": "Общий модуль поэзии",
+      "version": "0.3.1",
+      "repositoryPath": "content/literature/archive/grade-11/SLOVO_GPT3_RU11_poetry_module_v0.3.1",
+      "status": "HISTORICAL_VERSION"
+    },
+    {
+      "name": "Трекер выразительного чтения",
+      "version": "0.1.0",
+      "repositoryPath": "content/literature/archive/grade-11/SLOVO_GPT3_RU11_expressive_reading_tracker_v0.1.0",
+      "status": "HISTORICAL_VERSION"
+    },
+    {
+      "name": "Бродский: модуль поэзии",
+      "version": "0.1.0",
+      "repositoryPath": "content/literature/archive/grade-11/SLOVO_GPT3_RU11_brodsky_poetry_module_v0.1.0",
+      "status": "HISTORICAL_VERSION"
+    },
+    {
+      "name": "Бродский: модуль поэзии",
+      "version": "0.1.1",
+      "repositoryPath": "content/literature/archive/grade-11/SLOVO_GPT3_RU11_brodsky_poetry_module_v0.1.1",
+      "status": "HISTORICAL_VERSION"
+    },
+    {
+      "name": "Бродский: модуль поэзии",
+      "version": "0.1.2",
+      "repositoryPath": "content/literature/archive/grade-11/SLOVO_GPT3_RU11_brodsky_poetry_module_v0.1.2",
+      "status": "HISTORICAL_VERSION"
+    }
+  ],
+  "patchSequenceStatus": {
+    "baseIndexVersion": "0.1.11",
+    "baseIndexRegisteredDraftModules": 15,
+    "completedOrApprovedModules": 0,
+    "pendingPatchCount": 6,
+    "requiredOrder": [
+      "2.10",
+      "2.11",
+      "2.12",
+      "2.13",
+      "1.1",
+      "1.2"
+    ],
+    "expectedAfterAllPatches": {
+      "registeredDraftModules": 21,
+      "completedModules": 0,
+      "unregisteredContentElements": 13
+    },
+    "status": "PATCH_PACKAGES_IMPORTED_BUT_NOT_APPLIED_OR_RUNTIME_INTEGRATED",
+    "note": "Патчи зависят друг от друга и меняют последовательный реестр. Они сохранены как исходники; центральный registry намеренно оставлен на базовой v0.1.11 до поочерёдной валидации."
   }
 }
