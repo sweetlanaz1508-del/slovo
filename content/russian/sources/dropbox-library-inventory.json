@@ -1,0 +1,513 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-02",
+  "sourceFolder": "/SLOVO — разработка/03_Учебники",
+  "subject": "russian",
+  "scope": "physical_source_files_only",
+  "note": "Metadata inventory only. Original PDF/DJVU files remain in Dropbox and are not redistributed by this repository.",
+  "sourceCount": 22,
+  "rightsPolicy": "No public redistribution rights are presumed. Confirm rights for every item before exposing full text or scans.",
+  "records": [
+    {
+      "id": "RU9-ORAL-EXAM-DEMO",
+      "subject": "russian",
+      "title": "РУ-9_ДЕМО_итоговое_собеседование",
+      "fileName": "РУ-9_ДЕМО_итоговое_собеседование.pdf",
+      "format": "pdf",
+      "sizeBytes": 1511008,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/РУ-9_ДЕМО_итоговое_собеседование.pdf",
+      "sourceType": "exam_demo",
+      "year": null,
+      "authors": [],
+      "grades": [
+        9
+      ],
+      "metadataStatus": "source identity and official status require verification",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-FRP-NOO-2025",
+      "subject": "russian",
+      "title": "2025_noo_frp_russkij-yazyk_1-4",
+      "fileName": "2025_noo_frp_russkij-yazyk_1-4.pdf",
+      "format": "pdf",
+      "sizeBytes": 2064904,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/2025_noo_frp_russkij-yazyk_1-4.pdf",
+      "sourceType": "normative_program",
+      "year": 2025,
+      "authors": [],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "metadataStatus": "official title from filename; verify current revision",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU9-ORAL-EXAM-SPEC",
+      "subject": "russian",
+      "title": "РУ-9_СПЕЦИФ_итоговое_собеседование",
+      "fileName": "РУ-9_СПЕЦИФ_итоговое_собеседование.pdf",
+      "format": "pdf",
+      "sizeBytes": 673762,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/РУ-9_СПЕЦИФ_итоговое_собеседование.pdf",
+      "sourceType": "exam_specification",
+      "year": null,
+      "authors": [],
+      "grades": [
+        9
+      ],
+      "metadataStatus": "source identity and official status require verification",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-BABAITSEVA-CHESNOKOVA-5-9",
+      "subject": "russian",
+      "title": "В. В. Бабайцева, Л. Д. Чеснокова Русский язык. Теория. 5–9 классы",
+      "fileName": "В. В. Бабайцева, Л. Д. Чеснокова Русский язык. Теория. 5–9 классы.pdf",
+      "format": "pdf",
+      "sizeBytes": 55606123,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/В. В. Бабайцева, Л. Д. Чеснокова Русский язык. Теория. 5–9 классы.pdf",
+      "sourceType": "textbook_theory",
+      "year": null,
+      "authors": [
+        "В. В. Бабайцева",
+        "Л. Д. Чеснокова"
+      ],
+      "grades": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "metadataStatus": "authors and title from filename; edition/publisher/year require cross-check",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-FRP-OOO-2025",
+      "subject": "russian",
+      "title": "2025_ooo_frp_russkij-yazyk_5-9",
+      "fileName": "2025_ooo_frp_russkij-yazyk_5-9.pdf",
+      "format": "pdf",
+      "sizeBytes": 2343232,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/2025_ooo_frp_russkij-yazyk_5-9.pdf",
+      "sourceType": "normative_program",
+      "year": 2025,
+      "authors": [],
+      "grades": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "metadataStatus": "official title from filename; verify current revision",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-DIDACTIC-GRIGORYAN-1983-G6",
+      "subject": "russian",
+      "title": "1983_Григорян и др_Дидактический материал_6 класс",
+      "fileName": "1983_Григорян и др_Дидактический материал_6 класс.pdf",
+      "format": "pdf",
+      "sizeBytes": 6930368,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1983_Григорян и др_Дидактический материал_6 класс.pdf",
+      "sourceType": "didactic_collection",
+      "year": 1983,
+      "authors": [],
+      "grades": [
+        6
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-PANOV-1984-G7-8",
+      "subject": "russian",
+      "title": "1984_Панов_Занимательная орфография_7–8 классы",
+      "fileName": "1984_Панов_Занимательная орфография_7–8 классы.djvu",
+      "format": "djvu",
+      "sizeBytes": 2483133,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1984_Панов_Занимательная орфография_7–8 классы.djvu",
+      "sourceType": "methodic_collection",
+      "year": 1984,
+      "authors": [
+        "Панов"
+      ],
+      "grades": [
+        7,
+        8
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-ASTAFUROVA-1962-G5-8",
+      "subject": "russian",
+      "title": "1962_Астафурова_Творческие работы по русскому языку в V–VIII классах",
+      "fileName": "1962_Астафурова_Творческие работы по русскому языку в V–VIII классах.djvu",
+      "format": "djvu",
+      "sizeBytes": 1712570,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1962_Астафурова_Творческие работы по русскому языку в V–VIII классах.djvu",
+      "sourceType": "creative_writing_method",
+      "year": 1962,
+      "authors": [
+        "Астафурова"
+      ],
+      "grades": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-DICTATION-COLLECTION-1987-UNKNOWN",
+      "subject": "russian",
+      "title": "1987_Сборник диктантов_автор и классы уточнить",
+      "fileName": "1987_Сборник диктантов_автор и классы уточнить.djvu",
+      "format": "djvu",
+      "sizeBytes": 1239150,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1987_Сборник диктантов_автор и классы уточнить.djvu",
+      "sourceType": "dictation_collection",
+      "year": 1987,
+      "authors": [],
+      "grades": [],
+      "metadataStatus": "incomplete filename; author, grade range and full bibliography unknown",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-LADYZHENSKAYA-1967-G5-8",
+      "subject": "russian",
+      "title": "1967_Ладыженская_Система обучения сочинениям в V–VIII классах",
+      "fileName": "1967_Ладыженская_Система обучения сочинениям в V–VIII классах.djvu",
+      "format": "djvu",
+      "sizeBytes": 9310645,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1967_Ладыженская_Система обучения сочинениям в V–VIII классах.djvu",
+      "sourceType": "composition_method",
+      "year": 1967,
+      "authors": [
+        "Т. А. Ладыженская"
+      ],
+      "grades": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-VINOGRADOVA-1977-G5",
+      "subject": "russian",
+      "title": "1977_Виноградова_Уроки русского языка_5 класс",
+      "fileName": "1977_Виноградова_Уроки русского языка_5 класс.pdf",
+      "format": "pdf",
+      "sizeBytes": 24726165,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1977_Виноградова_Уроки русского языка_5 класс.pdf",
+      "sourceType": "lesson_methodic_book",
+      "year": 1977,
+      "authors": [
+        "Виноградова"
+      ],
+      "grades": [
+        5
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-DIDACTIC-GRIGORYAN-1982-G5",
+      "subject": "russian",
+      "title": "1982_Григорян и др_Дидактический материал_5 класс",
+      "fileName": "1982_Григорян и др_Дидактический материал_5 класс.djvu",
+      "format": "djvu",
+      "sizeBytes": 9777998,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1982_Григорян и др_Дидактический материал_5 класс.djvu",
+      "sourceType": "didactic_collection",
+      "year": 1982,
+      "authors": [],
+      "grades": [
+        5
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-MILLER-ROZENTRETER-1976",
+      "subject": "russian",
+      "title": "1976_Миллер_Розентретер_Сборник текстов для изложений",
+      "fileName": "1976_Миллер_Розентретер_Сборник текстов для изложений.djvu",
+      "format": "djvu",
+      "sizeBytes": 6432584,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1976_Миллер_Розентретер_Сборник текстов для изложений.djvu",
+      "sourceType": "retelling_text_collection",
+      "year": 1976,
+      "authors": [
+        "Ц. Г. Миллер",
+        "Е. А. Розентретер"
+      ],
+      "grades": [],
+      "metadataStatus": "filename metadata; class range/intended audience require check",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-USHAKOV-1952-G4",
+      "subject": "russian",
+      "title": "1952_Ушаков и др_Сборник упражнений по правописанию_4 класс",
+      "fileName": "1952_Ушаков и др_Сборник упражнений по правописанию_4 класс.pdf",
+      "format": "pdf",
+      "sizeBytes": 10871070,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1952_Ушаков и др_Сборник упражнений по правописанию_4 класс.pdf",
+      "sourceType": "orthography_exercises",
+      "year": 1952,
+      "authors": [],
+      "grades": [
+        4
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-KULIBABA-1964-G5-8",
+      "subject": "russian",
+      "title": "1964_Кулибаба и др_Изложения в 5–8 классах",
+      "fileName": "1964_Кулибаба и др_Изложения в 5–8 классах.djvu",
+      "format": "djvu",
+      "sizeBytes": 6828226,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1964_Кулибаба и др_Изложения в 5–8 классах.djvu",
+      "sourceType": "retelling_methodic_collection",
+      "year": 1964,
+      "authors": [],
+      "grades": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-ZHUKOVSKAYA-SHAPOVALOVA-1983",
+      "subject": "russian",
+      "title": "1983_Жуковская_Шаповалова_Изучение словообразования в восьмилетней школе",
+      "fileName": "1983_Жуковская_Шаповалова_Изучение словообразования в восьмилетней школе.djvu",
+      "format": "djvu",
+      "sizeBytes": 1780097,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1983_Жуковская_Шаповалова_Изучение словообразования в восьмилетней школе.djvu",
+      "sourceType": "word_formation_method",
+      "year": 1983,
+      "authors": [
+        "Жуковская",
+        "Шаповалова"
+      ],
+      "grades": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-BENTSIANOVA-1974-G7-8",
+      "subject": "russian",
+      "title": "1974_Бенцианова_Сборник диктантов по пунктуации_7–8 классы",
+      "fileName": "1974_Бенцианова_Сборник диктантов по пунктуации_7–8 классы.pdf",
+      "format": "pdf",
+      "sizeBytes": 6951923,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1974_Бенцианова_Сборник диктантов по пунктуации_7–8 классы.pdf",
+      "sourceType": "punctuation_dictations",
+      "year": 1974,
+      "authors": [
+        "Бенцианова"
+      ],
+      "grades": [
+        7,
+        8
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-TYURINA-1953-G4",
+      "subject": "russian",
+      "title": "1953_Тюрина_Сборник диктантов для начальной школы_4 класс",
+      "fileName": "1953_Тюрина_Сборник диктантов для начальной школы_4 класс.djvu",
+      "format": "djvu",
+      "sizeBytes": 2170846,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1953_Тюрина_Сборник диктантов для начальной школы_4 класс.djvu",
+      "sourceType": "dictation_collection",
+      "year": 1953,
+      "authors": [
+        "Тюрина"
+      ],
+      "grades": [
+        4
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-LADYZHENSKAYA-1963-G5-8",
+      "subject": "russian",
+      "title": "1963_Ладыженская_Творческие диктанты_5–8 классы",
+      "fileName": "1963_Ладыженская_Творческие диктанты_5–8 классы.djvu",
+      "format": "djvu",
+      "sizeBytes": 2825300,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1963_Ладыженская_Творческие диктанты_5–8 классы.djvu",
+      "sourceType": "creative_dictation_collection",
+      "year": 1963,
+      "authors": [
+        "Т. А. Ладыженская"
+      ],
+      "grades": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-BOGUSLAVSKAYA-1991",
+      "subject": "russian",
+      "title": "1991_Богуславская и др_Методика развития речи на уроках русского языка",
+      "fileName": "1991_Богуславская и др_Методика развития речи на уроках русского языка.djvu",
+      "format": "djvu",
+      "sizeBytes": 8397500,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1991_Богуславская и др_Методика развития речи на уроках русского языка.djvu",
+      "sourceType": "speech_development_method",
+      "year": 1991,
+      "authors": [
+        "Н. Е. Богуславская",
+        "В. И. Капинос",
+        "А. Ю. Купалова",
+        "и др."
+      ],
+      "grades": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-LADYZHENSKAYA-1981-G4",
+      "subject": "russian",
+      "title": "1981_Ладыженская_Обучение русскому языку в 4 классе_методические указания",
+      "fileName": "1981_Ладыженская_Обучение русскому языку в 4 классе_методические указания.djvu",
+      "format": "djvu",
+      "sizeBytes": 6519121,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1981_Ладыженская_Обучение русскому языку в 4 классе_методические указания.djvu",
+      "sourceType": "teacher_methodic_manual",
+      "year": 1981,
+      "authors": [
+        "Т. А. Ладыженская"
+      ],
+      "grades": [
+        4
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    },
+    {
+      "id": "RU-BARANOV-1973-G4",
+      "subject": "russian",
+      "title": "1973_Баранов и др_Дидактический материал по русскому языку_4 класс",
+      "fileName": "1973_Баранов и др_Дидактический материал по русскому языку_4 класс.djvu",
+      "format": "djvu",
+      "sizeBytes": 8180167,
+      "dropboxPath": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1973_Баранов и др_Дидактический материал по русскому языку_4 класс.djvu",
+      "sourceType": "didactic_collection",
+      "year": 1973,
+      "authors": [],
+      "grades": [
+        4
+      ],
+      "metadataStatus": "filename metadata; full bibliography to verify",
+      "rightsStatus": "not_cleared_for_public_redistribution",
+      "availability": "original file remains in Dropbox",
+      "platformStatus": "catalog only; not yet connected to teacher library",
+      "notes": "Каталогизируется как источник. До использования заданий нужно проверить издание, страницы, предметную корректность и правовое основание."
+    }
+  ]
+}
