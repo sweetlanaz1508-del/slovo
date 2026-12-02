@@ -318,6 +318,69 @@
       "name": "SL04_Полный_пакет_с_исходным_кодом_v1.0.zip",
       "pathHint": "Referenced by SL04_04_КОД_СПЕЦИФИКАЦИЯ.paper",
       "reason": "legacy archive referenced by specification; exact-title Dropbox search and checked grade-04 code folder did not find it"
+    },
+    {
+      "name": "SL04_01_УЧЕНИК.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 4; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 4,
+      "role": "student diagnostic material"
+    },
+    {
+      "name": "SL04_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 4; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 4,
+      "role": "teacher scenario and answer keys"
+    },
+    {
+      "name": "SL04_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 4; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 4,
+      "role": "results profile"
+    },
+    {
+      "name": "SL05_01_УЧЕНИК.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 5; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 5,
+      "role": "student diagnostic material"
+    },
+    {
+      "name": "SL05_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 5; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 5,
+      "role": "teacher scenario and answer keys"
+    },
+    {
+      "name": "SL05_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 5; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 5,
+      "role": "results profile"
+    },
+    {
+      "name": "SL06_01_УЧЕНИК.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 6; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 6,
+      "role": "student diagnostic material"
+    },
+    {
+      "name": "SL06_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 6; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 6,
+      "role": "teacher scenario and answer keys"
+    },
+    {
+      "name": "SL06_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 6; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 6,
+      "role": "results profile"
     }
   ],
   "existingGithubArchive": "content/russian/archive/gpt-1/grade-05/methodology-qa/",
