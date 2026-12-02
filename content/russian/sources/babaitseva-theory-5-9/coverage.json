@@ -74,9 +74,41 @@
         "Виды придаточных (§§ 210–215)",
         "Бессоюзное сложное предложение (§ 216)",
         "Передача чужой речи, прямая и косвенная речь, цитирование (§§ 217–220)",
+        "Общие сведения о языке (§§ 221–222, с. 283–284)",
         "Общие сведения о языке (§§ 221–222, с. 283–284)"
       ]
     }
   ],
-  "note": "Карта включает все параграфы §§ 1–222 по внешнему экземпляру 17-го издания 2008 года. Это индекс содержания, а не утверждение о полном переносе теории в карточки SLOVO. Локальный Dropbox PDF ещё требует сверки титульного листа."
+  "note": "Карта включает все параграфы §§ 1–222 по внешнему экземпляру 17-го издания 2008 года. Это индекс содержания, а не утверждение о полном переносе теории в карточки SLOVO. Локальный Dropbox PDF ещё требует сверки титульного листа.",
+  "paragraphCoverage": {
+    "totalParagraphs": 222,
+    "byGrade": [
+      {
+        "grade": 5,
+        "paragraphRange": "1–66",
+        "paragraphCount": 66
+      },
+      {
+        "grade": 6,
+        "paragraphRange": "67–131",
+        "paragraphCount": 65
+      },
+      {
+        "grade": 7,
+        "paragraphRange": "132–155",
+        "paragraphCount": 24
+      },
+      {
+        "grade": 8,
+        "paragraphRange": "156–201",
+        "paragraphCount": 46
+      },
+      {
+        "grade": 9,
+        "paragraphRange": "202–222",
+        "paragraphCount": 21
+      }
+    ],
+    "status": "All numbered paragraphs §§ 1–222 have at least one linked SLOVO theory card. Several cards intentionally cover a related group of paragraphs; this is a topic map and concise original teaching notes, not a verbatim transcription or claim that every paragraph has been reproduced in full."
+  }
 }
