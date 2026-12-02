@@ -6,7 +6,7 @@
   "source": {
     "title": "Федеральная рабочая программа СОО «Литература», базовый уровень, 10–11 классы",
     "year": 2025,
-    "url": "https://edsoo.ru/wp-content/uploads/2025/07/frp_literatura_10_11-klassy_baza_2025.pdf",
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
     "status": "OFFICIAL_SOURCE_CANDIDATE_RECHECK_CURRENT_EDITION"
   },
   "status": "DRAFT / IN_REVIEW",
@@ -1523,5 +1523,7 @@
       "note": "Подключить к имеющимся навыкам анализа поэзии, не переписывая исходные GPT3-модули автоматически."
     }
   ],
-  "officialResourceIndex": "content/literature/official-resources-2026-27.json"
+  "officialResourceIndex": "content/literature/official-resources-2026-27.json",
+  "officialBaseLevelUrl": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+  "officialAdvancedLevelUrl": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_ugl.pdf"
 }

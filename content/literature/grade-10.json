@@ -543,7 +543,7 @@
         120
       ]
     },
-    "verifiedRows": 14,
+    "verifiedRows": 15,
     "summedTopicHours": 74,
     "topicHours": {
       "review": 5,
@@ -558,5 +558,7 @@
       "Коды школьного кодификатора хранятся отдельно от темплана."
     ]
   },
-  "updatedAt": "2026-12-02"
+  "updatedAt": "2026-12-02",
+  "contentElementCount": 16,
+  "contentElementCodeType": "OFFICIAL_THEMATIC_PLAN_CODE_WITH_INTERNAL_REVIEW"
 }
