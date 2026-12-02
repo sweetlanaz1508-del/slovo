@@ -936,7 +936,11 @@
       "originallyAuthoredRuleCount": 8,
       "mappedParagraphsCount": 65,
       "authoredTheoryCardsAdded": 8,
-      "mappedTheoryCardCount": 20
+      "mappedTheoryCardCount": 20,
+      "currentSourceLinkedTheoryCardCount": 76,
+      "currentOtherTheoryCardCount": 18,
+      "currentExerciseCount": 0,
+      "currentInventoryNote": "Текущая инвентаризация всех карточек этого класса на 2026-12-03. Поле importedTheoryRuleCount сохраняет историческое значение первичного импорта и не равно текущему числу карточек с ссылкой на источник."
     }
   ]
 }
