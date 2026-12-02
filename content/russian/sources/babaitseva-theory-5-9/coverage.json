@@ -74,8 +74,7 @@
         "Виды придаточных (§§ 210–215)",
         "Бессоюзное сложное предложение (§ 216)",
         "Передача чужой речи, прямая и косвенная речь, цитирование (§§ 217–220)",
-        "Общие сведения о языке (§§ 221–222, с. 283–284)",
-        "Общие сведения о языке (§§ 221–222, с. 283–284)"
+        "Общие сведения о языке (§§ 221–222)"
       ]
     }
   ],
@@ -85,30 +84,41 @@
     "byGrade": [
       {
         "grade": 5,
-        "paragraphRange": "1–66",
-        "paragraphCount": 66
+        "range": "§§ 1–66",
+        "paragraphCount": 66,
+        "mappedCount": 66,
+        "missing": []
       },
       {
         "grade": 6,
-        "paragraphRange": "67–131",
-        "paragraphCount": 65
+        "range": "§§ 67–131",
+        "paragraphCount": 65,
+        "mappedCount": 65,
+        "missing": []
       },
       {
         "grade": 7,
-        "paragraphRange": "132–155",
-        "paragraphCount": 24
+        "range": "§§ 132–155",
+        "paragraphCount": 24,
+        "mappedCount": 24,
+        "missing": []
       },
       {
         "grade": 8,
-        "paragraphRange": "156–201",
-        "paragraphCount": 46
+        "range": "§§ 156–201",
+        "paragraphCount": 46,
+        "mappedCount": 46,
+        "missing": []
       },
       {
         "grade": 9,
-        "paragraphRange": "202–222",
-        "paragraphCount": 21
+        "range": "§§ 202–222",
+        "paragraphCount": 21,
+        "mappedCount": 21,
+        "missing": []
       }
     ],
-    "status": "All numbered paragraphs §§ 1–222 have at least one linked SLOVO theory card. Several cards intentionally cover a related group of paragraphs; this is a topic map and concise original teaching notes, not a verbatim transcription or claim that every paragraph has been reproduced in full."
+    "mappingNote": "Каждый нумерованный параграф §§ 1–222 теперь связан минимум с одной карточкой теории SLOVO. Часть карточек — прежние общие формулировки ИИ, которые помечены как тематически соответствующие заголовку параграфа, но не как проверенный перенос содержания. Новые авторские карточки SLOVO также не являются цитатами или пересказом текста учебника.",
+    "sourceVerification": "Внешний экземпляр 17-го изд. 2008 г. подтверждён по титульным данным и оглавлению; локальный Dropbox PDF ещё не сверён по титульному листу."
   }
 }

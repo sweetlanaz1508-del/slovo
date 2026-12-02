@@ -626,7 +626,8 @@
       "note": "Это только теоретический том. Упражнения и практические карточки из него не импортируются; практика будет переноситься из отдельных пособий и учебников «Практика».",
       "originallyAuthoredRuleCount": 7,
       "mappedParagraphsCount": 21,
-      "authoredTheoryCardsAdded": 2
+      "authoredTheoryCardsAdded": 2,
+      "mappedTheoryCardCount": 12
     }
   ]
 }
