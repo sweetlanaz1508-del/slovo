@@ -23,3 +23,8 @@ html[data-twall]:not([data-twall="plain"]){background:var(--bg,#f3f5f9)}
 html[data-twall]:not([data-twall="plain"]) :is(.main,#view,.mn,#mn-signal,.sg,.sg-wrap,.app){background:transparent!important}
 html[data-twall]:not([data-twall="plain"]) .topbar{background:rgba(255,255,255,.45)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 html[data-theme="tech"][data-twall]:not([data-twall="plain"]) .topbar{background:rgba(12,14,20,.5)!important}
+/* читаемость подписей, которые лежат прямо на обоях */
+html[data-theme="tech"][data-twall]:not([data-twall="plain"]){--tw-veil:rgba(8,10,16,.55)}
+html[data-theme="tech"][data-twall]:not([data-twall="plain"]) :is(.page-sub,.mn-date,.sg-mu,.sg-date,.sg-eye){color:rgba(255,255,255,.86)!important;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+html[data-theme="minimal"][data-twall]:not([data-twall="plain"]) :is(.page-sub,.mn-date,.sg-mu,.sg-date,.sg-eye){color:#2b3342!important}
+html[data-twall="night"][data-theme="minimal"] :is(.page-sub,.mn-date,.sg-mu,.sg-date,.sg-eye,.page-title,.sg-h){color:#f2f4ff!important}

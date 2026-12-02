@@ -428,3 +428,5 @@ html[data-theme] .mn .page-head{margin-bottom:16px}
 @media (max-width:640px){
   html[data-theme] .mn-week{grid-template-columns:1fr 1fr;overflow-x:visible}
 }
+@media (min-width:641px){html[data-theme] .mn{padding-top:82px}}
+html[data-theme] input.input,html[data-theme] select.input,html[data-theme] .main input[type=search],html[data-theme] .main select{min-height:44px;box-sizing:border-box}
