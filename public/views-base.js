@@ -6,6 +6,10 @@ const EXAM = { '': 'Все материалы', oge: 'ОГЭ', ege: 'ЕГЭ' };
 // Состав самостоятельного экзаменационного направления (из ТЗ). Это перечень того, что должно появиться, а не готовые материалы.
 const EXAM_PARTS = ['Структура по актуальному кодификатору ФИПИ', 'Карта экзаменационных тем и проверяемых навыков', 'Связь заданий со школьными темами', 'Теория, правила и упражнения', 'Разборы заданий и способов решения', 'Критерии оценивания', 'Подготовка к письменной части', 'Тематические тренировки и комплексные варианты', 'Диагностика: стартовая, тематическая, формирующая, итоговая', 'Анализ ошибок, коррекция пробелов, повторная проверка', 'Отслеживание готовности к экзамену'];
 const BASE_SECTIONS_UI = [];
+const SUBJECTS_UI = [
+  { id: 'russian', title: 'Русский язык', description: 'Основная программа, ВПР, ОГЭ, ЕГЭ и олимпиадная подготовка' },
+  { id: 'literature', title: 'Литература', description: 'Произведения, авторы, читательские навыки, анализ и интерпретация' },
+];
 const RECENT_KEY = 'slovo-base-recent';
 
 const examStructure = (st, esc) => `<h2 class="bs-h">Структура работы</h2><div class="card"><table class="bs-ex"><thead><tr><th>Часть</th><th>Задания</th><th>Тип</th><th>Баллы</th></tr></thead><tbody>${st.parts.map((p) => `<tr><td>${esc(p.name)}</td><td>${esc(p.tasks)}</td><td>${esc(p.kind)}</td><td>${p.points}</td></tr>`).join('')}</tbody></table></div><h2 class="bs-h">Задания по номерам</h2><div class="card"><table class="bs-ex"><thead><tr><th>№</th><th>Что проверяется</th>${st.level ? '<th>Ур.</th>' : ''}<th>Балл</th></tr></thead><tbody>${st.tasks.map((t) => `<tr><td>${esc(t[0])}</td><td>${esc(t[1])}</td>${st.level ? `<td>${esc(t[2])}</td><td>${esc(t[3])}</td>` : `<td>${esc(t[2])}</td>`}</tr>`).join('')}</tbody></table><p class="small">${esc(st.note)}</p></div>`;
@@ -37,7 +41,7 @@ const examMap = (m, esc) => `<h2 class="bs-h">Разбор заданий</h2><p
 
 export function createBaseView(ctx) {
   const { api, esc, view, toast, pill, state } = ctx;
-  const f = { grade: '', exam: '', q: '', block: '' };
+  const f = { subject: '', grade: '', exam: '', q: '', block: '' };
   const dirOf = () => (f.exam || f.grade || '');
   const setDir = (v) => { f.grade = /^\d+$/.test(v) ? v : ''; f.exam = v === 'oge' || v === 'ege' ? v : ''; };
   const readRecent = () => { try { return JSON.parse(localStorage.getItem(RECENT_KEY) || '[]'); } catch { return []; } };
@@ -48,11 +52,13 @@ export function createBaseView(ctx) {
 
   function filtersHtml() {
     return `<div class="bs-filters">
+      <button class="btn sm" id="bs-subject-back">← Все предметы</button>
       <input class="input" id="bs-q" type="search" placeholder="Поиск по названию, теме, источнику" value="${esc(f.q)}" aria-label="Поиск по Учебной базе" />
       <div class="bs-chips" role="group" aria-label="Направление"><button class="btn sm ${dirOf() === '' ? 'primary' : ''}" data-d="">Все</button>${[1,2,3,4,5,6,7,8,9,10,11].map((g) => `<button class="btn sm ${dirOf() === String(g) ? 'primary' : ''}" data-d="${g}">${g} класс</button>`).join('')}<button class="btn sm ${dirOf() === 'oge' ? 'primary' : ''}" data-d="oge">ОГЭ</button><button class="btn sm ${dirOf() === 'ege' ? 'primary' : ''}" data-d="ege">ЕГЭ</button></div>
     </div>`;
   }
   function bindFilters(redraw) {
+    view.querySelector('#bs-subject-back')?.addEventListener('click', () => { f.subject = ''; f.grade = ''; f.exam = ''; f.block = ''; f.q = ''; renderBase(); });
     view.querySelectorAll('[data-d]').forEach((b) => { b.onclick = () => { setDir(b.dataset.d); f.block = ''; renderBase(); }; });
     const q = view.querySelector('#bs-q');
     if (q) q.onkeydown = (e) => { if (e.key === 'Enter') { f.q = q.value.trim(); redraw(); } };
@@ -69,31 +75,46 @@ export function createBaseView(ctx) {
   function bindItems() { view.querySelectorAll('[data-open]').forEach((b) => { b.onclick = () => { const [t, ...r] = b.dataset.open.split(':'); renderItem(t, r.join(':')); }; }); }
 
   async function renderBase() {
-    const ov = await api('/api/base/overview');
+    if (!f.subject) {
+      view.innerHTML = `<div class="bs">
+        <div class="page-head"><div><h1 class="page-title">Учебная база</h1><p class="page-sub">Выберите предмет. Для каждого предмета — отдельная программа, классы и шесть одинаковых разделов библиотеки.</p></div></div>
+        <div class="bs-grid">${SUBJECTS_UI.map((s) => `<button class="bs-card" data-subject="${s.id}"><b>${esc(s.title)}</b><span>${esc(s.description)}</span><em>Открыть учебную базу →</em></button>`).join('')}</div>
+        <h2 class="bs-h">Инструменты преподавателя</h2>
+        <div class="bs-tools">
+          <button class="btn" data-tool="methodic">Источники и фрагменты</button>
+          <button class="btn" data-tool="library">Личные материалы</button>
+          <button class="btn" data-tool="intellect">Навыки и повторение</button>
+        </div>
+      </div>`;
+      view.querySelectorAll('[data-subject]').forEach((b) => { b.onclick = () => { f.subject = b.dataset.subject; f.grade = ''; f.exam = ''; f.q = ''; f.block = ''; renderBase(); }; });
+      view.querySelectorAll('[data-tool]').forEach((b) => { b.onclick = () => ctx.navigate(b.dataset.tool); });
+      return;
+    }
+    const ov = await api(`/api/base/overview?${qs({ subject: f.subject })}`);
     BASE_SECTIONS_UI.length = 0; BASE_SECTIONS_UI.push(...ov.sections);
     if (dirOf()) return renderDirection(ov);
     const recent = readRecent();
     const total = ov.sections.reduce((s, x) => s + x.count, 0);
+    const subjectTitle = SUBJECTS_UI.find((s) => s.id === f.subject)?.title || f.subject;
     view.innerHTML = `<div class="bs">
-      <div class="page-head"><div><h1 class="page-title">Учебная база</h1><p class="page-sub">программа, проверенные источники, справочные и визуальные материалы</p></div></div>
+      <div class="page-head"><div><h1 class="page-title">${esc(subjectTitle)}</h1><p class="page-sub">Одна структура для каждого предмета: программа, теория, задания, справочники, разборы и наглядные материалы.</p></div></div>
       ${filtersHtml()}
       <div class="bs-grid">${ov.sections.map((s) => `<button class="bs-card" data-sec="${s.id}"><b>${esc(s.title)}</b><span>${esc(s.hint)}</span><em>${s.count ? `${s.count} ${s.count % 10 === 1 && s.count !== 11 ? 'материал' : 'материалов'}` : 'пока пусто'}</em></button>`).join('')}</div>
-      ${total === 0 ? `<p class="small bs-note">Материалы в базу поступают только в проверенном виде и с указанием источника. Пока они не переданы, разделы пустые: примеры и упражнения «для вида» платформа не создаёт.</p>` : ''}
-      ${f.q || f.grade || f.exam ? '<div id="bs-res"></div>' : ''}
+      ${total === 0 ? `<p class="small bs-note">В этом предмете пока нет утверждённых учебных фрагментов в выбранных разделах. Карты программы и архивные материалы отображаются отдельно со своими статусами проверки.</p>` : ''}
+      ${f.q ? '<div id="bs-res"></div>' : ''}
       ${recent.length ? `<h2 class="bs-h">Недавно открывали</h2><div class="bs-recent">${recent.map((r) => `<button class="btn sm" data-open="${r.type}:${r.id}">${esc(r.title)}</button>`).join('')}</div>` : ''}
-      <h2 class="bs-h">Внутри базы</h2>
+      <h2 class="bs-h">Инструменты преподавателя</h2>
       <div class="bs-tools">
         <button class="btn" data-tool="methodic">Источники и фрагменты</button>
         <button class="btn" data-tool="library">Личные материалы${ov.unassigned ? ` · без раздела: ${ov.unassigned}` : ''}</button>
         <button class="btn" data-tool="intellect">Навыки и повторение</button>
       </div></div>`;
-    const redraw = () => renderBase();
-    bindFilters(redraw);
+    bindFilters(() => renderBase());
     view.querySelectorAll('[data-sec]').forEach((b) => { b.onclick = () => renderSection(b.dataset.sec, ov); });
     view.querySelectorAll('[data-tool]').forEach((b) => { b.onclick = () => ctx.navigate(b.dataset.tool); });
     bindItems();
-    if (f.q || f.grade || f.exam) {
-      const list = await api(`/api/base/catalog?${qs({ q: f.q, grade: f.grade, exam: f.exam })}`);
+    if (f.q) {
+      const list = await api(`/api/base/catalog?${qs({ subject: f.subject, q: f.q })}`);
       view.querySelector('#bs-res').innerHTML = `<h2 class="bs-h">Найдено: ${list.length}</h2>${list.length ? `<div class="bs-list">${list.map(itemRow).join('')}</div>` : '<p class="small">По этим условиям материалов нет.</p>'}`;
       bindItems();
     }
@@ -104,14 +125,15 @@ export function createBaseView(ctx) {
   // Страница направления: класс (1–11) или ОГЭ/ЕГЭ.
   async function renderDirection(ov) {
     const isExam = !!f.exam; const g = Number(f.grade);
-    const items = await api(`/api/base/catalog?${qs({ grade: f.grade, exam: f.exam, q: f.q })}`);
+    const items = await api(`/api/base/catalog?${qs({ subject: f.subject, grade: f.grade, exam: f.exam, q: f.q })}`);
     const by = (id) => items.filter((i) => i.section === id).length;
-    const title = isExam ? (f.exam === 'oge' ? 'ОГЭ' : 'ЕГЭ') : `${g} класс`;
+    const subjectTitle = SUBJECTS_UI.find((s) => s.id === f.subject)?.title || f.subject;
+    const title = isExam ? `${f.exam === 'oge' ? 'ОГЭ' : 'ЕГЭ'} · ${subjectTitle}` : `${g} класс · ${subjectTitle}`;
     const hasPlan = !isExam && ov.plans.includes(g);
     const vpr = !isExam && ov.vprGrades.includes(g);
-    const nVpr = vpr ? (await api(`/api/base/catalog?${qs({ grade: f.grade, block: 'vpr' })}`)).length : 0;
-    let exam = null; if (isExam) { try { exam = await api(`/api/base/exam/${f.exam}`); } catch { exam = null; } }
-    const nOl = isExam ? 0 : (await api(`/api/base/catalog?${qs({ grade: f.grade, block: 'olymp' })}`)).length;
+    const nVpr = vpr ? (await api(`/api/base/catalog?${qs({ subject: f.subject, grade: f.grade, block: 'vpr' })}`)).length : 0;
+    let exam = null; if (isExam) { try { exam = await api(`/api/base/exam/${f.exam}?${qs({ subject: f.subject })}`); } catch { exam = null; } }
+    const nOl = isExam ? 0 : (await api(`/api/base/catalog?${qs({ subject: f.subject, grade: f.grade, block: 'olymp' })}`)).length;
     view.innerHTML = `<div class="bs">
       <div class="page-head"><div><button class="btn sm" id="bs-back">← Учебная база</button><h1 class="page-title" style="margin-top:8px">${esc(title)}</h1><p class="page-sub">${isExam ? 'самостоятельное экзаменационное направление, опирается на школьную базу' : 'класс → тема → что знать и уметь → теория → упражнения → разборы → справочники'}</p></div></div>
       ${filtersHtml()}
@@ -121,7 +143,7 @@ export function createBaseView(ctx) {
       ${isExam ? `<h2 class="bs-h">Состав направления</h2><ul class="bs-parts">${EXAM_PARTS.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p class="small bs-note">Номера заданий и баллы внесены из официальных материалов ФИПИ (кодификатор, спецификация, демоверсия). Критерии, теория и упражнения появятся только из проверенных источников: ничего не придумываем.</p>` : `<h2 class="bs-h">Олимпиадный уровень</h2><div class="bs-grid"><button class="bs-card" data-blk="olymp"><b>Олимпиадный уровень · ${g} класс</b><span>Отдельный блок для углублённой работы; с обязательной программой не смешивается</span><em>${cnt(nOl)}</em></button></div>`}
       ${f.q ? `<h2 class="bs-h">Найдено: ${items.length}</h2>${items.length ? `<div class="bs-list">${items.map(itemRow).join('')}</div>` : '<p class="small">По этому запросу материалов нет.</p>'}` : ''}
     </div>`;
-    view.querySelector('#bs-back').onclick = () => { setDir(''); renderBase(); };
+    view.querySelector('#bs-back').onclick = () => { setDir(''); f.block = ''; renderBase(); };
     bindFilters(renderBase);
     view.querySelectorAll('[data-sec]').forEach((b) => { b.onclick = () => (b.dataset.sec === 'curriculum' && hasPlan ? renderPlan(g) : renderSection(b.dataset.sec, ov)); });
     view.querySelectorAll('[data-blk]').forEach((b) => { b.onclick = () => { f.block = b.dataset.blk; renderSection('', ov); }; });
@@ -143,6 +165,7 @@ export function createBaseView(ctx) {
     }).join('');
   }
   async function renderPlan(g) {
+    if (f.subject === 'literature') return renderLiteraturePlan(g);
     let d; try { d = await api(`/api/base/plan/${g}`); } catch (e) { toast(e.message); return; }
     const list = (arr) => `<ul>${arr.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
     const topics = d.topics.map((t) => `<article class="card bs-topic"><h3><span class="bs-n">${t.n}</span> ${esc(t.title)}</h3>
@@ -160,10 +183,46 @@ export function createBaseView(ctx) {
     view.querySelector('#bs-back').onclick = () => renderBase();
   }
 
+  async function renderLiteraturePlan(g) {
+    let d;
+    try { d = await api(`/api/base/literature/plan/${g}`); } catch (e) { toast(e.message); return; }
+    const source = d.source || {};
+    const axes = d.contentAxes || [];
+    const skills = d.readerSkills || [];
+    const elements = d.contentElements || [];
+    const registry = d.moduleRegistry || {};
+    const modules = Object.entries(registry.contentSpecificModules || {});
+    const otherGroups = [
+      ['Универсальные навыковые модули', registry.genericSkillModules],
+      ['Маршруты по предметным областям', registry.contentRouteModules],
+      ['Сквозные модули', registry.crossCuttingModules],
+      ['Свидетельства освоения курса', registry.courseEvidenceModules],
+    ].filter(([, value]) => value && Object.keys(value).length);
+    const statusText = d.status || 'DRAFT';
+    view.innerHTML = `<div class="bs">
+      <div class="page-head"><div><button class="btn sm" id="bs-back">← ${g} класс</button><h1 class="page-title" style="margin-top:8px">Литература · тематическая карта · ${g} класс</h1><p class="page-sub">Содержательная карта и читательские действия. Материалы сохраняют исходный статус проверки.</p></div></div>
+      <div class="card bs-boundary"><b>${esc(statusText)}</b><p class="small">${esc(d.approvalStatus || 'Проверка и утверждение не завершены.')}</p>${source.url ? `<p class="small">Основа: <a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.title || 'Федеральная рабочая программа')}</a> (${esc(source.year || '')})</p>` : ''}${d.annualHours ? `<p class="small">Часов в год на базовом уровне: <b>${d.annualHours}</b>${d.advancedLevelHours ? ` · углублённый уровень: <b>${d.advancedLevelHours}</b>` : ''}</p>` : ''}${d.plannedContentHours ? `<p class="small">Реестр содержания: ${d.plannedContentHours} часа + ${d.crossSectionHours} сквозных часов.</p>` : ''}</div>
+      ${d.mapSummary ? `<h2 class="bs-h">Что сохранено в архивной карте</h2><div class="card">${d.mapSummary.map((x) => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
+      ${axes.length ? `<h2 class="bs-h">Содержательные линии</h2><div class="bs-topics">${axes.map((x,i) => `<article class="card bs-topic"><h3><span class="bs-n">${i+1}</span> ${esc(x)}</h3></article>`).join('')}</div>` : ''}
+      ${skills.length ? `<h2 class="bs-h">Читательские действия и навыки</h2><div class="card"><ul>${skills.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+      ${elements.length ? `<h2 class="bs-h">Элементы содержания федеральной программы · ${elements.length}</h2><div class="bs-topics">${elements.map((x) => `<article class="card bs-topic"><h3><span class="bs-n">${esc(x.code)}</span> ${esc(x.title)}</h3><p class="small">Часов: ${x.hours ?? 'не указано'}.${x.selection ? ` ${esc(typeof x.selection === 'string' ? x.selection : (x.selection.thematicPlan || x.selection.codifier || 'Формулировка выбора требует сверки'))}` : ''}</p>${x.examples?.length ? `<p class="small"><b>Примеры из ФРП:</b> ${esc(x.examples.join('; '))}</p>` : ''}</article>`).join('')}</div>` : ''}
+      ${modules.length ? `<h2 class="bs-h">Предметные модули архива GPT-3 · ${modules.length}</h2><div class="bs-topics">${modules.map(([code,m]) => `<article class="card bs-topic"><h3><span class="bs-n">${esc(code)}</span> ${esc(m.title || '')}</h3><p class="small">Версия ${esc(m.version || '—')} · ${esc(m.status || 'DRAFT')} · ${m.hours ?? '—'} ч.</p><p class="small">Исходный пакет: <code>${esc(m.sourcePackage || '')}</code></p></article>`).join('')}</div>` : ''}
+      ${otherGroups.length ? `<h2 class="bs-h">Смежные и сквозные модули</h2>${otherGroups.map(([title, group]) => `<div class="card"><h3>${esc(title)}</h3><ul>${Object.entries(group).map(([key,item]) => `<li><b>${esc(item.title || key)}</b> · ${esc(item.status || 'DRAFT')}</li>`).join('')}</ul></div>`).join('')}` : ''}
+      ${d.caution ? `<div class="card bs-boundary"><b>Методическое предостережение.</b> ${esc(d.caution)}</div>` : ''}
+      ${d.auditNotes ? `<h2 class="bs-h">Открытые ограничения</h2><div class="card"><ul>${d.auditNotes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+      ${d.openTasks ? `<h2 class="bs-h">Что требуется завершить</h2><div class="card"><ul>${d.openTasks.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+      <p class="small bs-note">Перенос архивной карты не означает экспертную проверку, утверждение или готовность всех материалов к занятиям. Статусы источников и модулей сохраняются как в исходном реестре.</p>
+    </div>`;
+    view.querySelector('#bs-back').onclick = async () => {
+      const ov = await api(`/api/base/overview?${qs({ subject: f.subject })}`);
+      renderDirection(ov);
+    };
+  }
+
   async function renderSection(id, ov) {
     ov = ov || await api('/api/base/overview');
     const sec = id ? ov.sections.find((s) => s.id === id) : { title: f.block === 'vpr' ? `ВПР · ${f.grade} класс` : `Олимпиадный уровень · ${f.grade} класс`, hint: f.block === 'vpr' ? 'Материалы Всероссийских проверочных работ' : 'Отдельный блок для углублённой работы' };
-    const list = await api(`/api/base/catalog?${qs({ section: id, q: f.q, grade: f.grade, exam: f.exam, block: f.block })}`);
+    const list = await api(`/api/base/catalog?${qs({ subject: f.subject, section: id, q: f.q, grade: f.grade, exam: f.exam, block: f.block })}`);
     view.innerHTML = `<div class="bs">
       <div class="page-head"><div><button class="btn sm" id="bs-back">← Учебная база</button><h1 class="page-title" style="margin-top:8px">${esc(sec.title)}</h1><p class="page-sub">${esc(sec.hint)}</p></div></div>
       ${filtersHtml()}
@@ -179,8 +238,8 @@ export function createBaseView(ctx) {
     let it;
     try { it = await api(`/api/base/item/${type}/${encodeURIComponent(id)}`); } catch (e) { toast(e.message); return; }
     pushRecent(it);
-    const sec = it.section ? (await api('/api/base/overview')).sections.find((s) => s.id === it.section) : null;
-    const set = it.topic && type !== 'topic' ? await api(`/api/base/topic-set?${qs({ grade: it.gradeMin, topic: it.topic })}`).catch(() => null) : null;
+    const sec = it.section ? (await api(`/api/base/overview?${qs({ subject: f.subject })}`)).sections.find((s) => s.id === it.section) : null;
+    const set = it.topic && type !== 'topic' ? await api(`/api/base/topic-set?${qs({ subject: f.subject, grade: it.gradeMin, topic: it.topic })}`).catch(() => null) : null;
     const rel = set ? set.sections.flatMap((s) => s.items.map((x) => ({ ...x, secTitle: s.title }))).filter((x) => x.key !== it.key) : [];
     const sf = it.sourceFull;
     view.innerHTML = `<div class="bs">

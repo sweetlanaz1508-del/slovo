@@ -593,6 +593,11 @@ function migrate(conn) {
       CREATE INDEX IF NOT EXISTS idx_submission_files_sub ON submission_files(submission_id);
     `)],
     ['0012_pay_link', () => { conn.exec("ALTER TABLE teachers ADD COLUMN pay_link TEXT NOT NULL DEFAULT ''"); conn.exec("ALTER TABLE teachers ADD COLUMN pay_qr TEXT NOT NULL DEFAULT ''"); }],
+    ['0015_material_subject', () => conn.exec(`
+      ALTER TABLE materials ADD COLUMN subject TEXT NOT NULL DEFAULT 'russian';
+      UPDATE materials SET subject = 'literature'
+        WHERE lower(tags) LIKE '%литератур%' OR lower(tags) LIKE '%literature%';
+    `)],
   ];
 
   for (const [id, run] of migrations) {

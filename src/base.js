@@ -11,6 +11,9 @@ import { listMethodicFragments, getMethodicFragment } from './methodicSources.js
 
 // Постоянные технические идентификаторы разделов (в интерфейсе — только русские названия).
 const PLAN_DIR = fileURLToPath(new URL('../content/curriculum/', import.meta.url));
+const LITERATURE_DIR = fileURLToPath(new URL('../content/literature/', import.meta.url));
+const SUPPORTED_SUBJECTS = new Set(['russian', 'literature']);
+const normalizeSubject = (value) => { const s = String(value || 'russian').toLowerCase(); return SUPPORTED_SUBJECTS.has(s) ? s : 'russian'; };
 // Тематический план класса: темы, «знать» и «уметь» — дословно из документов преподавателя. Часов и поурочной привязки нет.
 export function planDoc(grade) {
   const g = Number(grade);
@@ -20,15 +23,27 @@ export function planDoc(grade) {
   try { const d = JSON.parse(readFileSync(f, 'utf-8')); d.commonSources = commonSources(g); d.materials = materialsDoc(g); return d; } catch { return null; }
 }
 // Правила и упражнения класса (content/materials/grade-NN.json): у каждой записи указан источник и пометка «пересказ/черновик».
+export function literaturePlanDoc(grade) {
+  const g = Number(grade);
+  if (!(g >= 1 && g <= 11)) return null;
+  const f = `${LITERATURE_DIR}grade-${String(g).padStart(2, '0')}.json`;
+  if (!existsSync(f)) return null;
+  try { return JSON.parse(readFileSync(f, 'utf-8')); } catch { return null; }
+}
+
 export function materialsDoc(grade) {
   const f = `${PLAN_DIR}../materials/grade-${String(Number(grade)).padStart(2, '0')}.json`;
   if (!existsSync(f)) return null;
   try { return JSON.parse(readFileSync(f, 'utf-8')); } catch { return null; }
 }
 // Нормативные сведения экзаменов: только то, что проверено по официальным документам ФИПИ (с адресами).
-export function examInfo(id) {
+export function examInfo(id, subject = 'russian') {
   if (!['oge', 'ege'].includes(id)) return null;
-  try { return JSON.parse(readFileSync(`${PLAN_DIR}../exams/${id}.json`, 'utf-8')); } catch { return null; }
+  const selectedSubject = normalizeSubject(subject);
+  const file = selectedSubject === 'literature'
+    ? `${LITERATURE_DIR}exams/${id}.json`
+    : `${PLAN_DIR}../exams/${id}.json`;
+  try { return JSON.parse(readFileSync(file, 'utf-8')); } catch { return null; }
 }
 // Общий список источников SLOVO для группы классов (из списка преподавателя) — дополняет источники самого плана.
 export function commonSources(grade) {
@@ -65,7 +80,8 @@ const range = (a, b) => (a === b ? `${a}` : `${a}–${b}`);
 function fromMaterial(m) {
   return {
     key: `material:${m.id}`, type: 'material', id: m.id,
-    section: '', // раздел базы для личных материалов не задан: для этого нужно новое поле (ждёт согласования)
+    subject: m.subject || 'russian',
+    section: m.section || '',
     title: m.title, grades: range(m.gradeMin, m.gradeMax), gradeMin: m.gradeMin, gradeMax: m.gradeMax,
     topic: m.topic, purpose: KIND[m.kind] || m.kind,
     source: m.source ? { title: m.source } : null,
@@ -78,7 +94,7 @@ function fromFragment(f) {
   const loc = [f.paragraphRef && `§ ${f.paragraphRef}`, f.exerciseRef && `упр. ${f.exerciseRef}`, f.pageStart && `с. ${f.pageEnd && f.pageEnd !== f.pageStart ? `${f.pageStart}–${f.pageEnd}` : f.pageStart}`].filter(Boolean).join(', ');
   return {
     key: `fragment:${f.id}`, type: 'fragment', id: f.id,
-    section: FRAGMENT_SECTION[f.kind] || '',
+    subject: f.subject || 'russian', section: f.section || FRAGMENT_SECTION[f.kind] || '',
     title: f.title, grades: range(f.gradeMin, f.gradeMax), gradeMin: f.gradeMin, gradeMax: f.gradeMax,
     topic: f.topic || '', purpose: PURPOSE[f.role] || f.role,
     source: f.source ? { title: f.source.title, authors: f.source.authors, edition: f.source.edition, year: f.source.publicationYear, location: loc } : null,
@@ -100,11 +116,35 @@ function skillsByTopic() {
   return m;
 }
 
-function allItems({ grade, q } = {}) {
-  const mats = listMaterialsFull({ grade, q }).filter((m) => m.status !== 'archived').map(fromMaterial);
+function allItems({ grade, q, subject } = {}) {
+  const selectedSubject = subject ? normalizeSubject(subject) : undefined;
+  const mats = listMaterialsFull({ grade, q, subject: selectedSubject }).filter((m) => m.status !== 'archived').map(fromMaterial);
   let frs = [];
-  try { frs = listMethodicFragments({ grade, q, limit: 500 }).filter((f) => f.reviewStatus !== 'archived').map(fromFragment); } catch { frs = []; }
+  try { frs = listMethodicFragments({ grade, q, subject: selectedSubject, limit: 500 }).filter((f) => f.reviewStatus !== 'archived').map(fromFragment); } catch { frs = []; }
   return [...mats, ...frs];
+}
+
+function literatureTopicItems(grade, q) {
+  const docs = grade ? [literaturePlanDoc(grade)].filter(Boolean) : [7, 8, 9, 10, 11].map(literaturePlanDoc).filter(Boolean);
+  const rows = [];
+  for (const d of docs) {
+    const entries = d.contentElements || (d.contentAxes || []).map((title, i) => ({ code: String(i + 1), title })) || [];
+    for (const [i, entry] of entries.entries()) {
+      rows.push({
+        key: `lit-topic:${d.grade}:${entry.code || i + 1}`, type: 'literatureTopic',
+        id: `${d.grade}:${entry.code || i + 1}`, subject: 'literature', section: 'curriculum',
+        title: entry.title || String(entry), grades: String(d.grade), gradeMin: d.grade, gradeMax: d.grade,
+        topic: entry.title || String(entry), purpose: entry.selection || 'Элемент программы',
+        source: d.source ? { title: d.source.title, year: d.source.year } : null,
+        status: 'draft', block: '', exam: ''
+      });
+    }
+    if (!entries.length && d.mapSummary?.length) {
+      rows.push({ key: `lit-topic:${d.grade}:overview`, type: 'literatureTopic', id: `${d.grade}:overview`, subject: 'literature', section: 'curriculum', title: 'Обзор карты читательских навыков', grades: String(d.grade), gradeMin: d.grade, gradeMax: d.grade, topic: 'Обзор карты читательских навыков', purpose: 'Рабочая карта', source: d.source ? { title: d.source.title } : null, status: 'draft', block: '', exam: '' });
+    }
+  }
+  const ql = String(q || '').trim().toLowerCase();
+  return rows.filter((r) => !ql || r.title.toLowerCase().includes(ql) || r.purpose.toLowerCase().includes(ql));
 }
 
 function topicItems(grade, q) {
@@ -118,8 +158,9 @@ function topicItems(grade, q) {
   })).filter((t) => !ql || t.title.toLowerCase().includes(ql) || t.purpose.toLowerCase().includes(ql));
 }
 
-export function baseOverview() {
-  const items = allItems();
+export function baseOverview({ subject = 'russian' } = {}) {
+  const selectedSubject = normalizeSubject(subject);
+  const items = allItems({ subject: selectedSubject });
   const counts = Object.fromEntries(IDS.map((i) => [i, 0]));
   const blocks = {};
   for (const it of items) {
@@ -127,21 +168,26 @@ export function baseOverview() {
     for (const k of ['olymp', 'vpr']) if (it.block === k) blocks[k] = (blocks[k] || 0) + 1;
     if (it.exam) blocks[it.exam] = (blocks[it.exam] || 0) + 1;
   }
-  counts.curriculum = topicRows().length;
+  counts.curriculum = selectedSubject === 'literature' ? literatureTopicItems().length : topicRows().length;
   return {
+    subject: selectedSubject,
     sections: BASE_SECTIONS.map((s) => ({ ...s, count: counts[s.id] })),
     unassigned: items.filter((i) => !i.section).length,
     pending: items.filter((i) => i.status === 'pending' || i.status === 'draft').length,
     grades: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
-    plans: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].filter((g) => planDoc(g)),
-    vprGrades: VPR_GRADES, blocks,
+    plans: selectedSubject === 'literature'
+      ? [7, 8, 9, 10, 11].filter((g) => literaturePlanDoc(g))
+      : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].filter((g) => planDoc(g)),
+    vprGrades: selectedSubject === 'literature' ? [] : VPR_GRADES, blocks,
   };
 }
 
-export function baseCatalog({ section, grade, q, source, topic, purpose, unassigned, exam, block } = {}) {
+export function baseCatalog({ section, grade, q, source, topic, purpose, unassigned, exam, block, subject = 'russian' } = {}) {
+  const selectedSubject = normalizeSubject(subject);
   if (section && !IDS.includes(section)) throw badRequest('Такого раздела нет');
-  let items = section === 'curriculum' ? topicItems(grade, q) : allItems({ grade, q });
-  if (!section && !unassigned) items = [...topicItems(grade, q), ...items];
+  const curriculum = selectedSubject === 'literature' ? literatureTopicItems(grade, q) : topicItems(grade, q);
+  let items = section === 'curriculum' ? curriculum : allItems({ grade, q, subject: selectedSubject });
+  if (!section && !unassigned) items = [...curriculum, ...items];
   if (section && section !== 'curriculum') items = items.filter((i) => i.section === section);
   if (unassigned) items = items.filter((i) => !i.section);
   const has = (v, s) => String(v || '').toLowerCase().includes(String(s).toLowerCase());
@@ -150,7 +196,7 @@ export function baseCatalog({ section, grade, q, source, topic, purpose, unassig
   if (purpose) items = items.filter((i) => has(i.purpose, purpose));
   if (exam) items = items.filter((i) => i.exam === exam);
   if (block) items = items.filter((i) => i.block === block);
-  else if (grade && !exam) items = items.filter((i) => !i.block); // олимпиадный уровень и ВПР не смешиваются с основной программой
+  else if (grade && !exam) items = items.filter((i) => !i.block);
   return items.slice(0, 300);
 }
 
@@ -164,6 +210,14 @@ export function baseItem(type, itemId) {
     return { ...fromFragment(f), content: f.content, skill: f.skillName, tags: f.tags, teacherNotes: f.teacherNotes, reviewNote: f.reviewNote,
       sourceFull: f.source ? { rights: f.source.rightsStatus, publisher: f.source.publisher, place: f.source.publicationPlace, isbn: f.source.isbn } : null };
   }
+  if (type === 'literatureTopic') {
+    const [gradeValue, code] = String(itemId).split(':');
+    const d = literaturePlanDoc(gradeValue);
+    const entries = d?.contentElements || (d?.contentAxes || []).map((title, i) => ({ code: String(i + 1), title })) || [];
+    const item = entries.find((x, i) => String(x.code || i + 1) === code) || (code === 'overview' ? { title: 'Обзор карты читательских навыков' } : null);
+    if (!d || !item) throw notFound('Элемент программы не найден');
+    return { key: `lit-topic:${gradeValue}:${code}`, type: 'literatureTopic', id: itemId, subject: 'literature', section: 'curriculum', title: item.title, grades: String(gradeValue), gradeMin: Number(gradeValue), topic: item.title, content: [item.selection, ...(item.examples || []), ...(d.mapSummary || [])].filter(Boolean).join('\\n'), purpose: item.selection || 'Элемент программы', status: 'draft', source: d.source };
+  }
   if (type === 'topic') {
     const t = getDb().prepare('SELECT * FROM topics WHERE id = ? AND teacher_id = ?').get(itemId, teacherId()); if (!t) throw notFound('Тема не найдена');
     return { key: `topic:${t.id}`, type: 'topic', id: t.id, section: 'curriculum', title: t.name, grades: String(t.grade_min), gradeMin: t.grade_min, topic: t.name, purpose: t.area, skills: skillsByTopic().get(t.id) || [], status: 'frame' };
@@ -172,21 +226,22 @@ export function baseItem(type, itemId) {
 }
 
 // Подборка по теме: ссылки на материалы разных разделов. Копий не создаётся.
-export function baseTopicSet(grade, name) {
+export function baseTopicSet(grade, name, subject = 'russian') {
   const g = Number(grade);
   const n = String(name || '').trim().toLowerCase();
   if (!n) throw badRequest('Укажите тему');
-  const items = allItems({ grade: g || undefined }).filter((i) => i.topic && (i.topic.toLowerCase() === n || i.topic.toLowerCase().includes(n) || n.includes(i.topic.toLowerCase())));
+  const items = allItems({ grade: g || undefined, subject }).filter((i) => i.topic && (i.topic.toLowerCase() === n || i.topic.toLowerCase().includes(n) || n.includes(i.topic.toLowerCase())));
   const by = {};
   for (const s of BASE_SECTIONS) if (s.id !== 'curriculum') by[s.id] = items.filter((i) => i.section === s.id);
   return { topic: name, grade: g || null, sections: BASE_SECTIONS.filter((s) => s.id !== 'curriculum').map((s) => ({ id: s.id, title: s.title, items: by[s.id] })), total: items.length };
 }
 
 export function registerBaseRoutes(api) {
-  api.get('/api/base/overview', () => baseOverview());
+  api.get('/api/base/overview', (req, { query }) => baseOverview({ subject: query.subject }));
   api.get('/api/base/catalog', (req, { query }) => baseCatalog({ ...query, unassigned: query.unassigned === '1' }));
   api.get('/api/base/item/:type/:id', (req, { params }) => baseItem(params.type, params.id));
   api.get('/api/base/plan/:grade', (req, { params }) => { const d = planDoc(params.grade); if (!d) throw notFound('Тематический план этого класса ещё не передан'); return d; });
-  api.get('/api/base/exam/:id', (req, { params }) => { const d = examInfo(params.id); if (!d) throw notFound('Направление не найдено'); return d; });
-  api.get('/api/base/topic-set', (req, { query }) => baseTopicSet(query.grade, query.topic));
+  api.get('/api/base/literature/plan/:grade', (req, { params }) => { const d = literaturePlanDoc(params.grade); if (!d) throw notFound('Карта литературы этого класса ещё не перенесена'); return d; });
+  api.get('/api/base/exam/:id', (req, { params, query }) => { const d = examInfo(params.id, query.subject); if (!d) throw notFound('Экзаменационная карта этого предмета ещё не передана'); return d; });
+  api.get('/api/base/topic-set', (req, { query }) => baseTopicSet(query.grade, query.topic, query.subject));
 }

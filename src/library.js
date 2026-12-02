@@ -114,6 +114,7 @@ export function mapFullMaterial(row) {
   return {
     id: row.id,
     title: row.title,
+    subject: row.subject || 'russian',
     kind: row.kind,
     gradeMin: row.grade_min,
     gradeMax: row.grade_max,
@@ -134,10 +135,14 @@ export function mapFullMaterial(row) {
   };
 }
 
-export function listMaterialsFull({ kind, grade, q, section, status, skill } = {}) {
+export function listMaterialsFull({ kind, grade, q, section, status, skill, subject } = {}) {
   const db = getDb();
   const where = ['m.teacher_id = ?'];
   const args = [teacherId()];
+  if (subject && subject !== 'all') {
+    where.push("(m.subject = ? OR m.subject = 'both')");
+    args.push(String(subject).trim().toLowerCase());
+  }
   if (kind && kind !== 'all') {
     where.push('m.kind = ?');
     args.push(kind);
