@@ -1,0 +1,59 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_sholokhov_quiet_don_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.SHOLOKHOV.QUIET_DON.EPIC_AND_HUMANISM",
+  "normativeElement": "2.9",
+  "planningElement": "2.9",
+  "durationHours": 4,
+  "status": "DRAFT / IN_REVIEW",
+  "normativeMinimum": {
+    "work": "М.А. Шолохов. Роман-эпопея «Тихий Дон» (избранные главы)",
+    "minimumChapterCount": null,
+    "wholeNovelRequiredByThisElement": false,
+    "teacherSelectsEditionAndChapterMap": true
+  },
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/frp_literatura_10_11-klassy_baza_2025.pdf",
+    "contentPrintedPage": 72,
+    "codifierPrintedPage": 124,
+    "lessonNumbers": [
+      44,
+      45,
+      46,
+      47
+    ],
+    "relatedSpeechLesson": 48
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11SholokhovQuietDonModule.js",
+    "tests/grade11SholokhovQuietDonModule.test.mjs",
+    "docs/RU11-sholokhov-quiet-don-module.md",
+    "data/normative-traceability.json",
+    "data/source-audit.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "copyrightPolicy": "Do not embed complete copyrighted chapters or long quotations. The teacher selects a legally accessible edition and records part/chapter/page locators.",
+  "openQuestions": [
+    "Teacher-selected edition and precise chapter/page map must be recorded before classroom use",
+    "Subject-expert review of interpretive tasks, evidence criteria and alternative readings",
+    "Skill ID comparison with the GPT-1 central registry",
+    "Classroom piloting"
+  ],
+  "testResult": {
+    "status": "passed",
+    "passed": 19,
+    "failed": 0
+  },
+  "builtOn": "2026-11-23"
+}

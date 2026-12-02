@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.19.SOLZHENITSYN",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "normativeElement": {
+    "planningCode": "2.19",
+    "planningPrintedPage": 83,
+    "codifierCode": "2.19",
+    "codifierPrintedPage": 125,
+    "hours": 2,
+    "works": [
+      "А.И. Солженицын «Один день Ивана Денисовича»",
+      "А.И. Солженицын «Архипелаг ГУЛАГ» (фрагменты книги по выбору)"
+    ],
+    "fragmentQuota": null
+  },
+  "module": {
+    "package": "SLOVO_GPT3_RU11_solzhenitsyn_module_v0.1.0",
+    "moduleId": "PROPOSED.LIT11.SOLZHENITSYN.HISTORY_AND_TESTIMONY",
+    "status": "DRAFT / IN_REVIEW",
+    "integrationStatus": "NOT_INTEGRATED"
+  },
+  "coverageMeaning": "A draft subject module exists for normative element 2.19. The patch does not invent a numeric fragment quota and does not imply expert approval or platform integration.",
+  "openChecks": [
+    "Line-by-line mapping of subject-result codes to diagnostic actions",
+    "Subject expert review of tasks and criteria",
+    "Skill ID comparison against the common GPT-1 library",
+    "Bibliographic and rights review of selected editions and fragments",
+    "Classroom piloting"
+  ]
+}

@@ -16,7 +16,7 @@ export const METHODIC_ROLES = ['explain', 'practice', 'example', 'assessment', '
 export const METHODIC_REVIEW_STATES = ['pending', 'approved', 'rejected', 'archived'];
 export const METHODIC_TRANSCRIPTION_STATES = ['unverified', 'checked', 'not_verbatim'];
 
-const GRADES_MIN = 4;
+const GRADES_MIN = 1;
 const GRADES_MAX = 11;
 const MAX_TEXT = 30000;
 const MAX_NOTES = 6000;

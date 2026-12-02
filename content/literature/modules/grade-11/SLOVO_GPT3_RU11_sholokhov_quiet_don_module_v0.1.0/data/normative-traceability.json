@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "normativeElement": {
+    "planningCode": "2.9",
+    "planningPrintedPage": 72,
+    "codifierCode": "2.9",
+    "codifierPrintedPage": 124,
+    "hours": 4,
+    "requiredWork": "М.А. Шолохов. Роман-эпопея «Тихий Дон» (избранные главы)",
+    "minimumChapterCount": null,
+    "teacherChoice": "The teacher selects the edition and chapters; the programme does not set a numeric chapter minimum in this element.",
+    "wholeNovelRequiredByThisElement": false,
+    "editionMapRequired": true
+  },
+  "contentFocus": [
+    "основные этапы жизни и творчества М.А. Шолохова",
+    "история создания и жанровое своеобразие романа-эпопеи «Тихий Дон»",
+    "система образов",
+    "тема семьи",
+    "нравственные ценности казачества",
+    "трагедия целого народа и судьба отдельного человека",
+    "гуманизм писателя",
+    "женские судьбы",
+    "роль пейзажа",
+    "традиции Л.Н. Толстого"
+  ],
+  "lessonPlan": [
+    {
+      "lesson": 44,
+      "focus": "Жизнь и творчество писателя; история создания и жанр романа-эпопеи",
+      "countedInThematicHours": true,
+      "minutes": 60
+    },
+    {
+      "lesson": 45,
+      "focus": "Система образов; тема семьи; нравственные ценности казачества",
+      "countedInThematicHours": true,
+      "minutes": 60
+    },
+    {
+      "lesson": 46,
+      "focus": "Трагедия целого народа и судьба отдельного человека; гуманизм",
+      "countedInThematicHours": true,
+      "minutes": 60
+    },
+    {
+      "lesson": 47,
+      "focus": "Женские судьбы; роль пейзажа; традиции Л.Н. Толстого",
+      "countedInThematicHours": true,
+      "minutes": 60
+    },
+    {
+      "lesson": 48,
+      "focus": "Развитие речи: анализ эпизода романа",
+      "countedInThematicHours": false,
+      "classification": "DEVELOPMENT_OF_SPEECH"
+    },
+    {
+      "lesson": 53,
+      "focus": "Подготовка сочинения по Шолохову или Булгакову",
+      "countedInThematicHours": false,
+      "classification": "CROSS_TOPIC_DEVELOPMENT_OF_SPEECH"
+    }
+  ],
+  "codeSeparation": {
+    "thematicPlanCode": "2.9",
+    "contentElementCode": "2.9",
+    "note": "Thematic plan and codifier are distinct normative tables even when this item has the same printed code. Subject-result codes are not inferred from this content-element code."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.18.PASTERNAK_POETRY",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "normativeElement": {
+    "planningCode": "2.18",
+    "planningPrintedPage": 82,
+    "codifierCode": "2.18",
+    "codifierPrintedPage": 125,
+    "hours": 3,
+    "minimumPoems": 3
+  },
+  "module": {
+    "package": "SLOVO_GPT3_RU11_pasternak_poetry_module_v0.1.0",
+    "moduleId": "PROPOSED.LIT11.PASTERNAK.POETIC_WORLD",
+    "status": "DRAFT / IN_REVIEW",
+    "integrationStatus": "NOT_INTEGRATED"
+  },
+  "exampleWorks": [
+    "Февраль. Достать чернил и плакать!..",
+    "Определение поэзии",
+    "Во всем мне хочется дойти…",
+    "Снег идет",
+    "Любить иных – тяжелый крест…",
+    "Быть знаменитым некрасиво…",
+    "Ночь",
+    "Гамлет",
+    "Зимняя ночь"
+  ],
+  "coverageMeaning": "A draft subject module exists for normative element 2.18. It does not imply subject-expert approval, registered skill IDs or platform integration.",
+  "openChecks": [
+    "Line-by-line mapping of exact subject-result codes to diagnostic actions",
+    "Subject expert review of tasks and criteria",
+    "Skill ID comparison against the common GPT-1 library",
+    "Bibliographic review of selected poem editions",
+    "Classroom piloting"
+  ]
+}

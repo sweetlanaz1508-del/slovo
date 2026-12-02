@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.21.RASPUTIN",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "normativeElement": {
+    "planningCode": "2.21",
+    "planningPrintedPage": 87,
+    "codifierCode": "2.21",
+    "codifierPrintedPage": 125,
+    "hours": 2,
+    "minimumWorkCount": 1,
+    "works": ["В.Г. Распутин. Рассказы и повести (одно произведение по выбору)"],
+    "examples": ["Живи и помни", "Прощание с Матерой"]
+  },
+  "module": {
+    "package": "SLOVO_GPT3_RU11_rasputin_module_v0.1.0",
+    "moduleId": "PROPOSED.LIT11.RASPUTIN.MEMORY_VILLAGE_AND_ECO_ETHICS",
+    "status": "DRAFT / IN_REVIEW",
+    "integrationStatus": "NOT_INTEGRATED"
+  },
+  "coverageMeaning": "A draft subject module exists for normative element 2.21. One story or novella is selected by choice; titles in the programme are examples rather than a mandatory pair. The ecological connection is analyzed only where supported by the selected text. This patch does not imply expert approval or platform integration.",
+  "openChecks": [
+    "Line-by-line mapping of subject-result codes to diagnostic actions",
+    "Subject expert review of tasks and criteria",
+    "Skill ID comparison against the common GPT-1 library",
+    "Bibliographic and rights review of selected editions",
+    "Classroom piloting"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_solzhenitsyn_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.SOLZHENITSYN.HISTORY_AND_TESTIMONY",
+  "normativeElement": "2.19",
+  "planningElement": "2.19",
+  "status": "DRAFT / IN_REVIEW",
+  "builtOn": "2026-11-22",
+  "durationHours": 2,
+  "normativeWorks": [
+    "А.И. Солженицын «Один день Ивана Денисовича»",
+    "А.И. Солженицын «Архипелаг ГУЛАГ» (фрагменты книги по выбору)"
+  ],
+  "fragmentQuota": null,
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "planningPrintedPage": 83,
+    "codifierPrintedPage": 125
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11SolzhenitsynModule.js",
+    "tests/grade11SolzhenitsynModule.test.mjs",
+    "docs/RU11-solzhenitsyn-module.md",
+    "data/coverage-patch.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 14,
+    "failed": 0,
+    "commands": [
+      "npm test",
+      "npm run check",
+      "JSON parse manifest.json and data/coverage-patch.json",
+      "unzip -t package archive"
+    ]
+  },
+  "skillIds": [
+    "PROPOSED.LIT11.SOLZHENITSYN.AUTOBIOGRAPHICAL_NARRATIVE",
+    "PROPOSED.LIT11.SOLZHENITSYN.CAMP_THEME",
+    "PROPOSED.LIT11.SOLZHENITSYN.HISTORICAL_CONTEXT",
+    "PROPOSED.LIT11.SOLZHENITSYN.TESTIMONY_AND_ART",
+    "PROPOSED.LIT11.SOLZHENITSYN.NARRATIVE_FORM",
+    "PROPOSED.LIT11.SOLZHENITSYN.SOURCE_EVALUATION",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN",
+    "META.SOURCE.CORROBORATE"
+  ],
+  "copyrightPolicy": "No complete protected works or long excerpts embedded; teacher selects legally accessible editions.",
+  "openQuestions": [
+    "Line-by-line mapping of exact subject-result codes to diagnostic actions",
+    "Subject expert review of tasks and assessment descriptors",
+    "Skill ID comparison against the common GPT-1 library",
+    "Bibliographic and rights review of chosen editions and excerpts",
+    "Classroom piloting"
+  ]
+}

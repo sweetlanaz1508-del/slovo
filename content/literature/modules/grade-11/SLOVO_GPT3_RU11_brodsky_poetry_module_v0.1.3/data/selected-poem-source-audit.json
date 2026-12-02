@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "auditId": "GPT3.LIT11.BRODSKY.SOURCE_AUDIT.0.1.0",
+  "status": "PRELIMINARY_BIBLIOGRAPHIC_AUDIT",
+  "scope": "Bibliographic and scholarly-source triage for the three recommended pilot poems. This audit does not establish a definitive interpretation or verify variants against the teacher-selected licensed edition.",
+  "poems": [
+    {
+      "title": "Пилигримы",
+      "recommendedUse": "Lesson 82: lyric situation, movement, repetition, spatial imagery and composition.",
+      "dateEvidence": {
+        "reportedDate": "1958",
+        "source": "Российская государственная библиотека для слепых, рекомендательный список воспроизведённой литературы «Иосиф Александрович Бродский» (Москва, 2025).",
+        "url": "https://rgbs.ru/tiflology/pubs/iosif-aleksandrovich-brodskij/",
+        "claimBoundary": "The resource dates the poem to 1958; it is not treated here as proof of the first publication date."
+      },
+      "textAccessPointer": {
+        "source": "Iosif-Brodskiy.ru, poem page «Пилигримы».",
+        "url": "https://iosif-brodskiy.ru/stikhotvoreniia-i-poemy/piligrimy.html",
+        "claimBoundary": "Convenient navigation and text pointer only; establish classroom wording from the selected printed/licensed edition."
+      },
+      "teachingCaution": "Do not reduce the pilgrimage image to a single allegory. Students should support any reading with the poem’s movement, repetition, images and composition."
+    },
+    {
+      "title": "На смерть Жукова",
+      "recommendedUse": "Lesson 83: memory, historical context, address, elegiac/ode traditions and interpretative disagreement.",
+      "periodicalRecord": {
+        "source": "Библиографический указатель публикаций стихов И.А. Бродского в журнале «Континент»; № 1 (1974), с. 13–18.",
+        "url": "https://library.brodsky.online/library/item/4082/",
+        "crossCheck": "Digital facsimile/text of «Континент», № 1, 1974.",
+        "crossCheckUrl": "https://vtoraya-literatura.com/pdf/kontinent_001_1974_text.pdf",
+        "claimBoundary": "This is a periodical publication record; the package does not claim it is the sole or first version without a complete edition history."
+      },
+      "scholarlyInterpretation": {
+        "source": "Ранчин А.М. «Стихотворение И. Бродского “На смерть Жукова”: проблема интерпретации» // Литературоведческий журнал. 2025. № 2(68). С. 9–33. DOI: 10.31249/litzhur/2025.68.01.",
+        "url": "https://litzhur.ru/article.php?id=325",
+        "claimBoundary": "One peer-reviewed interpretation, not a mandatory answer key. The article itself situates its argument against other scholarly readings; classroom work should compare text-based arguments rather than enforce a single political or moral verdict."
+      },
+      "teachingCaution": "Avoid pre-labeling the poem as purely panegyric, purely ironic or purely accusatory. Ask students to examine diction, stanzaic/compositional movement, historical reference and competing interpretations."
+    },
+    {
+      "title": "Я входил вместо дикого зверя в клетку…",
+      "recommendedUse": "Lesson 84: self-description, time, freedom, exile, retrospective voice and limits of autobiographical reading.",
+      "dateEvidence": {
+        "reportedDate": "24 May 1980",
+        "source": "Poem page on Iosif-Brodskiy.ru, where the text is dated 24 May 1980.",
+        "url": "https://iosif-brodskiy.ru/stikhotvoreniia-i-poemy/ia-vkhodil-vmesto-dikogo-zveria-v-kletku--1980.html",
+        "claimBoundary": "Record the date as given with the poem in this source; verify the text and paratext against the edition selected by the teacher."
+      },
+      "scholarlyInterpretation": {
+        "source": "Ранчин А.М. «Об одной строке и о трактовке изгнания в поэзии Иосифа Бродского» // Литературоведческий журнал. 2024. № 4(66). С. 157–171. DOI: 10.31249/litzhur/2024.66.09.",
+        "url": "https://litzhur.ru/article.php?id=301",
+        "claimBoundary": "A published scholarly reading of exile imagery; do not present its interpretation as the only possible reading or use it instead of close analysis."
+      },
+      "teachingCaution": "Although the poem has a strong first-person retrospective voice, distinguish lyric speaker, author biography and artistic shaping. Use biographical dates only when separately sourced."
+    }
+  ],
+  "crossPoemRules": [
+    "No complete poem text or long quotation is stored in this package.",
+    "The official FPR determines the minimum and open list of eligible poem examples; the recommended trio is an SLOVO pilot proposal, not a federal mandate.",
+    "Dates and publication records are bibliographic metadata, not interpretive keys.",
+    "Before classroom use, record publisher, year, editor, page number and any textual variant from the actual licensed edition selected by the teacher.",
+    "A web text page is not a substitute for rights review or edition-level proofreading."
+  ]
+}

@@ -1,4 +1,4 @@
-// Учебная база: единый каталог материалов по семи разделам.
+// Учебная база: единый каталог материалов по шести разделам.
 // Ничего не дублируется: материалы библиотеки и проверенные фрагменты из «Методики» — это те же записи,
 // здесь они лишь собираются в разделы. Вымышленного содержимого нет: пока материалов нет, раздел пуст.
 import { getDb } from './db.js';
@@ -13,7 +13,7 @@ import { listMethodicFragments, getMethodicFragment } from './methodicSources.js
 const PLAN_DIR = fileURLToPath(new URL('../content/curriculum/', import.meta.url));
 const LITERATURE_DIR = fileURLToPath(new URL('../content/literature/', import.meta.url));
 const SUPPORTED_SUBJECTS = new Set(['russian', 'literature']);
-const normalizeSubject = (value) => { const s = String(value || 'russian').toLowerCase(); return SUPPORTED_SUBJECTS.has(s) ? s : 'russian'; };
+const normalizeSubject = (value) => { const s = String(value || 'russian').toLowerCase(); if (!SUPPORTED_SUBJECTS.has(s)) throw badRequest('Такой предмет ещё не подключён к учебной базе'); return s; };
 // Тематический план класса: темы, «знать» и «уметь» — дословно из документов преподавателя. Часов и поурочной привязки нет.
 export function planDoc(grade) {
   const g = Number(grade);
@@ -176,7 +176,7 @@ export function baseOverview({ subject = 'russian' } = {}) {
     pending: items.filter((i) => i.status === 'pending' || i.status === 'draft').length,
     grades: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
     plans: selectedSubject === 'literature'
-      ? [7, 8, 9, 10, 11].filter((g) => literaturePlanDoc(g))
+      ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].filter((g) => literaturePlanDoc(g))
       : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].filter((g) => planDoc(g)),
     vprGrades: selectedSubject === 'literature' ? [] : VPR_GRADES, blocks,
   };

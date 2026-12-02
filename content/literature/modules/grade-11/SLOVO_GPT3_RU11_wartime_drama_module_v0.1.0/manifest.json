@@ -1,0 +1,60 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_wartime_drama_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.WAR_DRAMA.STAGE_ACTION",
+  "normativeElement": "2.17",
+  "planningElement": "2.17",
+  "status": "DRAFT / IN_REVIEW",
+  "builtOn": "2026-11-22",
+  "durationHours": 1,
+  "normativeMinimum": {
+    "plays": 1,
+    "selection": "one play of choice"
+  },
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "planningPrintedPage": 81,
+    "codifierPrintedPage": 125
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11WartimeDramaModule.js",
+    "tests/grade11WartimeDramaModule.test.mjs",
+    "docs/RU11-wartime-drama-module.md",
+    "data/coverage-patch.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 13,
+    "failed": 0
+  },
+  "skillIds": [
+    "PROPOSED.LIT11.WAR_DRAMA.CONFLICT_ACTION",
+    "PROPOSED.LIT11.WAR_DRAMA.DIALOGUE_SUBTEXT",
+    "PROPOSED.LIT11.WAR_DRAMA.REMARK_STAGE_SPACE",
+    "PROPOSED.LIT11.WAR_DRAMA.HISTORICAL_CONTEXT",
+    "PROPOSED.LIT11.WAR_DRAMA.STAGE_INTERPRETATION",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN",
+    "META.SOURCE.CORROBORATE"
+  ],
+  "copyrightPolicy": "No full play or long excerpt embedded; teacher supplies a legally accessible edition.",
+  "openQuestions": [
+    "Exact subject-result linkage requires line-by-line check in the FWP results table.",
+    "Subject expert review of diagnostic tasks and criteria.",
+    "Skill ID comparison against the common GPT-1 library.",
+    "Review of the selected edition and optional production source.",
+    "Classroom piloting."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.16.WARTIME_POETRY",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "normativeElement": {
+    "planningCode": "2.16",
+    "planningPrintedPage": 81,
+    "codifierCode": "2.16",
+    "codifierPrintedPage": 125,
+    "hours": 2,
+    "minimumPoets": 2,
+    "minimumPoemsPerPoet": 1
+  },
+  "module": {
+    "package": "SLOVO_GPT3_RU11_wartime_poetry_module_v0.1.0",
+    "moduleId": "PROPOSED.LIT11.WAR_POETRY.HISTORICAL_MEMORY",
+    "status": "DRAFT / IN_REVIEW",
+    "integrationStatus": "NOT_INTEGRATED"
+  },
+  "skillIds": [
+    "PROPOSED.LIT11.WAR_POETRY.LYRIC_SITUATION",
+    "PROPOSED.LIT11.WAR_POETRY.HISTORICAL_MEMORY",
+    "PROPOSED.LIT11.WAR_POETRY.POETIC_FORM",
+    "PROPOSED.LIT11.WAR_POETRY.COMPARE_POEMS",
+    "PROPOSED.LIT11.WAR_POETRY.EXPRESSIVE_READING",
+    "META.SOURCE.CORROBORATE",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN"
+  ],
+  "coverageMeaning": "A draft module package exists for normative element 2.16. This patch does not assert subject-expert approval, verified ID registration, or platform integration.",
+  "openChecks": [
+    "Line-by-line mapping of official subject results to each diagnostic action",
+    "Subject expert review of prompts, evidence and criteria",
+    "Skill ID comparison against the common GPT-1 library",
+    "Review of selected poem editions and usage permissions",
+    "Classroom piloting"
+  ]
+}

@@ -243,7 +243,7 @@ test('учебная база разделяет русский язык и ли
 
   const litCatalog = await call('/api/base/catalog?subject=literature');
   assert.ok(litCatalog.data.some((m) => m.id === literature.data.id));
-  assert.ok(litCatalog.data.every((m) => !m.subject || m.subject === 'literature'));
+  assert.ok(litCatalog.data.every((m) => !m.subject || m.subject === 'literature' || m.subject === 'both'));
   const litOverview = await call('/api/base/overview?subject=literature');
   assert.equal(litOverview.data.subject, 'literature');
   assert.equal(litOverview.data.sections.length, 6);
@@ -259,4 +259,16 @@ test('карты литературы 7–11 классов открываютс
   assert.equal(grade11.data.contentElementCount, 34);
   assert.equal(grade11.data.registeredDraftContentSpecificModules, 15);
   assert.equal(grade11.data.completedContentSpecificModules, 0);
+});
+
+
+test('литература и литературное чтение доступны во всех классах навигации', async () => {
+  const overview = await call('/api/base/overview?subject=literature');
+  assert.deepEqual(overview.data.plans, [1,2,3,4,5,6,7,8,9,10,11]);
+  for (let grade = 1; grade <= 11; grade += 1) {
+    const plan = await call(`/api/base/literature/plan/${grade}`);
+    assert.equal(plan.status, 200);
+    assert.equal(plan.data.grade, grade);
+    assert.equal(plan.data.subject, 'literature');
+  }
 });

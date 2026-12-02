@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0.0",
+  "traceabilityId": "GPT3.LIT11.2.7.AKHMATOVA.REQUIEM",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "normativeElement": {
+    "planningCode": "2.7",
+    "planningPrintedPage": 69,
+    "hours": 4,
+    "codifierContentCode": "2.7",
+    "codifierPrintedPage": 123,
+    "exactRequirement": "А.А. Ахматова. Стихотворения (не менее трех по выбору). Поэма «Реквием»."
+  },
+  "lessonSequence": [
+    {"officialLesson": 36, "minutes": 60, "focus": "Основные этапы жизни и творчества; многообразие тематики лирики; любовь как всепоглощающее чувство"},
+    {"officialLesson": 37, "minutes": 60, "focus": "Гражданский пафос лирики; тема Родины и судьбы"},
+    {"officialLesson": 38, "minutes": 60, "focus": "История создания поэмы «Реквием»; трагедия народа и поэта; смысл названия"},
+    {"officialLesson": 39, "minutes": 60, "focus": "Широта эпического обобщения и художественное своеобразие поэмы «Реквием»"}
+  ],
+  "boundary": {
+    "excludedOfficialLessons": [40, 41],
+    "reason": "Уроки 40–41 относятся к общей контрольной работе по литературе первой половины XX века; это не дополнительные тематические часы элемента 2.7.",
+    "addedHours": 0
+  },
+  "examplePoems": [
+    "Песня последней встречи",
+    "Сжала руки под темной вуалью…",
+    "Смуглый отрок бродил по аллеям…",
+    "Мне голос был. Он звал утешно…",
+    "Не с теми я, кто бросил землю…",
+    "Мужество",
+    "Приморский сонет",
+    "Родная земля"
+  ],
+  "exampleListPolicy": "Illustrative open list; not a closed mandatory list. The teacher selects at least three poems within the programme.",
+  "courseResultLinks": {
+    "subjectResultCodes": ["4", "5", "6", "7", "8", "9", "11", "12", "13"],
+    "result8": "Partial module support only; the course minimum of ten distinct works/fragments is tracked separately.",
+    "result10": "Not closed by this module; use the course comparative evidence ledger.",
+    "result12": "The 250-word minimum applies to relevant essay tasks, not all short diagnostics.",
+    "result13": "The course source-research portfolio is separate; this module provides only selected source-checking evidence."
+  },
+  "sourceReview": [
+    {
+      "type": "editorial_historical_study",
+      "author": "О.Б. Василевская",
+      "title": "«…Под звон тюремных ключей». Ахматовский «Реквием»: из истории создания и издания",
+      "publication": "Наше наследие. № 102. 2012.",
+      "url": "https://www.nn.media/magazine/102/504/",
+      "use": "Historical and publication context; verify chronology against selected edition."
+    },
+    {
+      "type": "archive_catalogue",
+      "organisation": "РГАЛИ",
+      "title": "Ф. 13. Оп. 1. Ед. хр. 65. «Реквием. (1935–1940)»",
+      "url": "https://rgali.ru/storage-unit/2396252",
+      "use": "Catalogue metadata for an archival unit, not a substitute for manuscript inspection."
+    },
+    {
+      "type": "national_library_catalogue",
+      "organisation": "РГБ",
+      "title": "А.А. Ахматова. «Реквием». Мюнхен, 1963.",
+      "url": "https://search.rsl.ru/ru/record/01000358432",
+      "use": "Bibliographic record for the 1963 Munich edition."
+    },
+    {
+      "type": "peer_reviewed_academic_article",
+      "author": "Е.Б. Дзапарова",
+      "title": "Поэма А.А. Ахматовой «Реквием» в диалоге культур: проблемы перевода на осетинский язык",
+      "publication": "Studia Litterarum. 2023. Т. 8. № 2. С. 220–241.",
+      "url": "https://doi.org/10.22455/2500-4247-2023-8-2-220-241",
+      "use": "Research perspective for translation and cultural transfer, not a single normative interpretation."
+    }
+  ],
+  "copyrightAndSafety": {
+    "fullTextsIncluded": false,
+    "longProtectedQuotationsIncluded": false,
+    "personalTraumaDisclosureRequired": false,
+    "policy": "Use a legally accessible edition selected by the teacher; do not require learners to disclose family trauma or simulate victim experience."
+  },
+  "status": "DRAFT / IN_REVIEW",
+  "integrationStatus": "NOT_INTEGRATED"
+}

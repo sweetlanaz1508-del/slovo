@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.20.SHUKSHIN",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "normativeElement": {
+    "planningCode": "2.20",
+    "planningPrintedPage": 85,
+    "codifierCode": "2.20",
+    "codifierPrintedPage": 125,
+    "hours": 2,
+    "minimumWorkCount": 2,
+    "works": ["В.М. Шукшин. Рассказы (не менее двух по выбору)"],
+    "examples": ["Срезал", "Обида", "Микроскоп", "Мастер", "Крепкий мужик", "Сапожки"]
+  },
+  "module": {
+    "package": "SLOVO_GPT3_RU11_shukshin_stories_module_v0.1.0",
+    "moduleId": "PROPOSED.LIT11.SHUKSHIN.MORAL_QUEST_AND_CHARACTER",
+    "status": "DRAFT / IN_REVIEW",
+    "integrationStatus": "NOT_INTEGRATED"
+  },
+  "coverageMeaning": "A draft subject module exists for normative element 2.20. At least two stories must be selected; the programme titles are examples rather than a closed mandatory pair. This patch does not imply expert approval or platform integration.",
+  "openChecks": [
+    "Line-by-line mapping of subject-result codes to diagnostic actions",
+    "Subject expert review of tasks and criteria",
+    "Skill ID comparison against the common GPT-1 library",
+    "Bibliographic and rights review of selected editions",
+    "Classroom piloting"
+  ]
+}
