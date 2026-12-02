@@ -307,8 +307,8 @@ function paintHome(body) {
         ${open.length ? `<div class="t-num">${open.length}</div><ul class="t-list">${open.slice(0, 3).map((a) => `<li>${esc(a.title)}<small class="${deadlineClass(a.dueAt)}">${a.dueAt ? 'до ' + esc(fmtDateTime(a.dueAt)) : 'без срока'}</small></li>`).join('')}</ul>`
           : '<div class="t-empty"><span class="t-big">🎉</span>Всё сделано. Отдыхайте!</div>'}
       </button>
-      <button class="t t-road" data-go="topics" type="button"><span class="t-lab">Моя дорога</span><div id="hm-road" class="t-road"><small>Загружаем…</small></div></button>
-      <button class="t t-stars" data-go="progress" type="button"><span class="t-lab">Мои звёзды</span><div id="hm-stars" class="t-stars-in"><small>Считаем…</small></div></button>
+      <button class="t t-road" data-go="topics" type="button"><span class="t-lab">Мои темы</span><div id="hm-road" class="t-road"><small>Загружаем…</small></div></button>
+      <button class="t t-stars" data-go="progress" type="button"><span class="t-lab">Мои результаты</span><div id="hm-stars" class="t-stars-in"><small>Считаем…</small></div></button>
       <div class="t t-notice"><span class="t-lab">Важное</span><div id="hm-notices"></div></div>
       ${o.payment ? `<div class="t t-pay"><span class="t-lab">Оплата занятий</span>${o.payment.rate ? `<p>Одно занятие: <b>${Number(o.payment.rate).toLocaleString('ru-RU')} ₽</b></p>` : ''}${o.payment.text ? `<p class="small" style="white-space:pre-wrap">${esc(o.payment.text)}</p>` : (o.payment.link || o.payment.qr) ? '' : '<p class="small">Преподаватель подскажет, как удобнее оплатить.</p>'}${o.payment.link ? `<a class="btn sm" href="${esc(o.payment.link)}" target="_blank" rel="noopener noreferrer">Открыть ссылку на оплату</a>` : ''}${o.payment.qr ? `<img src="${o.payment.qr}" alt="QR для оплаты" class="t-qr">` : ''}<p class="small">Платформа деньги не принимает: оплата идёт напрямую преподавателю.</p></div>` : ''}
     </div>`;
