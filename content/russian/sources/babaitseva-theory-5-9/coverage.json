@@ -120,5 +120,51 @@
     ],
     "mappingNote": "Проверено по src-полям JSON 5–9 классов: каждый номер §§ 1–222 встречается минимум в одной теоретической карточке соответствующего класса. Карточка может объединять несколько параграфов. Это контроль индексации, а не гарантия полного переноса всех объяснений, примеров и нюансов параграфа.",
     "sourceVerification": "Внешний экземпляр 17-го изд. 2008 г. проверен по титульным данным и оглавлению; локальный Dropbox PDF ещё не сверён по титульному листу."
+  },
+  "inventory": {
+    "gradeCards": [
+      {
+        "grade": 5,
+        "totalTheoryCards": 106,
+        "sourceLinkedCards": 65,
+        "otherCards": 41,
+        "exercises": 0
+      },
+      {
+        "grade": 6,
+        "totalTheoryCards": 94,
+        "sourceLinkedCards": 75,
+        "otherCards": 19,
+        "exercises": 0
+      },
+      {
+        "grade": 7,
+        "totalTheoryCards": 67,
+        "sourceLinkedCards": 37,
+        "otherCards": 30,
+        "exercises": 0
+      },
+      {
+        "grade": 8,
+        "totalTheoryCards": 68,
+        "sourceLinkedCards": 60,
+        "otherCards": 8,
+        "exercises": 0
+      },
+      {
+        "grade": 9,
+        "totalTheoryCards": 50,
+        "sourceLinkedCards": 35,
+        "otherCards": 15,
+        "exercises": 0
+      }
+    ],
+    "totals": {
+      "totalTheoryCards": 385,
+      "sourceLinkedCards": 272,
+      "otherCards": 113,
+      "exercises": 0
+    },
+    "note": "Число sourceLinkedCards означает наличие библиографической ссылки в src. Это не показатель исчерпывающего изложения параграфов и не экспертная проверка содержания. Карточки без ссылки на данный учебник не считаются переносом из него."
   }
 }
