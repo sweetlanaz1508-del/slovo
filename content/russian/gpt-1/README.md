@@ -29,7 +29,7 @@
 
 ## Уже перенесено ранее
 
-GPT-1 QA 5 класса (v0.1, v0.2 и source-and-tests v0.1) уже находится в `../../archive/gpt-1/grade-05/methodology-qa/`. Повторно не копируется.
+GPT-1 QA 5 класса (v0.1, v0.2 и source-and-tests v0.1) уже находится в `../archive/gpt-1/grade-05/methodology-qa/`. Повторно не копируется.
 
 ## Правила статусов
 
