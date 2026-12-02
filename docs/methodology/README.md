@@ -23,3 +23,8 @@
 - [Каталог оригинальных учебников и пособий](../../content/russian/sources/README.md)
 - [Исторические пакеты GPT-1 и GPT-2](../../content/russian/archive/README.md)
 - [Черновые модули GPT-3](../../content/russian/drafts/README.md)
+
+
+## Исторические разработки GPT-1
+
+- [GPT-1: методическая база 4–6 классов](../../content/russian/gpt-1/README.md) — координационное ТЗ, история, исходные пакеты каталога и импорта, статусы RU4/RU5/RU6.
