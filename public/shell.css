@@ -402,3 +402,29 @@ html[data-theme] .vwin.max .vw-grip { display: none; }
 .mn{padding-top:64px}.mn .page-head{margin:0 0 -28px;position:relative;z-index:3}
 
 .bs-draft{padding:6px 10px;border-left:3px solid #e0a020;background:#fff8e6;border-radius:6px}
+
+/* ---- выравнивание колонки по шапке (дизайн-проход 03.12) ---- */
+@media (min-width: 641px) {
+  html[data-theme] .main { padding-left: max(116px, calc((100vw - 1180px) / 2)); padding-right: max(28px, calc((100vw - 1180px) / 2)); max-width: none; width: 100%; box-sizing: border-box; }
+  html[data-theme] .sg { padding-left: max(116px, calc((100vw - 1180px) / 2)); padding-right: max(28px, calc((100vw - 1180px) / 2)); }
+  html[data-theme] .mn { max-width: none; margin: 0; padding: 70px max(28px, calc((100vw - 1180px) / 2)) 48px max(116px, calc((100vw - 1180px) / 2)); box-sizing: border-box; }
+  html[data-theme] .mn .page-head { margin: 0 0 6px; position: static; }
+}
+@media (min-width: 641px) {
+  html[data-theme] .mn .page-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin: 0 0 4px; }
+  html[data-theme] .mn .page-head > div:first-child { display: block; }
+  html[data-theme] .mn #mn-signal .sg { padding-top: 0; }
+}
+/* на главной дата уже есть в шапке страницы — второй раз не показываем */
+.mn #mn-signal .sg-bar .sg-date:only-child{display:none}
+.mn #mn-signal .sg-bar:has(.sg-date:only-child){display:none}
+html[data-theme] .mn .page-head{margin-bottom:16px}
+@media (max-width:640px){
+  .mn,.mn *{min-width:0}
+  .mn .mn-week,.mn [class*="mn-days"]{max-width:100%}
+  .mn-day,.mn-dh,.mn-free{max-width:100%;box-sizing:border-box}
+  .main select,.main input,.main textarea,#view select{max-width:100%;min-width:0;box-sizing:border-box}
+}
+@media (max-width:640px){
+  html[data-theme] .mn-week{grid-template-columns:1fr 1fr;overflow-x:visible}
+}

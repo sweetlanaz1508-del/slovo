@@ -1,0 +1,25 @@
+/* Обои кабинета репетитора: слой под интерфейсом. Бренд, шапка и меню всегда сверху. */
+/* набор */
+:root{--tw-dawn:linear-gradient(160deg,#ffd9c7 0%,#ffeede 40%,#cfe0ff 100%);--tw-sea:linear-gradient(170deg,#bfe6f2 0%,#8cc7de 55%,#4e9bb8 100%);--tw-forest:linear-gradient(165deg,#d4ead2 0%,#9ccb9c 55%,#5f9a73 100%);--tw-lilac:linear-gradient(160deg,#eadcff 0%,#d3c4f5 50%,#b4c3f3 100%);--tw-sand:linear-gradient(160deg,#f6ead4 0%,#ecd7b4 100%);--tw-paper:repeating-linear-gradient(0deg,#f7f4ec 0 27px,#e6e1d3 27px 28px);--tw-night:linear-gradient(165deg,#1a2040 0%,#2b2f63 55%,#40337a 100%);}
+html[data-twall]:not([data-twall="plain"]) body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--tw-bg) center/cover no-repeat}
+html[data-twall]:not([data-twall="plain"]) body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--tw-veil,rgba(255,255,255,.35))}
+html[data-theme="tech"]{--tw-veil:rgba(10,12,18,.45)}
+html[data-twall="dawn"]{--tw-bg:var(--tw-dawn)}
+html[data-twall="sea"]{--tw-bg:var(--tw-sea)}
+html[data-twall="forest"]{--tw-bg:var(--tw-forest)}
+html[data-twall="lilac"]{--tw-bg:var(--tw-lilac)}
+html[data-twall="sand"]{--tw-bg:var(--tw-sand)}
+html[data-twall="paper"]{--tw-bg:var(--tw-paper)}
+html[data-twall="night"]{--tw-bg:var(--tw-night)}
+html[data-twall="custom"]{--tw-bg:var(--twall-img,none)}
+.tw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;margin:10px 0}
+.tw-tile{border:2px solid var(--line,#dde2ea);border-radius:12px;background:var(--raised,#fff);padding:6px;cursor:pointer;font:inherit;color:inherit;display:grid;gap:6px;text-align:center}
+.tw-tile[aria-checked="true"]{border-color:var(--accent,#ff4a1c)}
+.tw-tile:focus-visible{outline:2px solid var(--accent,#ff4a1c);outline-offset:2px}
+.tw-prev{display:block;height:56px;border-radius:8px;background:var(--tw-bg,#f5f6fa) center/cover}
+.tw-tile[data-w="plain"] .tw-prev{background:repeating-linear-gradient(45deg,#f3f4f8 0 6px,#e8eaf0 6px 12px)}
+html[data-twall]:not([data-twall="plain"]) body{background:transparent!important}
+html[data-twall]:not([data-twall="plain"]){background:var(--bg,#f3f5f9)}
+html[data-twall]:not([data-twall="plain"]) :is(.main,#view,.mn,#mn-signal,.sg,.sg-wrap,.app){background:transparent!important}
+html[data-twall]:not([data-twall="plain"]) .topbar{background:rgba(255,255,255,.45)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+html[data-theme="tech"][data-twall]:not([data-twall="plain"]) .topbar{background:rgba(12,14,20,.5)!important}
