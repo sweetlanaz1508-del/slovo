@@ -126,22 +126,22 @@
       {
         "grade": 5,
         "totalTheoryCards": 106,
-        "sourceLinkedCards": 65,
-        "otherCards": 41,
+        "sourceLinkedCards": 66,
+        "otherCards": 40,
         "exercises": 0
       },
       {
         "grade": 6,
         "totalTheoryCards": 94,
-        "sourceLinkedCards": 75,
-        "otherCards": 19,
+        "sourceLinkedCards": 76,
+        "otherCards": 18,
         "exercises": 0
       },
       {
         "grade": 7,
         "totalTheoryCards": 67,
-        "sourceLinkedCards": 37,
-        "otherCards": 30,
+        "sourceLinkedCards": 38,
+        "otherCards": 29,
         "exercises": 0
       },
       {
@@ -154,15 +154,15 @@
       {
         "grade": 9,
         "totalTheoryCards": 50,
-        "sourceLinkedCards": 35,
-        "otherCards": 15,
+        "sourceLinkedCards": 37,
+        "otherCards": 13,
         "exercises": 0
       }
     ],
     "totals": {
       "totalTheoryCards": 385,
-      "sourceLinkedCards": 272,
-      "otherCards": 113,
+      "sourceLinkedCards": 277,
+      "otherCards": 108,
       "exercises": 0
     },
     "note": "Число sourceLinkedCards означает наличие библиографической ссылки в src. Это не показатель исчерпывающего изложения параграфов и не экспертная проверка содержания. Карточки без ссылки на данный учебник не считаются переносом из него."
