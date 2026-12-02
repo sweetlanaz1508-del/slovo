@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "1.0.0",
+  "subject": "literature",
+  "title": "Предметная модель литературной базы SLOVO",
+  "status": "PROJECT_MODEL / DRAFT_FOR_METHODIST_REVIEW",
+  "source": {
+    "title": "Методическое ядро — три слоя и происхождение материалов",
+    "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAAAqw"
+  },
+  "entities": [
+    {
+      "id": "author",
+      "title": "Автор",
+      "fields": [
+        "name",
+        "dates",
+        "literaryContext",
+        "sourceStatus"
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Произведение",
+      "fields": [
+        "title",
+        "authorId",
+        "year",
+        "genreId",
+        "literaryMovementId",
+        "editionId",
+        "readingStatus"
+      ]
+    },
+    {
+      "id": "genre",
+      "title": "Жанр и род",
+      "fields": [
+        "name",
+        "features",
+        "examples"
+      ]
+    },
+    {
+      "id": "movement",
+      "title": "Литературное направление",
+      "fields": [
+        "name",
+        "period",
+        "features"
+      ]
+    },
+    {
+      "id": "context",
+      "title": "Историко-культурный и литературный контекст",
+      "fields": [
+        "period",
+        "facts",
+        "sourceRefs",
+        "uncertainties"
+      ]
+    },
+    {
+      "id": "theme",
+      "title": "Тема и проблематика",
+      "fields": [
+        "question",
+        "interpretationOptions",
+        "textEvidenceRefs"
+      ]
+    },
+    {
+      "id": "plot",
+      "title": "Сюжет и композиция",
+      "fields": [
+        "plotEvents",
+        "composition",
+        "motifs",
+        "timeAndSpace"
+      ]
+    },
+    {
+      "id": "character",
+      "title": "Персонаж и система образов",
+      "fields": [
+        "characterId",
+        "actions",
+        "motives",
+        "relations",
+        "speechFeatures"
+      ]
+    },
+    {
+      "id": "narrator",
+      "title": "Повествователь / лирический субъект",
+      "fields": [
+        "speakerType",
+        "pointOfView",
+        "addressee",
+        "distanceFromAuthor"
+      ]
+    },
+    {
+      "id": "technique",
+      "title": "Художественный приём и языковая форма",
+      "fields": [
+        "device",
+        "textLocation",
+        "functionHypothesis",
+        "evidence"
+      ]
+    },
+    {
+      "id": "citation",
+      "title": "Цитата и контекст цитирования",
+      "fields": [
+        "editionId",
+        "page",
+        "paragraph",
+        "purpose",
+        "rightsStatus",
+        "length"
+      ]
+    },
+    {
+      "id": "fragment",
+      "title": "Фрагмент текста",
+      "fields": [
+        "sourceId",
+        "edition",
+        "pageStart",
+        "pageEnd",
+        "paragraph",
+        "exerciseNumber",
+        "rightsStatus",
+        "transcriptionStatus"
+      ]
+    },
+    {
+      "id": "interpretation",
+      "title": "Интерпретация",
+      "fields": [
+        "claim",
+        "evidence",
+        "reasoning",
+        "alternativeInterpretations",
+        "confidence"
+      ]
+    },
+    {
+      "id": "readingEvent",
+      "title": "Читательское событие ученика",
+      "fields": [
+        "studentRef",
+        "workId",
+        "startedAt",
+        "completedAt",
+        "questions",
+        "notes",
+        "privateByDefault"
+      ]
+    }
+  ],
+  "learningActions": [
+    "Целостное чтение и понимание",
+    "Восстановление фактов и событий текста",
+    "Объяснение связи деталей и общего смысла",
+    "Анализ формы, композиции, жанра и языка",
+    "Сопоставление произведений и фрагментов",
+    "Устное обсуждение и диалог с аргументацией",
+    "Письменная интерпретация и литературное сочинение",
+    "Источниковая проверка контекста и библиографии",
+    "Выразительное чтение и обоснование интонации"
+  ],
+  "traceability": [
+    "ФРП/код результата",
+    "класс и уровень",
+    "автор/произведение",
+    "читательское действие",
+    "задание",
+    "источник/издание/страница",
+    "критерий",
+    "свидетельство",
+    "коррекционный маршрут",
+    "повторная проба",
+    "перенос"
+  ],
+  "principles": [
+    "Не сводить литературный курс к списку авторов или проверке памяти сюжета.",
+    "Допускать альтернативные интерпретации, если они обоснованы текстом.",
+    "Не отождествлять биографического автора с рассказчиком или лирическим субъектом.",
+    "Разделять нормативное требование, научный факт, методическую гипотезу и авторскую разработку SLOVO.",
+    "Связывать каждое упражнение с произведением/фрагментом, навыком, критерием и доказательством.",
+    "Полные тексты произведений, учебников и хрестоматий не размещать без правового основания; хранить библиографию и точные локаторы."
+  ]
+}

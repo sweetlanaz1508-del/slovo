@@ -28,7 +28,15 @@ export function literaturePlanDoc(grade) {
   if (!(g >= 1 && g <= 11)) return null;
   const f = `${LITERATURE_DIR}grade-${String(g).padStart(2, '0')}.json`;
   if (!existsSync(f)) return null;
-  try { return JSON.parse(readFileSync(f, 'utf-8')); } catch { return null; }
+  try {
+    const d = JSON.parse(readFileSync(f, 'utf-8'));
+    const library = JSON.parse(readFileSync(`${LITERATURE_DIR}official-resources-2026-27.json`, 'utf-8'));
+    d.currentMethodicalLetter = library.currentMethodicalLetter;
+    d.officialResources = (library.resources || []).filter((item) => (item.grades || []).includes(g));
+    d.interactiveMaterialTopics = library.interactiveMaterialsByGrade?.[String(g)] || [];
+    d.knowledgeModelPath = 'content/literature/knowledge-model-v0.1.0.json';
+    return d;
+  } catch { return null; }
 }
 
 export function materialsDoc(grade) {
