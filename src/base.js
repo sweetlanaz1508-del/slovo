@@ -31,8 +31,14 @@ export function literaturePlanDoc(grade) {
   try {
     const d = JSON.parse(readFileSync(f, 'utf-8'));
     const library = JSON.parse(readFileSync(`${LITERATURE_DIR}official-resources-2026-27.json`, 'utf-8'));
-    d.currentMethodicalLetter = library.currentMethodicalLetter;
-    d.officialResources = (library.resources || []).filter((item) => (item.grades || []).includes(g));
+    const isPrimaryReading = g >= 1 && g <= 4;
+    d.currentMethodicalLetter = isPrimaryReading
+      ? library.primaryMethodicalLetter
+      : library.currentMethodicalLetter;
+    d.officialResources = isPrimaryReading
+      ? (library.primaryResources || []).filter((item) => (item.grades || []).includes(g))
+      : (library.resources || []).filter((item) => (item.grades || []).includes(g));
+    d.readerActivityGuidance = isPrimaryReading ? library.primaryReaderActivityGuidance : null;
     d.interactiveMaterialTopics = library.interactiveMaterialsByGrade?.[String(g)] || [];
     d.knowledgeModelPath = 'content/literature/knowledge-model-v0.1.0.json';
     return d;
