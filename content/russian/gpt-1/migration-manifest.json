@@ -473,5 +473,57 @@
       "taskDesign": "18 scored tasks; two sessions",
       "status": "DATA_SPEC_DRAFT; executable app and master ZIP not created"
     }
-  ]
+  ],
+  "diagnosticRegistryExtract": {
+    "sourceTitle": "РЕЕСТР ДИАГНОСТИКИ SLOVO — 3–11 КЛАССЫ",
+    "dropboxId": "id:GeLKtLAWXVIAAAAAAAAGeQ",
+    "dropboxPath": "/SLOVO — разработка/00_ДИАГНОСТИКА/РЕЕСТР_ДИАГНОСТИКИ_SLOVO_3-11.paper",
+    "githubPath": "content/russian/gpt-1/coordination/diagnostic-registry-grades-4-6.md",
+    "scope": "derived extract limited to GPT-1 grades 4-6; grade 3 material deliberately excluded",
+    "diagnosticSets": [
+      {
+        "grade": 4,
+        "code": "SL-RU-04-PRI-001",
+        "documentFiles": [
+          "SL04_01_УЧЕНИК.paper",
+          "SL04_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+          "SL04_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+          "SL04_04_КОД_СПЕЦИФИКАЦИЯ.paper"
+        ],
+        "availableInDropbox": 1,
+        "transferred": 1,
+        "unavailable": 3,
+        "status": "Paper content synced per registry; max 130, demo profile 91/130; legacy ZIP outdated, rebuild and browser test required"
+      },
+      {
+        "grade": 5,
+        "code": "SL-RU-05-PRI-001",
+        "documentFiles": [
+          "SL05_01_УЧЕНИК.paper",
+          "SL05_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+          "SL05_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+          "SL05_04_КОД_СПЕЦИФИКАЦИЯ.paper"
+        ],
+        "availableInDropbox": 1,
+        "transferred": 1,
+        "unavailable": 3,
+        "status": "DRAFT_FOR_TEACHER_REVIEW; max 150, demo profile 111/150; app/master package not created"
+      },
+      {
+        "grade": 6,
+        "code": "SL-RU-06-PRI-001",
+        "documentFiles": [
+          "SL06_01_УЧЕНИК.paper",
+          "SL06_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+          "SL06_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+          "SL06_04_КОД_СПЕЦИФИКАЦИЯ.paper"
+        ],
+        "availableInDropbox": 1,
+        "transferred": 1,
+        "unavailable": 3,
+        "status": "DRAFT_FOR_TEACHER_REVIEW; max 150; app/master package not created"
+      }
+    ],
+    "note": "Only the three diagnostic specifications were retrievable in current Dropbox. The other nine filenames are recorded by the source registry but were not found through exact-name search."
+  }
 }
