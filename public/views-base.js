@@ -28,6 +28,11 @@ const topicMaterials = (m, n, esc) => {
   const ex = (t.exercises || []).map((e, i) => `<details class="bs-unit"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small">${esc(e.level || '')}</span> ${tag(e.verbatim)}</summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details><p class="small">Источник: ${esc(e.src)}</p></details>`).join('');
   return `${rules ? `<details class="bs-unit"><summary><b>Правила</b> <span class="small">${t.rules.length}</span></summary>${rules}</details>` : ''}${ex ? `<details class="bs-unit"><summary><b>Упражнения</b> <span class="small">${t.exercises.length}</span></summary>${ex}</details>` : ''}`;
 };
+const olympBlock = (o, esc) => {
+  if (!o) return '';
+  const tasks = o.tasks.map((e, i) => `<details class="bs-unit"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small bs-draft">· составлено ИИ</span></summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details></details>`).join('');
+  return `<h2 class="bs-h">Олимпиадный блок</h2><p class="small">${esc(o.intro)}</p><p class="small bs-draft">${esc(o.status)}</p><div class="card">${tasks}<p class="small">${o.sources.filter((s) => true).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a> · ${esc(s.grades)} кл.`).join('<br>')}</p></div>`;
+};
 const examMap = (m, esc) => `<h2 class="bs-h">Разбор заданий</h2><p class="small bs-draft">${esc(m.status)}</p>${Object.keys(m.tasks).map((n) => { const t = m.tasks[n]; return `<details class="card bs-unit"><summary><b>Задание ${esc(n)}</b> <span class="small">${esc(t.what)}</span></summary><h4>Опора из школьной программы</h4><ul>${t.school.map((x) => `<li>${x[0]} класс — ${esc(x[2])}</li>`).join('')}</ul><h4>Как решать</h4><ol>${t.algo.map((a) => `<li>${esc(a)}</li>`).join('')}</ol><h4>Типичные ловушки</h4><ul>${t.traps.map((a) => `<li>${esc(a)}</li>`).join('')}</ul>${t.check ? `<p class="small">${esc(t.check)}</p>` : ''}</details>`; }).join('')}`;
 
 export function createBaseView(ctx) {
@@ -148,7 +153,7 @@ export function createBaseView(ctx) {
       <p class="page-sub">Тем: ${d.topics.length}. Без часов и дат: темп и порядок определяет преподаватель.</p></div></div>
       <p class="small bs-note">Основа: ${esc(d.normative.title)}${d.normative.url ? ` · <a href="${esc(d.normative.url)}" target="_blank" rel="noopener">документ</a>` : ''}. Тексты тем перенесены из ваших документов без изменений.</p>
       ${d.boundary ? `<div class="card bs-boundary"><b>Граница класса.</b> ${esc(d.boundary)}</div>` : ''}
-      <div class="bs-topics">${topics}</div>
+      <div class="bs-topics">${topics}</div>${olympBlock(d.materials && d.materials.olympiad, esc)}
       ${(d.units || []).length ? `<h2 class="bs-h">Подробная карта · ${d.units.length} единиц</h2><p class="small">Единицы с содержанием и результатами из вашего документа. Раскройте блок, чтобы увидеть темы.</p>${[...new Set(d.units.map((u) => u.block))].map((b) => `<details class="card bs-unit"><summary><b>${esc(b || 'Без блока')}</b> <span class="small">${d.units.filter((u) => u.block === b).length}</span></summary>${d.units.filter((u) => u.block === b).map((u) => `<article><h4><code>${esc(u.code)}</code> ${esc(u.title)}</h4>${u.content.length ? `<h5>Содержание</h5>${list(u.content)}` : ''}${u.results.length ? `<h5>Результаты</h5>${list(u.results)}` : ''}${u.prereq ? `<p class="small"><b>Предпосылки:</b> ${esc(u.prereq)}</p>` : ''}</article>`).join('')}</details>`).join('')}` : ''}
       ${src ? `<h2 class="bs-h">Источники для наполнения (из плана класса)</h2><ul class="bs-src">${src}</ul>` : ''}
       ${(d.commonSources || []).length ? `<h2 class="bs-h">Общий список источников SLOVO для этого класса</h2>${d.commonSources.map((gr) => `<h3 class="bs-sh">${esc(gr.title)}</h3><ul class="bs-src">${gr.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}` : ''}</div>`;
