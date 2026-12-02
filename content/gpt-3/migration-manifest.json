@@ -1,0 +1,147 @@
+{
+  "project": "SLOVO",
+  "workstream": "GPT-3",
+  "scope": "Методическая база 10–11 классов",
+  "branch": "work/subject-library-literature",
+  "pullRequest": 2,
+  "sourceReviewDate": "2026-12-03",
+  "sourceRoots": [
+    "/Репетиторская платформа/05_Методика и учебные материалы/00_Единая методическая основа/SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ОБЩИЕ_МАТЕРИАЛЫ_И_КАРТЫ",
+    "/SLOVO — разработка/часть готовых кодов (точно не знаю)/10_КЛАСС/02_КОДЫ",
+    "/SLOVO — разработка/часть готовых кодов (точно не знаю)/11_КЛАСС/02_КОДЫ"
+  ],
+  "historicalSources": {
+    "journal": {
+      "title": "Журнал работ и продолжения — GPT-3 — SLOVO.paper",
+      "dropboxObjectId": "id:GeLKtLAWXVIAAAAAAAAFlA",
+      "githubPath": "content/gpt-3/history/work-journal-current.md",
+      "characters": 188975
+    },
+    "readme": {
+      "title": "README — методическая база GPT-3 — классы 10–11.paper",
+      "dropboxObjectId": "id:GeLKtLAWXVIAAAAAAAAFmA",
+      "githubPath": "content/gpt-3/README.md",
+      "characters": 8108
+    },
+    "sharedArchitecture": {
+      "title": "Общая архитектура навыков и диагностики — GPT-3.paper",
+      "dropboxObjectId": "id:GeLKtLAWXVIAAAAAAAAFlQ",
+      "githubPath": "content/gpt-3/common/skills-and-diagnostics-architecture.md",
+      "characters": 65131
+    }
+  },
+  "zipAudit": {
+    "grade10": {
+      "found": 1,
+      "alreadyRepresentedInPR": 1,
+      "githubPath": "content/russian/drafts/gpt-3/grade-10/orthography/v0.1.0",
+      "sourceZip": "SLOVO_GPT3_RU10_orthography_module_v0.1.0.zip",
+      "dropboxObjectId": "id:GeLKtLAWXVIAAAAAAAAF6w"
+    },
+    "grade11": {
+      "found": 68,
+      "alreadyRepresentedBeforeThisContinuation": 54,
+      "newlyImported": 14
+    },
+    "commonSkillCrosswalk": {
+      "found": 1,
+      "newlyImported": 1,
+      "sourceZip": "SLOVO_GPT3_skill_id_crosswalk_v0.1.0.zip",
+      "dropboxObjectId": "id:GeLKtLAWXVIAAAAAAAAF_A",
+      "githubPath": "content/gpt-3/common/skill-id-crosswalk/v0.1.0"
+    }
+  },
+  "newlyImportedPackages": [
+    {
+      "zip": "SLOVO_GPT3_RU11_functional_stylistics_module_v0.1.0.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/functional-stylistics/v0.1.0"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_final_control_module_v0.1.0.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/final-control/v0.1.0"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_final_control_module_v0.1.1.zip",
+      "files": 10,
+      "path": "content/russian/drafts/gpt-3/grade-11/final-control/v0.1.1"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_syntax_norms_module_v0.1.0.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/syntax-norms/v0.1.0"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_russian_language_annual_coverage_v0.1.0.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/russian-language-annual-coverage/v0.1.0"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_russian_language_annual_coverage_v0.1.1.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/russian-language-annual-coverage/v0.1.1"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_russian_language_annual_coverage_v0.1.2.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/russian-language-annual-coverage/v0.1.2"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_russian_language_annual_coverage_v0.1.3.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/russian-language-annual-coverage/v0.1.3"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_russian_language_annual_coverage_v0.1.4.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/russian-language-annual-coverage/v0.1.4"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_russian_language_annual_coverage_v0.1.5.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/russian-language-annual-coverage/v0.1.5"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_revision_module_v0.1.0.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/revision/v0.1.0"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_punctuation_module_v0.1.0.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/punctuation/v0.1.0"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_language_ecology_module_v0.1.0.zip",
+      "files": 7,
+      "path": "content/russian/drafts/gpt-3/grade-11/language-ecology/v0.1.0"
+    },
+    {
+      "zip": "SLOVO_GPT3_RU11_prose_module_v0.3.3.zip",
+      "files": 4,
+      "path": "content/literature/modules/grade-11/SLOVO_GPT3_RU11_prose_module_v0.3.3"
+    },
+    {
+      "zip": "SLOVO_GPT3_skill_id_crosswalk_v0.1.0.zip",
+      "files": 6,
+      "path": "content/gpt-3/common/skill-id-crosswalk/v0.1.0"
+    }
+  ],
+  "newlyExtractedTextFiles": 104,
+  "sourceMetadataFilesAdded": 15,
+  "archivalDocsAdded": 3,
+  "migrationMethod": "Text content extracted from Dropbox ZIP previews and saved as separate files. Original ZIPs were not modified or deleted. Per-package migration-source.json records preserve source filename, path and Dropbox object ID.",
+  "verification": {
+    "extractedFileTreeWrittenToGithub": true,
+    "branchUpdated": true,
+    "sourceZipBinariesCopiedToPublicGithub": false,
+    "packageTestsRerun": false,
+    "applicationTestsRun": false,
+    "browserTestsRun": false,
+    "expertMethodicalReviewPerformed": false,
+    "productionOrApiIntegrationPerformed": false,
+    "readinessStatusesUpgraded": false
+  },
+  "statusNote": "Факт переноса не означает методическую экспертизу или интеграцию. Исторические статусы модулей сохранены; не присваивались VERIFIED, APPROVED или INTEGRATED."
+}
