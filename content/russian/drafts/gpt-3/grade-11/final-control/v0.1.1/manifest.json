@@ -1,0 +1,104 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_final_control_module",
+  "version": "0.1.1",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "russian_language",
+  "level": "basic",
+  "status": "DRAFT / IN_REVIEW",
+  "moduleId": "PROPOSED.RU11.FINAL_CONTROL.ANNUAL_OUTCOME_EVIDENCE",
+  "hours": 5,
+  "normativeSource": {
+    "title": "ФРП СОО «Русский язык», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_russkij-yazyk_10_11.pdf",
+    "printedPage": 49,
+    "resultPrintedPages": [
+      81,
+      82
+    ],
+    "recommendedTypes": [
+      "сочинения",
+      "изложения",
+      "контрольные работы",
+      "проверочные работы"
+    ]
+  },
+  "subjectResultCodes": [
+    "1.1",
+    "1.2",
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.2.1",
+    "2.2.2",
+    "2.2.3",
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4"
+  ],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 20,
+    "failed": 0
+  },
+  "parallelForms": {
+    "A": {
+      "status": "DRAFT_TEXTS_AWAITING_EXPERT_REVIEW",
+      "formId": "RU11.RUSSIAN.FINAL.A",
+      "sessions": 5,
+      "evidenceTasks": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "B": {
+      "status": "DRAFT_TEXTS_AWAITING_EXPERT_REVIEW",
+      "formId": "RU11.RUSSIAN.FINAL.B",
+      "sessions": 5,
+      "evidenceTasks": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "equivalenceStatus": "STRUCTURAL_AND_LENGTH_CHECKED; SUBJECT_EXPERT_MODERATION_PENDING",
+    "sharedArchitecture": "Five 45-minute sessions E1-E5; same result-code mapping and six-dimension analytic rubric.",
+    "humanReviewRequired": true
+  },
+  "openQuestions": [
+    "Independent expert review of every task, answer guidance and acceptable alternative",
+    "Empirical moderation of parallel-form difficulty and timing",
+    "Approve local scoring and cut-score rules through school procedure",
+    "Classroom pilot and moderation of learner evidence",
+    "Confirm proposed subject-skill IDs against the common GPT-1 library"
+  ],
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11FinalControlModule.js",
+    "src/grade11FinalControlForms.js",
+    "tests/grade11FinalControlModule.test.mjs",
+    "docs/RU11-final-control-module.md",
+    "docs/RU11-final-control-forms-A-B.md",
+    "data/coverage-patch.json",
+    "data/parallel-forms.json"
+  ],
+  "rubric": {
+    "dimensions": 6,
+    "scale": "0–3 per dimension",
+    "descriptors": true,
+    "federalScaleInvented": false,
+    "universalCutScoreInvented": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion":"1.0.0",
+  "patchId":"GPT3.RU11.COVERAGE.STYLE.4_1_TO_4_9",
+  "developer":"GPT-3",
+  "grade":11,
+  "subject":"russian_language",
+  "module":{"package":"SLOVO_GPT3_RU11_functional_stylistics_module_v0.1.0","moduleId":"PROPOSED.RU11.STYLE.FUNCTIONAL_VARIETIES_AND_TEXT_CREATION","status":"DRAFT / IN_REVIEW","integrationStatus":"NOT_INTEGRATED"},
+  "normativeTraceability":{"thematicPlan":{"codes":["4.1","4.2","4.3","4.4","4.5","4.6","4.7","4.8","4.9"],"hours":21,"printedPages":[49,64]},"subjectResults":{"codes":["3.1","3.2","3.3","3.4"],"printedPages":[81,84]},"contentElements":{"codes":["3.1","3.2","3.3","3.4","3.5","3.6","3.7"],"printedPages":[81,84]},"codeLayersAreDistinct":true},
+  "coverageMeaning":"A draft 21-hour module supports the grade 11 functional stylistics block. It does not imply annual mastery, expert approval or platform integration.",
+  "openChecks":["subject-expert review","candidate skill ID comparison with common GPT-1 library","classroom piloting","verification of acceptable genre variants and publicistic writing tasks"]
+}

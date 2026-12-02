@@ -1,0 +1,14 @@
+{
+  "name": "slovo-gpt3-ru11-russian-language-annual-coverage",
+  "version": "0.1.2",
+  "private": true,
+  "type": "module",
+  "description": "SLOVO grade 11 Russian language annual coverage audit against FWP 2025",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check src/grade11RussianLanguageAnnualCoverage.js && node --check tests/grade11RussianLanguageAnnualCoverage.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_russian_language_annual_coverage",
+  "version": "0.1.2",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "russian_language",
+  "level": "basic",
+  "status": "DRAFT / IN_REVIEW",
+  "annualHours": 68,
+  "areas": [
+    {
+      "key": "languageEcology",
+      "hours": 2,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_language_ecology_module_v0.1.0.zip"
+    },
+    {
+      "key": "syntax",
+      "hours": 17,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_syntax_norms_module_v0.1.0.zip"
+    },
+    {
+      "key": "punctuation",
+      "hours": 17,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_punctuation_module_v0.1.0.zip"
+    },
+    {
+      "key": "functionalStylistics",
+      "hours": 21,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_functional_stylistics_module_v0.1.0.zip"
+    },
+    {
+      "key": "revision",
+      "hours": 6,
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "package": "SLOVO_GPT3_RU11_revision_module_v0.1.0.zip"
+    },
+    {
+      "key": "finalControl",
+      "hours": 5,
+      "status": "REQUIRED_NOT_PACKAGED"
+    }
+  ],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 8,
+    "failed": 0
+  },
+  "openQuestions": [
+    "Develop the six-hour revision blueprint and parallel forms",
+    "Develop the five-hour final-control specification and rubrics",
+    "Review links between annual modules and subject-result evidence",
+    "Subject expert review and classroom piloting"
+  ]
+}

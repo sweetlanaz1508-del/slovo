@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {grade11FunctionalStylisticsModule as module,validateGrade11FunctionalStylisticsModule} from '../src/grade11FunctionalStylisticsModule.js';
+const result=validateGrade11FunctionalStylisticsModule();
+
+test('targets grade 11 basic-level Russian language and remains draft',()=>{assert.equal(module.manifest.grade,11);assert.equal(module.manifest.subject,'russian_language');assert.equal(module.manifest.level,'basic');assert.equal(module.manifest.status,'DRAFT / IN_REVIEW');assert.match(module.manifest.moduleId,/^PROPOSED\./);});
+test('contains exactly 20 methodical fields',()=>{assert.equal(module.module.fields.length,20);assert.deepEqual(module.module.fields.map(x=>x.number),Array.from({length:20},(_,i)=>i+1));assert.ok(module.module.fields.every(x=>x.name&&x.content));});
+test('preserves nine thematic-plan sections and the 21-hour total',()=>{assert.deepEqual(module.manifest.thematicPlanCodes,['4.1','4.2','4.3','4.4','4.5','4.6','4.7','4.8','4.9']);assert.equal(module.normativeBasis.thematicPlanning.length,9);assert.equal(module.normativeBasis.thematicPlanning.reduce((s,x)=>s+x.hours,0),21);});
+test('keeps subject results 3.1–3.4 distinct from content elements 3.1–3.7',()=>{assert.deepEqual(module.manifest.subjectResultCodes,['3.1','3.2','3.3','3.4']);assert.equal(module.normativeBasis.subjectResults.length,4);assert.equal(module.normativeBasis.contentElements.length,7);assert.match(module.normativeBasis.boundary,/separate school-FWP layers/);});
+test('maps all content elements to diagnostic evidence',()=>{const mapped=new Set(module.diagnostics.flatMap(x=>x.contentCodes));for(const x of module.manifest.contentElementCodes)assert.ok(mapped.has(x),`missing ${x}`);});
+test('all six diagnostic actions have result mapping and evidence',()=>{assert.equal(module.diagnostics.length,6);assert.ok(module.diagnostics.every(x=>x.id&&x.action&&x.evidence&&x.resultCodes.length&&x.contentCodes.length));});
+test('includes publicistic 150-word requirement without applying it to every diagnostic',()=>{assert.equal(module.manifest.normativeMinimum.publicisticEssayWords,150);assert.ok(module.module.fields[10].content.includes('150 слов'));});
+test('assessment separates six dimensions and avoids invented federal threshold',()=>{assert.equal(module.assessment.dimensions.length,6);assert.match(module.assessment.threshold,/No fixed FWP mastery threshold/);});
+test('transfer requires new context and independent choice',()=>{assert.ok(module.transfer.evidence.includes('новый адресат/канал'));assert.match(module.transfer.rule,/new communicative context/);});
+test('validator accepts complete module',()=>{assert.equal(result.valid,true,result.errors.join('; '));assert.equal(result.fieldCount,20);assert.equal(result.planHours,21);});
+test('validator rejects wrong hour count',()=>{const bad=structuredClone(module);bad.manifest.hours=20;assert.equal(validateGrade11FunctionalStylisticsModule(bad).valid,false);});
+test('validator rejects premature approval',()=>{const bad=structuredClone(module);bad.manifest.status='APPROVED';assert.equal(validateGrade11FunctionalStylisticsModule(bad).valid,false);});
+test('validator rejects collapsed result code group',()=>{const bad=structuredClone(module);bad.normativeBasis.subjectResults.pop();assert.equal(validateGrade11FunctionalStylisticsModule(bad).valid,false);});
+
+test('content-codifier labels match the seven official school-FWP elements',()=>{assert.deepEqual(module.normativeBasis.contentElements.map(x=>x.requirement),['Функциональная стилистика как раздел лингвистики.','Стилистическая норма.','Разговорная речь: сферы, признаки, языковые особенности и основные жанры.','Научный стиль: сферы, признаки, языковые особенности, подстили и жанры.','Официально-деловой стиль: сферы, признаки, языковые особенности и основные жанры.','Публицистический стиль: сферы, признаки, языковые особенности и основные жанры.','Язык художественной литературы и его отличие от других функциональных разновидностей языка.']);});

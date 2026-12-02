@@ -1,0 +1,84 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_syntax_norms_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "russian_language",
+  "level": "basic",
+  "status": "DRAFT / IN_REVIEW",
+  "moduleId": "PROPOSED.RU11.SYNTAX.STRUCTURE_NORMS_AND_EDITING",
+  "hours": 17,
+  "thematicPlanCodes": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8"
+  ],
+  "subjectResultCodes": [
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4"
+  ],
+  "contentElementCodes": [
+    "2.1.1",
+    "2.1.2",
+    "2.1.3",
+    "2.1.4",
+    "2.1.5",
+    "2.1.6",
+    "2.1.7",
+    "2.1.8",
+    "2.1.9",
+    "2.1.10"
+  ],
+  "normativeSource": {
+    "title": "ФРП СОО «Русский язык», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_russkij-yazyk_10_11.pdf",
+    "grade": 11,
+    "thematicPlanningPrintedPages": [
+      50,
+      54
+    ],
+    "codifierPrintedPages": [
+      81,
+      84
+    ]
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11SyntaxNormsModule.js",
+    "tests/grade11SyntaxNormsModule.test.mjs",
+    "docs/RU11-syntax-norms-module.md",
+    "data/coverage-patch.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 13,
+    "failed": 0
+  },
+  "skillIds": [
+    "PROPOSED.RU11.SYNTAX.STRUCTURE_ANALYSIS",
+    "PROPOSED.RU11.SYNTAX.EXPRESSIVE_DEVICES",
+    "PROPOSED.RU11.SYNTAX.AGREEMENT",
+    "PROPOSED.RU11.SYNTAX.GOVERNMENT",
+    "PROPOSED.RU11.SYNTAX.CONSTRUCTION_NORMS",
+    "PROPOSED.RU11.SYNTAX.EDITING_AND_TRANSFER"
+  ],
+  "copyrightPolicy": "No protected full text embedded.",
+  "openQuestions": [
+    "subject expert review of diagnostics and normative variants",
+    "candidate skill ID comparison with common GPT-1 library",
+    "classroom piloting"
+  ]
+}
