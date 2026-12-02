@@ -1,0 +1,343 @@
+{
+  "genericSkillModules": {
+    "prose": {
+      "id": "PROPOSED.LIT11.PROSE.NARRATIVE_ANALYSIS",
+      "title": "Универсальный анализ прозаического произведения",
+      "version": "0.3.3",
+      "sourcePackage": "SLOVO_GPT3_RU11_prose_module_v0.3.3.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_prose_module_v0.3.3.zip",
+      "size": 9469,
+      "dropboxContentHash": "a8b9cd76ae955be8dde2e0b27cd8475673719011a82a7940b43900e1c827d805",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFaA",
+      "status": "AVAILABLE_GENERIC_SKILL_DRAFT"
+    },
+    "poetry": {
+      "id": "PROPOSED.LIT11.POETRY.INTERPRETATION",
+      "title": "Универсальная интерпретация поэтического текста",
+      "version": "0.3.1",
+      "sourcePackage": "SLOVO_GPT3_RU11_poetry_module_v0.3.1.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_poetry_module_v0.3.1.zip",
+      "size": 9004,
+      "dropboxContentHash": "e2b5415f04a359b2bfa10df79445d9906aa99c2fb0bd1416adbda4da031be231",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFZw",
+      "status": "AVAILABLE_GENERIC_SKILL_DRAFT"
+    },
+    "drama": {
+      "id": "PROPOSED.LIT11.DRAMA.INTERPRETATION",
+      "title": "Универсальный анализ драматургического произведения",
+      "version": "0.1.1",
+      "sourcePackage": "SLOVO_GPT3_RU11_drama_module_v0.1.1.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_drama_module_v0.1.1.zip",
+      "size": 9746,
+      "dropboxContentHash": "dae590f59adeb0c35f09aa49763351674d1e53f92e9299822ba4b3d1d4acccd2",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFaQ",
+      "status": "AVAILABLE_GENERIC_SKILL_DRAFT"
+    }
+  },
+  "contentRouteModules": {
+    "peoplesLiterature": {
+      "id": "PROPOSED.LIT11.PEOPLES_LITERATURE.READING",
+      "title": "Литература народов России: художественный текст и культурный контекст",
+      "version": "0.1.0",
+      "contentCodes": [
+        "4"
+      ],
+      "sourcePackage": "SLOVO_GPT3_RU11_peoples_literature_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_peoples_literature_module_v0.1.0.zip",
+      "size": 8158,
+      "dropboxContentHash": "57c02c1808cb2ac64f23005b5ea1044b39a13890f35b94eb826ab33bb6054a49",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFbA",
+      "status": "REGISTERED_DRAFT_ROUTE_IN_REVIEW",
+      "note": "Пакет описывает выбор одной работы по элементу 4; не заменяет проверку конкретного произведения и культурного контекста."
+    },
+    "foreignLiterature": {
+      "id": "PROPOSED.LIT11.FOREIGN.LITERATURE.GENRE_ROUTES",
+      "title": "Зарубежная литература XX века: проза, поэзия и драматургия",
+      "version": "0.1.0",
+      "contentCodes": [
+        "5.1",
+        "5.2",
+        "5.3"
+      ],
+      "sourcePackage": "SLOVO_GPT3_RU11_foreign_literature_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_foreign_literature_module_v0.1.0.zip",
+      "size": 13737,
+      "dropboxContentHash": "81627d8e29f320737829711940acdd7c47d72b5e0444996ec0ce54d191ba2c08",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFbQ",
+      "status": "REGISTERED_DRAFT_ROUTE_IN_REVIEW",
+      "note": "Покрывает жанровые маршруты и минимумы выбора 5.1–5.3; не означает отдельный анализ каждого конкретного произведения/перевода."
+    }
+  },
+  "crossCuttingModules": {
+    "historicalMemory": {
+      "id": "PROPOSED.LIT11.HISTORICAL_MEMORY.WAR_REPRESENTATION",
+      "title": "Историческая память и художественное изображение Великой Отечественной войны",
+      "version": "0.1.0",
+      "relatedContentCodes": [
+        "2.13",
+        "2.14",
+        "2.15",
+        "2.16",
+        "2.17"
+      ],
+      "sourcePackage": "SLOVO_GPT3_RU11_historical_memory_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_historical_memory_module_v0.1.0.zip",
+      "size": 13545,
+      "dropboxContentHash": "d8f3b2879de2795ce15baee589205755e74de4930e0244278763548fc9ded73c",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFbg",
+      "status": "AVAILABLE_CROSS_CUTTING_DRAFT"
+    },
+    "comparativeLiteratureFilm": {
+      "id": "PROPOSED.LIT11.COMPARATIVE.PLATONOV_BRADBURY_TRUFFAUT",
+      "title": "Платонов, Брэдбери и киноинтерпретация Трюффо",
+      "version": "0.1.0",
+      "subjectResultCode": "10",
+      "relatedContentCodes": [
+        "2.11",
+        "5.1"
+      ],
+      "additionalFederalHours": 0,
+      "sourcePackage": "SLOVO_GPT3_RU11_comparative_literature_film_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_comparative_literature_film_module_v0.1.0.zip",
+      "size": 20850,
+      "dropboxContentHash": "769a39a21873233e1570f9b4070a9d8d1bbe16c10d40d4008be0a687eb6b596d",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAF6Q",
+      "status": "REGISTERED_DRAFT_CROSS_TOPIC_IN_REVIEW",
+      "note": "Поддерживает одно интегрированное сопоставление; не является индивидуальным предметным модулем Платонова или Брэдбери и не закрывает результат 10 за весь курс."
+    }
+  },
+  "courseEvidenceModules": {
+    "expressiveReading": {
+      "id": "LIT11.COURSE.RESULT8.EXPRESSIVE_READING_LEDGER",
+      "subjectResultCode": "8",
+      "minimumDistinctWorksOrFragments": 10,
+      "version": "0.1.1",
+      "sourcePackage": "SLOVO_GPT3_RU11_expressive_reading_tracker_v0.1.1.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_expressive_reading_tracker_v0.1.1.zip",
+      "size": 12336,
+      "dropboxContentHash": "9d4019a88c01ecf10f6d4f668e1ad6d58ef64b625cf5303d6c8982c2c4a06b9a",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAF6A",
+      "status": "REGISTERED_DRAFT_COURSE_EVIDENCE_IN_REVIEW",
+      "note": "Считает разные произведения/самостоятельные фрагменты с локатором и учительской верификацией; не доказывает освоение результата 8 без реальных записей."
+    },
+    "subjectResult10Ledger": {
+      "id": "LIT11.COURSE.RESULT10.COMPARATIVE_EVIDENCE_LEDGER",
+      "subjectResultCode": "10",
+      "version": "0.1.0",
+      "sourcePackage": "SLOVO_GPT3_RU11_subject_result_10_ledger_v0.1.0.zip",
+      "path": "11_КЛАСС/03_ДИАГНОСТИКА_И_РЕЕСТРЫ/SLOVO_GPT3_RU11_subject_result_10_ledger_v0.1.0.zip",
+      "size": 9859,
+      "dropboxContentHash": "9cd5dec2894763d74ef1bd80f1ad6ba10644a266949faf038bfa8853b58f8e5f",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAF6g",
+      "status": "REGISTERED_DRAFT_COURSE_EVIDENCE_IN_REVIEW",
+      "note": "Накопительный учёт требует самостоятельного сравнения двух литературных работ и художественной интерпретации в другом виде искусства; числовой норматив записей не задан."
+    },
+    "sourceResearchResult13": {
+      "id": "LIT11.COURSE.RESULT13.SOURCE_RESEARCH_PORTFOLIO",
+      "subjectResultCode": "13",
+      "version": "0.1.0",
+      "sourcePackage": "SLOVO_GPT3_RU11_result13_source_research_portfolio_v0.1.0.zip",
+      "path": "11_КЛАСС/03_ДИАГНОСТИКА_И_РЕЕСТРЫ/SLOVO_GPT3_RU11_result13_source_research_portfolio_v0.1.0.zip",
+      "size": 12583,
+      "dropboxContentHash": "bfd911d36e1bbdb51032e49b1c20cc1b391d5879028aa525ae689a9f50a0ce44",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAF_g",
+      "status": "REGISTERED_DRAFT_COURSE_EVIDENCE_IN_REVIEW",
+      "normativeNumericThreshold": null,
+      "note": "Курсовой портфель фиксирует самостоятельный поиск, отбор, оценку и использование информационных источников, медиапространства и библиотечных систем. Регистрация пакета не доказывает освоение результата: нужны реальные работы ученика и человеческая проверка."
+    }
+  },
+  "contentSpecificModules": {
+    "1.3": {
+      "id": "PROPOSED.LIT11.GORKY.STORY_AND_DRAMA.POETIC_WORLD",
+      "title": "М. Горький. Один рассказ по выбору и пьеса «На дне»",
+      "version": "0.1.1",
+      "hours": 5,
+      "sourcePackage": "SLOVO_GPT3_RU11_gorky_story_drama_module_v0.1.1.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_gorky_story_drama_module_v0.1.1.zip",
+      "size": 15542,
+      "dropboxContentHash": "c65e06c8ce8b9a64b3fe8174109f3eae2b1640ba80b97631b247d57ddeea3cc9",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGAQ",
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "note": "Один рассказ выбирается в соответствии с ФРП; пьеса «На дне» предусмотрена отдельно. Примеры рассказов не являются закрытым обязательным списком. Пять часов тематического планирования учитывают основные уроки 5–9; занятие по подготовке сочинения и резервный урок из поурочного плана учитываются в дополнительных блоках развития речи/резерва, не добавляются к пяти часам."
+    },
+    "2.14": {
+      "id": "PROPOSED.LIT11.FADEEV.YOUNG_GUARD",
+      "title": "А.А. Фадеев. «Молодая гвардия»",
+      "version": "0.1.0",
+      "hours": 2,
+      "sourcePackage": "SLOVO_GPT3_RU11_fadeyev_young_guard_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_fadeyev_young_guard_module_v0.1.0.zip",
+      "size": 17301,
+      "dropboxContentHash": "52433a1e4d43872fb79511bc47b7e587ce69ff0c583cc0ddec24e83b13e609af",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFcA",
+      "status": "REGISTERED_DRAFT_IN_REVIEW"
+    },
+    "2.15": {
+      "id": "PROPOSED.LIT11.BOGOMOLOV.MOMENT_OF_TRUTH",
+      "title": "В.О. Богомолов. «В августе сорок четвертого»",
+      "version": "0.1.0",
+      "hours": 1,
+      "sourcePackage": "SLOVO_GPT3_RU11_bogomolov_moment_of_truth_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_bogomolov_moment_of_truth_module_v0.1.0.zip",
+      "size": 19082,
+      "dropboxContentHash": "28fc0959d509cdfff02e1044030a1ae17b2045131c9b678b85ff09ca46ec83b7",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFbw",
+      "status": "REGISTERED_DRAFT_IN_REVIEW"
+    },
+    "2.16": {
+      "id": "PROPOSED.LIT11.WAR_POETRY.HISTORICAL_MEMORY",
+      "title": "Поэзия о Великой Отечественной войне",
+      "version": "0.1.0",
+      "hours": 2,
+      "sourcePackage": "SLOVO_GPT3_RU11_wartime_poetry_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_wartime_poetry_module_v0.1.0.zip",
+      "size": 21232,
+      "dropboxContentHash": "3c7046bf54734ddc0df2153bbf6b8b31defb9b8eaffd2f871b636a4cf879229e",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFwA",
+      "status": "REGISTERED_DRAFT_IN_REVIEW"
+    },
+    "2.17": {
+      "id": "PROPOSED.LIT11.WAR_DRAMA.STAGE_ACTION",
+      "title": "Драматургия о Великой Отечественной войне",
+      "version": "0.1.0",
+      "hours": 1,
+      "sourcePackage": "SLOVO_GPT3_RU11_wartime_drama_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_wartime_drama_module_v0.1.0.zip",
+      "size": 18613,
+      "dropboxContentHash": "fb4a9498a5d7f7a508dc2627d92c981d72ca688cf46bca62a118418c02c781ab",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFxw",
+      "status": "REGISTERED_DRAFT_IN_REVIEW"
+    },
+    "2.18": {
+      "id": "PROPOSED.LIT11.PASTERNAK.POETIC_WORLD",
+      "title": "Б.Л. Пастернак. Стихотворения",
+      "version": "0.1.0",
+      "hours": 3,
+      "sourcePackage": "SLOVO_GPT3_RU11_pasternak_poetry_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_pasternak_poetry_module_v0.1.0.zip",
+      "size": 20042,
+      "dropboxContentHash": "cdba36ff0858c896c2266a501a385c45ad5a851cd04cb9a222e33c79f3ebdaec",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFyw",
+      "status": "REGISTERED_DRAFT_IN_REVIEW"
+    },
+    "2.19": {
+      "id": "PROPOSED.LIT11.SOLZHENITSYN.HISTORY_AND_TESTIMONY",
+      "title": "А.И. Солженицын. Произведения",
+      "version": "0.1.0",
+      "hours": 2,
+      "sourcePackage": "SLOVO_GPT3_RU11_solzhenitsyn_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_solzhenitsyn_module_v0.1.0.zip",
+      "size": 20333,
+      "dropboxContentHash": "2684d693ddd53be70bca34100df266799274d2eb6c040962f7c43d04a0a5e828",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFzQ",
+      "status": "REGISTERED_DRAFT_IN_REVIEW"
+    },
+    "2.20": {
+      "id": "PROPOSED.LIT11.SHUKSHIN.MORAL_QUEST_AND_CHARACTER",
+      "title": "В.М. Шукшин. Рассказы",
+      "version": "0.1.0",
+      "hours": 2,
+      "sourcePackage": "SLOVO_GPT3_RU11_shukshin_stories_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_shukshin_stories_module_v0.1.0.zip",
+      "size": 23072,
+      "dropboxContentHash": "943d65e0b52bbc2e90661e982f68be68e3228bbf772ba40506a4832d15fa663f",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAFzg",
+      "status": "REGISTERED_DRAFT_IN_REVIEW"
+    },
+    "2.21": {
+      "id": "PROPOSED.LIT11.RASPUTIN.MEMORY_VILLAGE_AND_ECO_ETHICS",
+      "title": "В.Г. Распутин. Рассказы и повести",
+      "version": "0.1.0",
+      "hours": 2,
+      "sourcePackage": "SLOVO_GPT3_RU11_rasputin_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_rasputin_module_v0.1.0.zip",
+      "size": 22470,
+      "dropboxContentHash": "48cbd05b18750636fde1acddb0d571b34cf384dfc3227295cb51b0a142869fb8",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAF4Q",
+      "status": "REGISTERED_DRAFT_IN_REVIEW"
+    },
+    "2.22": {
+      "id": "PROPOSED.LIT11.RUBTSOV.HOMELAND_LYRIC",
+      "title": "Н.М. Рубцов. Стихотворения",
+      "version": "0.1.0",
+      "hours": 2,
+      "sourcePackage": "SLOVO_GPT3_RU11_rubtsov_poetry_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_rubtsov_poetry_module_v0.1.0.zip",
+      "size": 19902,
+      "dropboxContentHash": "140f2befaddc2b0b02b303d663f1462f62ad10693b4aadf3adf6af3b74c08050",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAF4A",
+      "status": "REGISTERED_DRAFT_IN_REVIEW"
+    },
+    "2.23": {
+      "id": "PROPOSED.LIT11.BRODSKY.MEMORY_AND_POETIC_LANGUAGE",
+      "title": "И.А. Бродский. Стихотворения",
+      "version": "0.1.3",
+      "hours": 3,
+      "sourcePackage": "SLOVO_GPT3_RU11_brodsky_poetry_module_v0.1.3.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_brodsky_poetry_module_v0.1.3.zip",
+      "size": 36522,
+      "dropboxContentHash": "7e3f1ff3b0bc5e08bc779977903540354fa378f09f456aed38a06057a36c5a46",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAF5g",
+      "status": "REGISTERED_DRAFT_IN_REVIEW"
+    },
+    "2.2": {
+      "id": "PROPOSED.LIT11.BLOCK.POETIC_WORLD_AND_TWELVE",
+      "title": "А.А. Блок. Не менее трёх стихотворений по выбору и поэма «Двенадцать»",
+      "version": "0.1.0",
+      "hours": 4,
+      "sourcePackage": "SLOVO_GPT3_RU11_blok_poetry_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_blok_poetry_module_v0.1.0.zip",
+      "size": 19899,
+      "dropboxContentHash": "d9645591bde46819c8a6c52f798a86e2fae0f8dd1dbfe9d83eb2741f62495f02",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGAw",
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "minimumPoems": 3,
+      "requiredLongWork": "«Двенадцать»",
+      "examplesAreClosedList": false,
+      "coreLessonNumbers": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "relatedSpeechLesson": {
+        "lesson": 31,
+        "countedInThematicHours": false,
+        "classification": "CROSS_SECTION_DEVELOPMENT_OF_SPEECH"
+      },
+      "note": "Четыре тематических часа: не менее трёх стихотворений по выбору и поэма «Двенадцать». Поурочная подготовка сочинения на уроке 31 связана с Блоком, Маяковским и Есениным совместно и относится к развитию речи; она не добавляется к четырём часам элемента 2.2. Примеры ФРП не закрывают выбор."
+    },
+    "2.3": {
+      "id": "PROPOSED.LIT11.MAYAKOVSKY.POETIC_INNOVATION_AND_CLOUD",
+      "title": "В.В. Маяковский. Не менее трёх стихотворений по выбору и поэма «Облако в штанах»",
+      "version": "0.1.0",
+      "hours": 4,
+      "sourcePackage": "SLOVO_GPT3_RU11_mayakovsky_poetry_module_v0.1.0.zip",
+      "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_mayakovsky_poetry_module_v0.1.0.zip",
+      "size": 21388,
+      "dropboxContentHash": "39622655f49c51c31453814ec7811db662154b941e60dcfb0aae3f4cc90ea018",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGBQ",
+      "status": "REGISTERED_DRAFT_IN_REVIEW",
+      "minimumPoems": 3,
+      "requiredLongWork": "«Облако в штанах»",
+      "examplesAreClosedList": false,
+      "coreLessonNumbers": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "relatedSpeechLesson": {
+        "lesson": 31,
+        "countedInThematicHours": false,
+        "classification": "CROSS_SECTION_DEVELOPMENT_OF_SPEECH",
+        "note": "Совместная подготовка сочинения по Блоку, Маяковскому и Есенину; не добавляется к четырём тематическим часам элемента 2.3."
+      },
+      "sourceReview": {
+        "secondarySourcesReviewed": true,
+        "notes": "История четырёхчастной композиции, цензурных ограничений и публикации; исследовательские трактовки подзаголовка «Отрывок из трагедии» рассматриваются как альтернативные перспективы, не как единственный допустимый ключ."
+      },
+      "note": "Четыре тематических часа: минимум три стихотворения по выбору и поэма «Облако в штанах». Примеры ФРП не закрывают выбор. Урок 31 — сквозная подготовка сочинения по Блоку, Маяковскому и Есенину, учитывается как развитие речи, а не как пятый час."
+    }
+  }
+}

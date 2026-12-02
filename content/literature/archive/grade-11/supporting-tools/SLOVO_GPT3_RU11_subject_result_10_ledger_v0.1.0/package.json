@@ -1,0 +1,12 @@
+{
+  "name": "slovo-gpt3-ru11-subject-result-10-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence ledger for grade 11 course-level literature subject result 10",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check src/grade11SubjectResult10Ledger.js && node --check tests/grade11SubjectResult10Ledger.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,32 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_subject_result_10_ledger",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "subjectResultCode": "10",
+  "resultScope": "COURSE_LEVEL",
+  "status": "DRAFT / IN_REVIEW",
+  "schemaVersion": "1.0.0",
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11SubjectResult10Ledger.js",
+    "tests/grade11SubjectResult10Ledger.test.mjs",
+    "docs/RU11-subject-result-10-ledger.md",
+    "data/ledger-template.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {"status": "pending", "passed": 0, "failed": 0},
+  "privacyPolicy": "Opaque learnerRef only. Do not store student names, contact details, birth dates, full literary texts, long quotations, raw audio or video.",
+  "importantBoundary": "The ledger organizes course-level evidence; it never automatically marks subject result 10 as achieved. No numeric mastery threshold is prescribed by the FPR.",
+  "openChecks": [
+    "External methodical review of evidence schema and six-dimension rubric",
+    "Cross-GPT alignment of candidate skill IDs",
+    "Confirm data minimization and retention rules for the deployed SLOVO platform",
+    "Pilot with teachers and test record workflows"
+  ]
+}
