@@ -125,9 +125,9 @@
     "gradeCards": [
       {
         "grade": 5,
-        "totalTheoryCards": 106,
+        "totalTheoryCards": 110,
         "sourceLinkedCards": 66,
-        "otherCards": 40,
+        "otherCards": 44,
         "exercises": 0
       },
       {
@@ -160,9 +160,9 @@
       }
     ],
     "totals": {
-      "totalTheoryCards": 385,
+      "totalTheoryCards": 389,
       "sourceLinkedCards": 277,
-      "otherCards": 108,
+      "otherCards": 112,
       "exercises": 0
     },
     "note": "Число sourceLinkedCards означает наличие библиографической ссылки в src. Это не показатель исчерпывающего изложения параграфов и не экспертная проверка содержания. Карточки без ссылки на данный учебник не считаются переносом из него."
