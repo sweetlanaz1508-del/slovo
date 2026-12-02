@@ -19,5 +19,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check JavaScript syntax
+        run: |
+          node --check public/app.js
+          node --check public/views-base.js
+          node --check src/base.js
+          node --check src/repo.js
+          node --check src/library.js
+          node --check src/methodicImport.js
       - name: Run automated tests
         run: npm test

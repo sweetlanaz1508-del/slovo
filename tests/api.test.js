@@ -270,5 +270,8 @@ test('литература и литературное чтение доступ
     assert.equal(plan.status, 200);
     assert.equal(plan.data.grade, grade);
     assert.equal(plan.data.subject, 'literature');
+    assert.ok(Array.isArray(plan.data.contentElements));
+    assert.ok(plan.data.contentElements.length > 0);
+    assert.ok(Array.isArray(plan.data.readerSkills));
   }
 });
