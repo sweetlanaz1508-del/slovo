@@ -431,6 +431,16 @@
       "fragments": 116,
       "revision": 34,
       "status": "full text package recovered; original Paper container and separate module register unavailable; DRAFT; rights unknown"
+    },
+    {
+      "file": "content/russian/gpt-1/history/shared-methodology-core-5-11-gpt1-extract.md",
+      "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAABaQ",
+      "title": "METHODOLOGY — МЕТОДИЧЕСКОЕ ЯДРО 5–11 (GPT-1 relevant excerpt)",
+      "originalCharacters": 147883,
+      "extractedOriginalLines": "1-817",
+      "extractedCharacters": 127826,
+      "boundary": "immediately before first explicit GPT-2 integration-control section (source line 818)",
+      "status": "historical source extract; contains additional/overlapping RU5 drafts and general 5–11 architecture; not canonical or approved"
     }
   ],
   "legacyImporterCandidate": {
@@ -588,5 +598,25 @@
       }
     ],
     "note": "Only the three diagnostic specifications were retrievable in current Dropbox. The other nine filenames are recorded by the source registry but were not found through exact-name search."
+  },
+  "sharedMethodologySource": {
+    "dropboxId": "id:GeLKtLAWXVIAAAAAAAABaQ",
+    "title": "METHODOLOGY — МЕТОДИЧЕСКОЕ ЯДРО 5–11.paper",
+    "totalLines": 987,
+    "gpt1RelevantExtract": {
+      "githubPath": "content/russian/gpt-1/history/shared-methodology-core-5-11-gpt1-extract.md",
+      "originalLines": [
+        1,
+        817
+      ],
+      "characters": 127826
+    },
+    "excludedFromGpt1Migration": {
+      "originalLines": [
+        818,
+        987
+      ],
+      "reason": "begins explicit GPT-2 integration-control and class 7–9 work; keep for GPT-2 stage"
+    }
   }
 }
