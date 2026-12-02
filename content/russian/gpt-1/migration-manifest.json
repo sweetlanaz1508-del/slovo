@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "assistant": "GPT-1",
   "scope": "Grades 4–6 Russian-language methodology; literature-specific GPT-1 materials not identified in the accessible inventory.",
   "packages": [
@@ -346,6 +346,23 @@
       "title": "06_ТЗ_GPT1_МЕТОДИКА.pdf",
       "chars": 8142,
       "status": "text extracted and preserved; extraction contains replacement glyphs in numbered-list markers; original remains in Dropbox"
+    },
+    {
+      "file": "content/russian/gpt-1/grade-04/methodic-package-draft-v0.1.json",
+      "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAAR4g",
+      "title": "grade-04.json",
+      "characters": 79358,
+      "fragments": 42,
+      "status": "full text package recovered; original Paper container unavailable; DRAFT / IN_REVIEW; rights unknown"
+    },
+    {
+      "file": "content/russian/gpt-1/grade-05/methodic-package-draft-rev34.json",
+      "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAAR5A",
+      "title": "grade-05.json",
+      "characters": 147701,
+      "fragments": 116,
+      "revision": 34,
+      "status": "full text package recovered; original Paper container and separate module register unavailable; DRAFT; rights unknown"
     }
   ],
   "legacyImporterCandidate": {
@@ -368,5 +385,53 @@
       "test/importer.test.js",
       "sql/schema.sql"
     ]
-  }
+  },
+  "methodicContentPackages": [
+    {
+      "fileName": "grade-04.json",
+      "dropboxFileIds": [
+        "id:GeLKtLAWXVIAAAAAAAAR4g",
+        "id:GeLKtLAWXVIAAAAAAAAHUQ"
+      ],
+      "dropboxPaths": [
+        "/SLOVO — разработка/01 — Код платформы/content/methodic-packages/grade-04.json",
+        "/Репетиторская платформа/07_Разработка кода платформы/Единая база разработки платформы/01_Основной проект/SLOVO/platform/content/methodic-packages/grade-04.json"
+      ],
+      "characters": 79358,
+      "fragmentCount": 42,
+      "topic": "RU4-VERB-CONJ — спряжение глаголов и безударные личные окончания",
+      "rightsStatus": "unknown",
+      "workflowStatus": "DRAFT / IN_REVIEW",
+      "githubPath": "content/russian/gpt-1/grade-04/methodic-package-draft-v0.1.json",
+      "copyValidation": "two Dropbox copies are byte-identical; JSON.parse succeeded; runtime import and subject review not run"
+    },
+    {
+      "fileName": "grade-05.json",
+      "dropboxFileIds": [
+        "id:GeLKtLAWXVIAAAAAAAAR5A",
+        "id:GeLKtLAWXVIAAAAAAAAHVg"
+      ],
+      "dropboxPaths": [
+        "/SLOVO — разработка/01 — Код платформы/content/methodic-packages/grade-05.json",
+        "/Репетиторская платформа/07_Разработка кода платформы/Единая база разработки платформы/01_Основной проект/SLOVO/platform/content/methodic-packages/grade-05.json"
+      ],
+      "characters": 147701,
+      "fragmentCount": 116,
+      "edition": "GPT1_RU5_METHODIC_CORE_v0_1, ревизия 34",
+      "topicCodes": [
+        "RU5-GEN",
+        "RU5-HOM",
+        "RU5-SENT-EXT",
+        "RU5-SENT-TYPE",
+        "RU5-PHRASE",
+        "RU5-SYN",
+        "RU5-COMPLEX",
+        "RU5-APPEAL"
+      ],
+      "rightsStatus": "unknown",
+      "workflowStatus": "DRAFT",
+      "githubPath": "content/russian/gpt-1/grade-05/methodic-package-draft-rev34.json",
+      "copyValidation": "two Dropbox copies are byte-identical; JSON.parse succeeded; runtime import and subject review not run"
+    }
+  ]
 }
