@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "moduleId": "PROPOSED.RU11.FINAL_CONTROL.ANNUAL_OUTCOME_EVIDENCE",
+  "grade": 11,
+  "subject": "russian_language",
+  "status": "DRAFT / IN_REVIEW",
+  "integrationStatus": "NOT_INTEGRATED",
+  "hours": 5,
+  "subjectResults": [
+    { "code": "1.1", "evidenceTasks": ["E1"] },
+    { "code": "1.2", "evidenceTasks": ["E1"] },
+    { "code": "2.1.1", "evidenceTasks": ["E2"] },
+    { "code": "2.1.2", "evidenceTasks": ["E2"] },
+    { "code": "2.1.3", "evidenceTasks": ["E2"] },
+    { "code": "2.1.4", "evidenceTasks": ["E2"] },
+    { "code": "2.2.1", "evidenceTasks": ["E3"] },
+    { "code": "2.2.2", "evidenceTasks": ["E3"] },
+    { "code": "2.2.3", "evidenceTasks": ["E3"] },
+    { "code": "3.1", "evidenceTasks": ["E4"] },
+    { "code": "3.2", "evidenceTasks": ["E4"] },
+    { "code": "3.3", "evidenceTasks": ["E4", "E5"] },
+    { "code": "3.4", "evidenceTasks": ["E4", "E5"] }
+  ],
+  "boundaries": [
+    "Five hours of final control remain distinct from the six-hour revision block.",
+    "The 150-word threshold applies to the FWP essay requirement, not every response.",
+    "No federal scoring scale or universal cut score is invented.",
+    "Do not import EGE-only codifier identifiers into the school result matrix."
+  ]
+}

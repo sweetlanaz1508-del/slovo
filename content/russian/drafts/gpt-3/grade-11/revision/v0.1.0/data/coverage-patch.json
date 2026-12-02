@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "moduleId": "PROPOSED.RU11.REVISION.PREREQUISITES_AND_TRANSFER",
+  "grade": 11,
+  "subject": "russian_language",
+  "status": "DRAFT / IN_REVIEW",
+  "integrationStatus": "NOT_INTEGRATED",
+  "hours": 6,
+  "recommendedDistribution": { "beginningOfYear": 2, "endOfYear": 4 },
+  "subjectResultCodes": [],
+  "contentElementCodes": [],
+  "linkedPackages": [
+    "SLOVO_GPT3_RU10_orthography_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_language_ecology_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_syntax_norms_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_punctuation_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_functional_stylistics_module_v0.1.0.zip"
+  ],
+  "limitations": [
+    "Do not invent federal result or content codes for a revision block.",
+    "A revision attempt does not replace independent end-of-course control.",
+    "Do not treat the five final-control hours as part of this six-hour revision module."
+  ]
+}

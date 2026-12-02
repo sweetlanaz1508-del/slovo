@@ -1,0 +1,11 @@
+{
+  "schemaVersion":"1.0.0",
+  "patchId":"GPT3.RU11.COVERAGE.PUNCTUATION.3_1_TO_3_9",
+  "developer":"GPT-3",
+  "grade":11,
+  "subject":"russian_language",
+  "module":{"package":"SLOVO_GPT3_RU11_punctuation_module_v0.1.0","moduleId":"PROPOSED.RU11.PUNCTUATION.SYSTEM_ANALYSIS_EDITING","status":"DRAFT / IN_REVIEW","integrationStatus":"NOT_INTEGRATED"},
+  "normativeTraceability":{"thematicPlan":{"codes":["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9"],"hours":17,"printedPages":[54,58]},"subjectResults":{"codes":["2.2.1","2.2.2","2.2.3"],"printedPages":[81,84]},"contentElements":{"codes":["2.2.1","2.2.2","2.2.3","2.2.4","2.2.5","2.2.6","2.2.7","2.2.8","2.2.9","2.2.10","2.2.11","2.2.12"],"printedPages":[81,84]},"codeLayersAreDistinct":true},
+  "coverageMeaning":"A draft 17-hour punctuation module has structured methodical fields and diagnostic actions. The artifact does not establish student mastery, expert approval or course integration.",
+  "openChecks":["subject expert review of examples and permissible variants","candidate skill ID comparison with common GPT-1 skill library","reference source selection for the teaching context","classroom piloting"]
+}

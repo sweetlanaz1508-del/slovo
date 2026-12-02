@@ -1,0 +1,46 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_revision_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "russian_language",
+  "level": "basic",
+  "status": "DRAFT / IN_REVIEW",
+  "moduleId": "PROPOSED.RU11.REVISION.PREREQUISITES_AND_TRANSFER",
+  "hours": 6,
+  "normativeSource": {
+    "title": "ФРП СОО «Русский язык», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_russkij-yazyk_10_11.pdf",
+    "printedPage": 49,
+    "recommendedDistribution": {
+      "beginningOfYear": 2,
+      "endOfYear": 4
+    }
+  },
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 10,
+    "failed": 0
+  },
+  "linkedModules": [
+    "SLOVO_GPT3_RU10_orthography_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_language_ecology_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_syntax_norms_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_punctuation_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_functional_stylistics_module_v0.1.0.zip"
+  ],
+  "boundaries": {
+    "revisionHours": 6,
+    "separateFinalControlHours": 5,
+    "notSummativeFinalControl": true
+  },
+  "openQuestions": [
+    "Review diagnostic and parallel-form content with subject expert",
+    "Check linked skill IDs against common GPT-1 library",
+    "Pilot start-of-year and end-of-year cycles",
+    "Agree data retention and learner evidence rules"
+  ]
+}
