@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.11.PLATONOV_ONE_WORK",
+  "developer": "GPT-3",
+  "baseIndex": {
+    "package": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+    "version": "0.1.11",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGCg",
+    "dropboxContentHash": "a8a0730715664e2d2747cc34695e80f16567ae5601549ed8988ae48f4b44a456"
+  },
+  "requiresPriorPatch": {
+    "patchId": "GPT3.LIT11.COVERAGE.2.10.BULGAKOV",
+    "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.10_v0.1.12.zip",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGFQ",
+    "dropboxContentHash": "d01af589f30926fc07d4a297022b42a2fa398aaa75657449643ce3960badc53e"
+  },
+  "registryPath": "data/package-registry.json",
+  "operation": "ADD_CONTENT_SPECIFIC_MODULE",
+  "contentCode": "2.11",
+  "module": {
+    "id": "PROPOSED.LIT11.PLATONOV.ONE_WORK.UTOPIA_HERO_PATHOS_LANGUAGE",
+    "title": "А.П. Платонов. Одно произведение по выбору",
+    "version": "0.1.0",
+    "hours": 2,
+    "sourcePackage": "SLOVO_GPT3_RU11_platonov_one_work_module_v0.1.0.zip",
+    "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_platonov_one_work_module_v0.1.0.zip",
+    "size": 24240,
+    "dropboxContentHash": "2139db382ce7eab0823b08672e49ad3e10d614250d2559cc69e2061b2247b1d0",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGGA",
+    "status": "REGISTERED_DRAFT_IN_REVIEW",
+    "selectionRule": "ONE_WORK_ONLY",
+    "workOptions": [
+      "«В прекрасном и яростном мире»",
+      "«Котлован»",
+      "«Возвращение»",
+      "другое произведение А.П. Платонова в рамках ФРП"
+    ],
+    "examplesAreClosedList": false,
+    "requiredWorkCount": 1,
+    "bothNamedWorksRequired": false,
+    "numericPageOrChapterMinimum": null,
+    "coreLessonNumbers": [54, 55],
+    "coreMinutes": 120,
+    "note": "ФРП требует одно произведение по выбору и выделяет два тематических часа — уроки 54–55. Примеры открыты, числовой минимум страниц/глав не установлен. Три ветви — альтернативные маршруты, не три обязательных текста. Отдельный сравнительный модуль с Брэдбери не заменяет самостоятельную работу по выбранному произведению Платонова."
+  },
+  "expectedTotalsAfterPatch": {
+    "contentElements": 34,
+    "plannedContentHours": 83,
+    "crossSectionHours": 19,
+    "annualHours": 102,
+    "registeredDraftContentSpecificModules": 17,
+    "completedContentSpecificModules": 0,
+    "unregisteredContentSpecificModules": 17
+  },
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "builtOn": "2026-11-23"
+}

@@ -1,0 +1,36 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_literature_coverage_index_patch_2_11",
+  "version": "0.1.13",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "baseIndex": {
+    "package": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+    "version": "0.1.11",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGCg",
+    "dropboxContentHash": "a8a0730715664e2d2747cc34695e80f16567ae5601549ed8988ae48f4b44a456"
+  },
+  "requiresPriorPatch": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.10_v0.1.12.zip",
+  "addedContentCode": "2.11",
+  "registeredDraftModulesAfterPatch": 17,
+  "completedModulesAfterPatch": 0,
+  "unregisteredContentElementsAfterPatch": 17,
+  "contentElements": 34,
+  "plannedContentHours": 83,
+  "crossSectionHours": 19,
+  "annualHours": 102,
+  "status": "DRAFT / IN_REVIEW",
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "sourceModule": "SLOVO_GPT3_RU11_platonov_one_work_module_v0.1.0.zip",
+  "builtOn": "2026-11-23",
+  "testResult": {
+    "status": "passed",
+    "passed": 9,
+    "failed": 0
+  },
+  "sourceModuleDropboxFileId": "id:GeLKtLAWXVIAAAAAAAAGGA",
+  "sourceModuleDropboxContentHash": "2139db382ce7eab0823b08672e49ad3e10d614250d2559cc69e2061b2247b1d0"
+}

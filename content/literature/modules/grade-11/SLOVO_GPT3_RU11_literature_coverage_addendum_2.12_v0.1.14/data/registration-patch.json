@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.12.TVARDOVSKY_POETRY",
+  "developer": "GPT-3",
+  "baseIndex": {
+    "package": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+    "version": "0.1.11",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGCg",
+    "dropboxContentHash": "a8a0730715664e2d2747cc34695e80f16567ae5601549ed8988ae48f4b44a456"
+  },
+  "requiredPriorPatches": [
+    {
+      "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.10_v0.1.12.zip",
+      "contentCode": "2.10",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGFQ",
+      "dropboxContentHash": "d01af589f30926fc07d4a297022b42a2fa398aaa75657449643ce3960badc53e"
+    },
+    {
+      "package": "SLOVO_GPT3_RU11_literature_coverage_addendum_2.11_v0.1.13.zip",
+      "contentCode": "2.11",
+      "fileId": "id:GeLKtLAWXVIAAAAAAAAGGQ",
+      "dropboxContentHash": "9cd256daf793e54adfce8bfbb0db21850f808bc29195dca8481d98b76d8570d8"
+    }
+  ],
+  "registryPath": "data/package-registry.json",
+  "operation": "ADD_CONTENT_SPECIFIC_MODULE",
+  "contentCode": "2.12",
+  "module": {
+    "id": "PROPOSED.LIT11.TVARDOVSKY.MINIMUM_THREE_POEMS.MEMORY_AND_LYRIC_VOICE",
+    "title": "А.Т. Твардовский. Не менее трех стихотворений по выбору",
+    "version": "0.1.0",
+    "hours": 3,
+    "sourcePackage": "SLOVO_GPT3_RU11_tvardovsky_poetry_module_v0.1.0.zip",
+    "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_tvardovsky_poetry_module_v0.1.0.zip",
+    "size": 26585,
+    "dropboxContentHash": "c48d521292da6de0b486df516e00bb5815106aafde816ea0e95ea9cf4129d323",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGGg",
+    "status": "REGISTERED_DRAFT_IN_REVIEW",
+    "minimumPoems": 3,
+    "selectionRule": "AT_LEAST_THREE_POEMS",
+    "examplesAreClosedList": false,
+    "allPoemsMustBeMemorized": false,
+    "coreLessonNumbers": [56, 57, 58],
+    "coreDurationMinutes": 180,
+    "poemOptions": [
+      "«Вся суть в одном-единственном завете…»",
+      "«Памяти матери» / «В краю, куда их вывезли гуртом…»",
+      "«Я знаю, никакой моей вины…»",
+      "«Дробится рваный цоколь монумента...»",
+      "другие стихотворения А.Т. Твардовского в рамках ФРП"
+    ],
+    "cycleCountingRule": "If selecting the cycle «Памяти матери», record exact selected poems/parts and edition locators. Do not count the cycle title as four independent poems without text-by-text verification.",
+    "note": "The FWP minimum is at least three poems, not exactly three; examples are open. Expressive reading may include recitation by heart, but all selected poems do not have to be memorized. The module does not require a fixed page count or a closed set of titles."
+  },
+  "expectedTotalsAfterPatchSequence": {
+    "contentElements": 34,
+    "plannedContentHours": 83,
+    "crossSectionHours": 19,
+    "annualHours": 102,
+    "registeredDraftContentSpecificModules": 18,
+    "completedContentSpecificModules": 0,
+    "unregisteredContentSpecificModules": 16
+  },
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "patchKind": "REGISTRATION_DELTA_NOT_FULL_INDEX_REBUILD",
+  "builtOn": "2026-11-23"
+}

@@ -1,0 +1,68 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_brodsky_poetry_module",
+  "version": "0.1.1",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.BRODSKY.MEMORY_AND_POETIC_LANGUAGE",
+  "normativeElement": "2.23",
+  "planningElement": "2.23",
+  "status": "DRAFT / IN_REVIEW",
+  "builtOn": "2026-11-23",
+  "durationHours": 3,
+  "lessonNumbers": [
+    82,
+    83,
+    84
+  ],
+  "normativeMinimum": {
+    "poems": 3,
+    "selection": "At least three poems by I.A. Brodsky selected within the Federal Working Programme; examples are not a closed list."
+  },
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "planningPrintedPage": 90,
+    "codifierPrintedPage": 125
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11BrodskyPoetryModule.js",
+    "tests/grade11BrodskyPoetryModule.test.mjs",
+    "docs/RU11-brodsky-poetry-module.md",
+    "data/coverage-patch.json",
+    "data/selected-poem-source-audit.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "skillIds": [
+    "PROPOSED.LIT11.BRODSKY.LYRIC_SITUATION",
+    "PROPOSED.LIT11.BRODSKY.MEMORY_AND_PHILOSOPHY",
+    "PROPOSED.LIT11.BRODSKY.POETIC_FORM",
+    "PROPOSED.LIT11.BRODSKY.HISTORICAL_CONTEXT",
+    "PROPOSED.LIT11.BRODSKY.EXPRESSIVE_READING",
+    "META.SOURCE.CORROBORATE",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN"
+  ],
+  "copyrightPolicy": "No complete protected poems or long quotations embedded; teacher selects a legally accessible edition and records bibliographic metadata.",
+  "openQuestions": [
+    "Line-by-line mapping of exact subject-result codes to all diagnostic actions",
+    "Subject expert review of prompts, answer guidance, alternative interpretations and criteria",
+    "Skill ID comparison against the common GPT-1 library",
+    "Edition and rights verification for selected poems",
+    "Classroom piloting and threshold calibration",
+    "Integration into the grade 11 coverage index after review"
+  ],
+  "sourceAuditVersion": "0.1.0",
+  "testResult": {
+    "status": "pending_local_recheck",
+    "passed": 0,
+    "failed": 0
+  }
+}
