@@ -171,3 +171,4 @@ html[data-scheme="dark"] .sheet .row,html[data-scheme="dark"] .sheet .card,html[
 #hm-notices .small{font-size:14px}
 .ts-row small{font-size:13px;color:var(--sub)}
 .rg-fg{filter:drop-shadow(0 0 4px rgba(255,255,255,.6))}
+@media (max-width:640px){.w-hello p{border-radius:16px;padding:6px 14px;line-height:1.35}}
