@@ -253,7 +253,7 @@ test('карты литературы 7–11 классов открываютс
   const grade7 = await call('/api/base/literature/plan/7');
   assert.equal(grade7.status, 200);
   assert.equal(grade7.data.subject, 'literature');
-  assert.equal(grade7.data.status, 'DRAFT / IN_PROGRESS');
+  assert.equal(grade7.data.status, 'DRAFT / FWP_CONTENT_IMPORTED');
   const grade11 = await call('/api/base/literature/plan/11');
   assert.equal(grade11.status, 200);
   assert.equal(grade11.data.contentElementCount, 34);
