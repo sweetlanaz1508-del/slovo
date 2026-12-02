@@ -125,7 +125,7 @@ function allItems({ grade, q, subject } = {}) {
 }
 
 function literatureTopicItems(grade, q) {
-  const docs = grade ? [literaturePlanDoc(grade)].filter(Boolean) : [7, 8, 9, 10, 11].map(literaturePlanDoc).filter(Boolean);
+  const docs = grade ? [literaturePlanDoc(grade)].filter(Boolean) : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(literaturePlanDoc).filter(Boolean);
   const rows = [];
   for (const d of docs) {
     const entries = d.contentElements || (d.contentAxes || []).map((title, i) => ({ code: String(i + 1), title })) || [];
@@ -168,7 +168,7 @@ export function baseOverview({ subject = 'russian' } = {}) {
     for (const k of ['olymp', 'vpr']) if (it.block === k) blocks[k] = (blocks[k] || 0) + 1;
     if (it.exam) blocks[it.exam] = (blocks[it.exam] || 0) + 1;
   }
-  counts.curriculum = selectedSubject === 'literature' ? literatureTopicItems().length : topicRows().length;
+  counts.curriculum += selectedSubject === 'literature' ? literatureTopicItems().length : topicRows().length;
   return {
     subject: selectedSubject,
     sections: BASE_SECTIONS.map((s) => ({ ...s, count: counts[s.id] })),
@@ -186,8 +186,14 @@ export function baseCatalog({ section, grade, q, source, topic, purpose, unassig
   const selectedSubject = normalizeSubject(subject);
   if (section && !IDS.includes(section)) throw badRequest('Такого раздела нет');
   const curriculum = selectedSubject === 'literature' ? literatureTopicItems(grade, q) : topicItems(grade, q);
-  let items = section === 'curriculum' ? curriculum : allItems({ grade, q, subject: selectedSubject });
-  if (!section && !unassigned) items = [...curriculum, ...items];
+  const sourceItems = allItems({ grade, q, subject: selectedSubject });
+  let items;
+  if (section === 'curriculum') {
+    items = [...curriculum, ...sourceItems.filter((i) => i.section === 'curriculum')];
+  } else {
+    items = sourceItems;
+    if (!section && !unassigned) items = [...curriculum, ...sourceItems.filter((i) => i.section !== 'curriculum')];
+  }
   if (section && section !== 'curriculum') items = items.filter((i) => i.section === section);
   if (unassigned) items = items.filter((i) => !i.section);
   const has = (v, s) => String(v || '').toLowerCase().includes(String(s).toLowerCase());
