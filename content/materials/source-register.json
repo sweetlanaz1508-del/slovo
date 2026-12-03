@@ -731,7 +731,7 @@
       "onlineCopy": "https://files.sheba.spb.ru/shkola/ru5-didaktika-1982.htm",
       "sourceIndexPath": "content/materials/source-1982-grigoryan-didactic-grade-05.json",
       "sourceMapPath": "content/curriculum/source-maps/source-1982-grigoryan-didactic-grade-05.json",
-      "mappingCount": 14,
+      "mappingCount": 20,
       "rightsStatus": "unknown",
       "transferStatus": "structure-indexed-card-level-audit-pending",
       "exerciseAudit": {
@@ -774,7 +774,7 @@
           }
         ],
         "cardCount": null,
-        "note": "Первые пять карточек имеют подтверждённые заголовки и предварительные тематические связи; страницы не установлены. Полный список карточек и общий диапазон остаются неизвестными.",
+        "note": "Пять карточек §1.7, §1.8, §2.11, §2.12, §2.13 имеют подтверждённые заголовки и предварительные тематические связи; печатные страницы не установлены, полный перечень карточек не проверен.",
         "confirmedCardCount": 5
       }
     }
