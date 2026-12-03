@@ -262,9 +262,9 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1980-baranov.json",
       "mappingCount": 22,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-all-major-groups-subsection-indexed-with-documented-ocr-gaps-grade-06-major-ranges-indexed",
+      "transferStatus": "grade-05-complete-grade-06-opening-review-separated-major-ranges-indexed",
       "exerciseAudit": {
-        "status": "grade-05-complete-grade-06-major-ranges-indexed",
+        "status": "grade-05-complete-grade-06-paragraph-indexing-in-progress",
         "grades": [
           {
             "grade": 5,
@@ -284,16 +284,17 @@
           },
           {
             "grade": 6,
-            "status": "all-major-topic-and-final-review-ranges-indexed",
+            "status": "opening-material-and-grade-4-5-review-separated-paragraph-detail-in-progress",
             "groups": 11,
             "range": [
               548,
               888
-            ]
+            ],
+            "note": "В начале части VI класса отдельно выделены вводный блок №548–550 и повторение §§89–96, №551–573. Остальные крупные диапазоны прежнего индекса сохранены; детализация причастия и последующих глав выполняется по отдельным параграфам."
           }
         ],
         "remaining": "Early grade-5 ranges mapped by sections, not yet by every individual unit/skill.",
-        "note": "Историческая часть 5 класса издания 1980 года детализирована по параграфам во всех основных группах, включая итоговое повторение §§83–88. Остаются только OCR-локаторы без подтверждённых заголовков; часть 6 класса пока имеет групповые диапазоны.",
+        "note": "Историческая часть 5 класса детализирована полностью по параграфам; в части 6 класса начальные блоки №548–550 и №551–573 отделены друг от друга, далее продолжается параграфовая детализация.",
         "unresolved": [
           538,
           539,
