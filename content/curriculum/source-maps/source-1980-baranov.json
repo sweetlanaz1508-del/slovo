@@ -208,12 +208,257 @@
         15,
         26
       ],
-      "note": "Морфемы, производящая основа, способы образования слов, сложные слова, приставки и орфограммы корней/приставок.",
+      "note": "§§15–26 детализированы по параграфам и сопоставлены с современными блоками RU5-MORPH-01–09. §15 — повторение, §16–§26 — основные темы. №157–166 находятся в отдельном блоке повторения после §26 и отражены отдельно.",
       "exerciseRange": [
         83,
         166
       ],
-      "exerciseRangeConfidence": "first #83 at p38; last #166 before morphology/noun section p68"
+      "exerciseRangeConfidence": "first #83 at p38; last #166 before morphology/noun section p68",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 15,
+          "title": "Повторение изученного в IV классе",
+          "pages": [
+            38,
+            39
+          ],
+          "exercises": [
+            83,
+            89
+          ],
+          "alignment": "review-only",
+          "unitCodes": [
+            "RU5-REVIEW-02",
+            "RU5-MORPH-01",
+            "RU5-MORPH-02"
+          ],
+          "confidence": "§15 begins on p.38 with №83; §16 begins p.40 and the numbering proceeds through №89."
+        },
+        {
+          "paragraph": 16,
+          "title": "Однокоренные слова",
+          "pages": [
+            40,
+            43
+          ],
+          "exercises": [
+            90,
+            99
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-02",
+            "RU5-MORPH-03",
+            "RU5-MORPH-04"
+          ],
+          "confidence": "№90–99 are located under §16; §17 starts on p.44."
+        },
+        {
+          "paragraph": 17,
+          "title": "Буквы о и а в корне -кос-/-кас-",
+          "pages": [
+            44,
+            44
+          ],
+          "exercises": [
+            100,
+            101
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-03",
+            "RU5-MORPH-05",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "§17 begins on p.44; №100–101 are under the section before §18."
+        },
+        {
+          "paragraph": 18,
+          "title": "Буква о в корне -гор-/-гар-",
+          "pages": [
+            45,
+            46
+          ],
+          "exercises": [
+            102,
+            109
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-03",
+            "RU5-MORPH-05",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "№102 onward are in §18; §19 begins after №109 on p.47."
+        },
+        {
+          "paragraph": 19,
+          "title": "От чего и с помощью чего образуются слова",
+          "pages": [
+            47,
+            47
+          ],
+          "exercises": [
+            110,
+            114
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04"
+          ],
+          "confidence": "§19 starts on p.47 and ends before §20/№115."
+        },
+        {
+          "paragraph": 20,
+          "title": "Способы образования слов с помощью приставок и суффиксов",
+          "pages": [
+            48,
+            51
+          ],
+          "exercises": [
+            115,
+            120
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04"
+          ],
+          "confidence": "№115–120 are grouped under §20; §21 begins on p.52."
+        },
+        {
+          "paragraph": 21,
+          "title": "Буквы ы и и после приставок",
+          "pages": [
+            52,
+            52
+          ],
+          "exercises": [
+            121,
+            123
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-08",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "№121–123 are under §21; §22 begins after them on p.53."
+        },
+        {
+          "paragraph": 22,
+          "title": "Гласные в приставках пре- и при-",
+          "pages": [
+            53,
+            58
+          ],
+          "exercises": [
+            124,
+            137
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-08",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "№124–137 are in §22; §23 begins on p.58 after the dictation №137."
+        },
+        {
+          "paragraph": 23,
+          "title": "Образование слов путём сложения и слияния",
+          "pages": [
+            58,
+            59
+          ],
+          "exercises": [
+            138,
+            140
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04"
+          ],
+          "confidence": "№138–140 fall under §23; §24 begins with connecting vowels on p.59."
+        },
+        {
+          "paragraph": 24,
+          "title": "Соединительные о и е в сложных словах",
+          "pages": [
+            59,
+            60
+          ],
+          "exercises": [
+            141,
+            144
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "№141–144 fall under §24; §25 begins on p.61."
+        },
+        {
+          "paragraph": 25,
+          "title": "Сложносокращённые слова",
+          "pages": [
+            61,
+            62
+          ],
+          "exercises": [
+            145,
+            152
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "№145–152 are in §25; №151–152 precede §26, which begins on p.63."
+        },
+        {
+          "paragraph": 26,
+          "title": "Разбор слова по составу и словообразовательный разбор слова",
+          "pages": [
+            63,
+            65
+          ],
+          "exercises": [
+            153,
+            156
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-01",
+            "RU5-MORPH-04",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "§26 starts immediately after №152 on p.63; №153–156 occur under its explanation and end before the separate «Повторение» heading."
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение. Контрольные вопросы и задания по словообразованию",
+        "pages": [
+          65,
+          67
+        ],
+        "controlQuestions": {
+          "pageStart": 65,
+          "pageEnd": 66
+        },
+        "exercises": [
+          157,
+          166
+        ],
+        "alignment": "review-only",
+        "unitCodes": [
+          "RU5-REVIEW-02",
+          "RU5-MORPH-04",
+          "RU5-MORPH-05",
+          "RU5-MORPH-06",
+          "RU5-MORPH-08",
+          "RU5-MORPH-09"
+        ],
+        "confidence": "The separate «Повторение. Контрольные вопросы и задания» heading follows №156; №157–166 are printed before §27 starts on p.68."
+      }
     },
     {
       "targetGrade": 5,
@@ -709,7 +954,8 @@
     "Групповой диапазон упражнений не распределяется автоматически по каждой подтеме; для точной привязки необходима проверка конкретных номеров.",
     "Материалы review-only используются для повторения и диагностики, а не как новое объяснение.",
     "Дословные тексты правил и упражнений не включены; права на массовое воспроизведение в публичном GitHub не подтверждены.",
-    "Для издания 1980 года §9 «Стили речи» (упражнения №39–41) отделён от повторения IV класса (№4–38). Лексический раздел начинается с §10, а не с §9, и размечен до §§10–14."
+    "Для издания 1980 года §9 «Стили речи» (упражнения №39–41) отделён от повторения IV класса (№4–38). Лексический раздел начинается с §10, а не с §9, и размечен до §§10–14.",
+    "Для издания 1980 года упражнения §15–§26 разнесены по параграфам. Отдельное повторение с контрольными вопросами и заданиями №157–166 следует после §26 и не включается в его диапазон №153–156."
   ],
   "historicalToModernRouting": [
     {
@@ -783,7 +1029,7 @@
   ],
   "exerciseAudit": {
     "grade5": {
-      "status": "opening-review-and-lexis-subsections-indexed",
+      "status": "opening-review-lexis-and-word-formation-subsections-indexed",
       "overallRange": [
         1,
         547
@@ -839,7 +1085,11 @@
             38,
             67
           ],
-          "confidence": "first/last at section boundaries"
+          "confidence": "Paragraph-level ranges №83–156; separate review №157–166 after §26.",
+          "paragraphs": [
+            15,
+            26
+          ]
         },
         {
           "group": "Имя существительное",
@@ -914,7 +1164,7 @@
           "confidence": "first #525 at §83; last #547 before VI class"
         }
       ],
-      "note": "Групповые диапазоны №1–547 закрывают 5 класс без пропусков и пересечений; вводные упражнения и повторение разделены отдельно. Это навигационные локаторы, не полный импорт условий заданий. §9 «Стили речи» (№39–41) отделён от повторения IV класса (№4–38); лексика §§10–14 размечена по каждому параграфу.",
+      "note": "Групповые диапазоны №1–547 закрывают 5 класс без пропусков и пересечений; вводные упражнения и повторение разделены отдельно. Это навигационные локаторы, не полный импорт условий заданий. §9 «Стили речи» (№39–41) отделён от повторения IV класса (№4–38); лексика §§10–14 размечена по каждому параграфу. §§15–26 словообразования и орфографии распределены по параграфам; упражнения №157–166 выделены как отдельное повторение после §26.",
       "styleSection": {
         "paragraph": 9,
         "title": "Стили речи",
@@ -1000,7 +1250,252 @@
           "alignment": "direct",
           "confidence": "№73–79 practise phraseology; №80–82 complete the section before §15"
         }
-      ]
+      ],
+      "wordFormationSubsections": [
+        {
+          "paragraph": 15,
+          "title": "Повторение изученного в IV классе",
+          "pages": [
+            38,
+            39
+          ],
+          "exercises": [
+            83,
+            89
+          ],
+          "alignment": "review-only",
+          "unitCodes": [
+            "RU5-REVIEW-02",
+            "RU5-MORPH-01",
+            "RU5-MORPH-02"
+          ],
+          "confidence": "§15 begins on p.38 with №83; §16 begins p.40 and the numbering proceeds through №89."
+        },
+        {
+          "paragraph": 16,
+          "title": "Однокоренные слова",
+          "pages": [
+            40,
+            43
+          ],
+          "exercises": [
+            90,
+            99
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-02",
+            "RU5-MORPH-03",
+            "RU5-MORPH-04"
+          ],
+          "confidence": "№90–99 are located under §16; §17 starts on p.44."
+        },
+        {
+          "paragraph": 17,
+          "title": "Буквы о и а в корне -кос-/-кас-",
+          "pages": [
+            44,
+            44
+          ],
+          "exercises": [
+            100,
+            101
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-03",
+            "RU5-MORPH-05",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "§17 begins on p.44; №100–101 are under the section before §18."
+        },
+        {
+          "paragraph": 18,
+          "title": "Буква о в корне -гор-/-гар-",
+          "pages": [
+            45,
+            46
+          ],
+          "exercises": [
+            102,
+            109
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-03",
+            "RU5-MORPH-05",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "№102 onward are in §18; §19 begins after №109 on p.47."
+        },
+        {
+          "paragraph": 19,
+          "title": "От чего и с помощью чего образуются слова",
+          "pages": [
+            47,
+            47
+          ],
+          "exercises": [
+            110,
+            114
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04"
+          ],
+          "confidence": "§19 starts on p.47 and ends before §20/№115."
+        },
+        {
+          "paragraph": 20,
+          "title": "Способы образования слов с помощью приставок и суффиксов",
+          "pages": [
+            48,
+            51
+          ],
+          "exercises": [
+            115,
+            120
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04"
+          ],
+          "confidence": "№115–120 are grouped under §20; §21 begins on p.52."
+        },
+        {
+          "paragraph": 21,
+          "title": "Буквы ы и и после приставок",
+          "pages": [
+            52,
+            52
+          ],
+          "exercises": [
+            121,
+            123
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-08",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "№121–123 are under §21; §22 begins after them on p.53."
+        },
+        {
+          "paragraph": 22,
+          "title": "Гласные в приставках пре- и при-",
+          "pages": [
+            53,
+            58
+          ],
+          "exercises": [
+            124,
+            137
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-08",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "№124–137 are in §22; §23 begins on p.58 after the dictation №137."
+        },
+        {
+          "paragraph": 23,
+          "title": "Образование слов путём сложения и слияния",
+          "pages": [
+            58,
+            59
+          ],
+          "exercises": [
+            138,
+            140
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04"
+          ],
+          "confidence": "№138–140 fall under §23; §24 begins with connecting vowels on p.59."
+        },
+        {
+          "paragraph": 24,
+          "title": "Соединительные о и е в сложных словах",
+          "pages": [
+            59,
+            60
+          ],
+          "exercises": [
+            141,
+            144
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "№141–144 fall under §24; §25 begins on p.61."
+        },
+        {
+          "paragraph": 25,
+          "title": "Сложносокращённые слова",
+          "pages": [
+            61,
+            62
+          ],
+          "exercises": [
+            145,
+            152
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "№145–152 are in §25; №151–152 precede §26, which begins on p.63."
+        },
+        {
+          "paragraph": 26,
+          "title": "Разбор слова по составу и словообразовательный разбор слова",
+          "pages": [
+            63,
+            65
+          ],
+          "exercises": [
+            153,
+            156
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-01",
+            "RU5-MORPH-04",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "§26 starts immediately after №152 on p.63; №153–156 occur under its explanation and end before the separate «Повторение» heading."
+        }
+      ],
+      "wordFormationReview": {
+        "title": "Повторение. Контрольные вопросы и задания по словообразованию",
+        "pages": [
+          65,
+          67
+        ],
+        "controlQuestions": {
+          "pageStart": 65,
+          "pageEnd": 66
+        },
+        "exercises": [
+          157,
+          166
+        ],
+        "alignment": "review-only",
+        "unitCodes": [
+          "RU5-REVIEW-02",
+          "RU5-MORPH-04",
+          "RU5-MORPH-05",
+          "RU5-MORPH-06",
+          "RU5-MORPH-08",
+          "RU5-MORPH-09"
+        ],
+        "confidence": "The separate «Повторение. Контрольные вопросы и задания» heading follows №156; №157–166 are printed before §27 starts on p.68."
+      }
     },
     "grade6": {
       "exactRanges": [
@@ -1101,7 +1596,7 @@
     "grade5UnmappedRange": null
   },
   "nextAudit": {
-    "focus": "individual-exercise-to-current-unit-relationships",
-    "description": "Основные групповые диапазоны изданий 1980 и 1962 годов закрыты. Следующий этап — сопоставлять конкретные упражнения с отдельными подтемами современного плана и готовить импорт разрешённых материалов; дословные задания без подтверждённых прав не копировать."
+    "focus": "grade-5-noun-exercise-subsections-1980",
+    "description": "Следующий раздел — «Имя существительное» §§27–39, страницы 68–95, упражнения №167–245. Разнести упражнения по параграфам и отдельно отмечать диктанты/повторение; не перепечатывать условия."
   }
 }
