@@ -372,10 +372,10 @@
       "exerciseStart": 548,
       "note": "Вводный материал о месте русского языка среди славянских языков.",
       "exerciseRange": [
-        1,
-        3
+        548,
+        550
       ],
-      "exerciseRangeConfidence": "directly-observed-opening-exercises"
+      "exerciseRangeConfidence": "first and second numbers directly observed at the beginning of VI class; third by continuous sequence"
     },
     {
       "targetGrade": 6,
@@ -399,7 +399,12 @@
         89,
         96
       ],
-      "note": "Повторение синтаксиса, фонетики, лексики, словообразования, морфологии и орфографии."
+      "note": "Повторение синтаксиса, фонетики, лексики, словообразования, морфологии и орфографии.",
+      "exerciseRange": [
+        551,
+        573
+      ],
+      "exerciseRangeConfidence": "first #551 and last #573 observed; §97 begins immediately after"
     },
     {
       "targetGrade": 7,
