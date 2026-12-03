@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "recordType": "textbook-structure-index",
+  "id": "barkhudarov-kryuchkov-russian-grade-5-6-1962-part-1",
+  "language": "ru",
+  "subject": "russian",
+  "gradeMin": 5,
+  "gradeMax": 6,
+  "source": {
+    "title": "Учебник русского языка. Часть первая: Фонетика и морфология",
+    "authors": [
+      "С. Г. Бархударов",
+      "С. Е. Крючков"
+    ],
+    "publisher": "Государственное учебно-педагогическое издательство Министерства просвещения РСФСР",
+    "publicationPlace": "Москва",
+    "publicationYear": 1962,
+    "edition": "9-е издание",
+    "pages": 297,
+    "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/05 класс/1962_Бархударов_Крючков_Русский язык_5–6 классы_9-е издание.djvu",
+    "sourceFileSizeBytes": 7457748,
+    "onlineCopy": "https://djvu.online/file/ZQBOf9PH9B07t",
+    "part": "Часть первая — Фонетика и морфология",
+    "bibliographicVerification": "title-page-and-digital-catalogue",
+    "scopeNote": "Это первая часть учебника для 5–6 классов. Она не включает отдельную часть по синтаксису; не следует считать данный файл полным комплектом учебников по обоим классам."
+  },
+  "transfer": {
+    "status": "structure-indexed-late-exercise-ranges-verified-early-ranges-pending",
+    "scope": "Перенесены библиографические сведения, тематические блоки, доступные номера параграфов, печатные страницы и поздние диапазоны упражнений. Оглавление в цифровом извлечении неполно после §89; поздние разделы восстановлены по фактическим заголовкам и печатным страницам текста.",
+    "rightsStatus": "unknown",
+    "rightsBasis": "",
+    "publishableVerbatimText": false,
+    "note": "В публичный GitHub не перепечатываются дословные правила, упражнения, тексты диктантов и ответы без подтверждённого разрешения правообладателя. Запись содержит навигационные указатели к оригиналу.",
+    "generatedExercises": false,
+    "inventedRules": false,
+    "exerciseInventory": {
+      "status": "late-sections-indexed-early-sections-pending",
+      "observedOverallRange": [
+        1,
+        810
+      ],
+      "indexedRanges": [
+        {
+          "group": "Местоимение",
+          "paragraphs": [
+            90,
+            107
+          ],
+          "pages": [
+            164,
+            180
+          ],
+          "exercises": [
+            484,
+            523
+          ],
+          "confidence": "first and last numbers observed at section boundaries"
+        },
+        {
+          "group": "Глагол",
+          "paragraphs": [
+            108,
+            127
+          ],
+          "pages": [
+            181,
+            215
+          ],
+          "exercises": [
+            524,
+            620
+          ],
+          "confidence": "first and last numbers observed at section transitions"
+        },
+        {
+          "group": "Причастие и деепричастие",
+          "paragraphs": [
+            128,
+            142
+          ],
+          "pages": [
+            216,
+            241
+          ],
+          "exercises": [
+            621,
+            687
+          ],
+          "confidence": "first and last numbers observed; combined range not split between the two sections"
+        },
+        {
+          "group": "Наречие",
+          "paragraphs": [
+            143,
+            156
+          ],
+          "pages": [
+            242,
+            260
+          ],
+          "exercises": [
+            688,
+            734
+          ],
+          "confidence": "first and last numbers observed at transitions"
+        },
+        {
+          "group": "Предлоги",
+          "paragraphs": [
+            157,
+            158
+          ],
+          "pages": [
+            261,
+            262
+          ],
+          "exercises": [
+            735,
+            750
+          ],
+          "confidence": "numbers observed at the beginning and end of the section"
+        },
+        {
+          "group": "Союзы",
+          "paragraphs": [
+            159,
+            161
+          ],
+          "pages": [
+            263,
+            272
+          ],
+          "exercises": [
+            751,
+            760
+          ],
+          "confidence": "numbers observed at the beginning and end of the section"
+        },
+        {
+          "group": "Частицы",
+          "paragraphs": [
+            162,
+            171
+          ],
+          "pages": [
+            273,
+            289
+          ],
+          "exercises": [
+            761,
+            802
+          ],
+          "confidence": "numbers observed at the beginning and end of the section"
+        },
+        {
+          "group": "Междометие",
+          "paragraphs": [
+            172,
+            172
+          ],
+          "pages": [
+            290,
+            292
+          ],
+          "exercises": [
+            803,
+            805
+          ],
+          "confidence": "numbers observed in the final section"
+        },
+        {
+          "group": "Повторительные упражнения",
+          "paragraphs": null,
+          "pages": [
+            293,
+            296
+          ],
+          "exercises": [
+            806,
+            810
+          ],
+          "confidence": "first and last numbers observed"
+        }
+      ],
+      "unindexedEarlierPart": "Упражнения №1–483 пока не распределены по крупным разделам; нельзя назначать им диапазоны на основании арифметического остатка.",
+      "note": "Номера упражнений — навигационные локаторы к оригиналу; ни одно условие не было перепечатано в этот индекс."
+    },
+    "completionNote": "Поздние разделы от местоимения до повторительных упражнений имеют навигационные диапазоны. Ранние разделы по фонетике, составу слова, существительному, прилагательному и числительному ещё требуют детализации упражнений №1–483. Полная текстовая оцифровка не выполнена."
+  },
+  "structure": {
+    "contentsSource": "Цифровое оглавление и фактические заголовки разделов в полном тексте. Извлечённая таблица оглавления явно покрывает начало книги до §89; разделы после §89 дополнительно проверены по заголовкам и страницам в тексте.",
+    "printedPageNumbering": true,
+    "pageCount": 297,
+    "historicalScope": {
+      "gradeMin": 5,
+      "gradeMax": 6,
+      "partNumber": 1,
+      "partTitle": "Фонетика и морфология",
+      "note": "В одном томе объединены материалы для 5–6 классов. Для размещения на платформе историческое деление тома не используется вместо современного тематического планирования."
+    },
+    "groups": [
+      {
+        "key": "opening-review",
+        "title": "Повторение пройденного",
+        "pageStart": 3,
+        "pageEnd": 16,
+        "topics": [
+          {
+            "title": "Повторение изученного в начальной школе",
+            "pageStart": 3
+          },
+          {
+            "title": "Звуки, буквы и части слова",
+            "pageStart": 4
+          },
+          {
+            "title": "Морфологические признаки частей речи",
+            "pageStart": 5
+          },
+          {
+            "title": "Орфограммы в приставках и корнях",
+            "pageStart": 6
+          },
+          {
+            "title": "Синтаксис и пунктуация: повторение",
+            "pageStart": 9
+          }
+        ],
+        "alignmentNote": "Использовать как повторение и диагностический материал; это не замена самостоятельным темам современного плана."
+      },
+      {
+        "key": "phonetics",
+        "title": "Фонетика",
+        "pageStart": 17,
+        "pageEnd": 37,
+        "paragraphRange": [
+          1,
+          12
+        ],
+        "paragraphRangeConfidence": "Диапазон подтверждён оглавлением.",
+        "topics": [
+          {
+            "title": "Звуки речи и буквы",
+            "pageStart": 17
+          },
+          {
+            "title": "Гласные и согласные звуки",
+            "pageStart": 19
+          },
+          {
+            "title": "Согласные твёрдые и мягкие, звонкие и глухие",
+            "pageStart": 22
+          },
+          {
+            "title": "Слог и ударение",
+            "pageStart": 27
+          },
+          {
+            "title": "Изменение звуков в потоке речи",
+            "pageStart": 30
+          },
+          {
+            "title": "Фонетический разбор слова",
+            "pageStart": 34
+          }
+        ]
+      },
+      {
+        "key": "word-structure",
+        "title": "Состав слова",
+        "pageStart": 39,
+        "pageEnd": 77,
+        "paragraphRange": [
+          13,
+          36
+        ],
+        "paragraphRangeConfidence": "Диапазон подтверждён оглавлением.",
+        "topics": [
+          {
+            "title": "Корень и однокоренные слова",
+            "pageStart": 39
+          },
+          {
+            "title": "Окончание и основа слова",
+            "pageStart": 43
+          },
+          {
+            "title": "Приставка и суффикс",
+            "pageStart": 47
+          },
+          {
+            "title": "Чередование звуков в морфемах",
+            "pageStart": 52
+          },
+          {
+            "title": "Производящая основа и образование слов",
+            "pageStart": 57
+          },
+          {
+            "title": "Основные способы словообразования",
+            "pageStart": 62
+          },
+          {
+            "title": "Разбор слова по составу",
+            "pageStart": 70
+          },
+          {
+            "title": "Словообразовательный разбор",
+            "pageStart": 73
+          }
+        ]
+      },
+      {
+        "key": "parts-of-speech-intro",
+        "title": "Части речи",
+        "pageStart": 78,
+        "pageEnd": 78,
+        "paragraphRange": [
+          37,
+          37
+        ],
+        "paragraphRangeConfidence": "§37 непосредственно указан в оглавлении.",
+        "topics": [
+          {
+            "title": "Морфология. Части речи",
+            "pageStart": 78
+          }
+        ]
+      },
+      {
+        "key": "noun",
+        "title": "Имя существительное",
+        "pageStart": 78,
+        "pageEnd": 118,
+        "paragraphRange": [
+          38,
+          59
+        ],
+        "paragraphRangeConfidence": "Диапазон подтверждён оглавлением.",
+        "topics": [
+          {
+            "title": "Имя существительное как часть речи",
+            "pageStart": 78
+          },
+          {
+            "title": "Род и число существительных",
+            "pageStart": 81
+          },
+          {
+            "title": "Падеж и склонение",
+            "pageStart": 86
+          },
+          {
+            "title": "Существительные общего рода",
+            "pageStart": 94
+          },
+          {
+            "title": "Несклоняемые существительные",
+            "pageStart": 99
+          },
+          {
+            "title": "Разносклоняемые существительные",
+            "pageStart": 104
+          },
+          {
+            "title": "Морфологический разбор существительного",
+            "pageStart": 110
+          },
+          {
+            "title": "Правописание и образование существительных",
+            "pageStart": 113
+          }
+        ]
+      },
+      {
+        "key": "adjective",
+        "title": "Имя прилагательное",
+        "pageStart": 121,
+        "pageEnd": 150,
+        "paragraphRange": [
+          60,
+          76
+        ],
+        "paragraphRangeConfidence": "Диапазон подтверждён оглавлением.",
+        "topics": [
+          {
+            "title": "Имя прилагательное как часть речи",
+            "pageStart": 121
+          },
+          {
+            "title": "Качественные, относительные и притяжательные прилагательные",
+            "pageStart": 124
+          },
+          {
+            "title": "Полные и краткие формы",
+            "pageStart": 129
+          },
+          {
+            "title": "Степени сравнения",
+            "pageStart": 134
+          },
+          {
+            "title": "Склонение и согласование",
+            "pageStart": 139
+          },
+          {
+            "title": "Морфологический разбор прилагательного",
+            "pageStart": 144
+          },
+          {
+            "title": "Образование и правописание прилагательных",
+            "pageStart": 147
+          }
+        ]
+      },
+      {
+        "key": "numeral",
+        "title": "Имя числительное",
+        "pageStart": 151,
+        "pageEnd": 163,
+        "paragraphRange": [
+          77,
+          89
+        ],
+        "paragraphRangeConfidence": "Диапазон подтверждён оглавлением.",
+        "topics": [
+          {
+            "title": "Имя числительное как часть речи",
+            "pageStart": 151
+          },
+          {
+            "title": "Количественные и порядковые числительные",
+            "pageStart": 153
+          },
+          {
+            "title": "Простые, сложные и составные числительные",
+            "pageStart": 156
+          },
+          {
+            "title": "Дробные и собирательные числительные",
+            "pageStart": 158
+          },
+          {
+            "title": "Склонение и правописание числительных",
+            "pageStart": 160
+          }
+        ]
+      },
+      {
+        "key": "pronoun",
+        "title": "Местоимение",
+        "pageStart": 164,
+        "pageEnd": 180,
+        "paragraphRange": [
+          90,
+          107
+        ],
+        "paragraphRangeConfidence": "§90 и печатная страница 164 подтверждены фактическим заголовком в тексте; §108 начинается на с. 181.",
+        "exerciseRange": [
+          484,
+          523
+        ],
+        "exerciseRangeConfidence": "Граничные номера видны в упражнениях перед §108 и после начала §90.",
+        "topics": [
+          {
+            "title": "Личные местоимения",
+            "pageStart": 164
+          },
+          {
+            "title": "Возвратное местоимение",
+            "pageStart": 166
+          },
+          {
+            "title": "Вопросительные и относительные местоимения",
+            "pageStart": 169
+          },
+          {
+            "title": "Неопределённые и отрицательные местоимения",
+            "pageStart": 173
+          },
+          {
+            "title": "Притяжательные, указательные и определительные местоимения",
+            "pageStart": 176
+          },
+          {
+            "title": "Морфологический разбор местоимения",
+            "pageStart": 179
+          }
+        ]
+      },
+      {
+        "key": "verb",
+        "title": "Глагол",
+        "pageStart": 181,
+        "pageEnd": 215,
+        "paragraphRange": [
+          108,
+          127
+        ],
+        "paragraphRangeConfidence": "§108 начинается на с. 181; §128 начинается на с. 216.",
+        "exerciseRange": [
+          524,
+          620
+        ],
+        "exerciseRangeConfidence": "№524 наблюдается у начала раздела; №620 — последнее упражнение перед §128.",
+        "topics": [
+          {
+            "title": "Глагол как часть речи",
+            "pageStart": 181
+          },
+          {
+            "title": "Вид и возвратность глагола",
+            "pageStart": 184
+          },
+          {
+            "title": "Переходные и непереходные глаголы",
+            "pageStart": 188
+          },
+          {
+            "title": "Времена, лицо и число",
+            "pageStart": 193
+          },
+          {
+            "title": "Спряжение глаголов",
+            "pageStart": 198
+          },
+          {
+            "title": "Наклонение глагола",
+            "pageStart": 204
+          },
+          {
+            "title": "Безличные глаголы",
+            "pageStart": 210
+          },
+          {
+            "title": "Морфологический разбор глагола",
+            "pageStart": 213
+          }
+        ]
+      },
+      {
+        "key": "participle",
+        "title": "Причастие",
+        "pageStart": 216,
+        "pageEnd": 235,
+        "paragraphRange": [
+          128,
+          139
+        ],
+        "paragraphRangeConfidence": "§128 подтверждён на с. 216; §140 начинается на с. 236.",
+        "topics": [
+          {
+            "title": "Понятие о причастии",
+            "pageStart": 216
+          },
+          {
+            "title": "Действительные и страдательные причастия",
+            "pageStart": 219
+          },
+          {
+            "title": "Время и формы причастия",
+            "pageStart": 223
+          },
+          {
+            "title": "Причастный оборот",
+            "pageStart": 227
+          },
+          {
+            "title": "Склонение причастий",
+            "pageStart": 230
+          },
+          {
+            "title": "Правописание суффиксов причастий",
+            "pageStart": 233
+          }
+        ],
+        "exerciseRangeSharedWithNext": [
+          621,
+          687
+        ],
+        "note": "Диапазон №621–687 относится к последовательности разделов причастия и деепричастия совместно; точная внутренняя граница между ними не выделена в этом проходе."
+      },
+      {
+        "key": "gerund",
+        "title": "Деепричастие",
+        "pageStart": 236,
+        "pageEnd": 241,
+        "paragraphRange": [
+          140,
+          142
+        ],
+        "paragraphRangeConfidence": "§140 начинается на с. 236; §143 начинается на с. 242.",
+        "topics": [
+          {
+            "title": "Понятие о деепричастии",
+            "pageStart": 236
+          },
+          {
+            "title": "Деепричастный оборот",
+            "pageStart": 238
+          },
+          {
+            "title": "Морфологический разбор деепричастия",
+            "pageStart": 240
+          }
+        ],
+        "exerciseRangeSharedWithPrevious": [
+          621,
+          687
+        ]
+      },
+      {
+        "key": "adverb",
+        "title": "Наречие",
+        "pageStart": 242,
+        "pageEnd": 260,
+        "paragraphRange": [
+          143,
+          156
+        ],
+        "paragraphRangeConfidence": "§143 начинается на с. 242; §157 начинается на с. 261.",
+        "exerciseRange": [
+          688,
+          734
+        ],
+        "exerciseRangeConfidence": "№688 наблюдается после начала §143; №734 — последнее упражнение перед §157.",
+        "topics": [
+          {
+            "title": "Наречие как часть речи",
+            "pageStart": 242
+          },
+          {
+            "title": "Разряды наречий",
+            "pageStart": 245
+          },
+          {
+            "title": "Степени сравнения наречий",
+            "pageStart": 248
+          },
+          {
+            "title": "Морфологический разбор наречия",
+            "pageStart": 252
+          },
+          {
+            "title": "Образование наречий",
+            "pageStart": 254
+          },
+          {
+            "title": "Правописание наречий",
+            "pageStart": 257
+          }
+        ]
+      },
+      {
+        "key": "preposition",
+        "title": "Предлоги",
+        "pageStart": 261,
+        "pageEnd": 262,
+        "paragraphRange": [
+          157,
+          158
+        ],
+        "paragraphRangeConfidence": "§157 начинается на с. 261; §159 — начало раздела союзов.",
+        "exerciseRange": [
+          735,
+          750
+        ],
+        "topics": [
+          {
+            "title": "Предлог как часть речи",
+            "pageStart": 261
+          },
+          {
+            "title": "Производные и непроизводные предлоги",
+            "pageStart": 262
+          }
+        ]
+      },
+      {
+        "key": "conjunction",
+        "title": "Союзы",
+        "pageStart": 263,
+        "pageEnd": 272,
+        "paragraphRange": [
+          159,
+          161
+        ],
+        "paragraphRangeConfidence": "§159 начинается на с. 263; §162 — начало частиц.",
+        "exerciseRange": [
+          751,
+          760
+        ],
+        "topics": [
+          {
+            "title": "Союз как часть речи",
+            "pageStart": 263
+          },
+          {
+            "title": "Сочинительные и подчинительные союзы",
+            "pageStart": 266
+          },
+          {
+            "title": "Простые и составные союзы",
+            "pageStart": 268
+          },
+          {
+            "title": "Правописание союзов",
+            "pageStart": 270
+          }
+        ]
+      },
+      {
+        "key": "particle",
+        "title": "Частицы",
+        "pageStart": 273,
+        "pageEnd": 289,
+        "paragraphRange": [
+          162,
+          171
+        ],
+        "paragraphRangeConfidence": "§162 начинается на с. 273; §172 — междометие.",
+        "exerciseRange": [
+          761,
+          802
+        ],
+        "topics": [
+          {
+            "title": "Частица как часть речи",
+            "pageStart": 273
+          },
+          {
+            "title": "Разряды частиц",
+            "pageStart": 276
+          },
+          {
+            "title": "Формообразующие частицы",
+            "pageStart": 279
+          },
+          {
+            "title": "Отрицательные частицы не и ни",
+            "pageStart": 282
+          },
+          {
+            "title": "Морфологический разбор частицы",
+            "pageStart": 287
+          }
+        ]
+      },
+      {
+        "key": "interjection",
+        "title": "Междометие",
+        "pageStart": 290,
+        "pageEnd": 292,
+        "paragraphRange": [
+          172,
+          172
+        ],
+        "paragraphRangeConfidence": "§172 начинается на с. 290.",
+        "exerciseRange": [
+          803,
+          805
+        ],
+        "topics": [
+          {
+            "title": "Междометие как часть речи",
+            "pageStart": 290
+          }
+        ]
+      },
+      {
+        "key": "final-review",
+        "title": "Повторительные упражнения",
+        "pageStart": 293,
+        "pageEnd": 296,
+        "exerciseRange": [
+          806,
+          810
+        ],
+        "exerciseRangeConfidence": "Первое и последнее упражнения блока непосредственно наблюдаются."
+      }
+    ],
+    "appendices": [
+      {
+        "title": "Словарь",
+        "pageStart": 295,
+        "pageEnd": 297,
+        "confidence": "page extent subject to scan verification"
+      }
+    ],
+    "editorialNotes": [
+      "Цифровое оглавление в доступном извлечении заканчивается §89; блоки §§90–172 внесены по фактическим заголовкам в тексте, а не восстановлены по другому изданию.",
+      "§90 «Местоимения» — с. 164; §108 «Глаголы» — с. 181; §128 «Причастия» — с. 216; §140 «Деепричастия» — с. 236; §143 «Наречия» — с. 242; §157 «Предлоги» — с. 261; §159 «Союзы» — с. 263; §162 «Частицы» — с. 273; §172 «Междометия» — с. 290.",
+      "№621–687 относится к общей последовательности упражнений в разделах причастия и деепричастия; точная граница между ними пока не проверена.",
+      "Номера №1–483 не распределены по ранним тематическим разделам. Нельзя заполнять их диапазоны простым арифметическим остатком.",
+      "В первой части учебника по оглавлению нет отдельного синтаксического курса; темы синтаксиса в начале представлены только как повторение ранее изученного.",
+      "Условия упражнений и тексты правил не перепечатывались."
+    ]
+  },
+  "curriculumAlignment": {
+    "mappingFile": "content/curriculum/source-maps/source-1962-barkhudarov-kryuchkov.json",
+    "targetGrades": [
+      5,
+      6,
+      7
+    ]
+  }
+}
