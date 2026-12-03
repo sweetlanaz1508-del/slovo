@@ -218,6 +218,43 @@
         "cards": [
           "Морфемный и словообразовательный разбор"
         ]
+      },
+      {
+        "section": "§ 24",
+        "chapter": "Повторение основных грамматических признаков имени существительного: значение, вопросы, род, собственные/нарицательные, одушевлённые/неодушевлённые, изменение по падежам и числам",
+        "pages": "68",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Имя существительное"
+        ]
+      },
+      {
+        "section": "§ 25",
+        "chapter": "Разносклоняемые существительные: десять слов на -мя и существительное путь",
+        "pages": "69–70",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Разносклоняемые существительные"
+        ]
+      },
+      {
+        "section": "§ 27",
+        "chapter": "Род несклоняемых имён существительных: нарицательные и одушевлённые заимствования, географические названия",
+        "pages": "72–74",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Несклоняемые существительные"
+        ],
+        "note": "Внешний цифровой текст содержит этот параграф; локальный PDF визуально не сверялся."
+      },
+      {
+        "section": "§ 29",
+        "chapter": "Морфологический разбор имени существительного: начальная форма, постоянные и непостоянные признаки",
+        "pages": "78",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Морфологический разбор имени существительного"
+        ]
       }
     ],
     "6": [
@@ -294,14 +331,18 @@
       "§ 18",
       "§ 19",
       "§ 22",
-      "§ 23"
+      "§ 23",
+      "§ 24",
+      "§ 25",
+      "§ 27",
+      "§ 29"
     ],
     "grade6": []
   },
   "transferSummary": {
-    "verifiedSourceSections": 15,
-    "existingCardsWithAddedSource": 22,
-    "newCardsCreated": 1,
+    "verifiedSourceSections": 19,
+    "existingCardsWithAddedSource": 25,
+    "newCardsCreated": 2,
     "exercisesImported": 0,
     "assistantCreatedExercises": 0
   }
