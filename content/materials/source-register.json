@@ -29,31 +29,24 @@
       "transferStatus": "structure-indexed-late-exercise-locators-partially-verified",
       "exerciseAudit": {
         "status": "partial-late-sections-verified",
-        "overallRange": null,
-        "confirmedLateRanges": [
+        "confirmedRanges": [
           {
             "section": 44,
-            "title": "Наречие",
-            "page": 155,
             "exercises": [
               522,
               523
-            ],
-            "confidence": "both exercises directly observed under §44 in the accessible full-text HTML"
+            ]
           },
           {
             "section": 45,
-            "title": "Предложение",
-            "page": 156,
             "exercises": [
               524,
               524
-            ],
-            "confidence": "exercise 524 directly observed under §45 in the accessible full-text HTML"
+            ]
           }
         ],
-        "unresolvedNumbers": [],
-        "groupCount": null
+        "observedMaximum": 524,
+        "unindexedSections": "§§1–43"
       }
     },
     {
@@ -75,11 +68,19 @@
       "rightsStatus": "unknown",
       "transferStatus": "section-and-exercise-number-indexed-ocr-review-needed",
       "exerciseAudit": {
-        "status": "ranges-indexed-for-all-sections",
-        "overallRange": null,
-        "confirmedLateRanges": [],
-        "unresolvedNumbers": [],
-        "groupCount": null
+        "status": "all-45-paragraph-ranges-indexed",
+        "overallRange": [
+          1,
+          549
+        ],
+        "paragraphCount": 45,
+        "ocrExceptions": [
+          {
+            "section": 21,
+            "raw": "379",
+            "corrected": 319
+          }
+        ]
       }
     },
     {
@@ -104,10 +105,14 @@
       "rightsStatus": "unknown",
       "transferStatus": "structure-and-exercise-index-complete",
       "exerciseAudit": {
-        "overallRange": null,
-        "confirmedLateRanges": [],
-        "unresolvedNumbers": [],
-        "groupCount": null
+        "status": "all-116-section-ranges-indexed",
+        "overallRange": [
+          13,
+          739
+        ],
+        "sectionCount": 116,
+        "hasStandaloneReviewBlocks": true,
+        "ocrNotes": "отдельные OCR-оговорки и внепараграфные блоки сохранены в индексе"
       }
     },
     {
@@ -129,14 +134,18 @@
       "rightsStatus": "unknown",
       "transferStatus": "all-major-topic-exercise-ranges-indexed",
       "exerciseAudit": {
-        "status": "all-main-topic-exercise-ranges-indexed",
+        "status": "main-topic-ranges-indexed",
         "overallRange": [
           1,
           810
         ],
-        "confirmedLateRanges": [],
-        "unresolvedNumbers": [],
-        "groupCount": 17
+        "unresolvedOrOcrItems": [
+          "точная граница части 621–687 была уточнена в индексе; проверить исходные OCR-оговорки"
+        ],
+        "paragraphs": [
+          1,
+          172
+        ]
       }
     },
     {
@@ -181,6 +190,12 @@
               821
             ]
           }
+        ],
+        "unresolvedNumbers": [
+          76,
+          226,
+          820,
+          821
         ]
       }
     },
@@ -206,21 +221,28 @@
       "rightsStatus": "unknown",
       "transferStatus": "grade-05-and-grade-06-major-ranges-indexed",
       "exerciseAudit": {
-        "status": "per-grade",
+        "status": "major-topic-ranges-indexed",
         "grades": [
           {
             "grade": 5,
             "status": "all-major-topic-groups-indexed",
             "groups": 9,
-            "unresolved": []
+            "range": [
+              1,
+              547
+            ]
           },
           {
             "grade": 6,
             "status": "all-major-topic-and-final-review-ranges-indexed",
             "groups": 11,
-            "unresolved": []
+            "range": [
+              548,
+              888
+            ]
           }
-        ]
+        ],
+        "remaining": "Early grade-5 ranges mapped by sections, not yet by every individual unit/skill."
       }
     },
     {
@@ -244,14 +266,16 @@
       "rightsStatus": "unknown",
       "transferStatus": "full-table-of-contents-indexed-exercise-locators-partial",
       "exerciseAudit": {
-        "status": "main-and-review-exercise-ranges-indexed",
-        "overallRange": null,
-        "confirmedLateRanges": [],
+        "status": "main-and-review-ranges-indexed",
+        "overallRange": [
+          1,
+          293
+        ],
         "unresolvedNumbers": [
           136,
           137
         ],
-        "groupCount": null
+        "sectionCount": 16
       }
     }
   ],
@@ -304,5 +328,35 @@
     "SLOVO_GPT3_RU11_revision_module_v0.1.0.zip",
     "SLOVO_GPT3_RU11_final_control_module_v0.1.1.zip"
   ],
-  "note": "Кандидаты GPT-3 упомянуты внутри crosswalk v0.1.0, но не найдены отдельными файлами в рекурсивном поиске общей методической папки; не считаются импортированными."
+  "note": "Кандидаты GPT-3 упомянуты внутри crosswalk v0.1.0, но не найдены отдельными файлами в рекурсивном поиске общей методической папки; не считаются импортированными.",
+  "coverage": {
+    "curriculaLinked": [
+      {
+        "grade": 4,
+        "maps": 3
+      },
+      {
+        "grade": 5,
+        "maps": 3
+      },
+      {
+        "grade": 6,
+        "maps": 3
+      },
+      {
+        "grade": 7,
+        "maps": 3
+      },
+      {
+        "grade": 9,
+        "maps": 1
+      }
+    ],
+    "missingCurriculaWithNoIdentifiedTextbooks": [
+      8,
+      10,
+      11
+    ],
+    "note": "Список отражает только найденные и идентифицированные источники в общей папке. Отсутствие источника в реестре не означает, что в классе не должно быть материалов: темы должны наполняться несколькими книгами и пособиями."
+  }
 }
