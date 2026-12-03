@@ -28,7 +28,7 @@
     "editionNote": "На титульных данных указано: 7-е переработанное издание. На обороте титульного листа стоят © издательства «Просвещение», 1974, и © 1980, с изменениями. Это самостоятельное издание; пагинация, параграфы и номера упражнений не совпадают с книгой 1974 года."
   },
   "transfer": {
-    "status": "grade-05-opening-review-lexis-word-formation-noun-adjective-numeral-pronoun-and-verb-subsections-indexed-grade-06-major-ranges-indexed",
+    "status": "grade-05-all-major-groups-subsection-indexed-with-documented-ocr-gaps-grade-06-major-ranges-indexed",
     "scope": "Перенесена структура оглавления двух классов с печатными страницами, разделами и проверенными номерами параграфов в опорных точках. Зафиксированы отдельные локаторы упражнений 5-го класса и переход к 6-му классу. Дословные тексты правил, условий упражнений, диктантов и ответы не перепечатывались.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -36,11 +36,11 @@
     "note": "Публичный GitHub не используется для массовой перепечатки учебника без подтверждённого разрешения правообладателя. В индексе размещены библиографические сведения, названия разделов, страницы, номера параграфов и навигационные номера упражнений.",
     "generatedExercises": false,
     "inventedRules": false,
-    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163, упражнения №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход. Для издания 1980 года уточнено начало разделения: §9 «Стили речи» (с.18, №39–41) отделён от повторения IV класса, которое заканчивается №38. Лексический блок относится к §§10–14 и детализирован: §10 №42–51, §11 №52–60, §12 №61–65, §13 №66–72, §14 №73–82. Тексты упражнений не перепечатывались. Словообразование и орфография §§15–26 детализированы: №83–156 распределены по 12 параграфам. Отдельный блок повторения «Контрольные вопросы и задания» содержит №157–166 и не включён в §26. В особенности §26 заканчивается №156, после которого в книге явно начинается повторение. Тематические блоки сопоставлены с отдельными кодами RU5-MORPH и RU5-REVIEW-02. Имя существительное §§27–39 детализировано: №167–238 распределены по 13 параграфам; самостоятельное повторение после §39 включает контрольные вопросы и задания №239–245. Тексты упражнений не перепечатывались, сохранены только проверенные ссылки на оригинал. Имя прилагательное §§40–51 в издании 1980 года разнесено по 12 параграфам: №246–317. Самостоятельный блок повторения и обобщения №318–324 вынесен отдельно. Оговорки по OCR сохранены для §§48–49 и границы повторения; условия упражнений, правила и ответы не перепечатывались. Имя числительное §§52–60 издания 1980 года детализировано по девяти параграфам: №325–376. Последовательность упражнений распределена по заголовкам §52–§60, №376 непосредственно предшествует §61 «Местоимение». Оговорки OCR для №335, №360, №366, №370 и №371 сохранены; тексты упражнений не перепечатывались. Местоимение §§61–71 издания 1980 года детализировано по параграфам: упражнения №377–437. Самостоятельное повторение и контрольные задания после §71 включают №438–444 и вынесены в отдельный блок. Неясные OCR-маркеры сохранены в списке оговорок; условия упражнений не перепечатывались. Глагол §§72–82 издания 1980 года детализирован по 11 параграфам: упражнения №445–515. Заключительные повторительные задания №519–524 вынесены отдельно. Номера №516–518 и №522 остаются неразрешёнными позициями OCR. Маршрутизация разделена между современными 5-м и 6-м классами по конкретным подтемам, а не по историческому номеру части.",
+    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163, упражнения №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход. Для издания 1980 года уточнено начало разделения: §9 «Стили речи» (с.18, №39–41) отделён от повторения IV класса, которое заканчивается №38. Лексический блок относится к §§10–14 и детализирован: §10 №42–51, §11 №52–60, §12 №61–65, §13 №66–72, §14 №73–82. Тексты упражнений не перепечатывались. Словообразование и орфография §§15–26 детализированы: №83–156 распределены по 12 параграфам. Отдельный блок повторения «Контрольные вопросы и задания» содержит №157–166 и не включён в §26. В особенности §26 заканчивается №156, после которого в книге явно начинается повторение. Тематические блоки сопоставлены с отдельными кодами RU5-MORPH и RU5-REVIEW-02. Имя существительное §§27–39 детализировано: №167–238 распределены по 13 параграфам; самостоятельное повторение после §39 включает контрольные вопросы и задания №239–245. Тексты упражнений не перепечатывались, сохранены только проверенные ссылки на оригинал. Имя прилагательное §§40–51 в издании 1980 года разнесено по 12 параграфам: №246–317. Самостоятельный блок повторения и обобщения №318–324 вынесен отдельно. Оговорки по OCR сохранены для §§48–49 и границы повторения; условия упражнений, правила и ответы не перепечатывались. Имя числительное §§52–60 издания 1980 года детализировано по девяти параграфам: №325–376. Последовательность упражнений распределена по заголовкам §52–§60, №376 непосредственно предшествует §61 «Местоимение». Оговорки OCR для №335, №360, №366, №370 и №371 сохранены; тексты упражнений не перепечатывались. Местоимение §§61–71 издания 1980 года детализировано по параграфам: упражнения №377–437. Самостоятельное повторение и контрольные задания после §71 включают №438–444 и вынесены в отдельный блок. Неясные OCR-маркеры сохранены в списке оговорок; условия упражнений не перепечатывались. Глагол §§72–82 издания 1980 года детализирован по 11 параграфам: упражнения №445–515. Заключительные повторительные задания №519–524 вынесены отдельно. Номера №516–518 и №522 остаются неразрешёнными позициями OCR. Маршрутизация разделена между современными 5-м и 6-м классами по конкретным подтемам, а не по историческому номеру части. Итоговое повторение V класса §§83–88 закрыто по параграфам: №525–547 разделены на шесть смысловых блоков — разделы науки о языке, орфография, пунктуация, лексика и фразеология, словообразование, морфология. Неясные по OCR №538–540, №542 и №544 оставлены локаторами, без выдуманных упражнений. Вся историческая часть 5 класса издания 1980 года теперь имеет параграфовую детализацию; часть 6 класса пока имеет групповые диапазоны.",
     "exerciseInventory": {
       "status": "grade-05-and-grade-06-major-ranges-indexed",
       "grade5": {
-        "status": "grade-05-opening-review-lexis-word-formation-noun-adjective-numeral-pronoun-and-verb-subsections-indexed",
+        "status": "all-grade-5-major-groups-subsection-indexed-with-documented-ocr-gaps",
         "observedOverallRange": [
           1,
           547
@@ -1800,14 +1800,171 @@
               525,
               547
             ],
-            "confidence": "№525 at §83; №547 before the VI class heading"
+            "confidence": "§§83–88 separated by printed headings and exercise transitions; OCR gaps at #538–540, #542 and #544 are retained as locators, not reconstructed tasks.",
+            "subsectionRanges": [
+              {
+                "paragraph": 83,
+                "title": "Разделы науки о языке",
+                "pages": [
+                  199,
+                  199
+                ],
+                "exercises": [
+                  525,
+                  526
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-REVIEW-01"
+                ],
+                "confidence": "§83 heading and exercises №525–526 directly visible at the start of the final review."
+              },
+              {
+                "paragraph": 84,
+                "title": "Орфография",
+                "pages": [
+                  199,
+                  200
+                ],
+                "exercises": [
+                  527,
+                  535
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-REVIEW-02",
+                  "RU5-REVIEW-03",
+                  "RU5-REVIEW-05"
+                ],
+                "confidence": "§84 heading follows №526; exercises №527–535 review root, suffix, prefix, ending and particle spelling. §85 starts before №536."
+              },
+              {
+                "paragraph": 85,
+                "title": "Пунктуация",
+                "pages": [
+                  200,
+                  201
+                ],
+                "exercises": [
+                  536,
+                  537
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-REVIEW-06"
+                ],
+                "confidence": "§85 heading and tasks №536–537 are directly visible."
+              },
+              {
+                "paragraph": 86,
+                "title": "Лексика и фразеология",
+                "pages": [
+                  201,
+                  202
+                ],
+                "exercises": [
+                  538,
+                  540
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-LEX-01",
+                  "RU5-LEX-02",
+                  "RU5-LEX-03",
+                  "RU5-LEX-05",
+                  "RU5-LEX-06",
+                  "RU5-LEX-07"
+                ],
+                "confidence": "§86 «Лексика и фразеология» is the next final-review section after punctuation; the range closes at the directly observed §87 «Словообразование» and exercise №541."
+              },
+              {
+                "paragraph": 87,
+                "title": "Словообразование",
+                "pages": [
+                  202,
+                  204
+                ],
+                "exercises": [
+                  541,
+                  544
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-REVIEW-04",
+                  "RU5-MORPH-01",
+                  "RU5-MORPH-02",
+                  "RU5-MORPH-03",
+                  "RU5-MORPH-04",
+                  "RU5-MORPH-05",
+                  "RU5-MORPH-06",
+                  "RU5-MORPH-07",
+                  "RU5-MORPH-08",
+                  "RU5-MORPH-09"
+                ],
+                "confidence": "§87 title and №541, №543 are visible; the section ends before the next final-review heading §88. №542 and №544 are retained as sequence positions pending scan check."
+              },
+              {
+                "paragraph": 88,
+                "title": "Морфология",
+                "pages": [
+                  204,
+                  206
+                ],
+                "exercises": [
+                  545,
+                  547
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-REVIEW-05",
+                  "RU5-NOUN-01",
+                  "RU5-ADJ-01",
+                  "RU5-MORPH-01",
+                  "RU5-VERB-01",
+                  "RU5-VERB-14"
+                ],
+                "confidence": "§88 morphology review includes №545 on letter/number facts and №546 on the text «Золотой луг»; №547 is the final exercise before the VI class section."
+              }
+            ],
+            "ocrExceptions": [
+              {
+                "expected": 538,
+                "ocr": "not independently legible in the retrieved OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Belongs to §86 by the boundary between №537 and the start of §87/№541."
+              },
+              {
+                "expected": 539,
+                "ocr": "not independently legible in the retrieved OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Belongs to §86 by the boundary between №537 and the start of §87/№541."
+              },
+              {
+                "expected": 540,
+                "ocr": "not independently legible in the retrieved OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Final sequence position before §87/№541."
+              },
+              {
+                "expected": 542,
+                "ocr": "not independently legible in the retrieved OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Falls between directly retrieved word-formation tasks №541 and №543."
+              },
+              {
+                "expected": 544,
+                "ocr": "not independently legible in the retrieved OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Last sequence position before §88 «Морфология»."
+              }
+            ]
           }
         ],
         "coverage": "№1–547 distributed contiguously by major source groups, including intro, grade-4 review and final grade-5 review",
-        "note": "Это групповые навигационные диапазоны по разделам. Они не означают, что текст каждого задания загружен или что каждое задание уже назначено каждой подтеме современного тематического плана. Отдельно выделен §9 «Стили речи» (с.18, №39–41); повторение IV класса скорректировано до №4–38. Лексика §§10–14 разнесена по пяти параграфам (№42–82). Словообразование и орфография §§15–26 размечены по каждому параграфу; отдельное итоговое повторение №157–166 вынесено из §26. Подробная разбивка существительного добавлена по 13 параграфам, №167–238; отдельное повторение №239–245 вынесено в самостоятельный блок. Имя прилагательное §§40–51 детализировано: основные упражнения №246–317 распределены по 12 параграфам, отдельное повторение №318–324 выделено самостоятельно. Для §48 и части упражнений §49 оставлены оговорки по OCR-границам; сомнительные диапазоны не перепечатаны и не расширены за пределы следующего подтверждённого номера. Имя числительное §§52–60 детализировано: №325–376 распределены по девяти параграфам. В §55 номер №335 восстановлен по последовательности, №360 и №366 имеют отдельные OCR-оговорки, а для №370–371 требуется сверка заголовков на скане. Отдельного блока контрольного повторения между §60 и §61 в источнике не найдено; №376 завершает главу перед местоимением. Местоимение §§61–71 издания 1980 года разнесено по параграфам: №377–437. Отдельное повторение с контрольными вопросами содержит №438–444. OCR-оговорки оставлены для №387–388, 391, 401–403, 418, 426–429, 431 и 437; это навигационные локаторы, а не восстановленный текст заданий. Глагол §§72–82 детализирован по отдельным параграфам: основная нумерация №445–515. Заключительные повторительные задания №519–524 выделены отдельно; номера №516–518 и №522 не восстановлены по текущему OCR и не приписаны параграфам. Подтемы переходности, разноспрягаемости, наклонений, безличных глаголов маршрутизируются в современный 6 класс; базовые разделы и орфография связаны с 5 классом.",
+        "note": "Это групповые навигационные диапазоны по разделам. Они не означают, что текст каждого задания загружен или что каждое задание уже назначено каждой подтеме современного тематического плана. Отдельно выделен §9 «Стили речи» (с.18, №39–41); повторение IV класса скорректировано до №4–38. Лексика §§10–14 разнесена по пяти параграфам (№42–82). Словообразование и орфография §§15–26 размечены по каждому параграфу; отдельное итоговое повторение №157–166 вынесено из §26. Подробная разбивка существительного добавлена по 13 параграфам, №167–238; отдельное повторение №239–245 вынесено в самостоятельный блок. Имя прилагательное §§40–51 детализировано: основные упражнения №246–317 распределены по 12 параграфам, отдельное повторение №318–324 выделено самостоятельно. Для §48 и части упражнений §49 оставлены оговорки по OCR-границам; сомнительные диапазоны не перепечатаны и не расширены за пределы следующего подтверждённого номера. Имя числительное §§52–60 детализировано: №325–376 распределены по девяти параграфам. В §55 номер №335 восстановлен по последовательности, №360 и №366 имеют отдельные OCR-оговорки, а для №370–371 требуется сверка заголовков на скане. Отдельного блока контрольного повторения между §60 и §61 в источнике не найдено; №376 завершает главу перед местоимением. Местоимение §§61–71 издания 1980 года разнесено по параграфам: №377–437. Отдельное повторение с контрольными вопросами содержит №438–444. OCR-оговорки оставлены для №387–388, 391, 401–403, 418, 426–429, 431 и 437; это навигационные локаторы, а не восстановленный текст заданий. Глагол §§72–82 детализирован по отдельным параграфам: основная нумерация №445–515. Заключительные повторительные задания №519–524 выделены отдельно; номера №516–518 и №522 не восстановлены по текущему OCR и не приписаны параграфам. Подтемы переходности, разноспрягаемости, наклонений, безличных глаголов маршрутизируются в современный 6 класс; базовые разделы и орфография связаны с 5 классом. Итоговое повторение §§83–88 издания 1980 года детализировано по параграфам: №525–547. Выделены разделы науки о языке, орфография, пунктуация, лексика и фразеология, словообразование и морфология. OCR-позиции №538–540, №542 и №544 сохранены как навигационные локаторы без перепечатки условий.",
         "nextAudit": {
-          "focus": "grade-5-adjective-exercise-subsections-1980",
-          "description": "Следующая глава — «Имя прилагательное» §§40–51, страницы 96–124, упражнения №246–324. Разнести упражнения по параграфам; отдельно выделить повторение IV класса и итоговые задания, точно сверить формы степеней сравнения, суффиксы и правописание окончаний."
+          "focus": "grade-6-opening-and-review-exercise-subsections-1980",
+          "description": "Детализация исторической части 5 класса издания 1980 года завершена. Следующий этап — историческая часть 6 класса: вводный блок и повторение IV–V классов (§§89–96), страницы 207–216; затем причастие §§97–114, упражнения начиная с №548. Сначала отделить вводные задания от повторения, потом разнести параграфы."
         },
         "wordFormationSubsections": [
           {
@@ -3302,6 +3459,163 @@
             "ocr": "not recovered between №521 and №523",
             "resolution": "unresolved"
           }
+        ],
+        "finalReviewSubsectionRanges": [
+          {
+            "paragraph": 83,
+            "title": "Разделы науки о языке",
+            "pages": [
+              199,
+              199
+            ],
+            "exercises": [
+              525,
+              526
+            ],
+            "alignment": "review-only",
+            "unitCodes": [
+              "RU5-REVIEW-01"
+            ],
+            "confidence": "§83 heading and exercises №525–526 directly visible at the start of the final review."
+          },
+          {
+            "paragraph": 84,
+            "title": "Орфография",
+            "pages": [
+              199,
+              200
+            ],
+            "exercises": [
+              527,
+              535
+            ],
+            "alignment": "review-only",
+            "unitCodes": [
+              "RU5-REVIEW-02",
+              "RU5-REVIEW-03",
+              "RU5-REVIEW-05"
+            ],
+            "confidence": "§84 heading follows №526; exercises №527–535 review root, suffix, prefix, ending and particle spelling. §85 starts before №536."
+          },
+          {
+            "paragraph": 85,
+            "title": "Пунктуация",
+            "pages": [
+              200,
+              201
+            ],
+            "exercises": [
+              536,
+              537
+            ],
+            "alignment": "review-only",
+            "unitCodes": [
+              "RU5-REVIEW-06"
+            ],
+            "confidence": "§85 heading and tasks №536–537 are directly visible."
+          },
+          {
+            "paragraph": 86,
+            "title": "Лексика и фразеология",
+            "pages": [
+              201,
+              202
+            ],
+            "exercises": [
+              538,
+              540
+            ],
+            "alignment": "review-only",
+            "unitCodes": [
+              "RU5-LEX-01",
+              "RU5-LEX-02",
+              "RU5-LEX-03",
+              "RU5-LEX-05",
+              "RU5-LEX-06",
+              "RU5-LEX-07"
+            ],
+            "confidence": "§86 «Лексика и фразеология» is the next final-review section after punctuation; the range closes at the directly observed §87 «Словообразование» and exercise №541."
+          },
+          {
+            "paragraph": 87,
+            "title": "Словообразование",
+            "pages": [
+              202,
+              204
+            ],
+            "exercises": [
+              541,
+              544
+            ],
+            "alignment": "review-only",
+            "unitCodes": [
+              "RU5-REVIEW-04",
+              "RU5-MORPH-01",
+              "RU5-MORPH-02",
+              "RU5-MORPH-03",
+              "RU5-MORPH-04",
+              "RU5-MORPH-05",
+              "RU5-MORPH-06",
+              "RU5-MORPH-07",
+              "RU5-MORPH-08",
+              "RU5-MORPH-09"
+            ],
+            "confidence": "§87 title and №541, №543 are visible; the section ends before the next final-review heading §88. №542 and №544 are retained as sequence positions pending scan check."
+          },
+          {
+            "paragraph": 88,
+            "title": "Морфология",
+            "pages": [
+              204,
+              206
+            ],
+            "exercises": [
+              545,
+              547
+            ],
+            "alignment": "review-only",
+            "unitCodes": [
+              "RU5-REVIEW-05",
+              "RU5-NOUN-01",
+              "RU5-ADJ-01",
+              "RU5-MORPH-01",
+              "RU5-VERB-01",
+              "RU5-VERB-14"
+            ],
+            "confidence": "§88 morphology review includes №545 on letter/number facts and №546 on the text «Золотой луг»; №547 is the final exercise before the VI class section."
+          }
+        ],
+        "finalReviewOcrExceptions": [
+          {
+            "expected": 538,
+            "ocr": "not independently legible in the retrieved OCR excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "Belongs to §86 by the boundary between №537 and the start of §87/№541."
+          },
+          {
+            "expected": 539,
+            "ocr": "not independently legible in the retrieved OCR excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "Belongs to §86 by the boundary between №537 and the start of §87/№541."
+          },
+          {
+            "expected": 540,
+            "ocr": "not independently legible in the retrieved OCR excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "Final sequence position before §87/№541."
+          },
+          {
+            "expected": 542,
+            "ocr": "not independently legible in the retrieved OCR excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "Falls between directly retrieved word-formation tasks №541 and №543."
+          },
+          {
+            "expected": 544,
+            "ocr": "not independently legible in the retrieved OCR excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "Last sequence position before §88 «Морфология»."
+          }
         ]
       },
       "grade6": {
@@ -3559,8 +3873,8 @@
         ]
       },
       "nextAudit": {
-        "focus": "grade-5-final-review-exercise-subsections-1980",
-        "description": "Остался итоговый блок 5 класса §§83–88, страницы 199–206, упражнения №525–547. Разнести итоговое повторение по параграфам и отдельным тематическим заданиям, затем закрыть детализацию исторической части 5 класса."
+        "focus": "grade-6-opening-and-review-exercise-subsections-1980",
+        "description": "Детализация исторической части 5 класса издания 1980 года завершена. Следующий этап — историческая часть 6 класса: вводный блок и повторение IV–V классов (§§89–96), страницы 207–216; затем причастие §§97–114, упражнения начиная с №548. Сначала отделить вводные задания от повторения, потом разнести параграфы."
       }
     }
   },
@@ -6057,33 +6371,231 @@
               83,
               88
             ],
-            "paragraphRangeConfidence": "§83 и §84 непосредственно наблюдаются; §86 «Лексика и фразеология» подтверждён на с. 199; последующие параграфы распределены по последовательности до §89.",
+            "paragraphRangeConfidence": "§§83–88 are separated by printed headings. The broad sequence is №525–547; individual exercise boundaries are mapped by the next section heading.",
             "topics": [
               {
                 "title": "Разделы науки о языке",
+                "paragraph": 83,
                 "pageStart": 199,
-                "paragraph": 83
+                "pageEnd": 199,
+                "exerciseRange": [
+                  525,
+                  526
+                ]
               },
               {
                 "title": "Орфография",
+                "paragraph": 84,
                 "pageStart": 199,
-                "paragraph": 84
+                "pageEnd": 200,
+                "exerciseRange": [
+                  527,
+                  535
+                ]
+              },
+              {
+                "title": "Пунктуация",
+                "paragraph": 85,
+                "pageStart": 200,
+                "pageEnd": 201,
+                "exerciseRange": [
+                  536,
+                  537
+                ]
               },
               {
                 "title": "Лексика и фразеология",
-                "pageStart": 199,
-                "paragraph": 86
+                "paragraph": 86,
+                "pageStart": 201,
+                "pageEnd": 202,
+                "exerciseRange": [
+                  538,
+                  540
+                ]
               },
               {
-                "title": "Словообразование и морфология",
-                "pageStart": 202
+                "title": "Словообразование",
+                "paragraph": 87,
+                "pageStart": 202,
+                "pageEnd": 204,
+                "exerciseRange": [
+                  541,
+                  544
+                ]
+              },
+              {
+                "title": "Морфология",
+                "paragraph": 88,
+                "pageStart": 204,
+                "pageEnd": 206,
+                "exerciseRange": [
+                  545,
+                  547
+                ]
               }
             ],
             "exerciseRange": [
               525,
               547
             ],
-            "exerciseRangeConfidence": "№525 opens §83 final review; №547 last exercise before grade-6 heading p207"
+            "exerciseRangeConfidence": "№525 opens §83 final review; №547 last exercise before grade-6 heading p207",
+            "exerciseRangeBreakdown": [
+              {
+                "paragraph": 83,
+                "title": "Разделы науки о языке",
+                "pages": [
+                  199,
+                  199
+                ],
+                "exercises": [
+                  525,
+                  526
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-REVIEW-01"
+                ],
+                "confidence": "§83 heading and exercises №525–526 directly visible at the start of the final review."
+              },
+              {
+                "paragraph": 84,
+                "title": "Орфография",
+                "pages": [
+                  199,
+                  200
+                ],
+                "exercises": [
+                  527,
+                  535
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-REVIEW-02",
+                  "RU5-REVIEW-03",
+                  "RU5-REVIEW-05"
+                ],
+                "confidence": "§84 heading follows №526; exercises №527–535 review root, suffix, prefix, ending and particle spelling. §85 starts before №536."
+              },
+              {
+                "paragraph": 85,
+                "title": "Пунктуация",
+                "pages": [
+                  200,
+                  201
+                ],
+                "exercises": [
+                  536,
+                  537
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-REVIEW-06"
+                ],
+                "confidence": "§85 heading and tasks №536–537 are directly visible."
+              },
+              {
+                "paragraph": 86,
+                "title": "Лексика и фразеология",
+                "pages": [
+                  201,
+                  202
+                ],
+                "exercises": [
+                  538,
+                  540
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-LEX-01",
+                  "RU5-LEX-02",
+                  "RU5-LEX-03",
+                  "RU5-LEX-05",
+                  "RU5-LEX-06",
+                  "RU5-LEX-07"
+                ],
+                "confidence": "§86 «Лексика и фразеология» is the next final-review section after punctuation; the range closes at the directly observed §87 «Словообразование» and exercise №541."
+              },
+              {
+                "paragraph": 87,
+                "title": "Словообразование",
+                "pages": [
+                  202,
+                  204
+                ],
+                "exercises": [
+                  541,
+                  544
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-REVIEW-04",
+                  "RU5-MORPH-01",
+                  "RU5-MORPH-02",
+                  "RU5-MORPH-03",
+                  "RU5-MORPH-04",
+                  "RU5-MORPH-05",
+                  "RU5-MORPH-06",
+                  "RU5-MORPH-07",
+                  "RU5-MORPH-08",
+                  "RU5-MORPH-09"
+                ],
+                "confidence": "§87 title and №541, №543 are visible; the section ends before the next final-review heading §88. №542 and №544 are retained as sequence positions pending scan check."
+              },
+              {
+                "paragraph": 88,
+                "title": "Морфология",
+                "pages": [
+                  204,
+                  206
+                ],
+                "exercises": [
+                  545,
+                  547
+                ],
+                "alignment": "review-only",
+                "unitCodes": [
+                  "RU5-REVIEW-05",
+                  "RU5-NOUN-01",
+                  "RU5-ADJ-01",
+                  "RU5-MORPH-01",
+                  "RU5-VERB-01",
+                  "RU5-VERB-14"
+                ],
+                "confidence": "§88 morphology review includes №545 on letter/number facts and №546 on the text «Золотой луг»; №547 is the final exercise before the VI class section."
+              }
+            ],
+            "ocrExceptions": [
+              {
+                "expected": 538,
+                "ocr": "not independently legible in the retrieved OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Belongs to §86 by the boundary between №537 and the start of §87/№541."
+              },
+              {
+                "expected": 539,
+                "ocr": "not independently legible in the retrieved OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Belongs to §86 by the boundary between №537 and the start of §87/№541."
+              },
+              {
+                "expected": 540,
+                "ocr": "not independently legible in the retrieved OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Final sequence position before §87/№541."
+              },
+              {
+                "expected": 542,
+                "ocr": "not independently legible in the retrieved OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Falls between directly retrieved word-formation tasks №541 and №543."
+              },
+              {
+                "expected": 544,
+                "ocr": "not independently legible in the retrieved OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Last sequence position before §88 «Морфология»."
+              }
+            ]
           }
         ],
         "exerciseInventory": {
