@@ -66,9 +66,9 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1967-zakhozhurnikova-rozhdestvensky-grade-04.json",
       "mappingCount": 16,
       "rightsStatus": "unknown",
-      "transferStatus": "section-and-exercise-number-indexed-ocr-review-needed",
+      "transferStatus": "all-45-paragraph-ranges-indexed-one-high-confidence-ocr-correction-recorded",
       "exerciseAudit": {
-        "status": "all-45-paragraph-ranges-indexed",
+        "status": "all-45-paragraph-ranges-indexed-with-one-corrected-ocr-marker",
         "overallRange": [
           1,
           549
@@ -77,10 +77,17 @@
         "ocrExceptions": [
           {
             "section": 21,
-            "raw": "379",
-            "corrected": 319
+            "printedPage": 95,
+            "ocrText": "Упражнение 379",
+            "correctedExerciseNumber": 319,
+            "evidence": [
+              "Внутренняя ссылка на упражнение №318",
+              "Следующий заголовок — №320"
+            ],
+            "confidence": "high"
           }
-        ]
+        ],
+        "note": "undefined §21: OCR №379 исправлен на №319 по ссылке на №318 и следующему заголовку №320; исходное распознавание сохранено в списке исключений."
       }
     },
     {
