@@ -72,9 +72,10 @@
       ],
       "exerciseRange": [
         4,
-        34
+        26
       ],
-      "note": "В книге это повторение материала IV класса. Локаторы упражнений относятся ко всему блоку и не распределены по каждой подтеме отдельно."
+      "note": "В книге это повторение материала IV класса. Локаторы упражнений относятся ко всему блоку и не распределены по каждой подтеме отдельно.",
+      "exerciseRangeConfidence": "§9 starts p15 with №27; initial §§1–8 review ends at №26"
     },
     {
       "targetGrade": 5,
@@ -95,9 +96,10 @@
       ],
       "exerciseRange": [
         4,
-        34
+        26
       ],
-      "note": "Раздел морфологии присутствует в повторении изученного в IV классе; не использовать как единственное объяснение новой темы."
+      "note": "Раздел морфологии присутствует в повторении изученного в IV классе; не использовать как единственное объяснение новой темы.",
+      "exerciseRangeConfidence": "§9 starts p15 with №27; initial §§1–8 review ends at №26"
     },
     {
       "targetGrade": 5,
@@ -108,20 +110,21 @@
       "alignment": "partial",
       "sourcePart": 5,
       "sourceGroupKey": "lexisAndPhraseology",
-      "sourceGroupTitle": "Лексика и фразеология",
+      "sourceGroupTitle": "Лексика и фразеология §§10–13",
       "sourcePages": [
-        15,
-        34
+        19,
+        33
       ],
       "sourceParagraphRange": [
-        9,
+        10,
         13
       ],
       "exerciseRange": [
-        35,
-        70
+        36,
+        67
       ],
-      "note": "Есть общеупотребительная, диалектная, профессиональная, заимствованная, устаревшая и новая лексика, а также фразеология. Не подтверждает отдельные подтемы паронимов, омонимов, многозначности и все виды словарей."
+      "note": "Есть общеупотребительная, диалектная, профессиональная, заимствованная, устаревшая и новая лексика, а также фразеология. Не подтверждает отдельные подтемы паронимов, омонимов, многозначности и все виды словарей.",
+      "exerciseRangeConfidence": "§10 starts with №36; §§11–13 continue through №67"
     },
     {
       "targetGrade": 5,
@@ -724,6 +727,57 @@
         540
       ],
       "note": "Повторение фонетики, лексики, словообразования, морфологии, синтаксиса, пунктуации и орфографии. Использовать для повторения в индивидуальном маршруте 6 класса, а не как новый материал."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-02",
+        "RU5-LEX-03",
+        "RU5-LEX-05",
+        "RU5-LEX-06"
+      ],
+      "alignment": "review-only",
+      "sourcePart": 5,
+      "sourceGroupKey": "lexis-review-section-9",
+      "sourceGroupTitle": "Повторение лексики, изученной в IV классе (§9)",
+      "sourcePages": [
+        15,
+        18
+      ],
+      "sourceParagraphRange": [
+        9,
+        9
+      ],
+      "exerciseRange": [
+        27,
+        35
+      ],
+      "note": "§9 находится внутри раздела лексики, но это повторение изученного в IV классе. Использовать как повторение, не смешивать с новой лексической теорией §§10–13."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-02",
+        "RU5-LEX-03",
+        "RU5-LEX-05",
+        "RU5-LEX-06",
+        "RU5-LEX-07"
+      ],
+      "alignment": "review-only",
+      "sourcePart": 5,
+      "sourceGroupKey": "lexis-review-after-section-13",
+      "sourceGroupTitle": "Повторение по лексике и фразеологии после §13",
+      "sourcePages": [
+        34,
+        34
+      ],
+      "exerciseRange": [
+        68,
+        70
+      ],
+      "note": "Самостоятельный блок повторения после фразеологии; упражнения №68–70."
     }
   ],
   "historicalToModernRouting": [
@@ -865,8 +919,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "topic-level-source-routing-and-rights-review",
-    "description": "Проверить покрытие каждой единицы современного тематического плана 5–7 классов, дополнить пробелы другими источниками и отдельно решить вопрос о разрешённом использовании дословных текстов; для упражнений уже есть только групповые номерные локаторы, не текстовый импорт."
+    "focus": "grade-5-word-formation-exercise-subsections",
+    "description": "После завершения детализации лексики продолжить по §14–23 «Словообразование» в части 5 класса: найти границы упражнений для каждого параграфа и сопоставить локаторы с современными подтемами."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -1034,6 +1088,100 @@
         "context": "§143 ends with №815–819; §144 contains unnumbered review questions; §145 starts with exercise №822.",
         "note": "Do not invent or assign exercises №820–821 without a second confirming source."
       }
+    },
+    "historicalGrade5": {
+      "status": "lexis-subsections-indexed",
+      "introductoryReview": [
+        4,
+        26
+      ],
+      "lexisSubsections": [
+        {
+          "paragraph": 9,
+          "title": "Повторение изученного в IV классе",
+          "pages": [
+            15,
+            18
+          ],
+          "exercises": [
+            27,
+            35
+          ],
+          "alignment": "review-only",
+          "confidence": "first №27 under §9; last №35 before §10 begins on p19"
+        },
+        {
+          "paragraph": 10,
+          "title": "Общеупотребительные слова. Диалектные и профессиональные слова",
+          "pages": [
+            19,
+            24
+          ],
+          "exercises": [
+            36,
+            46
+          ],
+          "alignment": "partial",
+          "confidence": "№36 begins §10 on p19; №46 is last before §11 starts on p25"
+        },
+        {
+          "paragraph": 11,
+          "title": "Заимствованные слова",
+          "pages": [
+            25,
+            26
+          ],
+          "exercises": [
+            47,
+            51
+          ],
+          "alignment": "partial",
+          "confidence": "№47 under §11; №51 is last before §12 on p27"
+        },
+        {
+          "paragraph": 12,
+          "title": "Устаревшие и новые слова",
+          "pages": [
+            27,
+            30
+          ],
+          "exercises": [
+            52,
+            60
+          ],
+          "alignment": "partial",
+          "confidence": "№52 begins §12; №60 is last before §13 on p31"
+        },
+        {
+          "paragraph": 13,
+          "title": "Фразеологические обороты",
+          "pages": [
+            31,
+            33
+          ],
+          "exercises": [
+            61,
+            67
+          ],
+          "alignment": "partial",
+          "confidence": "№61 under §13; №67 last before the separate repeat block"
+        },
+        {
+          "paragraph": null,
+          "title": "Повторение по лексике и фразеологии",
+          "pages": [
+            34,
+            34
+          ],
+          "exercises": [
+            68,
+            70
+          ],
+          "alignment": "review-only",
+          "confidence": "separate review block after §13"
+        }
+      ],
+      "note": "§9 №27–35 — повторение, §10 №36–46, §11 №47–51, §12 №52–60, §13 №61–67, отдельное повторение после §13 №68–70. Упражнения указаны как навигационные локаторы."
     }
   }
 }
