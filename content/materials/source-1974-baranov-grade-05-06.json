@@ -34,7 +34,7 @@
     "bibliographicVerification": "title-page-and-contents-of-full-digital-copy"
   },
   "transfer": {
-    "status": "grade-05-and-grade-06-grouped-locators-indexed-with-two-unlocated-identifiers",
+    "status": "grade-05-lexis-subsections-indexed-grade-06-ranges-indexed",
     "scope": "Полное оглавление тома разложено по современному маршруту SLOVO. Для исторической части 5 класса внесены диапазоны упражнений №1–517; для исторической части 6 класса внесены групповые диапазоны №518–819 и №822–834, с отдельной оговоркой по №820–821. Исторические классы старого учебника сопоставлены с современными тематическими планами 5–7 классов.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -43,9 +43,9 @@
     "generatedExercises": false,
     "inventedRules": false,
     "exerciseInventory": {
-      "status": "grade-05-and-grade-06-grouped-locators-indexed-with-two-unlocated-identifiers",
+      "status": "grade-05-lexis-subsections-indexed-grade-06-ranges-indexed",
       "grade5": {
-        "status": "numbered-exercise-range-indexed",
+        "status": "lexis-subsections-indexed",
         "openingMaterial": {
           "title": "О русском языке",
           "pageStart": 3,
@@ -68,8 +68,8 @@
             ],
             "exerciseRefs": {
               "first": 4,
-              "last": 34,
-              "confidence": "section-transition-and-number-sequence-checked"
+              "last": 26,
+              "confidence": "last №26 before §9 begins on p15"
             }
           },
           {
@@ -82,10 +82,84 @@
               13
             ],
             "exerciseRefs": {
-              "first": 35,
+              "first": 27,
               "last": 70,
-              "confidence": "last-exercise-directly-observed; first-number-continuous-from-previous-section"
-            }
+              "confidence": "§9 begins with №27; final review after §13 ends with №70"
+            },
+            "subsectionRanges": [
+              {
+                "paragraph": 9,
+                "title": "Повторение изученного в IV классе",
+                "pageStart": 15,
+                "pageEnd": 18,
+                "exerciseRange": [
+                  27,
+                  35
+                ],
+                "alignment": "review-only",
+                "confidence": "first №27 under §9; last №35 before §10 begins on p19"
+              },
+              {
+                "paragraph": 10,
+                "title": "Общеупотребительные слова. Диалектные и профессиональные слова",
+                "pageStart": 19,
+                "pageEnd": 24,
+                "exerciseRange": [
+                  36,
+                  46
+                ],
+                "alignment": "partial",
+                "confidence": "№36 begins §10 on p19; №46 is last before §11 starts on p25"
+              },
+              {
+                "paragraph": 11,
+                "title": "Заимствованные слова",
+                "pageStart": 25,
+                "pageEnd": 26,
+                "exerciseRange": [
+                  47,
+                  51
+                ],
+                "alignment": "partial",
+                "confidence": "№47 under §11; №51 is last before §12 on p27"
+              },
+              {
+                "paragraph": 12,
+                "title": "Устаревшие и новые слова",
+                "pageStart": 27,
+                "pageEnd": 30,
+                "exerciseRange": [
+                  52,
+                  60
+                ],
+                "alignment": "partial",
+                "confidence": "№52 begins §12; №60 is last before §13 on p31"
+              },
+              {
+                "paragraph": 13,
+                "title": "Фразеологические обороты",
+                "pageStart": 31,
+                "pageEnd": 33,
+                "exerciseRange": [
+                  61,
+                  67
+                ],
+                "alignment": "partial",
+                "confidence": "№61 under §13; №67 last before the separate repeat block"
+              },
+              {
+                "paragraph": null,
+                "title": "Повторение по лексике и фразеологии",
+                "pageStart": 34,
+                "pageEnd": 34,
+                "exerciseRange": [
+                  68,
+                  70
+                ],
+                "alignment": "review-only",
+                "confidence": "separate review block after §13"
+              }
+            ]
           },
           {
             "key": "wordFormation",
@@ -193,9 +267,9 @@
             }
           }
         ],
-        "numberingCoverage": "1–517; ranges assigned consecutively to the opening material and all thematic/review groups",
+        "numberingCoverage": "№1–517; introductory §§1–8 review ends at №26, lexical §§9–13 and separate review covers №27–70; later group ranges unchanged.",
         "totalIndexedNumbers": 517,
-        "note": "Это навигационные указатели номеров и страниц оригинала, а не копирование условий упражнений. Номерные диапазоны распределены последовательно; граничные номера большинства тематических групп проверены в OCR, а в двух группах начало диапазона подтверждено непрерывной нумерацией после предыдущего раздела. Сами задания не импортированы."
+        "note": "Лексический блок детализирован: §9 №27–35 — повторение; §10 №36–46; §11 №47–51; §12 №52–60; §13 №61–67; отдельное повторение после §13 №68–70. Условия упражнений не перепечатывались."
       },
       "grade6": {
         "status": "grouped-ranges-indexed-with-two-unlocated-number-identifiers",
@@ -368,7 +442,7 @@
         }
       }
     },
-    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–517. Для части 6 класса внесены диапазоны №518–819 и №822–834. №820–821 не обнаружены в полной цифровой копии между §143 (последнее упражнение №819) и §145 (первое упражнение №822); между ними находится §144 с ненумерованными контрольными вопросами. Эти два номера оставлены открытой нумерационной лакуной, задания не создавались. Условия упражнений не перепечатывались."
+    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–517; лексика детализирована по §9–13 и отдельному повторению: §9 №27–35, §10 №36–46, §11 №47–51, §12 №52–60, §13 №61–67, повторение после §13 №68–70. Вводный блок §§1–8 заканчивается №26. Для части 6 класса внесены диапазоны №518–819 и №822–834; №820–821 не найдены в цифровой копии между §143 и §145. Это навигационные локаторы, не текстовый импорт упражнений."
   },
   "structure": {
     "contentsSource": "Оглавление полного цифрового экземпляра (печатные страницы 380–383) сверено с печатными номерами страниц и структурой текста; титульные данные проверены отдельно.",
@@ -464,7 +538,18 @@
                 "title": "Орфография",
                 "pageStart": 13
               }
-            ]
+            ],
+            "exerciseRanges": {
+              "openingMaterial": [
+                1,
+                3
+              ],
+              "initialReview": [
+                4,
+                26
+              ],
+              "note": "§9 «Повторение изученного в IV классе» начинается уже в разделе лексики на с.15, поэтому вводный блок §§1–8 заканчивается №26."
+            }
           },
           {
             "title": "Лексика и фразеология",
@@ -477,27 +562,135 @@
             "topics": [
               {
                 "title": "Повторение изученного в IV классе",
-                "pageStart": 15
+                "pageStart": 15,
+                "paragraph": 9,
+                "exerciseRange": [
+                  27,
+                  35
+                ],
+                "exerciseRangeConfidence": "first №27 under §9; last №35 before §10 begins on p19"
               },
               {
                 "title": "Общеупотребительные слова. Диалектные и профессиональные слова",
-                "pageStart": 19
+                "pageStart": 19,
+                "paragraph": 10,
+                "exerciseRange": [
+                  36,
+                  46
+                ],
+                "exerciseRangeConfidence": "№36 begins §10 on p19; №46 is last before §11 starts on p25"
               },
               {
                 "title": "Заимствованные слова",
-                "pageStart": 25
+                "pageStart": 25,
+                "paragraph": 11,
+                "exerciseRange": [
+                  47,
+                  51
+                ],
+                "exerciseRangeConfidence": "№47 under §11; №51 is last before §12 on p27"
               },
               {
                 "title": "Устаревшие и новые слова",
-                "pageStart": 27
+                "pageStart": 27,
+                "paragraph": 12,
+                "exerciseRange": [
+                  52,
+                  60
+                ],
+                "exerciseRangeConfidence": "№52 begins §12; №60 is last before §13 on p31"
               },
               {
                 "title": "Фразеологические обороты",
-                "pageStart": 31
+                "pageStart": 31,
+                "paragraph": 13,
+                "exerciseRange": [
+                  61,
+                  67
+                ],
+                "exerciseRangeConfidence": "№61 under §13; №67 last before the separate repeat block"
               },
               {
                 "title": "Повторение",
                 "pageStart": 34
+              }
+            ],
+            "exerciseRange": [
+              27,
+              70
+            ],
+            "exerciseRangeBreakdown": [
+              {
+                "paragraph": 9,
+                "title": "Повторение изученного в IV классе",
+                "pageStart": 15,
+                "pageEnd": 18,
+                "exerciseRange": [
+                  27,
+                  35
+                ],
+                "alignment": "review-only",
+                "confidence": "first №27 under §9; last №35 before §10 begins on p19"
+              },
+              {
+                "paragraph": 10,
+                "title": "Общеупотребительные слова. Диалектные и профессиональные слова",
+                "pageStart": 19,
+                "pageEnd": 24,
+                "exerciseRange": [
+                  36,
+                  46
+                ],
+                "alignment": "partial",
+                "confidence": "№36 begins §10 on p19; №46 is last before §11 starts on p25"
+              },
+              {
+                "paragraph": 11,
+                "title": "Заимствованные слова",
+                "pageStart": 25,
+                "pageEnd": 26,
+                "exerciseRange": [
+                  47,
+                  51
+                ],
+                "alignment": "partial",
+                "confidence": "№47 under §11; №51 is last before §12 on p27"
+              },
+              {
+                "paragraph": 12,
+                "title": "Устаревшие и новые слова",
+                "pageStart": 27,
+                "pageEnd": 30,
+                "exerciseRange": [
+                  52,
+                  60
+                ],
+                "alignment": "partial",
+                "confidence": "№52 begins §12; №60 is last before §13 on p31"
+              },
+              {
+                "paragraph": 13,
+                "title": "Фразеологические обороты",
+                "pageStart": 31,
+                "pageEnd": 33,
+                "exerciseRange": [
+                  61,
+                  67
+                ],
+                "alignment": "partial",
+                "confidence": "№61 under §13; №67 last before the separate repeat block"
+              },
+              {
+                "paragraph": null,
+                "title": "Повторение по лексике и фразеологии",
+                "pageStart": 34,
+                "pageEnd": 34,
+                "exerciseRange": [
+                  68,
+                  70
+                ],
+                "alignment": "review-only",
+                "confidence": "separate review block after §13"
               }
             ]
           },
@@ -892,7 +1085,7 @@
           }
         ],
         "exerciseInventory": {
-          "status": "numbered-exercise-range-indexed",
+          "status": "lexis-subsections-indexed",
           "openingMaterial": {
             "title": "О русском языке",
             "pageStart": 3,
@@ -915,8 +1108,8 @@
               ],
               "exerciseRefs": {
                 "first": 4,
-                "last": 34,
-                "confidence": "section-transition-and-number-sequence-checked"
+                "last": 26,
+                "confidence": "last №26 before §9 begins on p15"
               }
             },
             {
@@ -929,10 +1122,84 @@
                 13
               ],
               "exerciseRefs": {
-                "first": 35,
+                "first": 27,
                 "last": 70,
-                "confidence": "last-exercise-directly-observed; first-number-continuous-from-previous-section"
-              }
+                "confidence": "§9 begins with №27; final review after §13 ends with №70"
+              },
+              "subsectionRanges": [
+                {
+                  "paragraph": 9,
+                  "title": "Повторение изученного в IV классе",
+                  "pageStart": 15,
+                  "pageEnd": 18,
+                  "exerciseRange": [
+                    27,
+                    35
+                  ],
+                  "alignment": "review-only",
+                  "confidence": "first №27 under §9; last №35 before §10 begins on p19"
+                },
+                {
+                  "paragraph": 10,
+                  "title": "Общеупотребительные слова. Диалектные и профессиональные слова",
+                  "pageStart": 19,
+                  "pageEnd": 24,
+                  "exerciseRange": [
+                    36,
+                    46
+                  ],
+                  "alignment": "partial",
+                  "confidence": "№36 begins §10 on p19; №46 is last before §11 starts on p25"
+                },
+                {
+                  "paragraph": 11,
+                  "title": "Заимствованные слова",
+                  "pageStart": 25,
+                  "pageEnd": 26,
+                  "exerciseRange": [
+                    47,
+                    51
+                  ],
+                  "alignment": "partial",
+                  "confidence": "№47 under §11; №51 is last before §12 on p27"
+                },
+                {
+                  "paragraph": 12,
+                  "title": "Устаревшие и новые слова",
+                  "pageStart": 27,
+                  "pageEnd": 30,
+                  "exerciseRange": [
+                    52,
+                    60
+                  ],
+                  "alignment": "partial",
+                  "confidence": "№52 begins §12; №60 is last before §13 on p31"
+                },
+                {
+                  "paragraph": 13,
+                  "title": "Фразеологические обороты",
+                  "pageStart": 31,
+                  "pageEnd": 33,
+                  "exerciseRange": [
+                    61,
+                    67
+                  ],
+                  "alignment": "partial",
+                  "confidence": "№61 under §13; №67 last before the separate repeat block"
+                },
+                {
+                  "paragraph": null,
+                  "title": "Повторение по лексике и фразеологии",
+                  "pageStart": 34,
+                  "pageEnd": 34,
+                  "exerciseRange": [
+                    68,
+                    70
+                  ],
+                  "alignment": "review-only",
+                  "confidence": "separate review block after §13"
+                }
+              ]
             },
             {
               "key": "wordFormation",
@@ -1040,9 +1307,9 @@
               }
             }
           ],
-          "numberingCoverage": "1–517; ranges assigned consecutively to the opening material and all thematic/review groups",
+          "numberingCoverage": "№1–517; introductory §§1–8 review ends at №26, lexical §§9–13 and separate review covers №27–70; later group ranges unchanged.",
           "totalIndexedNumbers": 517,
-          "note": "Это навигационные указатели номеров и страниц оригинала, а не копирование условий упражнений. Номерные диапазоны распределены последовательно; граничные номера большинства тематических групп проверены в OCR, а в двух группах начало диапазона подтверждено непрерывной нумерацией после предыдущего раздела. Сами задания не импортированы."
+          "note": "Лексический блок детализирован: §9 №27–35 — повторение; §10 №36–46; §11 №47–51; §12 №52–60; §13 №61–67; отдельное повторение после §13 №68–70. Условия упражнений не перепечатывались."
         }
       },
       {
