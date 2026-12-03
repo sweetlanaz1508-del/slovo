@@ -262,9 +262,9 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1980-baranov.json",
       "mappingCount": 22,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-complete-grade-06-opening-review-participle-gerund-adverb-preposition-conjunction-particle-page-anchors-indexed",
+      "transferStatus": "grade-05-complete-grade-06-opening-review-major-sections-and-interjection-page-anchors-final-review-pending",
       "exerciseAudit": {
-        "status": "grade-05-complete-grade-06-paragraph-detail-in-progress",
+        "status": "grade-05-complete-grade-06-final-review-detail-pending",
         "grades": [
           {
             "grade": 5,
@@ -284,17 +284,17 @@
           },
           {
             "grade": 6,
-            "status": "opening-review-participle-gerund-adverb-preposition-conjunction-and-particle-page-anchors-indexed-exercise-boundaries-pending",
+            "status": "opening-review-major-section-page-anchors-indexed-final-review-pending",
             "groups": 11,
             "range": [
               548,
               888
             ],
-            "note": "В части 6 класса вводный и повторительный блоки отделены; причастие, деепричастие, наречие, предлог, союз и частица внесены с тематическими и страничными якорями и общими диапазонами. Внутренние exercise boundaries требуют постраничной OCR-сверки."
+            "note": "В части 6 класса вводный и повторительный блоки отделены; причастие, деепричастие, наречие, предлог, союз, частица и междометие внесены с тематическими и страничными якорями и общими диапазонами упражнений. Последний повторительный раздел §§156–163 ожидает детализации."
           }
         ],
         "remaining": "Early grade-5 ranges mapped by sections, not yet by every individual unit/skill.",
-        "note": "Историческая часть 5 класса детализирована полностью. В части 6 класса разделены вводный и повторительный блоки, причастие внесено с тематическими страничными якорями; внутренние границы упражнений по параграфам требуют дополнительной верификации.",
+        "note": "Историческая часть 5 класса издания 1980 года детализирована полностью. В части 6 класса все основные тематические группы имеют тематико-страничные якоря; завершается итоговое повторение §§156–163.",
         "unresolved": [
           538,
           539,
