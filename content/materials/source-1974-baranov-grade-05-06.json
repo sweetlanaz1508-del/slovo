@@ -34,8 +34,8 @@
     "bibliographicVerification": "title-page-and-contents-of-full-digital-copy"
   },
   "transfer": {
-    "status": "full-table-of-contents-indexed-exercise-inventory-pending",
-    "scope": "Перенесена иерархия полного оглавления всего тома: отдельные части 5-го и 6-го классов, тематические группы, темы и печатные страницы, а также приложения и словарь. Дословные параграфы, правила и задания не перепечатывались.",
+    "status": "grade-05-exercise-range-indexed-grade-06-pending",
+    "scope": "Полное оглавление всего тома разложено по 5-му и 6-му классам. Для 5-го класса дополнительно внесены навигационные диапазоны упражнений №1–517 по вводному материалу, тематическим блокам и итоговому повторению. Упражнения 6-го класса ещё не индексированы.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
     "publishableVerbatimText": false,
@@ -43,10 +43,166 @@
     "generatedExercises": false,
     "inventedRules": false,
     "exerciseInventory": {
-      "status": "not-indexed",
-      "note": "Упражнения в оригинале есть. Полный реестр номеров и их распределение по параграфам пока не переносились; новых упражнений не создавали."
+      "status": "grade-05-indexed-grade-06-pending",
+      "grade5": {
+        "status": "numbered-exercise-range-indexed",
+        "openingMaterial": {
+          "title": "О русском языке",
+          "pageStart": 3,
+          "pageEnd": 4,
+          "exerciseRefs": {
+            "first": 1,
+            "last": 3,
+            "confidence": "directly-observed-at-opening"
+          }
+        },
+        "groups": [
+          {
+            "key": "initialReview",
+            "title": "Повторение изученного в IV классе",
+            "pageStart": 4,
+            "pageEnd": 14,
+            "paragraphRange": [
+              1,
+              8
+            ],
+            "exerciseRefs": {
+              "first": 4,
+              "last": 34,
+              "confidence": "section-transition-and-number-sequence-checked"
+            }
+          },
+          {
+            "key": "lexisAndPhraseology",
+            "title": "Лексика и фразеология",
+            "pageStart": 15,
+            "pageEnd": 34,
+            "paragraphRange": [
+              9,
+              13
+            ],
+            "exerciseRefs": {
+              "first": 35,
+              "last": 70,
+              "confidence": "last-exercise-directly-observed; first-number-continuous-from-previous-section"
+            }
+          },
+          {
+            "key": "wordFormation",
+            "title": "Словообразование",
+            "pageStart": 36,
+            "pageEnd": 65,
+            "paragraphRange": [
+              14,
+              23
+            ],
+            "exerciseRefs": {
+              "first": 71,
+              "last": 161,
+              "confidence": "first-and-last-exercises-directly-observed"
+            }
+          },
+          {
+            "key": "noun",
+            "title": "Имя существительное",
+            "pageStart": 68,
+            "pageEnd": 96,
+            "paragraphRange": [
+              24,
+              37
+            ],
+            "exerciseRefs": {
+              "first": 162,
+              "last": 229,
+              "confidence": "first-and-last-exercises-directly-observed"
+            }
+          },
+          {
+            "key": "adjective",
+            "title": "Имя прилагательное",
+            "pageStart": 97,
+            "pageEnd": 127,
+            "paragraphRange": [
+              38,
+              51
+            ],
+            "exerciseRefs": {
+              "first": 230,
+              "last": 310,
+              "confidence": "first-and-last-exercises-directly-observed"
+            }
+          },
+          {
+            "key": "numeral",
+            "title": "Имя числительное",
+            "pageStart": 129,
+            "pageEnd": 147,
+            "paragraphRange": [
+              52,
+              60
+            ],
+            "exerciseRefs": {
+              "first": 311,
+              "last": 357,
+              "confidence": "last-exercise-directly-observed; first-number-continuous-from-previous-section"
+            }
+          },
+          {
+            "key": "pronoun",
+            "title": "Местоимение",
+            "pageStart": 148,
+            "pageEnd": 172,
+            "paragraphRange": [
+              61,
+              70
+            ],
+            "exerciseRefs": {
+              "first": 358,
+              "last": 420,
+              "confidence": "first-and-last-exercises-directly-observed"
+            }
+          },
+          {
+            "key": "verb",
+            "title": "Глагол",
+            "pageStart": 173,
+            "pageEnd": 200,
+            "paragraphRange": [
+              71,
+              81
+            ],
+            "exerciseRefs": {
+              "first": 421,
+              "last": 495,
+              "confidence": "first-and-last-exercises-directly-observed"
+            }
+          },
+          {
+            "key": "finalReview",
+            "title": "Повторение и обобщение изученного в V классе",
+            "pageStart": 202,
+            "pageEnd": 210,
+            "paragraphRange": [
+              82,
+              85
+            ],
+            "exerciseRefs": {
+              "first": 496,
+              "last": 517,
+              "confidence": "first-and-last-exercises-directly-observed"
+            }
+          }
+        ],
+        "numberingCoverage": "1–517; ranges assigned consecutively to the opening material and all thematic/review groups",
+        "totalIndexedNumbers": 517,
+        "note": "Это навигационные указатели номеров и страниц оригинала, а не копирование условий упражнений. Номерные диапазоны распределены последовательно; граничные номера большинства тематических групп проверены в OCR, а в двух группах начало диапазона подтверждено непрерывной нумерацией после предыдущего раздела. Сами задания не импортированы."
+      },
+      "grade6": {
+        "status": "not-indexed",
+        "note": "Вводный материал 6 класса начинается на печатной странице 211 с упражнения №518. Полная инвентаризация упражнений 6 класса — следующий отдельный проход."
+      }
     },
-    "completionNote": "Полное оглавление и навигационная структура тома на 384 страницы внесены для 5-го и 6-го классов. Диапазоны тематических блоков охватывают §1–150; некоторые номера блоков нормализованы по последовательности оглавления, отдельные строки исходного OCR повреждены. Номера и тексты упражнений пока не проиндексированы. Дословное содержание учебника не импортировано; права на массовое воспроизведение в публичном GitHub не подтверждены."
+    "completionNote": "Оглавление полного тома перенесено. Навигационная индексация номеров упражнений завершена для 5-го класса (№1–517), включая итоговые повторительные параграфы §§82–85. 6-й класс начинается с печатной с. 211 и упражнения №518; его упражнения ещё не проиндексированы. Дословное содержание учебника не импортировано; права на массовое воспроизведение в публичном GitHub не подтверждены."
   },
   "structure": {
     "contentsSource": "Оглавление полного цифрового экземпляра (печатные страницы 380–383) сверено с печатными номерами страниц и структурой текста; титульные данные проверены отдельно.",
@@ -56,7 +212,7 @@
       {
         "grade": 5,
         "pageStart": 3,
-        "pageEnd": 211,
+        "pageEnd": 210,
         "paragraphRanges": {
           "initialReview": [
             1,
@@ -64,18 +220,18 @@
           ],
           "lexisAndPhraseology": [
             9,
-            14
+            13
           ],
           "wordFormation": [
-            15,
-            25
+            14,
+            23
           ],
           "noun": [
-            26,
-            39
+            24,
+            37
           ],
           "adjective": [
-            40,
+            38,
             51
           ],
           "numeral": [
@@ -89,6 +245,10 @@
           "verb": [
             71,
             81
+          ],
+          "finalReview": [
+            82,
+            85
           ]
         },
         "numberingConfidence": "Paragraph ranges normalized from the table of contents and the explicitly legible section headings; some subordinate TOC lines do not display a recoverable paragraph number.",
@@ -146,7 +306,7 @@
             "pageEnd": 34,
             "paragraphRange": [
               9,
-              14
+              13
             ],
             "topics": [
               {
@@ -180,8 +340,8 @@
             "pageStart": 36,
             "pageEnd": 65,
             "paragraphRange": [
-              15,
-              25
+              14,
+              23
             ],
             "topics": [
               {
@@ -235,8 +395,8 @@
             "pageStart": 68,
             "pageEnd": 96,
             "paragraphRange": [
-              26,
-              39
+              24,
+              37
             ],
             "topics": [
               {
@@ -306,7 +466,7 @@
             "pageStart": 97,
             "pageEnd": 127,
             "paragraphRange": [
-              40,
+              38,
               51
             ],
             "topics": [
@@ -558,48 +718,205 @@
                 "title": "Орфография",
                 "pageStart": null
               }
+            ],
+            "paragraphRange": [
+              82,
+              85
             ]
           }
-        ]
+        ],
+        "exerciseInventory": {
+          "status": "numbered-exercise-range-indexed",
+          "openingMaterial": {
+            "title": "О русском языке",
+            "pageStart": 3,
+            "pageEnd": 4,
+            "exerciseRefs": {
+              "first": 1,
+              "last": 3,
+              "confidence": "directly-observed-at-opening"
+            }
+          },
+          "groups": [
+            {
+              "key": "initialReview",
+              "title": "Повторение изученного в IV классе",
+              "pageStart": 4,
+              "pageEnd": 14,
+              "paragraphRange": [
+                1,
+                8
+              ],
+              "exerciseRefs": {
+                "first": 4,
+                "last": 34,
+                "confidence": "section-transition-and-number-sequence-checked"
+              }
+            },
+            {
+              "key": "lexisAndPhraseology",
+              "title": "Лексика и фразеология",
+              "pageStart": 15,
+              "pageEnd": 34,
+              "paragraphRange": [
+                9,
+                13
+              ],
+              "exerciseRefs": {
+                "first": 35,
+                "last": 70,
+                "confidence": "last-exercise-directly-observed; first-number-continuous-from-previous-section"
+              }
+            },
+            {
+              "key": "wordFormation",
+              "title": "Словообразование",
+              "pageStart": 36,
+              "pageEnd": 65,
+              "paragraphRange": [
+                14,
+                23
+              ],
+              "exerciseRefs": {
+                "first": 71,
+                "last": 161,
+                "confidence": "first-and-last-exercises-directly-observed"
+              }
+            },
+            {
+              "key": "noun",
+              "title": "Имя существительное",
+              "pageStart": 68,
+              "pageEnd": 96,
+              "paragraphRange": [
+                24,
+                37
+              ],
+              "exerciseRefs": {
+                "first": 162,
+                "last": 229,
+                "confidence": "first-and-last-exercises-directly-observed"
+              }
+            },
+            {
+              "key": "adjective",
+              "title": "Имя прилагательное",
+              "pageStart": 97,
+              "pageEnd": 127,
+              "paragraphRange": [
+                38,
+                51
+              ],
+              "exerciseRefs": {
+                "first": 230,
+                "last": 310,
+                "confidence": "first-and-last-exercises-directly-observed"
+              }
+            },
+            {
+              "key": "numeral",
+              "title": "Имя числительное",
+              "pageStart": 129,
+              "pageEnd": 147,
+              "paragraphRange": [
+                52,
+                60
+              ],
+              "exerciseRefs": {
+                "first": 311,
+                "last": 357,
+                "confidence": "last-exercise-directly-observed; first-number-continuous-from-previous-section"
+              }
+            },
+            {
+              "key": "pronoun",
+              "title": "Местоимение",
+              "pageStart": 148,
+              "pageEnd": 172,
+              "paragraphRange": [
+                61,
+                70
+              ],
+              "exerciseRefs": {
+                "first": 358,
+                "last": 420,
+                "confidence": "first-and-last-exercises-directly-observed"
+              }
+            },
+            {
+              "key": "verb",
+              "title": "Глагол",
+              "pageStart": 173,
+              "pageEnd": 200,
+              "paragraphRange": [
+                71,
+                81
+              ],
+              "exerciseRefs": {
+                "first": 421,
+                "last": 495,
+                "confidence": "first-and-last-exercises-directly-observed"
+              }
+            },
+            {
+              "key": "finalReview",
+              "title": "Повторение и обобщение изученного в V классе",
+              "pageStart": 202,
+              "pageEnd": 210,
+              "paragraphRange": [
+                82,
+                85
+              ],
+              "exerciseRefs": {
+                "first": 496,
+                "last": 517,
+                "confidence": "first-and-last-exercises-directly-observed"
+              }
+            }
+          ],
+          "numberingCoverage": "1–517; ranges assigned consecutively to the opening material and all thematic/review groups",
+          "totalIndexedNumbers": 517,
+          "note": "Это навигационные указатели номеров и страниц оригинала, а не копирование условий упражнений. Номерные диапазоны распределены последовательно; граничные номера большинства тематических групп проверены в OCR, а в двух группах начало диапазона подтверждено непрерывной нумерацией после предыдущего раздела. Сами задания не импортированы."
+        }
       },
       {
         "grade": 6,
-        "pageStart": 213,
+        "pageStart": 211,
         "pageEnd": 352,
         "paragraphRanges": {
           "review": [
-            82,
-            86
+            86,
+            90
           ],
           "participle": [
-            87,
-            101
+            91,
+            105
           ],
           "gerund": [
-            102,
-            107
+            106,
+            111
           ],
           "adverb": [
-            108,
-            119
+            112,
+            123
           ],
           "preposition": [
-            120,
-            124
+            124,
+            128
           ],
           "conjunction": [
-            125,
-            131
+            129,
+            135
           ],
           "particle": [
-            132,
-            137
+            136,
+            141
           ],
           "interjection": [
-            138
+            142
           ],
           "finalReview": [
-            139,
+            146,
             150
           ]
         },
@@ -610,8 +927,8 @@
             "pageStart": 213,
             "pageEnd": 218,
             "paragraphRange": [
-              82,
-              86
+              86,
+              90
             ],
             "topics": [
               {
@@ -641,8 +958,8 @@
             "pageStart": 221,
             "pageEnd": 259,
             "paragraphRange": [
-              87,
-              101
+              91,
+              105
             ],
             "topics": [
               {
@@ -716,8 +1033,8 @@
             "pageStart": 260,
             "pageEnd": 270,
             "paragraphRange": [
-              102,
-              107
+              106,
+              111
             ],
             "topics": [
               {
@@ -755,8 +1072,8 @@
             "pageStart": 271,
             "pageEnd": 299,
             "paragraphRange": [
-              108,
-              119
+              112,
+              123
             ],
             "topics": [
               {
@@ -818,8 +1135,8 @@
             "pageStart": 301,
             "pageEnd": 308,
             "paragraphRange": [
-              120,
-              124
+              124,
+              128
             ],
             "topics": [
               {
@@ -849,8 +1166,8 @@
             "pageStart": 310,
             "pageEnd": 323,
             "paragraphRange": [
-              125,
-              131
+              129,
+              135
             ],
             "topics": [
               {
@@ -892,8 +1209,8 @@
             "pageStart": 324,
             "pageEnd": 340,
             "paragraphRange": [
-              132,
-              137
+              136,
+              141
             ],
             "topics": [
               {
@@ -935,7 +1252,7 @@
             "pageStart": 342,
             "pageEnd": 343,
             "paragraphRange": [
-              138
+              142
             ],
             "topics": [
               {
@@ -983,7 +1300,12 @@
               }
             ]
           }
-        ]
+        ],
+        "paragraphRangesStatus": "partially-corrected; §143–145 require separate confirmation",
+        "exerciseInventory": {
+          "status": "not-indexed",
+          "note": "Вводный материал 6 класса начинается на печатной странице 211 с упражнения №518. Полная инвентаризация упражнений 6 класса — следующий отдельный проход."
+        }
       }
     ],
     "appendices": [
@@ -1051,7 +1373,8 @@
       "Полная структура тома проверялась по цифровому экземпляру с оглавлением на печатных с. 380–383. Библиографические данные и объём — 384 с.",
       "Страницы и названия тем взяты из оглавления. Номера диапазонов параграфов в gradeParts нормализованы по последовательности разделов; для отдельных подпунктов, где номер плохо распознан OCR, не проставлялись выдуманные локальные номера.",
       "Самостоятельные блоки «Повторение», контрольные вопросы, приложения и словарь показаны отдельно от тематических разделов. Тексты упражнений не импортированы.",
-      "В открытой индексируемой OCR-копии PDF (imwerden) проверяемый текст обрывается на печатной с. 199; объём и полнота Dropbox OCR-PDF этим не подтверждаются. В Dropbox отдельно существует полный DJVU-файл, использованный как полный цифровой источник."
+      "В открытой индексируемой OCR-копии PDF (imwerden) проверяемый текст обрывается на печатной с. 199; объём и полнота Dropbox OCR-PDF этим не подтверждаются. В Dropbox отдельно существует полный DJVU-файл, использованный как полный цифровой источник.",
+      "После §81 «Глагол» идёт итоговое повторение V класса на печатных с. 202–210: разделы §§82–85, упражнения №496–517. Заголовок «6 класс» и упражнение №518 начинаются на с. 211. Поэтому pageEnd 5 класса = 210, pageStart 6 класса = 211; первая тематическая часть 6 класса «Повторение изученного в IV–V классах» начинается отдельно на с. 213, с §86."
     ],
     "allNumberedSectionsRange": [
       1,
