@@ -168,7 +168,7 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1974-baranov.json",
       "mappingCount": 58,
       "rightsStatus": "unknown",
-      "transferStatus": "historical-grade-5-and-grade-6-review-participle-gerund-adverb-preposition-conjunction-particle-subsections-indexed",
+      "transferStatus": "historical-grade-5-and-grade-6-substantive-chapters-indexed-final-review-awaiting-audit",
       "exerciseAudit": {
         "status": "per-grade",
         "grades": [
@@ -187,12 +187,15 @@
           },
           {
             "grade": 6,
-            "status": "initial-review-participle-gerund-adverb-preposition-conjunction-and-particle-subsections-indexed-with-ocr-gaps",
+            "status": "grade-6-interjection-subsection-indexed-final-review-awaiting-audit",
             "groups": 9,
             "unresolved": [
               711,
               820,
-              821
+              821,
+              827,
+              828,
+              831
             ]
           }
         ],
@@ -205,7 +208,10 @@
           445,
           711,
           820,
-          821
+          821,
+          827,
+          828,
+          831
         ]
       },
       "sourceFiles": [
