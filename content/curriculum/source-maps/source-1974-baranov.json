@@ -25,7 +25,8 @@
     "Для главы «Глагол» §§71–81 учебника 1974 года упражнения №421–491 распределены по параграфам, а итоговое повторение №492–495 выделено отдельно. Не подтверждённые OCR номера №435, №437 и №445 оставлены как открытые вопросы, не назначаются по догадке.",
     "Во второй части тома вводные упражнения №518–520 («О русском языке») отделены от повторения §§86–90, которое начинается с №521. Разбивка причастия §§91–105 ведётся отдельно от повторения №616–619.",
     "Для деепричастия §§106–111 учебника 1974 года упражнения №620–639 распределены по параграфам, отдельное повторение №640–643 выделено на с.270. Историческая часть 6 класса маршрутизируется в современный 7 класс.",
-    "Для наречий §§112–123 упражнения №644–710 уточнены до параграфов, отдельное повторение №712–715 выделено на с.299–300; №711 сохранён как не подтверждённый OCR номер."
+    "Для наречий §§112–123 упражнения №644–710 уточнены до параграфов, отдельное повторение №712–715 выделено на с.299–300; №711 сохранён как не подтверждённый OCR номер.",
+    "В разделе «Предлог» вводное упражнение №716 перед §124 отделено от основного диапазона §§124–128 №717–737; диктант №738 перед началом главы «Союз» вынесен в отдельный заключительный блок."
   ],
   "mappings": [
     {
@@ -2208,17 +2209,135 @@
         124,
         128
       ],
-      "note": "Предлог: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "note": "Предлог маршрутизируется в современный 7 класс. Упражнения §§124–128 №717–737 распределены по пяти параграфам. Вводное упражнение №716 относится к общему разделу «Служебные части речи» и вынесено отдельно; заключительный диктант №738 на с.310 — отдельный блок. OCR-оговорки сохранены.",
       "historicalGrade": 6,
       "targetTopicNumbers": [
         13
       ],
       "routeReason": "current-curriculum-grade-7",
       "exerciseRange": [
-        716,
-        738
+        717,
+        737
       ],
-      "exerciseRangeConfidence": "opening 716 and final dictation 738 directly observed before §129"
+      "exerciseRangeConfidence": "opening 716 and final dictation 738 directly observed before §129",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 124,
+          "title": "Предлог как часть речи",
+          "pages": [
+            301,
+            302
+          ],
+          "exercises": [
+            717,
+            720
+          ],
+          "alignment": "direct",
+          "confidence": "№717–720 located between §124 and the beginning of §125"
+        },
+        {
+          "paragraph": 125,
+          "title": "Употребление предлогов с одним и несколькими падежами",
+          "pages": [
+            303,
+            305
+          ],
+          "exercises": [
+            721,
+            730
+          ],
+          "alignment": "partial",
+          "confidence": "№721–725 and №727–730 visible; №726 is sequence-restored for the intervening task following №725"
+        },
+        {
+          "paragraph": 126,
+          "title": "Непроизводные и производные предлоги",
+          "pages": [
+            306,
+            307
+          ],
+          "exercises": [
+            731,
+            733
+          ],
+          "alignment": "partial",
+          "confidence": "№732–733 visible; heading for №731 OCR-rendered as «73L» and restored by sequence"
+        },
+        {
+          "paragraph": 127,
+          "title": "Морфологический разбор предлога",
+          "pages": [
+            308,
+            308
+          ],
+          "exercises": [
+            734,
+            734
+          ],
+          "alignment": "direct",
+          "confidence": "№734 directly visible under §127"
+        },
+        {
+          "paragraph": 128,
+          "title": "Слитное и раздельное написание производных предлогов",
+          "pages": [
+            308,
+            309
+          ],
+          "exercises": [
+            735,
+            737
+          ],
+          "alignment": "partial",
+          "confidence": "№735–736 visible; №737 is the following punctuation/derived-preposition task whose number heading is not clearly recovered"
+        }
+      ],
+      "introductoryMaterial": {
+        "title": "Вводный материал к разделу «Служебные части речи»",
+        "pages": [
+          300,
+          301
+        ],
+        "exercises": [
+          716,
+          716
+        ],
+        "alignment": "introductory",
+        "confidence": "№716 directly visible before §124 begins; exercise introduces prepositions, conjunctions and particles"
+      },
+      "chapterReview": {
+        "title": "Заключительный диктант по темам «Предлог. Союз»",
+        "pages": [
+          310,
+          310
+        ],
+        "exercises": [
+          738,
+          738
+        ],
+        "alignment": "review-only",
+        "confidence": "№738 directly visible immediately before §129 «Союз как часть речи»"
+      },
+      "ocrExceptions": [
+        {
+          "expected": 726,
+          "ocr": "heading not clearly visible after №725",
+          "resolution": "sequence-restored",
+          "note": "Intervening task in §125 before directly visible №727."
+        },
+        {
+          "expected": 731,
+          "ocr": "73L",
+          "resolution": "sequence-restored",
+          "note": "First exercise in §126."
+        },
+        {
+          "expected": 737,
+          "ocr": "heading not recovered",
+          "resolution": "sequence-restored",
+          "note": "Follow-up task after №736 and before the concluding dictation №738."
+        }
+      ]
     },
     {
       "targetGrade": 7,
@@ -3459,8 +3578,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-6-preposition-exercise-subsections-1974",
-    "description": "Следующий раздел — «Служебные части речи. Предлог» §§124–128, страницы 301–309, упражнения №716–738. Разнести задания по параграфам и отдельно отметить повторительные блоки; целевой класс — 7-й."
+    "focus": "grade-6-conjunction-exercise-subsections-1974",
+    "description": "Следующий раздел — «Союз» §§129–135, страницы 310–323, упражнения №739–768. Разнести упражнения по параграфам и отдельно выделить повторение сведений о предлогах и союзах; целевой класс — 7-й."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -3540,10 +3659,10 @@
             128
           ],
           "exercises": [
-            716,
-            738
+            717,
+            737
           ],
-          "confidence": "opening 716 and final dictation 738 directly observed before §129"
+          "confidence": "Detailed ranges for §§124–128; introductory exercise №716 and closing dictation №738 are separately indexed."
         },
         {
           "group": "Союз",
@@ -3613,7 +3732,7 @@
         820,
         821
       ],
-      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными. Деепричастие §§106–111 разнесено по шести параграфам; повторение №640–643 на с.270 выделено отдельно. Наречие §§112–123 разнесено по параграфам; отдельное повторение №712–715 на с.299–300; №711 не найден в проверенной OCR-последовательности.",
+      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными. Деепричастие §§106–111 разнесено по шести параграфам; повторение №640–643 на с.270 выделено отдельно. Наречие §§112–123 разнесено по параграфам; отдельное повторение №712–715 на с.299–300; №711 не найден в проверенной OCR-последовательности. Предлог §§124–128 размечен по пяти параграфам, вводное №716 и заключительное №738 отделены.",
       "ocrExceptions": [
         {
           "printedPage": 211,
@@ -4457,6 +4576,124 @@
       ],
       "adverbUnresolvedNumbers": [
         711
+      ],
+      "prepositionSubsections": [
+        {
+          "paragraph": 124,
+          "title": "Предлог как часть речи",
+          "pages": [
+            301,
+            302
+          ],
+          "exercises": [
+            717,
+            720
+          ],
+          "alignment": "direct",
+          "confidence": "№717–720 located between §124 and the beginning of §125"
+        },
+        {
+          "paragraph": 125,
+          "title": "Употребление предлогов с одним и несколькими падежами",
+          "pages": [
+            303,
+            305
+          ],
+          "exercises": [
+            721,
+            730
+          ],
+          "alignment": "partial",
+          "confidence": "№721–725 and №727–730 visible; №726 is sequence-restored for the intervening task following №725"
+        },
+        {
+          "paragraph": 126,
+          "title": "Непроизводные и производные предлоги",
+          "pages": [
+            306,
+            307
+          ],
+          "exercises": [
+            731,
+            733
+          ],
+          "alignment": "partial",
+          "confidence": "№732–733 visible; heading for №731 OCR-rendered as «73L» and restored by sequence"
+        },
+        {
+          "paragraph": 127,
+          "title": "Морфологический разбор предлога",
+          "pages": [
+            308,
+            308
+          ],
+          "exercises": [
+            734,
+            734
+          ],
+          "alignment": "direct",
+          "confidence": "№734 directly visible under §127"
+        },
+        {
+          "paragraph": 128,
+          "title": "Слитное и раздельное написание производных предлогов",
+          "pages": [
+            308,
+            309
+          ],
+          "exercises": [
+            735,
+            737
+          ],
+          "alignment": "partial",
+          "confidence": "№735–736 visible; №737 is the following punctuation/derived-preposition task whose number heading is not clearly recovered"
+        }
+      ],
+      "prepositionOpening": {
+        "title": "Вводный материал к разделу «Служебные части речи»",
+        "pages": [
+          300,
+          301
+        ],
+        "exercises": [
+          716,
+          716
+        ],
+        "alignment": "introductory",
+        "confidence": "№716 directly visible before §124 begins; exercise introduces prepositions, conjunctions and particles"
+      },
+      "prepositionReview": {
+        "title": "Заключительный диктант по темам «Предлог. Союз»",
+        "pages": [
+          310,
+          310
+        ],
+        "exercises": [
+          738,
+          738
+        ],
+        "alignment": "review-only",
+        "confidence": "№738 directly visible immediately before §129 «Союз как часть речи»"
+      },
+      "prepositionOcrExceptions": [
+        {
+          "expected": 726,
+          "ocr": "heading not clearly visible after №725",
+          "resolution": "sequence-restored",
+          "note": "Intervening task in §125 before directly visible №727."
+        },
+        {
+          "expected": 731,
+          "ocr": "73L",
+          "resolution": "sequence-restored",
+          "note": "First exercise in §126."
+        },
+        {
+          "expected": 737,
+          "ocr": "heading not recovered",
+          "resolution": "sequence-restored",
+          "note": "Follow-up task after №736 and before the concluding dictation №738."
+        }
       ]
     },
     "historicalGrade5": {
@@ -7491,7 +7728,7 @@
         820,
         821
       ],
-      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы. Деепричастие §§106–111 уточнено до параграфов: №620–639; повторение №640–643 отдельно. Наречие §§112–123 размечено по параграфам: №644–710; отдельное повторение №712–715. №711 оставлен неподтверждённым.",
+      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы. Деепричастие §§106–111 уточнено до параграфов: №620–639; повторение №640–643 отдельно. Наречие §§112–123 размечено по параграфам: №644–710; отдельное повторение №712–715. №711 оставлен неподтверждённым. Предлог §§124–128 уточнён до параграфов: №717–737; вводное №716 и заключительный диктант №738 вынесены отдельно.",
       "gerundSubsections": [
         {
           "paragraph": 106,
@@ -7877,6 +8114,124 @@
           "expected": 711,
           "ocr": "not found between #710 and review #712",
           "resolution": "unresolved"
+        }
+      ],
+      "prepositionSubsections": [
+        {
+          "paragraph": 124,
+          "title": "Предлог как часть речи",
+          "pages": [
+            301,
+            302
+          ],
+          "exercises": [
+            717,
+            720
+          ],
+          "alignment": "direct",
+          "confidence": "№717–720 located between §124 and the beginning of §125"
+        },
+        {
+          "paragraph": 125,
+          "title": "Употребление предлогов с одним и несколькими падежами",
+          "pages": [
+            303,
+            305
+          ],
+          "exercises": [
+            721,
+            730
+          ],
+          "alignment": "partial",
+          "confidence": "№721–725 and №727–730 visible; №726 is sequence-restored for the intervening task following №725"
+        },
+        {
+          "paragraph": 126,
+          "title": "Непроизводные и производные предлоги",
+          "pages": [
+            306,
+            307
+          ],
+          "exercises": [
+            731,
+            733
+          ],
+          "alignment": "partial",
+          "confidence": "№732–733 visible; heading for №731 OCR-rendered as «73L» and restored by sequence"
+        },
+        {
+          "paragraph": 127,
+          "title": "Морфологический разбор предлога",
+          "pages": [
+            308,
+            308
+          ],
+          "exercises": [
+            734,
+            734
+          ],
+          "alignment": "direct",
+          "confidence": "№734 directly visible under §127"
+        },
+        {
+          "paragraph": 128,
+          "title": "Слитное и раздельное написание производных предлогов",
+          "pages": [
+            308,
+            309
+          ],
+          "exercises": [
+            735,
+            737
+          ],
+          "alignment": "partial",
+          "confidence": "№735–736 visible; №737 is the following punctuation/derived-preposition task whose number heading is not clearly recovered"
+        }
+      ],
+      "prepositionOpening": {
+        "title": "Вводный материал к разделу «Служебные части речи»",
+        "pages": [
+          300,
+          301
+        ],
+        "exercises": [
+          716,
+          716
+        ],
+        "alignment": "introductory",
+        "confidence": "№716 directly visible before §124 begins; exercise introduces prepositions, conjunctions and particles"
+      },
+      "prepositionReview": {
+        "title": "Заключительный диктант по темам «Предлог. Союз»",
+        "pages": [
+          310,
+          310
+        ],
+        "exercises": [
+          738,
+          738
+        ],
+        "alignment": "review-only",
+        "confidence": "№738 directly visible immediately before §129 «Союз как часть речи»"
+      },
+      "prepositionOcrExceptions": [
+        {
+          "expected": 726,
+          "ocr": "heading not clearly visible after №725",
+          "resolution": "sequence-restored",
+          "note": "Intervening task in §125 before directly visible №727."
+        },
+        {
+          "expected": 731,
+          "ocr": "73L",
+          "resolution": "sequence-restored",
+          "note": "First exercise in §126."
+        },
+        {
+          "expected": 737,
+          "ocr": "heading not recovered",
+          "resolution": "sequence-restored",
+          "note": "Follow-up task after №736 and before the concluding dictation №738."
         }
       ]
     }
