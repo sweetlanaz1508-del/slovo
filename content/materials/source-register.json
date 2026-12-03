@@ -168,7 +168,7 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1974-baranov.json",
       "mappingCount": 58,
       "rightsStatus": "unknown",
-      "transferStatus": "historical-grade-5-and-grade-6-review-participle-gerund-subsections-indexed",
+      "transferStatus": "historical-grade-5-and-grade-6-review-participle-gerund-adverb-subsections-indexed",
       "exerciseAudit": {
         "status": "per-grade",
         "grades": [
@@ -187,9 +187,10 @@
           },
           {
             "grade": 6,
-            "status": "initial-review-participle-and-gerund-subsections-indexed-with-ocr-gaps",
+            "status": "initial-review-participle-gerund-and-adverb-subsections-indexed-with-ocr-gaps",
             "groups": 9,
             "unresolved": [
+              711,
               820,
               821
             ]
@@ -202,6 +203,7 @@
           435,
           437,
           445,
+          711,
           820,
           821
         ]
