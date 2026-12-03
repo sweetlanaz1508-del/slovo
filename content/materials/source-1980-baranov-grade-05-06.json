@@ -28,7 +28,7 @@
     "editionNote": "На титульных данных указано: 7-е переработанное издание. На обороте титульного листа стоят © издательства «Просвещение», 1974, и © 1980, с изменениями. Это самостоятельное издание; пагинация, параграфы и номера упражнений не совпадают с книгой 1974 года."
   },
   "transfer": {
-    "status": "grade-05-and-grade-06-major-ranges-indexed",
+    "status": "grade-05-opening-review-and-lexis-subsections-indexed",
     "scope": "Перенесена структура оглавления двух классов с печатными страницами, разделами и проверенными номерами параграфов в опорных точках. Зафиксированы отдельные локаторы упражнений 5-го класса и переход к 6-му классу. Дословные тексты правил, условий упражнений, диктантов и ответы не перепечатывались.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -36,11 +36,11 @@
     "note": "Публичный GitHub не используется для массовой перепечатки учебника без подтверждённого разрешения правообладателя. В индексе размещены библиографические сведения, названия разделов, страницы, номера параграфов и навигационные номера упражнений.",
     "generatedExercises": false,
     "inventedRules": false,
-    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163, упражнения №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход.",
+    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163, упражнения №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход. Для издания 1980 года уточнено начало разделения: §9 «Стили речи» (с.18, №39–41) отделён от повторения IV класса, которое заканчивается №38. Лексический блок относится к §§10–14 и детализирован: §10 №42–51, §11 №52–60, §12 №61–65, §13 №66–72, §14 №73–82. Тексты упражнений не перепечатывались.",
     "exerciseInventory": {
       "status": "grade-05-and-grade-06-major-ranges-indexed",
       "grade5": {
-        "status": "all-major-topic-groups-indexed",
+        "status": "grade-05-opening-review-and-lexis-subsections-indexed",
         "observedOverallRange": [
           1,
           547
@@ -65,9 +65,29 @@
             ],
             "exerciseRange": [
               4,
-              41
+              38
             ],
-            "confidence": "№4 follows the opening exercise block; last №41 occurs immediately before the lexis section"
+            "confidence": "№4 follows the opening exercise block; last №41 occurs immediately before the lexis section",
+            "paragraphRange": [
+              1,
+              8
+            ],
+            "subsectionRanges": [
+              {
+                "title": "Повторение изученного в IV классе",
+                "pages": [
+                  4,
+                  18
+                ],
+                "exercises": [
+                  4,
+                  38
+                ],
+                "alignment": "review-only",
+                "confidence": "№38 is the final exercise before §9 «Стили речи»."
+              }
+            ],
+            "note": "№1–3 относятся к вводному материалу; повторение IV класса завершается №38. Упражнения №39–41 относятся к §9 «Стили речи» и отражены отдельной записью в карте."
           },
           {
             "key": "lexis-and-phraseology",
@@ -79,7 +99,84 @@
               42,
               82
             ],
-            "confidence": "first №42 at p19; last №82 before word formation"
+            "confidence": "first №42 at p19; last №82 before word formation",
+            "paragraphs": [
+              10,
+              14
+            ],
+            "subsectionRanges": [
+              {
+                "paragraph": 10,
+                "title": "Повторение изученного в IV классе (лексика)",
+                "pages": [
+                  19,
+                  22
+                ],
+                "exercises": [
+                  42,
+                  51
+                ],
+                "alignment": "review-and-foundation",
+                "confidence": "№42 begins under §10; №51 is the last exercise before §11 starts on p.23"
+              },
+              {
+                "paragraph": 11,
+                "title": "Общеупотребительные слова. Диалектные и профессиональные слова",
+                "pages": [
+                  23,
+                  27
+                ],
+                "exercises": [
+                  52,
+                  60
+                ],
+                "alignment": "direct",
+                "confidence": "№52–55 and №56–60 fall under §11; №60 is the final exercise before §12 begins"
+              },
+              {
+                "paragraph": 12,
+                "title": "Заимствованные слова",
+                "pages": [
+                  28,
+                  29
+                ],
+                "exercises": [
+                  61,
+                  65
+                ],
+                "alignment": "direct",
+                "confidence": "№61–65 are numbered within §12; §13 begins after the dictation №65"
+              },
+              {
+                "paragraph": 13,
+                "title": "Устаревшие и новые слова",
+                "pages": [
+                  30,
+                  32
+                ],
+                "exercises": [
+                  66,
+                  72
+                ],
+                "alignment": "direct",
+                "confidence": "№66–69 cover obsolete words; №70–72 cover neologisms, before §14"
+              },
+              {
+                "paragraph": 14,
+                "title": "Фразеологизмы",
+                "pages": [
+                  33,
+                  37
+                ],
+                "exercises": [
+                  73,
+                  82
+                ],
+                "alignment": "direct",
+                "confidence": "№73–79 practise phraseology; №80–82 complete the section before §15"
+              }
+            ],
+            "note": "Подробная разбивка по §§10–14 добавлена: №42–51, 52–60, 61–65, 66–72, 73–82. §9 «Стили речи» расположен до лексического раздела и учтён отдельно в блоке на с.18."
           },
           {
             "key": "word-formation-and-orthography",
@@ -195,7 +292,11 @@
           }
         ],
         "coverage": "№1–547 distributed contiguously by major source groups, including intro, grade-4 review and final grade-5 review",
-        "note": "Это групповые навигационные диапазоны по разделам. Они не означают, что текст каждого задания загружен или что каждое задание уже назначено каждой подтеме современного тематического плана."
+        "note": "Это групповые навигационные диапазоны по разделам. Они не означают, что текст каждого задания загружен или что каждое задание уже назначено каждой подтеме современного тематического плана. Отдельно выделен §9 «Стили речи» (с.18, №39–41); повторение IV класса скорректировано до №4–38. Лексика §§10–14 разнесена по пяти параграфам (№42–82).",
+        "nextAudit": {
+          "focus": "grade-5-word-formation-exercise-subsections-1980",
+          "description": "Следующий участок — словообразование и орфография §§15–26, страницы 38–67, упражнения №83–166. Разнести упражнения по каждому параграфу, выделить повторение и диктанты, сохранить сомнительные заголовки OCR; не перепечатывать условия."
+        }
       },
       "grade6": {
         "status": "all-major-topic-and-final-review-ranges-indexed",
@@ -450,6 +551,10 @@
             ]
           }
         ]
+      },
+      "nextAudit": {
+        "focus": "grade-5-word-formation-exercise-subsections-1980",
+        "description": "Следующий участок — словообразование и орфография §§15–26, страницы 38–67, упражнения №83–166. Разнести упражнения по каждому параграфу, выделить повторение и диктанты, сохранить сомнительные заголовки OCR; не перепечатывать условия."
       }
     }
   },
@@ -498,8 +603,13 @@
                 "pageStart": 7
               },
               {
-                "title": "Официально-деловой стиль речи: начальные сведения",
-                "pageStart": 18
+                "title": "Стили речи и официально-деловой стиль",
+                "pageStart": 18,
+                "paragraph": 9,
+                "exerciseRange": [
+                  39,
+                  41
+                ]
               }
             ],
             "alignmentNote": "Начальные упражнения и повторение знаний начальной школы. В современной платформе использовать преимущественно как повторение и диагностику, не как единственный новый учебный материал.",
@@ -507,7 +617,52 @@
               1,
               41
             ],
-            "exerciseRangeConfidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42"
+            "exerciseRangeConfidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42",
+            "exerciseRangeBreakdown": [
+              {
+                "title": "О русском языке",
+                "pages": [
+                  3,
+                  3
+                ],
+                "exercises": [
+                  1,
+                  3
+                ],
+                "alignment": "direct"
+              },
+              {
+                "title": "Повторение изученного в IV классе",
+                "pages": [
+                  4,
+                  18
+                ],
+                "exercises": [
+                  4,
+                  38
+                ],
+                "alignment": "review-only"
+              },
+              {
+                "paragraph": 9,
+                "title": "Стили речи",
+                "pages": [
+                  18,
+                  18
+                ],
+                "exercises": [
+                  39,
+                  41
+                ],
+                "alignment": "direct",
+                "confidence": "§9 heading and exercises №39–41 appear after exercise №38 and before the lexis chapter opens on p.19"
+              }
+            ],
+            "paragraphRange": [
+              9,
+              9
+            ],
+            "note": "Первые две части блока — вводные упражнения №1–3 и повторение IV класса №4–38; §9 «Стили речи» с упражнениями №39–41 относится к новому тематическому материалу 5 класса и вынесен отдельно в карте соответствия."
           },
           {
             "key": "lexis-and-phraseology",
@@ -517,35 +672,43 @@
             "topics": [
               {
                 "title": "Лексическое значение слова; однозначные и многозначные слова",
-                "pageStart": 19
+                "pageStart": 19,
+                "paragraph": 10
               },
               {
                 "title": "Синонимы, антонимы и омонимы",
-                "pageStart": 19
+                "pageStart": 19,
+                "paragraph": 10
               },
               {
                 "title": "Диалектные и общеупотребительные слова",
-                "pageStart": 23
+                "pageStart": 23,
+                "paragraph": 11
               },
               {
                 "title": "Профессиональные слова",
-                "pageStart": 25
+                "pageStart": 25,
+                "paragraph": 11
               },
               {
                 "title": "Заимствованные слова",
-                "pageStart": 28
+                "pageStart": 28,
+                "paragraph": 12
               },
               {
                 "title": "Устаревшие слова",
-                "pageStart": 30
+                "pageStart": 30,
+                "paragraph": 13
               },
               {
                 "title": "Новые слова и неологизмы",
-                "pageStart": 32
+                "pageStart": 32,
+                "paragraph": 13
               },
               {
                 "title": "Фразеологизмы и фразеологические обороты",
-                "pageStart": 33
+                "pageStart": 33,
+                "paragraph": 14
               }
             ],
             "alignmentNote": "Тема хорошо поддерживает лексическое ядро 5 класса; отдельную тему паронимов не считать подтверждённой только по этому оглавлению.",
@@ -555,8 +718,81 @@
             ],
             "exerciseRangeConfidence": "first exercise #42 at p19; last exercise #82 before word-formation section p38",
             "paragraphRange": [
-              9,
+              10,
               14
+            ],
+            "paragraphRangeConfidence": "§10 begins p.19 after §9 «Стили речи»; §11 begins p.23; §12 p.28; §13 p.30; §14 p.33; §15 begins after p.37.",
+            "exerciseRangeBreakdown": [
+              {
+                "paragraph": 10,
+                "title": "Повторение изученного в IV классе (лексика)",
+                "pages": [
+                  19,
+                  22
+                ],
+                "exercises": [
+                  42,
+                  51
+                ],
+                "alignment": "review-and-foundation",
+                "confidence": "№42 begins under §10; №51 is the last exercise before §11 starts on p.23"
+              },
+              {
+                "paragraph": 11,
+                "title": "Общеупотребительные слова. Диалектные и профессиональные слова",
+                "pages": [
+                  23,
+                  27
+                ],
+                "exercises": [
+                  52,
+                  60
+                ],
+                "alignment": "direct",
+                "confidence": "№52–55 and №56–60 fall under §11; №60 is the final exercise before §12 begins"
+              },
+              {
+                "paragraph": 12,
+                "title": "Заимствованные слова",
+                "pages": [
+                  28,
+                  29
+                ],
+                "exercises": [
+                  61,
+                  65
+                ],
+                "alignment": "direct",
+                "confidence": "№61–65 are numbered within §12; §13 begins after the dictation №65"
+              },
+              {
+                "paragraph": 13,
+                "title": "Устаревшие и новые слова",
+                "pages": [
+                  30,
+                  32
+                ],
+                "exercises": [
+                  66,
+                  72
+                ],
+                "alignment": "direct",
+                "confidence": "№66–69 cover obsolete words; №70–72 cover neologisms, before §14"
+              },
+              {
+                "paragraph": 14,
+                "title": "Фразеологизмы",
+                "pages": [
+                  33,
+                  37
+                ],
+                "exercises": [
+                  73,
+                  82
+                ],
+                "alignment": "direct",
+                "confidence": "№73–79 practise phraseology; №80–82 complete the section before §15"
+              }
             ]
           },
           {
