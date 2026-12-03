@@ -39,10 +39,10 @@
       ],
       "exerciseRange": [
         1,
-        41
+        3
       ],
       "note": "Вводные упражнения о богатстве русского языка, назначении языка и выразительных возможностях.",
-      "exerciseRangeConfidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42"
+      "exerciseRangeConfidence": "directly-observed-opening-exercises"
     },
     {
       "targetGrade": 5,
@@ -77,10 +77,10 @@
       ],
       "note": "Повторение звуков, частей слова, морфологических признаков, орфограмм, синтаксиса и пунктуации. Не считать самостоятельным новым покрытием всех единиц.",
       "exerciseRange": [
-        1,
+        4,
         41
       ],
-      "exerciseRangeConfidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42"
+      "exerciseRangeConfidence": "last №41 immediately before the lexis section; opening language items №1–3 are kept separately"
     },
     {
       "targetGrade": 5,
@@ -261,7 +261,7 @@
         377,
         444
       ],
-      "exerciseRangeConfidence": "first #377 at p144; next section §72 verb opens with #445; final pronoun locator #444 restored by sequence between #443 and #445"
+      "exerciseRangeConfidence": "№444 directly observed before the next section heading «Глагол» (§72); first verb exercise №445"
     },
     {
       "targetGrade": 5,
@@ -370,7 +370,12 @@
         207
       ],
       "exerciseStart": 548,
-      "note": "Вводный материал о месте русского языка среди славянских языков."
+      "note": "Вводный материал о месте русского языка среди славянских языков.",
+      "exerciseRange": [
+        1,
+        3
+      ],
+      "exerciseRangeConfidence": "directly-observed-opening-exercises"
     },
     {
       "targetGrade": 6,
@@ -674,17 +679,28 @@
       ],
       "ranges": [
         {
-          "group": "О русском языке и повторение изученного в IV классе",
+          "group": "О русском языке",
           "range": [
             1,
-            41
+            3
           ],
           "pages": [
             3,
+            3
+          ],
+          "confidence": "directly observed"
+        },
+        {
+          "group": "Повторение IV класса",
+          "range": [
+            4,
+            41
+          ],
+          "pages": [
+            4,
             18
           ],
-          "paragraphs": null,
-          "confidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42"
+          "confidence": "last №41 before lexis"
         },
         {
           "group": "Лексика и фразеология",
@@ -696,11 +712,7 @@
             19,
             37
           ],
-          "paragraphs": [
-            9,
-            14
-          ],
-          "confidence": "first exercise #42 at p19; last exercise #82 before word-formation section p38"
+          "confidence": "first/last at section boundaries"
         },
         {
           "group": "Словообразование и орфография",
@@ -712,11 +724,7 @@
             38,
             67
           ],
-          "paragraphs": [
-            15,
-            26
-          ],
-          "confidence": "first #83 at p38; last #166 before morphology/noun section p68"
+          "confidence": "first/last at section boundaries"
         },
         {
           "group": "Имя существительное",
@@ -728,11 +736,7 @@
             68,
             95
           ],
-          "paragraphs": [
-            27,
-            39
-          ],
-          "confidence": "first #167 at p68; last #245 before adjective section p96"
+          "confidence": "first/last at section boundaries"
         },
         {
           "group": "Имя прилагательное",
@@ -744,11 +748,7 @@
             96,
             124
           ],
-          "paragraphs": [
-            40,
-            51
-          ],
-          "confidence": "first #246 at p96; last #324 before numeral section p125"
+          "confidence": "first/last at section boundaries"
         },
         {
           "group": "Имя числительное",
@@ -760,11 +760,7 @@
             125,
             143
           ],
-          "paragraphs": [
-            52,
-            60
-          ],
-          "confidence": "first #325 at p125; last #376 before pronoun section p144"
+          "confidence": "first/last at section boundaries"
         },
         {
           "group": "Местоимение",
@@ -776,11 +772,7 @@
             144,
             169
           ],
-          "paragraphs": [
-            61,
-            71
-          ],
-          "confidence": "first #377 at p144; next section §72 verb opens with #445; final pronoun locator #444 restored by sequence between #443 and #445"
+          "confidence": "№444 directly observed before §72 and #445"
         },
         {
           "group": "Глагол",
@@ -792,14 +784,10 @@
             170,
             198
           ],
-          "paragraphs": [
-            72,
-            82
-          ],
-          "confidence": "first #445 under §72; final two exercises #523–524 precede final-review §83"
+          "confidence": "first #445 at §72; final #523–524 before §83"
         },
         {
-          "group": "Повторение и обобщение изученного в V классе",
+          "group": "Итоговое повторение V класса",
           "range": [
             525,
             547
@@ -808,14 +796,10 @@
             199,
             206
           ],
-          "paragraphs": [
-            83,
-            88
-          ],
-          "confidence": "№525 opens §83; №547 is last before grade-6 heading"
+          "confidence": "first #525 at §83; last #547 before VI class"
         }
       ],
-      "note": "Групповые локаторы распределены последовательно. №444 между последним видимым номером №443 и началом глагольного раздела с №445 восстановлен по последовательности. Это не индивидуальная привязка каждого упражнения к каждой тематической подтеме."
+      "note": "Групповые диапазоны №1–547 закрывают 5 класс без пропусков и пересечений; вводные упражнения и повторение разделены отдельно. Это навигационные локаторы, не полный импорт условий заданий."
     },
     "grade6": {
       "exactRanges": [
@@ -903,7 +887,7 @@
     "grade5UnmappedRange": null
   },
   "nextAudit": {
-    "focus": "grade-06-final-review-end-and-individual-topic-links",
-    "description": "Для 5 класса крупные групповые диапазоны внесены; следующий шаг — если требуется, распределять отдельные упражнения по конкретным параграфам/подтемам. Для 6 класса пока нужно проверить конец итогового повторения после №869."
+    "focus": "grade-06-final-review-end-and-topic-level-exercise-links",
+    "description": "Для 5 класса крупные групповые диапазоны внесены; следующий шаг — детализировать индивидуальные упражнения внутри тем, если это требуется, и проверить конец итогового повторения части 6 класса после №869."
   }
 }
