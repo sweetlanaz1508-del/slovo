@@ -157,6 +157,7 @@ export function createHomeView(ctx) {
     const weeks = Math.ceil(((mondayOf(lastDay) - start) / 86400000 + 7) / 7);
     const today = new Date();
     const cells = [];
+    const hueOf = (id) => { if (!id) return 215; let h = 0; for (const ch of String(id)) h = (h * 31 + ch.charCodeAt(0)) % 360; return h; };
     for (let i = 0; i < weeks * 7; i += 1) {
       const d = addDays(start, i);
       const items = lessons.filter((l) => isLive(l) && sameDay(l.startsAt, d)).sort((a, b) => new Date(a.startsAt) - new Date(b.startsAt));
@@ -164,7 +165,7 @@ export function createHomeView(ctx) {
       const chips = shown.map((l) => {
         const nm = l.studentName || students.find((x) => x.id === l.studentId)?.fullName || 'Без ученика';
         const done = l.status === 'done' || l.status === 'completed';
-        return `<button type="button" class="mg-chip ${done ? 'is-done' : ''}" ${isPlanned(l) ? 'draggable="true"' : ''} data-lesson="${l.id}" title="${esc(nm)}${l.topic ? ' — ' + esc(l.topic) : ''}${isPlanned(l) ? '. Можно перетащить на другой день' : ''}"><b>${hhmm(new Date(l.startsAt))}</b> ${esc(nm.split(/\s+/)[0])}</button>`;
+        return `<button type="button" style="--sh:${hueOf(l.studentId)}" class="mg-chip ${done ? 'is-done' : ''}" ${isPlanned(l) ? 'draggable="true"' : ''} data-lesson="${l.id}" title="${esc(nm)}${l.topic ? ' — ' + esc(l.topic) : ''}${isPlanned(l) ? '. Можно перетащить на другой день' : ''}"><b>${hhmm(new Date(l.startsAt))}</b> ${esc(nm.split(/\s+/)[0])}</button>`;
       }).join('');
       const more = items.length > shown.length ? `<button type="button" class="mg-more" data-goday="${d.toISOString()}">ещё ${items.length - shown.length}</button>` : '';
       const label = `${d.getDate()} ${MONTHS_GEN[d.getMonth()]}, ${DAYS[d.getDay()]}. Занятий: ${items.length}`;
