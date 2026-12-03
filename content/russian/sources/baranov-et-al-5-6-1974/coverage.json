@@ -255,6 +255,25 @@
         "cards": [
           "Морфологический разбор имени существительного"
         ]
+      },
+      {
+        "section": "§ 26",
+        "chapter": "Несклоняемые существительные: неизменяемая форма, заимствованные слова, фамилии и сложносокращённые слова",
+        "pages": "73",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Несклоняемые существительные"
+        ]
+      },
+      {
+        "section": "§ 28",
+        "chapter": "Существительные общего рода: род определяется полом обозначаемого лица и согласованием",
+        "pages": "75",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Существительные общего рода"
+        ],
+        "note": "В OCR цифрового текста номер выглядит как «23»; по последовательности между §§ 27 и 29 восстановлен как § 28. Требует визуальной сверки с локальным экземпляром."
       }
     ],
     "6": [
@@ -335,14 +354,16 @@
       "§ 24",
       "§ 25",
       "§ 27",
-      "§ 29"
+      "§ 29",
+      "§ 26",
+      "§ 28"
     ],
     "grade6": []
   },
   "transferSummary": {
-    "verifiedSourceSections": 19,
-    "existingCardsWithAddedSource": 25,
-    "newCardsCreated": 2,
+    "verifiedSourceSections": 21,
+    "existingCardsWithAddedSource": 26,
+    "newCardsCreated": 3,
     "exercisesImported": 0,
     "assistantCreatedExercises": 0
   }
