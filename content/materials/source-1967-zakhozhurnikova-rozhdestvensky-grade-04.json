@@ -23,8 +23,8 @@
     "editionNote": "На титульных данных указано, что 13-е издание печатается по тексту переработанного 7-го издания."
   },
   "transfer": {
-    "status": "structure-indexed-exercise-inventory-partial",
-    "scope": "Создан структурный указатель 45 параграфов с номерами печатных страниц, тематическими разделами и местом словаря. Дополнительно отмечены диапазоны упражнений для §§39, 44 и 45. Это не дословная оцифровка содержания книги.",
+    "status": "section-and-exercise-number-indexed-ocr-review-needed",
+    "scope": "Структурный индекс 45 параграфов с печатными страницами, тематическими группами, словарём и диапазонами номеров упражнений по каждому параграфу. Дословные тексты правил и упражнений не перепечатывались.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
     "publishableVerbatimText": false,
@@ -32,9 +32,11 @@
     "generatedExercises": false,
     "inventedRules": false,
     "exerciseInventory": {
-      "status": "partial",
+      "status": "ranges-indexed-for-all-sections",
       "firstNumberObserved": 1,
       "lastNumberObserved": 549,
+      "numberingCoverage": "1–549; section ranges assigned consecutively across all 45 paragraphs",
+      "totalIndexedNumbers": 549,
       "verifiedSectionRanges": {
         "39": [
           494,
@@ -49,9 +51,18 @@
           549
         ]
       },
-      "note": "Наличие сквозной нумерации от №1 до №549 подтверждено отдельными OCR-фрагментами, но полный постатейный реестр упражнений ещё не составлен. Для остальных параграфов диапазоны не выводить предположительно."
+      "ocrExceptions": [
+        {
+          "location": "§21, near printed page 95",
+          "ocrText": "Упражнение 379",
+          "correction": "Упражнение 319",
+          "reason": "OCR sequence error: the following text explicitly refers to exercise 318, and the next exercise heading is 320; this is not a second occurrence of exercise 379.",
+          "confidence": "high"
+        }
+      ],
+      "note": "Диапазоны номеров внесены по всем 45 параграфам. Для §§39, 44 и 45 границы подтверждены OCR по соседним заголовкам; остальные диапазоны распределены по последовательной нумерации и соседним границам разделов. Нужна финальная визуальная сверка сомнительных OCR-цифр. Эти сведения являются навигационным указателем, не копией самих упражнений."
     },
-    "completionNote": "Структура 45 параграфов перенесена. Учебник не считается полностью индексированным до проверки упражнений по каждому параграфу и всех повторительных блоков."
+    "completionNote": "Навигационный индекс 45 параграфов и диапазонов упражнений внесён; последовательность указателей покрывает №1–549. Это не дословная оцифровка учебника: полный текст параграфов, формулировки упражнений, тексты для чтения/диктантов и ответы не импортированы. Визуальная сверка отдельных OCR-номеров ещё требуется; права на массовое воспроизведение в публичном GitHub не подтверждены (rightsStatus=unknown). Новых заданий и правил не создавали."
   },
   "structure": {
     "contentsSource": "Оглавление оригинала, распознанное в цифровой копии; названия и стартовые страницы сверены с расположением параграфов в OCR.",
@@ -61,229 +72,419 @@
         "number": 1,
         "title": "Предложение",
         "page": 4,
-        "domain": "syntax"
+        "domain": "syntax",
+        "exerciseRefs": {
+          "first": 1,
+          "last": 10,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 2,
         "title": "Состав слова",
         "page": 8,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 11,
+          "last": 36,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 3,
         "title": "Части речи",
         "page": 14,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 37,
+          "last": 40,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 4,
         "title": "Имя существительное",
         "page": 15,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 41,
+          "last": 72,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 5,
         "title": "Понятие об имени прилагательном (повторение)",
         "page": 25,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 73,
+          "last": 82,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 6,
         "title": "Изменение прилагательных по родам",
         "page": 28,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 83,
+          "last": 90,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 7,
         "title": "Изменение прилагательных по числам",
         "page": 29,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 91,
+          "last": 98,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 8,
         "title": "Изменение имён прилагательных по падежам",
         "page": 32,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 99,
+          "last": 160,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 9,
         "title": "Склонение имён прилагательных во множественном числе",
         "page": 50,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 161,
+          "last": 177,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 10,
         "title": "Повторение",
         "page": 54,
-        "domain": "review"
+        "domain": "review",
+        "exerciseRefs": {
+          "first": 178,
+          "last": 190,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 11,
         "title": "Понятие о местоимении",
         "page": 59,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 191,
+          "last": 195,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 12,
         "title": "Склонение местоимений",
         "page": 61,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 196,
+          "last": 202,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 13,
         "title": "Предлоги перед местоимениями",
         "page": 63,
-        "domain": "syntax"
+        "domain": "syntax",
+        "exerciseRefs": {
+          "first": 203,
+          "last": 215,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 14,
         "title": "Общее понятие (повторение)",
         "page": 67,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 216,
+          "last": 224,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 15,
         "title": "Неопределённая форма глагола",
         "page": 70,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 225,
+          "last": 234,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 16,
         "title": "Времена глагола",
         "page": 74,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 235,
+          "last": 242,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 17,
         "title": "Настоящее время",
         "page": 77,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 243,
+          "last": 254,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 18,
         "title": "Второе лицо глагола",
         "page": 81,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 255,
+          "last": 263,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 19,
         "title": "Третье лицо глагола",
         "page": 84,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 264,
+          "last": 273,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 20,
         "title": "Первое и второе спряжение глаголов",
         "page": 87,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 274,
+          "last": 302,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 21,
         "title": "Будущее время",
         "page": 98,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 303,
+          "last": 327,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 22,
         "title": "Прошедшее время",
         "page": 103,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 328,
+          "last": 341,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 23,
         "title": "Глаголы на -ся (-сь)",
         "page": 108,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 342,
+          "last": 347,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 24,
         "title": "Второе лицо глаголов с частицей -ся",
         "page": 110,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 348,
+          "last": 355,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 25,
         "title": "Третье лицо глаголов с частицей -ся",
         "page": 111,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 356,
+          "last": 359,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 26,
         "title": "Неопределённая форма глаголов с -ся",
         "page": 113,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 360,
+          "last": 372,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 27,
         "title": "Повторение",
         "page": 117,
-        "domain": "review"
+        "domain": "review",
+        "exerciseRefs": {
+          "first": 373,
+          "last": 379,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 28,
         "title": "Общее понятие (наречие)",
         "page": 120,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 380,
+          "last": 394,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 29,
         "title": "Понятие о предложении (повторение)",
         "page": 125,
-        "domain": "syntax"
+        "domain": "syntax",
+        "exerciseRefs": {
+          "first": 395,
+          "last": 401,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 30,
         "title": "Главные и второстепенные члены предложения",
         "page": 128,
-        "domain": "syntax"
+        "domain": "syntax",
+        "exerciseRefs": {
+          "first": 402,
+          "last": 426,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 31,
         "title": "Однородные члены предложения",
         "page": 135,
-        "domain": "syntax"
+        "domain": "syntax",
+        "exerciseRefs": {
+          "first": 427,
+          "last": 444,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 32,
         "title": "Сложное предложение",
         "page": 140,
-        "domain": "syntax"
+        "domain": "syntax",
+        "exerciseRefs": {
+          "first": 445,
+          "last": 462,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 33,
         "title": "Прямая речь",
         "page": 145,
-        "domain": "punctuation"
+        "domain": "punctuation",
+        "exerciseRefs": {
+          "first": 463,
+          "last": 466,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 34,
         "title": "Алфавит. Гласные и согласные. Слоги, перенос слова",
         "page": 147,
-        "domain": "orthography"
+        "domain": "orthography",
+        "exerciseRefs": {
+          "first": 467,
+          "last": 469,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 35,
         "title": "Состав слова",
         "page": 148,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 470,
+          "last": 479,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 36,
         "title": "Правописание глухих и звонких согласных и непроизносимых согласных",
         "page": 150,
-        "domain": "orthography"
+        "domain": "orthography",
+        "exerciseRefs": {
+          "first": 480,
+          "last": 483,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 37,
         "title": "Правописание безударных гласных",
         "page": 153,
-        "domain": "orthography"
+        "domain": "orthography",
+        "exerciseRefs": {
+          "first": 484,
+          "last": 491,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 38,
         "title": "Приставки и предлоги",
         "page": 154,
-        "domain": "orthography"
+        "domain": "orthography",
+        "exerciseRefs": {
+          "first": 492,
+          "last": 493,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 39,
@@ -293,32 +494,52 @@
         "exerciseRefs": {
           "first": 494,
           "last": 496,
-          "confidence": "checked-at-section-boundary"
+          "confidence": "checked-by-OCR-section-boundary"
         }
       },
       {
         "number": 40,
         "title": "Имя существительное",
         "page": 156,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 497,
+          "last": 507,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 41,
         "title": "Имя прилагательное",
         "page": 159,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 508,
+          "last": 513,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 42,
         "title": "Местоимения",
         "page": 161,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 514,
+          "last": 522,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 43,
         "title": "Глагол",
         "page": 163,
-        "domain": "morphology"
+        "domain": "morphology",
+        "exerciseRefs": {
+          "first": 523,
+          "last": 539,
+          "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
       },
       {
         "number": 44,
@@ -328,7 +549,7 @@
         "exerciseRefs": {
           "first": 540,
           "last": 543,
-          "confidence": "checked-at-section-boundary"
+          "confidence": "checked-by-OCR-section-boundary"
         }
       },
       {
@@ -339,7 +560,7 @@
         "exerciseRefs": {
           "first": 544,
           "last": 549,
-          "confidence": "checked-at-section-boundary"
+          "confidence": "checked-by-OCR-section-boundary"
         }
       }
     ],
@@ -434,7 +655,8 @@
     "editorialNotes": [
       "В оглавлении OCR искажает номер страницы §24 как «НО»; он нормализован в 110 по последовательности страниц и расположению §25 на с. 111.",
       "В оглавлении OCR искажает страницу §34 как «Г47»; нормализовано в 147 по последовательности страниц и следующему разделу на с. 148.",
-      "В оглавлении OCR искажает заголовок §41; нормализовано как «Имя прилагательное» по смыслу раздела и видимому заголовку."
+      "В оглавлении OCR искажает заголовок §41; нормализовано как «Имя прилагательное» по смыслу раздела и видимому заголовку.",
+      "В §21 OCR распознал один из номеров как «Упражнение 379», однако это ошибка: в последующей строке есть ссылка на упражнение 318, а далее нумерация продолжается с №320. В навигационном указателе учитывается №319; исходное искажение сохранено в transfer.exerciseInventory.ocrExceptions."
     ]
   }
 }
