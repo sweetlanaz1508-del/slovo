@@ -27,12 +27,12 @@
   },
   "transfer": {
     "status": "structure-and-partial-exercise-index",
-    "scope": "Полный индекс параграфов и страниц; подтверждённые диапазоны номеров упражнений для §§1–6; оглавление и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
+    "scope": "Полный индекс параграфов и страниц; подтверждённые диапазоны номеров упражнений §§1–15; оглавление и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
     "publishableVerbatimText": false,
     "note": "Публичный GitHub-репозиторий не является местом для полной перепечатки книги или массового переноса её упражнений без подтверждённого разрешения правообладателя. Для содержательного наполнения нужны подтверждённые права/лицензия либо отдельный законно распространяемый источник.",
-    "exerciseInventory": "В §§1–6 подтверждены диапазоны упражнений 13–54. Для §§7–116 номера упражнений ещё не инвентаризированы.",
+    "exerciseInventory": "В §§1–15 подтверждены диапазоны упражнений №13–87 и №89–108. Упражнение №88 по доступному OCR не локализовано; §§16–116 ещё не проиндексированы по номерам заданий.",
     "generatedExercises": false,
     "inventedRules": false
   },
@@ -117,7 +117,11 @@
         "page": 26,
         "domain": "speech_development",
         "pageEnd": 27,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 55,
+          "last": 58,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 8,
@@ -125,7 +129,11 @@
         "page": 28,
         "domain": "morphology",
         "pageEnd": 30,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 59,
+          "last": 63,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 9,
@@ -133,7 +141,11 @@
         "page": 31,
         "domain": "morphology",
         "pageEnd": 31,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 64,
+          "last": 68,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 10,
@@ -141,7 +153,11 @@
         "page": 32,
         "domain": "orthography",
         "pageEnd": 33,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 69,
+          "last": 71,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 11,
@@ -149,7 +165,11 @@
         "page": 34,
         "domain": "morphology",
         "pageEnd": 35,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 72,
+          "last": 77,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 12,
@@ -157,7 +177,11 @@
         "page": 36,
         "domain": "morphology",
         "pageEnd": 38,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 78,
+          "last": 87,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 13,
@@ -165,7 +189,11 @@
         "page": 39,
         "domain": "speech_development",
         "pageEnd": 39,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 89,
+          "last": 90,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 14,
@@ -173,7 +201,11 @@
         "page": 40,
         "domain": "morphology",
         "pageEnd": 42,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 91,
+          "last": 99,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 15,
@@ -181,7 +213,11 @@
         "page": 43,
         "domain": "morphology",
         "pageEnd": 43,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 100,
+          "last": 108,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 16,
@@ -1034,7 +1070,9 @@
       "В таблице содержания OCR искажает номера §§46, 94 и 96; правильные номера сохранены по последовательности текста и заголовкам соответствующих разделов.",
       "Печатные страницы §§84 и 85 совпадают (с. 208); поэтому индексы страниц параграфов могут пересекаться, когда два параграфа начинаются на одной странице.",
       "Страницы 8–12 добавлены как вводные материалы до первого параграфа.",
-      "Для §§1–6 добавлены только номера упражнений; сами формулировки, тексты, списки слов и ответы не копируются."
+      "Для §§1–6 добавлены только номера упражнений; сами формулировки, тексты, списки слов и ответы не копируются.",
+      "В проверенных страницах после упражнения №87 на с. 38 следует начало §13; далее нумерация возобновляется с №89. Упражнение №88 по OCR не локализовано и не отнесено к разделу предположительно.",
+      "Для §§7–15 внесены диапазоны номеров упражнений как навигационные ссылки без текста заданий."
     ],
     "units": [
       {
@@ -1148,7 +1186,7 @@
       "title page and ISBN",
       "full table of contents, printed pages 3–6",
       "introductory pages 8–12",
-      "sections 1–6: printed pages 13–25 and exercise-number boundaries 13–54"
+      "sections 1–15: printed pages 13–44; exercise-number boundaries 13–87 and 89–108"
     ],
     "extractionMethod": "Searchable OCR text of a digital scan; original page text is not reproduced in this repository.",
     "citations": [
