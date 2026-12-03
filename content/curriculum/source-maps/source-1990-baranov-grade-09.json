@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "recordType": "curriculum-source-map",
+  "id": "source-map-baranov-1990-grade-9-modern-curriculum",
+  "source": {
+    "id": "barkhudarov-kryuchkov-maksimov-cheshko-russian-grade-9-1990-15th-edition",
+    "title": "Русский язык: учебник для 9 класса средней школы",
+    "authors": [
+      "С. Г. Бархударов",
+      "С. Е. Крючков",
+      "Л. Ю. Максимов",
+      "Л. А. Чешко"
+    ],
+    "publicationYear": 1990,
+    "edition": "15-е издание, переработанное",
+    "sourceIndexPath": "content/materials/source-1990-baranov-grade-09.json",
+    "onlineCopy": "https://ru.djvu.online/file/MeypIAw1cfb32"
+  },
+  "targetCurricula": {
+    "9": "content/curriculum/grade-09.json"
+  },
+  "mappings": [
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        1
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "intro-language",
+      "sourceGroupTitle": "Международное значение русского языка",
+      "sourcePages": [
+        3,
+        3
+      ],
+      "exerciseRange": [
+        1,
+        1
+      ],
+      "note": "Вводная тема об общественном и международном значении русского языка."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        6
+      ],
+      "alignment": "review-only",
+      "sourceGroupKey": "syntax-review",
+      "sourceGroupTitle": "Повторение синтаксиса словосочетания и простого предложения",
+      "sourcePages": [
+        4,
+        5
+      ],
+      "sectionRange": [
+        2,
+        2
+      ],
+      "note": "Повторение базовых синтаксических понятий перед изучением сложного предложения."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        6
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "complex-sentences",
+      "sourceGroupTitle": "Основные виды сложных предложений",
+      "sourcePages": [
+        6,
+        7
+      ],
+      "sectionRange": [
+        3,
+        3
+      ],
+      "note": "Общее понятие сложного предложения, типы и средства связи."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        7
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "complex-sentences",
+      "sourceGroupTitle": "Сложносочинённые предложения",
+      "sourcePages": [
+        8,
+        13
+      ],
+      "sectionRange": [
+        4,
+        4
+      ],
+      "note": "Смысловые группы ССП, союзы и пунктуация."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        8
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "complex-sentences",
+      "sourceGroupTitle": "Строение сложноподчинённого предложения и пунктуация в нём",
+      "sourcePages": [
+        14,
+        18
+      ],
+      "sectionRange": [
+        5,
+        5
+      ],
+      "note": "Главная и придаточная части, средства связи и основы пунктуации СПП."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        9
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "complex-sentences",
+      "sourceGroupTitle": "Виды придаточных предложений",
+      "sourcePages": [
+        19,
+        52
+      ],
+      "sectionRange": [
+        6,
+        8
+      ],
+      "note": "Определительные, изъяснительные и обстоятельственные придаточные с перечислением основных видов."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        10
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "complex-sentences",
+      "sourceGroupTitle": "СПП с несколькими придаточными",
+      "sourcePages": [
+        53,
+        57
+      ],
+      "sectionRange": [
+        9,
+        9
+      ],
+      "exerciseRange": [
+        130,
+        135
+      ],
+      "note": "Однородное, параллельное и последовательное подчинение; упражнения №130–135 — подтверждённый локатор."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        11
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "asyndetic-complex",
+      "sourceGroupTitle": "Бессоюзные сложные предложения",
+      "sourcePages": [
+        59,
+        66
+      ],
+      "sectionRange": [
+        10,
+        12
+      ],
+      "note": "Запятая, точка с запятой, двоеточие и тире в БСП; смысловые отношения между частями."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        12
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "mixed-complex",
+      "sourceGroupTitle": "Сложные предложения с различными видами связи",
+      "sourcePages": [
+        67,
+        72
+      ],
+      "sectionRange": [
+        13,
+        13
+      ],
+      "note": "Сложные предложения с сочетанием союзной и бессоюзной связи."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        1
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "language-general",
+      "sourceGroupTitle": "Роль языка в жизни общества",
+      "sourcePages": [
+        73,
+        75
+      ],
+      "sectionRange": [
+        14,
+        14
+      ],
+      "note": "Язык как общественное и исторически развивающееся явление."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        1
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "language-general",
+      "sourceGroupTitle": "Русский язык среди языков мира",
+      "sourcePages": [
+        76,
+        78
+      ],
+      "sectionRange": [
+        15,
+        15
+      ],
+      "note": "Русский язык как межнациональный язык и его место среди языков мира; историческая формулировка источника отмечается."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        5
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "language-general",
+      "sourceGroupTitle": "Русский литературный язык и его стили",
+      "sourcePages": [
+        79,
+        82
+      ],
+      "sectionRange": [
+        16,
+        16
+      ],
+      "note": "Литературный язык и функциональные стили."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        14
+      ],
+      "alignment": "review-only",
+      "sourceGroupKey": "review",
+      "sourceGroupTitle": "Повторение фонетики, лексики, словообразования, морфологии и синтаксиса",
+      "sourcePages": [
+        83,
+        123
+      ],
+      "note": "Широкое повторение и перенос ранее изученных знаний; использовать как основу для комплексного анализа, не как новый курс по всем перечисленным разделам."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        11,
+        12,
+        14
+      ],
+      "alignment": "reference",
+      "sourceGroupKey": "punctuation-reference",
+      "sourceGroupTitle": "Употребление знаков препинания",
+      "sourcePages": [
+        124,
+        133
+      ],
+      "note": "Справочный материал по отдельным знакам препинания для повторения и проверки пунктуационных решений."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        14
+      ],
+      "alignment": "reference",
+      "sourceGroupKey": "appendices",
+      "sourceGroupTitle": "Порядки фонетического, морфологического и синтаксического разбора",
+      "sourcePages": [
+        134,
+        138
+      ],
+      "note": "Алгоритмы разборов для повторения и комплексного анализа."
+    }
+  ],
+  "mappingPolicy": [
+    "Основной маршрут — современное тематическое планирование 9 класса SLOVO.",
+    "Параграфы и страницы — локаторы к оригинальному учебнику; они не означают, что дословные правила или задания уже загружены.",
+    "Диапазон упражнений №130–135 относится только к §9 и не распространяется на соседние разделы.",
+    "Повторение, справочные блоки и алгоритмы разбора учитываются отдельно от нового тематического материала.",
+    "Тексты заданий и примеров не перепечатываются; право на массовое воспроизведение в публичном GitHub не подтверждено."
+  ],
+  "gaps": [
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        2,
+        3,
+        4
+      ],
+      "status": "not-covered-as-standalone-topic",
+      "note": "Речевая деятельность, создание высказываний и информационная переработка текста не составляют самостоятельных тематических глав этого учебника; возможные задания развития речи нужно проверять отдельно."
+    },
+    {
+      "targetGrade": 9,
+      "targetTopicNumbers": [
+        13
+      ],
+      "status": "partially-present-not-a-dedicated-section",
+      "note": "Прямая и косвенная речь и цитирование встречаются в синтаксическом и пунктуационном материале, но отдельный параграф в оглавлении отсутствует."
+    }
+  ],
+  "exerciseAudit": {
+    "status": "partial-locators",
+    "confirmed": [
+      {
+        "section": 1,
+        "range": [
+          1,
+          1
+        ]
+      },
+      {
+        "section": 9,
+        "range": [
+          130,
+          135
+        ]
+      }
+    ],
+    "remaining": "Номера упражнений по §§2–8 и §§10–16, повторению и приложениям ещё не распределены по разделам."
+  },
+  "nextAudit": {
+    "focus": "grade-9-exercise-inventory",
+    "description": "Детализировать упражнения по §§2–8 и §§10–16, затем отдельно индексировать упражнения повторения и сопоставить их с современными результатами обучения 9 класса."
+  }
+}
