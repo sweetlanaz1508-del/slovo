@@ -25,7 +25,7 @@
     "bibliographicVerification": "title-page-imprint-and-contents"
   },
   "transfer": {
-    "status": "table-of-contents-and-major-exercise-ranges-indexed-subordinate-clause-subtopics-page-mapped",
+    "status": "table-of-contents-major-exercise-ranges-subordinate-clause-subtopics-and-review-topic-pages-indexed",
     "scope": "Перенесены библиографические сведения, оглавление 16 параграфов, тематические разделы повторения, приложения и печатные страницы. Отдельно внесён проверенный локатор упражнений §§9. Полная разбивка упражнений по остальным параграфам не выполнена.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -187,9 +187,217 @@
       "unresolvedNumbers": [
         136,
         137
+      ],
+      "reviewTopicBlocks": [
+        {
+          "order": 1,
+          "title": "Фонетика. Графика. Орфография",
+          "pageStart": 83,
+          "targetGrade": 9,
+          "targetTopicNumber": 14,
+          "alignment": "review-only",
+          "exerciseRange": null,
+          "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+        },
+        {
+          "order": 2,
+          "title": "Лексика. Фразеология. Орфография",
+          "pageStart": 91,
+          "targetGrade": 9,
+          "targetTopicNumber": 14,
+          "alignment": "review-only",
+          "exerciseRange": null,
+          "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+        },
+        {
+          "order": 3,
+          "title": "Состав слова и словообразование. Орфография",
+          "pageStart": 97,
+          "targetGrade": 9,
+          "targetTopicNumber": 14,
+          "alignment": "review-only",
+          "exerciseRange": null,
+          "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+        },
+        {
+          "order": 4,
+          "title": "Морфология. Орфография",
+          "pageStart": 101,
+          "targetGrade": 9,
+          "targetTopicNumber": 14,
+          "alignment": "review-only",
+          "exerciseRange": null,
+          "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+        },
+        {
+          "order": 5,
+          "title": "Существительное. Прилагательное. Числительное. Местоимение",
+          "pageStart": 101,
+          "targetGrade": 9,
+          "targetTopicNumber": 14,
+          "alignment": "review-only",
+          "exerciseRange": null,
+          "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+        },
+        {
+          "order": 6,
+          "title": "Глагол",
+          "pageStart": 107,
+          "targetGrade": 9,
+          "targetTopicNumber": 14,
+          "alignment": "review-only",
+          "exerciseRange": null,
+          "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+        },
+        {
+          "order": 7,
+          "title": "Наречие",
+          "pageStart": 110,
+          "targetGrade": 9,
+          "targetTopicNumber": 14,
+          "alignment": "review-only",
+          "exerciseRange": null,
+          "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+        },
+        {
+          "order": 8,
+          "title": "Предлог. Союз. Частица",
+          "pageStart": 111,
+          "targetGrade": 9,
+          "targetTopicNumber": 14,
+          "alignment": "review-only",
+          "exerciseRange": null,
+          "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+        },
+        {
+          "order": 9,
+          "title": "Синтаксис. Пунктуация",
+          "pageStart": 114,
+          "targetGrade": 9,
+          "targetTopicNumber": 14,
+          "alignment": "review-only",
+          "exerciseRange": null,
+          "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+        }
+      ],
+      "reviewExerciseAudit": {
+        "overallRange": [
+          181,
+          293
+        ],
+        "rangeStatus": "review-group-range-confirmed-topic-page-anchors-added",
+        "pageRange": [
+          83,
+          123
+        ],
+        "topicBlocks": [
+          {
+            "order": 1,
+            "title": "Фонетика. Графика. Орфография",
+            "pageStart": 83,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 2,
+            "title": "Лексика. Фразеология. Орфография",
+            "pageStart": 91,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 3,
+            "title": "Состав слова и словообразование. Орфография",
+            "pageStart": 97,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 4,
+            "title": "Морфология. Орфография",
+            "pageStart": 101,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 5,
+            "title": "Существительное. Прилагательное. Числительное. Местоимение",
+            "pageStart": 101,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 6,
+            "title": "Глагол",
+            "pageStart": 107,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 7,
+            "title": "Наречие",
+            "pageStart": 110,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 8,
+            "title": "Предлог. Союз. Частица",
+            "pageStart": 111,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 9,
+            "title": "Синтаксис. Пунктуация",
+            "pageStart": 114,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          }
+        ],
+        "note": "Девять тематических блоков повторения закреплены по печатным страницам. Внутренние границы упражнений между блоками не распределены: доступное оглавление не даёт номеров переходов, а полный OCR-текст пока не извлечён."
+      },
+      "reviewAuditCaveats": [
+        {
+          "area": "№181–293",
+          "status": "group range only",
+          "reason": "Подтверждены первый и последний локаторы повторения; отдельные диапазоны для девяти тематических блоков требуют постраничного просмотра."
+        },
+        {
+          "area": "Переход к справочнику по пунктуации",
+          "status": "boundary confirmed",
+          "reason": "Блок повторения заканчивается на с.123; справочник по знакам препинания начинается на с.124."
+        }
       ]
     },
-    "completionNote": "Оглавление, 16 параграфов, блок повторения и приложения проиндексированы. Навигационные диапазоны охватывают упражнения №1–293; часть ранних границ восстановлена по последовательности между заголовками, а №130–135 (§9), №159–180 (§§13–16) и повторение №181–293 сверены по фактическому тексту. Полные условия упражнений и тексты правил не импортированы. §8 дополнительно размечен девятью подтемами обстоятельственных придаточных с печатными страницами. §§6–8 связаны с современной темой №9; §9 — с темой №10. Внутренние диапазоны упражнений §8 по подтемам не созданы без подтверждения.",
+    "completionNote": "Оглавление, 16 параграфов, блок повторения и приложения проиндексированы. Навигационные диапазоны охватывают упражнения №1–293; часть ранних границ восстановлена по последовательности между заголовками, а №130–135 (§9), №159–180 (§§13–16) и повторение №181–293 сверены по фактическому тексту. Полные условия упражнений и тексты правил не импортированы. §8 дополнительно размечен девятью подтемами обстоятельственных придаточных с печатными страницами. §§6–8 связаны с современной темой №9; §9 — с темой №10. Внутренние диапазоны упражнений §8 по подтемам не созданы без подтверждения. Блок повторения 9 класса на страницах 83–123 дополнен девятью тематико-страничными якорями. Общий диапазон №181–293 сохранён; внутренние номера по каждому повторительному блоку не распределены без подтверждения.",
     "sectionDetail": {
       "complexSentences": {
         "sections": [
@@ -758,7 +966,215 @@
           181,
           293
         ],
-        "exerciseRangeConfidence": "first exercise №181 and last exercise №293 directly observed in the digital text before the appendix"
+        "exerciseRangeConfidence": "first exercise №181 and last exercise №293 directly observed in the digital text before the appendix",
+        "topicBlocks": [
+          {
+            "order": 1,
+            "title": "Фонетика. Графика. Орфография",
+            "pageStart": 83,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 2,
+            "title": "Лексика. Фразеология. Орфография",
+            "pageStart": 91,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 3,
+            "title": "Состав слова и словообразование. Орфография",
+            "pageStart": 97,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 4,
+            "title": "Морфология. Орфография",
+            "pageStart": 101,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 5,
+            "title": "Существительное. Прилагательное. Числительное. Местоимение",
+            "pageStart": 101,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 6,
+            "title": "Глагол",
+            "pageStart": 107,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 7,
+            "title": "Наречие",
+            "pageStart": 110,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 8,
+            "title": "Предлог. Союз. Частица",
+            "pageStart": 111,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          },
+          {
+            "order": 9,
+            "title": "Синтаксис. Пунктуация",
+            "pageStart": 114,
+            "targetGrade": 9,
+            "targetTopicNumber": 14,
+            "alignment": "review-only",
+            "exerciseRange": null,
+            "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+          }
+        ],
+        "exerciseAudit": {
+          "overallRange": [
+            181,
+            293
+          ],
+          "rangeStatus": "review-group-range-confirmed-topic-page-anchors-added",
+          "pageRange": [
+            83,
+            123
+          ],
+          "topicBlocks": [
+            {
+              "order": 1,
+              "title": "Фонетика. Графика. Орфография",
+              "pageStart": 83,
+              "targetGrade": 9,
+              "targetTopicNumber": 14,
+              "alignment": "review-only",
+              "exerciseRange": null,
+              "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+            },
+            {
+              "order": 2,
+              "title": "Лексика. Фразеология. Орфография",
+              "pageStart": 91,
+              "targetGrade": 9,
+              "targetTopicNumber": 14,
+              "alignment": "review-only",
+              "exerciseRange": null,
+              "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+            },
+            {
+              "order": 3,
+              "title": "Состав слова и словообразование. Орфография",
+              "pageStart": 97,
+              "targetGrade": 9,
+              "targetTopicNumber": 14,
+              "alignment": "review-only",
+              "exerciseRange": null,
+              "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+            },
+            {
+              "order": 4,
+              "title": "Морфология. Орфография",
+              "pageStart": 101,
+              "targetGrade": 9,
+              "targetTopicNumber": 14,
+              "alignment": "review-only",
+              "exerciseRange": null,
+              "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+            },
+            {
+              "order": 5,
+              "title": "Существительное. Прилагательное. Числительное. Местоимение",
+              "pageStart": 101,
+              "targetGrade": 9,
+              "targetTopicNumber": 14,
+              "alignment": "review-only",
+              "exerciseRange": null,
+              "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+            },
+            {
+              "order": 6,
+              "title": "Глагол",
+              "pageStart": 107,
+              "targetGrade": 9,
+              "targetTopicNumber": 14,
+              "alignment": "review-only",
+              "exerciseRange": null,
+              "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+            },
+            {
+              "order": 7,
+              "title": "Наречие",
+              "pageStart": 110,
+              "targetGrade": 9,
+              "targetTopicNumber": 14,
+              "alignment": "review-only",
+              "exerciseRange": null,
+              "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+            },
+            {
+              "order": 8,
+              "title": "Предлог. Союз. Частица",
+              "pageStart": 111,
+              "targetGrade": 9,
+              "targetTopicNumber": 14,
+              "alignment": "review-only",
+              "exerciseRange": null,
+              "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+            },
+            {
+              "order": 9,
+              "title": "Синтаксис. Пунктуация",
+              "pageStart": 114,
+              "targetGrade": 9,
+              "targetTopicNumber": 14,
+              "alignment": "review-only",
+              "exerciseRange": null,
+              "confidence": "Печатная страница и название темы подтверждены оглавлением; внутренний диапазон упражнений для этого блока отдельно не установлен."
+            }
+          ],
+          "note": "Девять тематических блоков повторения закреплены по печатным страницам. Внутренние границы упражнений между блоками не распределены: доступное оглавление не даёт номеров переходов, а полный OCR-текст пока не извлечён."
+        },
+        "auditCaveats": [
+          {
+            "area": "№181–293",
+            "status": "group range only",
+            "reason": "Подтверждены первый и последний локаторы повторения; отдельные диапазоны для девяти тематических блоков требуют постраничного просмотра."
+          },
+          {
+            "area": "Переход к справочнику по пунктуации",
+            "status": "boundary confirmed",
+            "reason": "Блок повторения заканчивается на с.123; справочник по знакам препинания начинается на с.124."
+          }
+        ]
       },
       {
         "key": "punctuation-reference",
