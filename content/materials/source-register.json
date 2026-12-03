@@ -683,6 +683,43 @@
           }
         }
       }
+    },
+    {
+      "id": "grigoryan-baranov-ladyzhenskaya-trostentsova-didactic-russian-grade-5-1982",
+      "title": "Дидактический материал к учебнику русского языка для 5 класса",
+      "authors": [
+        "Л. Т. Григорян",
+        "М. Т. Баранов",
+        "Т. А. Ладыженская",
+        "Л. А. Тростенцова"
+      ],
+      "year": 1982,
+      "gradeMin": 5,
+      "gradeMax": 5,
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "pageCount": 208,
+      "sourceFile": "/SLOVO — разработка/03_Учебники/03_Методические пособия/1982_Григорян и др_Дидактический материал_5 класс.djvu",
+      "sourceFileSizeBytes": 9777998,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/ru5-didaktika-1982.htm",
+      "sourceIndexPath": "content/materials/source-1982-grigoryan-didactic-grade-05.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1982-grigoryan-didactic-grade-05.json",
+      "mappingCount": 14,
+      "rightsStatus": "unknown",
+      "transferStatus": "structure-indexed-card-level-audit-pending",
+      "exerciseAudit": {
+        "status": "major-section-page-anchors-indexed-card-level-audit-pending",
+        "observedCardIdentifiers": [
+          "§ 1.7",
+          "§ 1.8",
+          "§ 2.11",
+          "§ 2.12",
+          "§ 2.13"
+        ],
+        "cardCount": null,
+        "note": "Карточки поштучно не проиндексированы; внутренний диапазон не установлен."
+      }
     }
   ],
   "duplicates": [
