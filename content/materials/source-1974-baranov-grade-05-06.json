@@ -34,8 +34,8 @@
     "bibliographicVerification": "title-page-and-contents-of-full-digital-copy"
   },
   "transfer": {
-    "status": "grade-5-pronoun-subsections-indexed-grade-06-ranges-indexed-with-ocr-review",
-    "scope": "Полное оглавление тома разложено по современному маршруту SLOVO. Для исторической части 5 класса внесены групповые диапазоны №1–517; по параграфам подробно размечены лексика §§9–13, словообразование §§14–23, существительное §§24–37, прилагательное §§38–51 и числительное §§52–60. Для исторической части 6 класса внесены групповые диапазоны №518–819 и №822–834. Исторические разделы сопоставлены с современными тематическими планами 5–7 классов.",
+    "status": "historical-grade-5-all-major-groups-subsection-indexed-with-ocr-gaps",
+    "scope": "Для исторической части 5 класса подробно размечены все крупные разделы по параграфам: лексика §§9–13, словообразование §§14–23, существительное §§24–37, прилагательное §§38–51, числительное §§52–60, местоимение §§61–70 и глагол §§71–81. Главы числительного, местоимения и глагола маршрутизируются в современный 6 класс по карте SLOVO. Отдельные повторительные блоки сохраняются отдельно; дословные условия упражнений не импортируются.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
     "publishableVerbatimText": false,
@@ -45,7 +45,7 @@
     "exerciseInventory": {
       "status": "grade-05-adjective-subsections-indexed-grade-06-group-ranges-indexed",
       "grade5": {
-        "status": "grade-5-pronoun-subsections-indexed-with-ocr-review",
+        "status": "historical-grade-5-all-major-groups-subsection-indexed-with-ocr-gaps",
         "openingMaterial": {
           "title": "О русском языке",
           "pageStart": 3,
@@ -1247,9 +1247,248 @@
             ],
             "exerciseRefs": {
               "first": 421,
-              "last": 495,
-              "confidence": "first-and-last-exercises-directly-observed"
-            }
+              "last": 491,
+              "confidence": "chapter exercises verified through №491; separate repetition block continues with №492–495 on pp.199–200"
+            },
+            "exerciseRange": [
+              421,
+              491
+            ],
+            "subsectionRanges": [
+              {
+                "paragraph": 71,
+                "title": "Повторение изученного в IV классе",
+                "pages": [
+                  173,
+                  176
+                ],
+                "exercises": [
+                  421,
+                  429
+                ],
+                "alignment": "review-only",
+                "confidence": "№421–429 located before §72 begins on p.177"
+              },
+              {
+                "paragraph": 72,
+                "title": "Разноспрягаемые глаголы",
+                "pages": [
+                  177,
+                  178
+                ],
+                "exercises": [
+                  430,
+                  434
+                ],
+                "alignment": "direct",
+                "confidence": "№430–434 located before §73 begins"
+              },
+              {
+                "paragraph": 73,
+                "title": "Глаголы переходные и непереходные",
+                "pages": [
+                  179,
+                  181
+                ],
+                "exercises": [
+                  436,
+                  443
+                ],
+                "alignment": "direct",
+                "confidence": "№436 and №438–443 directly visible; no marker «435» found in the accessible text, and an intermediate task after №436 has a damaged number marker"
+              },
+              {
+                "paragraph": 74,
+                "title": "Наклонение глагола. Изъявительное наклонение",
+                "pages": [
+                  182,
+                  182
+                ],
+                "exercises": [
+                  444,
+                  446
+                ],
+                "alignment": "partial",
+                "confidence": "№444 and №446 visible; no marker «445» found in accessible text; a follow-up task after №444 may be unnumbered or OCR-damaged"
+              },
+              {
+                "paragraph": 75,
+                "title": "Условное наклонение",
+                "pages": [
+                  183,
+                  185
+                ],
+                "exercises": [
+                  447,
+                  451
+                ],
+                "alignment": "direct",
+                "confidence": "№447–450 visible; final composition marker is OCR-damaged as «45/*» and restored as №451 by sequence before §76"
+              },
+              {
+                "paragraph": 76,
+                "title": "Повелительное наклонение",
+                "pages": [
+                  186,
+                  189
+                ],
+                "exercises": [
+                  452,
+                  462
+                ],
+                "alignment": "direct",
+                "confidence": "№452–462 visible across the imperative chapter, ending before §77"
+              },
+              {
+                "paragraph": 77,
+                "title": "Употребление наклонений",
+                "pages": [
+                  190,
+                  192
+                ],
+                "exercises": [
+                  463,
+                  470
+                ],
+                "alignment": "direct",
+                "confidence": "№463–470 located before §78 begins on p.193"
+              },
+              {
+                "paragraph": 78,
+                "title": "Безличные глаголы",
+                "pages": [
+                  193,
+                  194
+                ],
+                "exercises": [
+                  471,
+                  477
+                ],
+                "alignment": "direct",
+                "confidence": "№471–477 located before §79 begins on p.195"
+              },
+              {
+                "paragraph": 79,
+                "title": "Морфологический разбор глагола",
+                "pages": [
+                  195,
+                  195
+                ],
+                "exercises": [
+                  478,
+                  478
+                ],
+                "alignment": "direct",
+                "confidence": "№478 directly follows the parse model; §80 begins next"
+              },
+              {
+                "paragraph": 80,
+                "title": "Способы образования глаголов",
+                "pages": [
+                  196,
+                  197
+                ],
+                "exercises": [
+                  479,
+                  485
+                ],
+                "alignment": "partial",
+                "confidence": "№479, 480, 483–485 visible; №481 and №482 OCR markers are corrupted and retained by sequence"
+              },
+              {
+                "paragraph": 81,
+                "title": "Правописание гласных в суффиксах глаголов",
+                "pages": [
+                  198,
+                  199
+                ],
+                "exercises": [
+                  486,
+                  491
+                ],
+                "alignment": "direct",
+                "confidence": "№486, 488, 489 and 491 visible; №487/№490 markers OCR-corrupted or not reliably recovered; chapter review begins after №491"
+              }
+            ],
+            "reviewBlock": {
+              "title": "Повторение по теме «Глагол»",
+              "pages": [
+                199,
+                200
+              ],
+              "controlQuestions": {
+                "pageStart": 199,
+                "pageEnd": 200
+              },
+              "exercises": [
+                492,
+                495
+              ],
+              "alignment": "review-only",
+              "confidence": "№492, №494 and №495 visible; next marker after №492 is OCR-rendered as «498.» and restored as №493 by sequence"
+            },
+            "ocrExceptions": [
+              {
+                "expectedLocator": 427,
+                "ocrText": "427?",
+                "resolution": "number-visible-asterisk-or-noise",
+                "note": "Keep as №427; OCR includes a trailing question mark."
+              },
+              {
+                "expectedLocator": 435,
+                "ocrText": "not found",
+                "resolution": "unresolved",
+                "note": "No №435 marker appears in accessible text between №434 and №436; do not assign."
+              },
+              {
+                "expectedLocator": 437,
+                "ocrText": "intermediate task after №436 has no legible marker",
+                "resolution": "unresolved",
+                "note": "Task present in §73 but exact exercise number not recoverable from OCR."
+              },
+              {
+                "expectedLocator": 445,
+                "ocrText": "not found",
+                "resolution": "unresolved",
+                "note": "No №445 marker found between №444 and №446; do not assign."
+              },
+              {
+                "expectedLocator": 451,
+                "ocrText": "45/*",
+                "resolution": "sequence-restored",
+                "note": "Last composition in §75 before §76 begins."
+              },
+              {
+                "expectedLocator": 481,
+                "ocrText": "48L",
+                "resolution": "sequence-restored",
+                "note": "Word-formation exercise following №480."
+              },
+              {
+                "expectedLocator": 482,
+                "ocrText": "48?",
+                "resolution": "sequence-restored",
+                "note": "Exercise on word composition/formation before №483."
+              },
+              {
+                "expectedLocator": 487,
+                "ocrText": "damaged/unrecovered header",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Task occurs between №486 and №488 in §81."
+              },
+              {
+                "expectedLocator": 490,
+                "ocrText": "4^&",
+                "resolution": "sequence-restored",
+                "note": "Word-formation task between №489 and №491."
+              },
+              {
+                "expectedLocator": 493,
+                "ocrText": "498.",
+                "resolution": "sequence-restored",
+                "note": "Review exercise between №492 and №494 on p.200."
+              }
+            ]
           },
           {
             "key": "finalReview",
@@ -1269,11 +1508,14 @@
         ],
         "numberingCoverage": "№1–517 distributed in major groups; known unlocated exercise numbers: №76 (word-formation transition) and №226 (after the §37 noun-review questions).",
         "totalIndexedNumbers": 517,
-        "note": "Подробная разбивка по параграфам добавлена для лексики §§9–13, словообразования §§14–23, существительного §§24–37, прилагательного §§38–51, числительного §§52–60 и местоимения §§61–70. Глава местоимения №358–420 разнесена по параграфам; OCR-оговорки сохранены отдельно. №76, №226 и №305 остаются неразрешёнными позициями предыдущих глав.",
+        "note": "Подробная разбивка по параграфам добавлена для лексики §§9–13, словообразования §§14–23, существительного §§24–37, прилагательного §§38–51, числительного §§52–60, местоимения §§61–70 и глагола §§71–81. Итоговое повторение по глаголу №492–495 вынесено отдельно. Маркеры №435, №437 и №445 не подтверждены доступным OCR; не назначать им задания предположительно.",
         "unresolvedNumbers": [
           76,
           226,
-          305
+          305,
+          435,
+          437,
+          445
         ],
         "ocrExceptionsAdjective": [
           {
@@ -1791,6 +2033,241 @@
             "ocrText": "heading not reliably extracted",
             "resolution": "intermediate-sequence-locator"
           }
+        ],
+        "verbSubsectionRanges": [
+          {
+            "paragraph": 71,
+            "title": "Повторение изученного в IV классе",
+            "pages": [
+              173,
+              176
+            ],
+            "exercises": [
+              421,
+              429
+            ],
+            "alignment": "review-only",
+            "confidence": "№421–429 located before §72 begins on p.177"
+          },
+          {
+            "paragraph": 72,
+            "title": "Разноспрягаемые глаголы",
+            "pages": [
+              177,
+              178
+            ],
+            "exercises": [
+              430,
+              434
+            ],
+            "alignment": "direct",
+            "confidence": "№430–434 located before §73 begins"
+          },
+          {
+            "paragraph": 73,
+            "title": "Глаголы переходные и непереходные",
+            "pages": [
+              179,
+              181
+            ],
+            "exercises": [
+              436,
+              443
+            ],
+            "alignment": "direct",
+            "confidence": "№436 and №438–443 directly visible; no marker «435» found in the accessible text, and an intermediate task after №436 has a damaged number marker"
+          },
+          {
+            "paragraph": 74,
+            "title": "Наклонение глагола. Изъявительное наклонение",
+            "pages": [
+              182,
+              182
+            ],
+            "exercises": [
+              444,
+              446
+            ],
+            "alignment": "partial",
+            "confidence": "№444 and №446 visible; no marker «445» found in accessible text; a follow-up task after №444 may be unnumbered or OCR-damaged"
+          },
+          {
+            "paragraph": 75,
+            "title": "Условное наклонение",
+            "pages": [
+              183,
+              185
+            ],
+            "exercises": [
+              447,
+              451
+            ],
+            "alignment": "direct",
+            "confidence": "№447–450 visible; final composition marker is OCR-damaged as «45/*» and restored as №451 by sequence before §76"
+          },
+          {
+            "paragraph": 76,
+            "title": "Повелительное наклонение",
+            "pages": [
+              186,
+              189
+            ],
+            "exercises": [
+              452,
+              462
+            ],
+            "alignment": "direct",
+            "confidence": "№452–462 visible across the imperative chapter, ending before §77"
+          },
+          {
+            "paragraph": 77,
+            "title": "Употребление наклонений",
+            "pages": [
+              190,
+              192
+            ],
+            "exercises": [
+              463,
+              470
+            ],
+            "alignment": "direct",
+            "confidence": "№463–470 located before §78 begins on p.193"
+          },
+          {
+            "paragraph": 78,
+            "title": "Безличные глаголы",
+            "pages": [
+              193,
+              194
+            ],
+            "exercises": [
+              471,
+              477
+            ],
+            "alignment": "direct",
+            "confidence": "№471–477 located before §79 begins on p.195"
+          },
+          {
+            "paragraph": 79,
+            "title": "Морфологический разбор глагола",
+            "pages": [
+              195,
+              195
+            ],
+            "exercises": [
+              478,
+              478
+            ],
+            "alignment": "direct",
+            "confidence": "№478 directly follows the parse model; §80 begins next"
+          },
+          {
+            "paragraph": 80,
+            "title": "Способы образования глаголов",
+            "pages": [
+              196,
+              197
+            ],
+            "exercises": [
+              479,
+              485
+            ],
+            "alignment": "partial",
+            "confidence": "№479, 480, 483–485 visible; №481 and №482 OCR markers are corrupted and retained by sequence"
+          },
+          {
+            "paragraph": 81,
+            "title": "Правописание гласных в суффиксах глаголов",
+            "pages": [
+              198,
+              199
+            ],
+            "exercises": [
+              486,
+              491
+            ],
+            "alignment": "direct",
+            "confidence": "№486, 488, 489 and 491 visible; №487/№490 markers OCR-corrupted or not reliably recovered; chapter review begins after №491"
+          }
+        ],
+        "verbReviewBlock": {
+          "title": "Повторение по теме «Глагол»",
+          "pages": [
+            199,
+            200
+          ],
+          "controlQuestions": {
+            "pageStart": 199,
+            "pageEnd": 200
+          },
+          "exercises": [
+            492,
+            495
+          ],
+          "alignment": "review-only",
+          "confidence": "№492, №494 and №495 visible; next marker after №492 is OCR-rendered as «498.» and restored as №493 by sequence"
+        },
+        "verbOcrExceptions": [
+          {
+            "expectedLocator": 427,
+            "ocrText": "427?",
+            "resolution": "number-visible-asterisk-or-noise",
+            "note": "Keep as №427; OCR includes a trailing question mark."
+          },
+          {
+            "expectedLocator": 435,
+            "ocrText": "not found",
+            "resolution": "unresolved",
+            "note": "No №435 marker appears in accessible text between №434 and №436; do not assign."
+          },
+          {
+            "expectedLocator": 437,
+            "ocrText": "intermediate task after №436 has no legible marker",
+            "resolution": "unresolved",
+            "note": "Task present in §73 but exact exercise number not recoverable from OCR."
+          },
+          {
+            "expectedLocator": 445,
+            "ocrText": "not found",
+            "resolution": "unresolved",
+            "note": "No №445 marker found between №444 and №446; do not assign."
+          },
+          {
+            "expectedLocator": 451,
+            "ocrText": "45/*",
+            "resolution": "sequence-restored",
+            "note": "Last composition in §75 before §76 begins."
+          },
+          {
+            "expectedLocator": 481,
+            "ocrText": "48L",
+            "resolution": "sequence-restored",
+            "note": "Word-formation exercise following №480."
+          },
+          {
+            "expectedLocator": 482,
+            "ocrText": "48?",
+            "resolution": "sequence-restored",
+            "note": "Exercise on word composition/formation before №483."
+          },
+          {
+            "expectedLocator": 487,
+            "ocrText": "damaged/unrecovered header",
+            "resolution": "intermediate-sequence-locator",
+            "note": "Task occurs between №486 and №488 in §81."
+          },
+          {
+            "expectedLocator": 490,
+            "ocrText": "4^&",
+            "resolution": "sequence-restored",
+            "note": "Word-formation task between №489 and №491."
+          },
+          {
+            "expectedLocator": 493,
+            "ocrText": "498.",
+            "resolution": "sequence-restored",
+            "note": "Review exercise between №492 and №494 on p.200."
+          }
         ]
       },
       "grade6": {
@@ -1967,14 +2444,17 @@
       "unresolvedNumbers": [
         76,
         226,
-        305
+        305,
+        435,
+        437,
+        445
       ],
       "nextAudit": {
-        "focus": "grade-5-verb-exercise-subsections-1974",
-        "description": "Следующий участок исторической части 5 класса — глава «Глагол», начиная с §71 и упражнения №421; уточнить границы параграфов, упражнения и повторительные блоки до конца части, сопоставить их с современным тематическим планом 6 класса. Условия упражнений не перепечатывать."
+        "focus": "grade-6-review-and-participle-exercise-subsections-1974",
+        "description": "Историческая часть 5 класса завершена. Следующий участок этого же тома начинается на с.211: вводный материал №518 и повторение IV–V классов §§86–90, №519–540, затем причастие §§91–105, №541–619. Разметить отдельные параграфы и повторительные блоки, маршрутизируя причастие в современный 7 класс; не перепечатывать условия упражнений."
       }
     },
-    "completionNote": "Для исторической части 5 класса подробно размечены лексика §§9–13, словообразование §§14–23, существительное §§24–37, прилагательное §§38–51 и числительное §§52–60. Глава числительного: №311–357 распределены по параграфам §§52–60; отдельное повторение на с.147 — №355–357. Маркеры №311, 318, 321, 328–330, 336–338, 341, 347 и 351 имеют OCR-оговорки и требуют визуальной сверки; сомнительные позиции оставлены как последовательностные навигационные локаторы. В предыдущих главах остаются неразрешённые №76, №226 и №305. Для 6 класса сохранены групповые диапазоны №518–819 и №822–834 с лакуной №820–821. Условия упражнений и правила не перепечатывались. Глава местоимения §§61–70: упражнения №358–416 распределены по десяти параграфам; отдельное повторение на с.172 — №417–420. OCR-маркеры №359, 364, 377, 383, 388, 391, 397–398, 400, 402, 404, 406, 408, 411, 414 и 418 требуют визуальной сверки. Историческая часть книги 5 класса маршрутизируется в современный 6 класс."
+    "completionNote": "Для исторической части 5 класса подробно размечены лексика §§9–13, словообразование §§14–23, существительное §§24–37, прилагательное §§38–51 и числительное §§52–60. Глава числительного: №311–357 распределены по параграфам §§52–60; отдельное повторение на с.147 — №355–357. Маркеры №311, 318, 321, 328–330, 336–338, 341, 347 и 351 имеют OCR-оговорки и требуют визуальной сверки; сомнительные позиции оставлены как последовательностные навигационные локаторы. В предыдущих главах остаются неразрешённые №76, №226 и №305. Для 6 класса сохранены групповые диапазоны №518–819 и №822–834 с лакуной №820–821. Условия упражнений и правила не перепечатывались. Глава местоимения §§61–70: упражнения №358–416 распределены по десяти параграфам; отдельное повторение на с.172 — №417–420. OCR-маркеры №359, 364, 377, 383, 388, 391, 397–398, 400, 402, 404, 406, 408, 411, 414 и 418 требуют визуальной сверки. Историческая часть книги 5 класса маршрутизируется в современный 6 класс. Последняя крупная глава исторической части 5 класса — глагол §§71–81, страницы 173–199: упражнения №421–491 разнесены по параграфам. Итоговое повторение по глаголу на с.199–200 содержит №492–495 и вынесено отдельно. Номера №435, №437, №445 не подтверждены доступным OCR и оставлены неразрешёнными; №451, №481, №482, №487, №490 и №493 имеют отдельные оговорки OCR. Таким образом, все крупные разделы исторической части 5 класса имеют детализацию до параграфов, но несколько локаторов всё ещё требуют просмотра скана."
   },
   "structure": {
     "contentsSource": "Оглавление полного цифрового экземпляра (печатные страницы 380–383) сверено с печатными номерами страниц и структурой текста; титульные данные проверены отдельно.",
@@ -3941,51 +4421,302 @@
             "topics": [
               {
                 "title": "Повторение изученного в IV классе",
-                "pageStart": 173
+                "pageStart": 173,
+                "paragraph": 71
               },
               {
                 "title": "Разноспрягаемые глаголы",
-                "pageStart": 177
+                "pageStart": 177,
+                "paragraph": 72
               },
               {
                 "title": "Глаголы переходные и непереходные",
-                "pageStart": 179
+                "pageStart": 179,
+                "paragraph": 73
               },
               {
                 "title": "Наклонение глагола. Изъявительное наклонение",
-                "pageStart": 182
+                "pageStart": 182,
+                "paragraph": 74
               },
               {
                 "title": "Условное наклонение",
-                "pageStart": 183
+                "pageStart": 183,
+                "paragraph": 75
               },
               {
                 "title": "Повелительное наклонение",
-                "pageStart": 186
+                "pageStart": 186,
+                "paragraph": 76
               },
               {
                 "title": "Употребление наклонений",
-                "pageStart": 190
+                "pageStart": 190,
+                "paragraph": 77
               },
               {
                 "title": "Безличные глаголы",
-                "pageStart": 193
+                "pageStart": 193,
+                "paragraph": 78
               },
               {
                 "title": "Морфологический разбор глагола",
-                "pageStart": 195
+                "pageStart": 195,
+                "paragraph": 79
               },
               {
                 "title": "Способы образования глаголов",
-                "pageStart": 196
+                "pageStart": 196,
+                "paragraph": 80
               },
               {
                 "title": "Правописание гласных в суффиксах глаголов",
-                "pageStart": 198
+                "pageStart": 198,
+                "paragraph": 81
               },
               {
                 "title": "Повторение",
-                "pageStart": 199
+                "pageStart": 199,
+                "reviewBlock": true
+              }
+            ],
+            "exerciseRange": [
+              421,
+              491
+            ],
+            "exerciseRangeBreakdown": [
+              {
+                "paragraph": 71,
+                "title": "Повторение изученного в IV классе",
+                "pages": [
+                  173,
+                  176
+                ],
+                "exercises": [
+                  421,
+                  429
+                ],
+                "alignment": "review-only",
+                "confidence": "№421–429 located before §72 begins on p.177"
+              },
+              {
+                "paragraph": 72,
+                "title": "Разноспрягаемые глаголы",
+                "pages": [
+                  177,
+                  178
+                ],
+                "exercises": [
+                  430,
+                  434
+                ],
+                "alignment": "direct",
+                "confidence": "№430–434 located before §73 begins"
+              },
+              {
+                "paragraph": 73,
+                "title": "Глаголы переходные и непереходные",
+                "pages": [
+                  179,
+                  181
+                ],
+                "exercises": [
+                  436,
+                  443
+                ],
+                "alignment": "direct",
+                "confidence": "№436 and №438–443 directly visible; no marker «435» found in the accessible text, and an intermediate task after №436 has a damaged number marker"
+              },
+              {
+                "paragraph": 74,
+                "title": "Наклонение глагола. Изъявительное наклонение",
+                "pages": [
+                  182,
+                  182
+                ],
+                "exercises": [
+                  444,
+                  446
+                ],
+                "alignment": "partial",
+                "confidence": "№444 and №446 visible; no marker «445» found in accessible text; a follow-up task after №444 may be unnumbered or OCR-damaged"
+              },
+              {
+                "paragraph": 75,
+                "title": "Условное наклонение",
+                "pages": [
+                  183,
+                  185
+                ],
+                "exercises": [
+                  447,
+                  451
+                ],
+                "alignment": "direct",
+                "confidence": "№447–450 visible; final composition marker is OCR-damaged as «45/*» and restored as №451 by sequence before §76"
+              },
+              {
+                "paragraph": 76,
+                "title": "Повелительное наклонение",
+                "pages": [
+                  186,
+                  189
+                ],
+                "exercises": [
+                  452,
+                  462
+                ],
+                "alignment": "direct",
+                "confidence": "№452–462 visible across the imperative chapter, ending before §77"
+              },
+              {
+                "paragraph": 77,
+                "title": "Употребление наклонений",
+                "pages": [
+                  190,
+                  192
+                ],
+                "exercises": [
+                  463,
+                  470
+                ],
+                "alignment": "direct",
+                "confidence": "№463–470 located before §78 begins on p.193"
+              },
+              {
+                "paragraph": 78,
+                "title": "Безличные глаголы",
+                "pages": [
+                  193,
+                  194
+                ],
+                "exercises": [
+                  471,
+                  477
+                ],
+                "alignment": "direct",
+                "confidence": "№471–477 located before §79 begins on p.195"
+              },
+              {
+                "paragraph": 79,
+                "title": "Морфологический разбор глагола",
+                "pages": [
+                  195,
+                  195
+                ],
+                "exercises": [
+                  478,
+                  478
+                ],
+                "alignment": "direct",
+                "confidence": "№478 directly follows the parse model; §80 begins next"
+              },
+              {
+                "paragraph": 80,
+                "title": "Способы образования глаголов",
+                "pages": [
+                  196,
+                  197
+                ],
+                "exercises": [
+                  479,
+                  485
+                ],
+                "alignment": "partial",
+                "confidence": "№479, 480, 483–485 visible; №481 and №482 OCR markers are corrupted and retained by sequence"
+              },
+              {
+                "paragraph": 81,
+                "title": "Правописание гласных в суффиксах глаголов",
+                "pages": [
+                  198,
+                  199
+                ],
+                "exercises": [
+                  486,
+                  491
+                ],
+                "alignment": "direct",
+                "confidence": "№486, 488, 489 and 491 visible; №487/№490 markers OCR-corrupted or not reliably recovered; chapter review begins after №491"
+              }
+            ],
+            "reviewBlock": {
+              "title": "Повторение по теме «Глагол»",
+              "pages": [
+                199,
+                200
+              ],
+              "controlQuestions": {
+                "pageStart": 199,
+                "pageEnd": 200
+              },
+              "exercises": [
+                492,
+                495
+              ],
+              "alignment": "review-only",
+              "confidence": "№492, №494 and №495 visible; next marker after №492 is OCR-rendered as «498.» and restored as №493 by sequence"
+            },
+            "ocrExceptions": [
+              {
+                "expectedLocator": 427,
+                "ocrText": "427?",
+                "resolution": "number-visible-asterisk-or-noise",
+                "note": "Keep as №427; OCR includes a trailing question mark."
+              },
+              {
+                "expectedLocator": 435,
+                "ocrText": "not found",
+                "resolution": "unresolved",
+                "note": "No №435 marker appears in accessible text between №434 and №436; do not assign."
+              },
+              {
+                "expectedLocator": 437,
+                "ocrText": "intermediate task after №436 has no legible marker",
+                "resolution": "unresolved",
+                "note": "Task present in §73 but exact exercise number not recoverable from OCR."
+              },
+              {
+                "expectedLocator": 445,
+                "ocrText": "not found",
+                "resolution": "unresolved",
+                "note": "No №445 marker found between №444 and №446; do not assign."
+              },
+              {
+                "expectedLocator": 451,
+                "ocrText": "45/*",
+                "resolution": "sequence-restored",
+                "note": "Last composition in §75 before §76 begins."
+              },
+              {
+                "expectedLocator": 481,
+                "ocrText": "48L",
+                "resolution": "sequence-restored",
+                "note": "Word-formation exercise following №480."
+              },
+              {
+                "expectedLocator": 482,
+                "ocrText": "48?",
+                "resolution": "sequence-restored",
+                "note": "Exercise on word composition/formation before №483."
+              },
+              {
+                "expectedLocator": 487,
+                "ocrText": "damaged/unrecovered header",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Task occurs between №486 and №488 in §81."
+              },
+              {
+                "expectedLocator": 490,
+                "ocrText": "4^&",
+                "resolution": "sequence-restored",
+                "note": "Word-formation task between №489 and №491."
+              },
+              {
+                "expectedLocator": 493,
+                "ocrText": "498.",
+                "resolution": "sequence-restored",
+                "note": "Review exercise between №492 and №494 on p.200."
               }
             ]
           },
