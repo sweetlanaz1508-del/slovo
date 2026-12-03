@@ -368,10 +368,14 @@
       ],
       "sourceParagraphRange": [
         97,
-        112
+        114
       ],
       "routeReason": "modern-curriculum-grade-7",
-      "note": "Причастие, образование и формы, причастный оборот, суффиксы, правописание, НЕ, морфологический разбор."
+      "note": "Причастие, образование и формы, причастный оборот, суффиксы, правописание, НЕ, морфологический разбор.",
+      "exerciseRange": [
+        574,
+        661
+      ]
     },
     {
       "targetGrade": 7,
@@ -387,11 +391,15 @@
         268
       ],
       "sourceParagraphRange": [
-        113,
+        115,
         120
       ],
       "routeReason": "modern-curriculum-grade-7",
-      "note": "Деепричастие, виды, деепричастный оборот, правописание и морфологический разбор."
+      "note": "Деепричастие, виды, деепричастный оборот, правописание и морфологический разбор.",
+      "exerciseRange": [
+        662,
+        688
+      ]
     },
     {
       "targetGrade": 7,
@@ -411,7 +419,11 @@
         133
       ],
       "routeReason": "modern-curriculum-grade-7",
-      "note": "Наречие, степени сравнения, образование, морфологический разбор и орфография."
+      "note": "Наречие, степени сравнения, образование, морфологический разбор и орфография.",
+      "exerciseRange": [
+        689,
+        760
+      ]
     },
     {
       "targetGrade": 7,
@@ -431,7 +443,11 @@
         138
       ],
       "routeReason": "modern-curriculum-grade-7",
-      "note": "Предлог, производные и непроизводные предлоги, управление и правописание."
+      "note": "Предлог, производные и непроизводные предлоги, управление и правописание.",
+      "exerciseRange": [
+        762,
+        782
+      ]
     },
     {
       "targetGrade": 7,
@@ -451,7 +467,11 @@
         145
       ],
       "routeReason": "modern-curriculum-grade-7",
-      "note": "Союзы, их разряды и правописание."
+      "note": "Союзы, их разряды и правописание.",
+      "exerciseRange": [
+        783,
+        814
+      ]
     },
     {
       "targetGrade": 7,
@@ -471,7 +491,11 @@
         153
       ],
       "routeReason": "modern-curriculum-grade-7",
-      "note": "Частицы, их значения, разряды и правописание."
+      "note": "Частицы, их значения, разряды и правописание.",
+      "exerciseRange": [
+        815,
+        861
+      ]
     },
     {
       "targetGrade": 7,
@@ -512,7 +536,8 @@
       ],
       "paragraphStart": 156,
       "exerciseStart": 869,
-      "note": "Обобщение и повторение; конечный диапазон упражнений пока не проверен."
+      "note": "Итоговое повторение начинается с §156 и упражнения №869; конечный номер не подтверждён.",
+      "exerciseEnd": null
     }
   ],
   "mappingPolicy": [
@@ -625,29 +650,91 @@
       "note": "Детальная разбивка ранних групп по номерам ещё не составлена."
     },
     "grade6": {
-      "exactAnchors": [
+      "exactRanges": [
         {
-          "group": "О русском языке",
-          "first": 548
+          "key": "opening",
+          "range": [
+            548,
+            550
+          ],
+          "confidence": "first and second numbers directly observed at the beginning of VI class; third by continuous sequence"
         },
         {
-          "group": "Междометие",
+          "key": "review",
+          "range": [
+            551,
+            573
+          ],
+          "confidence": "first #551 and last #573 observed; §97 begins immediately after"
+        },
+        {
+          "key": "participle",
+          "range": [
+            574,
+            661
+          ],
+          "confidence": "first #574 observed at §97; last #661 observed immediately before §115"
+        },
+        {
+          "key": "gerund",
+          "range": [
+            662,
+            688
+          ],
+          "confidence": "first #662 observed at §115; last #688 observed immediately before §121"
+        },
+        {
+          "key": "adverb",
+          "range": [
+            689,
+            760
+          ],
+          "confidence": "first #689 observed after §121; last #760 observed before #761 service-parts bridge"
+        },
+        {
+          "key": "preposition",
+          "range": [
+            762,
+            782
+          ],
+          "confidence": "first #762 observed at §134; last #782 inferred before §139 and #783"
+        },
+        {
+          "key": "conjunction",
+          "range": [
+            783,
+            814
+          ],
+          "confidence": "first #783 observed at §139; last #814 observed immediately before §146"
+        },
+        {
+          "key": "particle",
+          "range": [
+            815,
+            861
+          ],
+          "confidence": "first #815 restored by sequence after #814; last #861 observed before §154"
+        },
+        {
+          "key": "interjection",
           "range": [
             862,
             868
-          ]
+          ],
+          "confidence": "numbers 862–868 observed in §§154–155"
         },
         {
-          "group": "Итоговое повторение IV—V классов",
-          "first": 869
+          "key": "final-review",
+          "first": 869,
+          "last": null,
+          "confidence": "exercise #869 observed at start of §156; terminal number remains unchecked"
         }
       ],
-      "status": "partial",
-      "note": "Полная разбивка упражнений 6 класса по тематическим группам ещё предстоит."
+      "note": "Разбивка крупных разделов части VI класса: вводный материал №548–550, повторение IV–V классов №551–573, причастие №574–661 (§§97–114), деепричастие №662–688 (§§115–120), наречие №689–760 (§§121–133), вводный блок служебных частей речи №761, предлог №762–782 (§§134–138), союз №783–814 (§§139–145), частица №815–861 (§§146–153), междометие №862–868 (§§154–155), итоговое повторение начинается с №869 (§156). Конечный номер итогового повторения пока не подтверждён."
     }
   },
   "nextAudit": {
-    "focus": "grade-06-exercise-inventory",
-    "description": "Продолжить постраничную инвентаризацию упражнений 6 класса от №548, затем детализировать ранние номера 5 класса. Все локаторы связывать с современными кодами тематического плана."
+    "focus": "grade-06-final-review-end-and-grade-5-detailed-exercise-breakdown",
+    "description": "Подтвердить конечный номер итогового повторения 6 класса после №869; затем детализировать ранние диапазоны упражнений 5 класса по параграфам и отдельным заданиям."
   }
 }
