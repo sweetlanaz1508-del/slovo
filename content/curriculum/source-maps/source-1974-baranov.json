@@ -1136,6 +1136,405 @@
         229
       ],
       "note": "Отдельный блок повторения после §37. Упражнения №227–229; №226 в доступном OCR не обнаружено."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-07"
+      ],
+      "alignment": "partial",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "lexisAndPhraseology",
+      "sourceSection": 10,
+      "sourceGroupTitle": "§10. Общеупотребительные слова. Диалектные и профессиональные слова",
+      "sourcePages": [
+        19,
+        24
+      ],
+      "sourceParagraphRange": [
+        10,
+        10
+      ],
+      "exerciseRange": [
+        36,
+        46
+      ],
+      "note": "Лексика по сфере и условиям употребления. Соотносить с современными темами о лексическом значении, уместности и анализе слова."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-07"
+      ],
+      "alignment": "partial",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "lexisAndPhraseology",
+      "sourceSection": 11,
+      "sourceGroupTitle": "§11. Заимствованные слова",
+      "sourcePages": [
+        25,
+        26
+      ],
+      "sourceParagraphRange": [
+        11,
+        11
+      ],
+      "exerciseRange": [
+        47,
+        51
+      ],
+      "note": "Заимствованная лексика как тематический пласт словаря."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-07"
+      ],
+      "alignment": "partial",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "lexisAndPhraseology",
+      "sourceSection": 12,
+      "sourceGroupTitle": "§12. Устаревшие и новые слова",
+      "sourcePages": [
+        27,
+        30
+      ],
+      "sourceParagraphRange": [
+        12,
+        12
+      ],
+      "exerciseRange": [
+        52,
+        60
+      ],
+      "note": "Устаревшая лексика и неологизмы; использовать в составе темы о лексических пластах и уместности слова."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LEX-07"
+      ],
+      "alignment": "partial",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "lexisAndPhraseology",
+      "sourceSection": 13,
+      "sourceGroupTitle": "§13. Фразеологические обороты",
+      "sourcePages": [
+        31,
+        33
+      ],
+      "sourceParagraphRange": [
+        13,
+        13
+      ],
+      "exerciseRange": [
+        61,
+        67
+      ],
+      "note": "Фразеологизмы и устойчивые обороты. В современном плане 5 класса отдельной единицы с отдельным кодом для фразеологии нет; разместить как подтему лексического анализа."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-07"
+      ],
+      "alignment": "review-only",
+      "granularity": "review",
+      "sourcePart": 5,
+      "sourceGroupKey": "lexisAndPhraseology",
+      "sourceSection": null,
+      "sourceGroupTitle": "Повторение по лексике и фразеологии после §13",
+      "sourcePages": [
+        34,
+        34
+      ],
+      "exerciseRange": [
+        68,
+        70
+      ],
+      "note": "Повторение по завершённому лексическому разделу, не новая тема."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-01",
+        "RU5-MORPH-02"
+      ],
+      "alignment": "review-only",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": 14,
+      "sourceGroupTitle": "§14. Повторение изученного в IV классе",
+      "sourcePages": [
+        36,
+        37
+      ],
+      "sourceParagraphRange": [
+        14,
+        14
+      ],
+      "exerciseRange": [
+        71,
+        75
+      ],
+      "note": "Повторение начального материала по морфемике и орфографии, использовать для диагностики/закрепления."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-05"
+      ],
+      "alignment": "partial",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": 15,
+      "sourceGroupTitle": "§15. Буквы о и а в корнях -кос-/-кас-, -гор-/-гар-",
+      "sourcePages": [
+        38,
+        41
+      ],
+      "sourceParagraphRange": [
+        15,
+        15
+      ],
+      "exerciseRange": [
+        77,
+        84
+      ],
+      "note": "Чередование гласных в корнях, отнести к правописанию корней и орфографическому анализу."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-04"
+      ],
+      "alignment": "direct",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": 16,
+      "sourceGroupTitle": "§16. Производящая основа",
+      "sourcePages": [
+        42,
+        44
+      ],
+      "sourceParagraphRange": [
+        16,
+        16
+      ],
+      "exerciseRange": [
+        85,
+        94
+      ],
+      "note": "Производящая основа и отношения между производящим и производным словом."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-04"
+      ],
+      "alignment": "direct",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": 17,
+      "sourceGroupTitle": "§17. Морфологический способ образования слов",
+      "sourcePages": [
+        45,
+        47
+      ],
+      "sourceParagraphRange": [
+        17,
+        17
+      ],
+      "exerciseRange": [
+        95,
+        102
+      ],
+      "note": "Морфологические способы образования слов и словообразовательные модели."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-08"
+      ],
+      "alignment": "partial",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": 18,
+      "sourceGroupTitle": "§18. Буквы ы и и после приставок",
+      "sourcePages": [
+        48,
+        48
+      ],
+      "sourceParagraphRange": [
+        18,
+        18
+      ],
+      "exerciseRange": [
+        103,
+        105
+      ],
+      "note": "Орфограмма после приставок, связывается с изучением правописания приставок."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-08"
+      ],
+      "alignment": "partial",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": 19,
+      "sourceGroupTitle": "§19. Гласные в приставках пре- и при-",
+      "sourcePages": [
+        49,
+        54
+      ],
+      "sourceParagraphRange": [
+        19,
+        19
+      ],
+      "exerciseRange": [
+        106,
+        120
+      ],
+      "note": "Правописание пре-/при-; сверять границы обязательного содержания 5 класса с современным ФРП."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-04"
+      ],
+      "alignment": "partial",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": 20,
+      "sourceGroupTitle": "§20. Сложение — разновидность морфологического способа образования слов",
+      "sourcePages": [
+        55,
+        56
+      ],
+      "sourceParagraphRange": [
+        20,
+        20
+      ],
+      "exerciseRange": [
+        121,
+        126
+      ],
+      "note": "Словообразование сложением; включать как частный способ образования."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-04"
+      ],
+      "alignment": "partial",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": 21,
+      "sourceGroupTitle": "§21. Сложносокращённые слова",
+      "sourcePages": [
+        57,
+        59
+      ],
+      "sourceParagraphRange": [
+        21,
+        21
+      ],
+      "exerciseRange": [
+        127,
+        133
+      ],
+      "note": "Сложносокращённые слова; учитывать как дополнительную разновидность словообразования."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-04"
+      ],
+      "alignment": "partial",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": 22,
+      "sourceGroupTitle": "§22. Неморфологические способы образования слов",
+      "sourcePages": [
+        60,
+        62
+      ],
+      "sourceParagraphRange": [
+        22,
+        22
+      ],
+      "exerciseRange": [
+        134,
+        140
+      ],
+      "note": "Неморфологические способы образования; использовать с оговоркой о распределении по современному уровню класса."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-09"
+      ],
+      "alignment": "direct",
+      "granularity": "paragraph",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": 23,
+      "sourceGroupTitle": "§23. Разбор слова по составу и словообразовательный разбор слова",
+      "sourcePages": [
+        63,
+        64
+      ],
+      "sourceParagraphRange": [
+        23,
+        23
+      ],
+      "exerciseRange": [
+        141,
+        146
+      ],
+      "note": "Алгоритмы морфемного и словообразовательного анализа."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-01",
+        "RU5-MORPH-02",
+        "RU5-MORPH-04"
+      ],
+      "alignment": "review-only",
+      "granularity": "review",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceSection": null,
+      "sourceGroupTitle": "Повторение по словообразованию после §23",
+      "sourcePages": [
+        65,
+        67
+      ],
+      "exerciseRange": [
+        147,
+        151
+      ],
+      "note": "Отдельный повторительный блок после §23; не новый тематический параграф."
     }
   ],
   "historicalToModernRouting": [
@@ -1894,6 +2293,241 @@
         226
       ],
       "nounNote": "Параграфы §§24–37 и отдельное повторение после §37 размечены по упражнениям. №226 не найдено между вопросами повторения и №227, поэтому остаётся открытым."
+    }
+  },
+  "exerciseAudit": {
+    "grade5": {
+      "subsectionRanges": [
+        {
+          "section": 10,
+          "title": "§10. Общеупотребительные слова. Диалектные и профессиональные слова",
+          "pages": [
+            19,
+            24
+          ],
+          "exercises": [
+            36,
+            46
+          ],
+          "alignment": "partial",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 11,
+          "title": "§11. Заимствованные слова",
+          "pages": [
+            25,
+            26
+          ],
+          "exercises": [
+            47,
+            51
+          ],
+          "alignment": "partial",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 12,
+          "title": "§12. Устаревшие и новые слова",
+          "pages": [
+            27,
+            30
+          ],
+          "exercises": [
+            52,
+            60
+          ],
+          "alignment": "partial",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 13,
+          "title": "§13. Фразеологические обороты",
+          "pages": [
+            31,
+            33
+          ],
+          "exercises": [
+            61,
+            67
+          ],
+          "alignment": "partial",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": null,
+          "title": "Повторение по лексике и фразеологии после §13",
+          "pages": [
+            34,
+            34
+          ],
+          "exercises": [
+            68,
+            70
+          ],
+          "alignment": "review-only",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 14,
+          "title": "§14. Повторение изученного в IV классе",
+          "pages": [
+            36,
+            37
+          ],
+          "exercises": [
+            71,
+            75
+          ],
+          "alignment": "review-only",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 15,
+          "title": "§15. Буквы о и а в корнях -кос-/-кас-, -гор-/-гар-",
+          "pages": [
+            38,
+            41
+          ],
+          "exercises": [
+            77,
+            84
+          ],
+          "alignment": "partial",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 16,
+          "title": "§16. Производящая основа",
+          "pages": [
+            42,
+            44
+          ],
+          "exercises": [
+            85,
+            94
+          ],
+          "alignment": "direct",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 17,
+          "title": "§17. Морфологический способ образования слов",
+          "pages": [
+            45,
+            47
+          ],
+          "exercises": [
+            95,
+            102
+          ],
+          "alignment": "direct",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 18,
+          "title": "§18. Буквы ы и и после приставок",
+          "pages": [
+            48,
+            48
+          ],
+          "exercises": [
+            103,
+            105
+          ],
+          "alignment": "partial",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 19,
+          "title": "§19. Гласные в приставках пре- и при-",
+          "pages": [
+            49,
+            54
+          ],
+          "exercises": [
+            106,
+            120
+          ],
+          "alignment": "partial",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 20,
+          "title": "§20. Сложение — разновидность морфологического способа образования слов",
+          "pages": [
+            55,
+            56
+          ],
+          "exercises": [
+            121,
+            126
+          ],
+          "alignment": "partial",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 21,
+          "title": "§21. Сложносокращённые слова",
+          "pages": [
+            57,
+            59
+          ],
+          "exercises": [
+            127,
+            133
+          ],
+          "alignment": "partial",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 22,
+          "title": "§22. Неморфологические способы образования слов",
+          "pages": [
+            60,
+            62
+          ],
+          "exercises": [
+            134,
+            140
+          ],
+          "alignment": "partial",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": 23,
+          "title": "§23. Разбор слова по составу и словообразовательный разбор слова",
+          "pages": [
+            63,
+            64
+          ],
+          "exercises": [
+            141,
+            146
+          ],
+          "alignment": "direct",
+          "confidence": "confirmed in source-index subsectionRanges"
+        },
+        {
+          "section": null,
+          "title": "Повторение по словообразованию после §23",
+          "pages": [
+            65,
+            67
+          ],
+          "exercises": [
+            147,
+            151
+          ],
+          "alignment": "review-only",
+          "confidence": "confirmed in source-index subsectionRanges"
+        }
+      ],
+      "unresolvedNumbers": [
+        76,
+        226
+      ],
+      "note": "§§9–13 and §§14–23 are now split into separate paragraph-level mappings; №76 and №226 remain unlocated and are not assigned."
     }
   }
 }
