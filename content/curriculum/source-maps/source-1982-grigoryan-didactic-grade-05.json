@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "recordType": "curriculum-source-map",
+  "id": "source-map-grigoryan-baranov-ladyzhenskaya-trostentsova-didactic-1982-modern-curriculum",
+  "source": {
+    "id": "grigoryan-baranov-ladyzhenskaya-trostentsova-didactic-russian-grade-5-1982",
+    "title": "Дидактический материал к учебнику русского языка для 5 класса",
+    "authors": [
+      "Л. Т. Григорян",
+      "М. Т. Баранов",
+      "Т. А. Ладыженская",
+      "Л. А. Тростенцова"
+    ],
+    "publicationYear": 1982,
+    "sourceIndexPath": "content/materials/source-1982-grigoryan-didactic-grade-05.json"
+  },
+  "targetCurricula": [
+    "content/curriculum/grade-05.json",
+    "content/curriculum/grade-06.json"
+  ],
+  "mappingPolicy": [
+    "Связи на этом этапе групповые и основаны на оглавлении пособия; они не утверждают, что каждая тема/подтема полностью покрыта карточками.",
+    "Идентификаторы карточек и отдельные задания не распределять по темам до постраничной инвентаризации.",
+    "Исторические разделы «Имя числительное» и «Местоимение» маршрутизируются в современный 6 класс.",
+    "Глава «Глагол» охватывает материал, который может требовать разделения между современными 5 и 6 классами; до аудита карточек не фиксировать окончательное распределение.",
+    "Повторительные разделы сохранять отдельно от нового тематического материала."
+  ],
+  "mappings": [
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LANG-01",
+        "RU5-LANG-02"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "language",
+      "sourceGroupTitle": "О русском языке",
+      "sourcePages": [
+        5,
+        8
+      ],
+      "note": "Вводный материал о языке; не считать самостоятельным покрытием всех нормативных тем ФРП."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-SYN-01",
+        "RU5-SYN-02",
+        "RU5-SYN-03",
+        "RU5-SYN-04",
+        "RU5-SYN-05",
+        "RU5-SYN-06",
+        "RU5-SYN-07",
+        "RU5-SYN-08",
+        "RU5-SYN-09",
+        "RU5-SYN-10",
+        "RU5-SYN-11",
+        "RU5-SYN-12",
+        "RU5-PHON-01",
+        "RU5-PHON-02",
+        "RU5-PHON-03",
+        "RU5-PHON-04",
+        "RU5-PHON-05",
+        "RU5-PHON-06",
+        "RU5-MORPHO-01"
+      ],
+      "alignment": "review-only",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "sourcePages": [
+        9,
+        26
+      ],
+      "note": "Повторительный блок. Не использовать как единственное покрытие новой темы 5 класса; карточки следует отбирать по актуальной теме и уровню ученика."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-07"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "sourcePages": [
+        27,
+        41
+      ],
+      "note": "Общая тематическая привязка по оглавлению. Детальные карточки и соответствие подтемам ещё не проверены."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-LEX-01",
+        "RU6-LEX-02",
+        "RU6-LEX-03",
+        "RU6-LEX-04",
+        "RU6-LEX-05",
+        "RU6-LEX-07"
+      ],
+      "alignment": "partial",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "sourcePages": [
+        27,
+        41
+      ],
+      "note": "Часть исторического лексического материала относится к современному расширенному курсу лексики 6 класса; точная карточная привязка ещё предстоит."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPH-01",
+        "RU5-MORPH-02",
+        "RU5-MORPH-03",
+        "RU5-MORPH-04",
+        "RU5-MORPH-05",
+        "RU5-MORPH-06",
+        "RU5-MORPH-07",
+        "RU5-MORPH-08",
+        "RU5-MORPH-09"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "word-formation-orthography",
+      "sourceGroupTitle": "Словообразование и орфография",
+      "sourcePages": [
+        42,
+        67
+      ],
+      "note": "Общая привязка к морфемике, словообразованию и орфографии 5 класса; отдельные карточки пока не разнесены по подтемам."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-WORD-01",
+        "RU6-WORD-02",
+        "RU6-WORD-03",
+        "RU6-WORD-04",
+        "RU6-ORTH-01"
+      ],
+      "alignment": "partial",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "sourceGroupKey": "word-formation-orthography",
+      "sourceGroupTitle": "Словообразование и орфография",
+      "sourcePages": [
+        42,
+        67
+      ],
+      "note": "Часть способов словообразования и орфографии продолжает материал 6 класса; карточная детализация пока не выполнена."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-01",
+        "RU5-NOUN-02",
+        "RU5-NOUN-03",
+        "RU5-NOUN-04",
+        "RU5-NOUN-05",
+        "RU5-NOUN-06",
+        "RU5-NOUN-07",
+        "RU5-NOUN-08",
+        "RU5-NOUN-09",
+        "RU5-NOUN-10",
+        "RU5-NOUN-11"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "sourcePages": [
+        68,
+        96
+      ],
+      "note": "Сопоставление по названию главы; объём карточек по каждой подтеме ещё не проверен."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NOUN-01",
+        "RU6-MORPH-NOUN-02"
+      ],
+      "alignment": "partial",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "sourcePages": [
+        68,
+        96
+      ],
+      "note": "Дополнительные словообразовательные, нормативные и морфологические задачи по существительному могут использоваться в 6 классе после проверки конкретной карточки."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-ADJ-01",
+        "RU5-ADJ-03",
+        "RU5-ADJ-04",
+        "RU5-ADJ-05",
+        "RU5-ADJ-06",
+        "RU5-ADJ-07"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "sourcePages": [
+        97,
+        122
+      ],
+      "note": "Сопоставление по названию главы; индивидуальная тематическая привязка карточек ещё предстоит."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-ADJ-01",
+        "RU6-MORPH-ADJ-02",
+        "RU6-MORPH-ADJ-03",
+        "RU6-MORPH-ADJ-04"
+      ],
+      "alignment": "partial",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "sourcePages": [
+        97,
+        122
+      ],
+      "note": "Карточки повышенного уровня и разрядов/степеней сравнения можно маршрутизировать в 6 класс после сверки содержания конкретной карточки."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01",
+        "RU6-MORPH-NUM-02",
+        "RU6-MORPH-NUM-03",
+        "RU6-MORPH-NUM-04",
+        "RU6-MORPH-NUM-05"
+      ],
+      "alignment": "partial",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "sourcePages": [
+        123,
+        139
+      ],
+      "note": "Историческая глава пособия для 5 класса маршрутизируется в современный 6 класс; карточная привязка к разрядам, склонению и правописанию ещё не выполнена."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-01",
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-03",
+        "RU6-MORPH-PRON-04",
+        "RU6-MORPH-PRON-05"
+      ],
+      "alignment": "partial",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "sourcePages": [
+        140,
+        161
+      ],
+      "note": "Историческая глава пособия для 5 класса маршрутизируется в современный 6 класс; конкретные типы местоимений в карточках ещё не проиндексированы."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU5-VERB-01",
+        "RU5-VERB-02",
+        "RU5-VERB-03",
+        "RU5-VERB-04",
+        "RU5-VERB-05",
+        "RU5-VERB-06",
+        "RU5-VERB-07",
+        "RU5-VERB-08",
+        "RU5-VERB-09",
+        "RU5-VERB-10",
+        "RU5-VERB-11",
+        "RU5-VERB-12",
+        "RU5-VERB-13",
+        "RU5-VERB-14",
+        "RU6-MORPH-VERB-01",
+        "RU6-MORPH-VERB-02",
+        "RU6-MORPH-VERB-03",
+        "RU6-MORPH-VERB-04",
+        "RU6-MORPH-VERB-05",
+        "RU6-MORPH-VERB-06"
+      ],
+      "alignment": "partial",
+      "historicalGrade": 5,
+      "routeReason": "review-specific-card-content-before-final-placement",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "sourcePages": [
+        162,
+        187
+      ],
+      "note": "Глава в пособии 1982 года исторически находится в 5 классе, но включает аспекты, которые современный план распределяет между 5 и 6 классами. Назначать конкретную карточку только после её чтения."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-REVIEW-01",
+        "RU5-REVIEW-02",
+        "RU5-REVIEW-03",
+        "RU5-REVIEW-04",
+        "RU5-REVIEW-05",
+        "RU5-REVIEW-06"
+      ],
+      "alignment": "review-only",
+      "sourceGroupKey": "year-review",
+      "sourceGroupTitle": "Повторение в конце года",
+      "sourcePages": [
+        188,
+        208
+      ],
+      "note": "Итоговое повторение. Использовать для проверки/закрепления; не считать новым тематическим покрытием."
+    }
+  ],
+  "historicalToModernRouting": [
+    {
+      "historicalGrade": 5,
+      "targetGrade": 6,
+      "sourceGroups": [
+        "Имя числительное",
+        "Местоимение"
+      ],
+      "reason": "Эти темы входят в современное тематическое планирование SLOVO 6 класса."
+    },
+    {
+      "historicalGrade": 5,
+      "targetGrades": [
+        5,
+        6
+      ],
+      "sourceGroups": [
+        "Глагол"
+      ],
+      "reason": "Глава содержит материал разных уровней; конкретная карточка должна быть классифицирована по содержанию, а не только по положению в историческом пособии."
+    }
+  ],
+  "gaps": [
+    "Не выполнена индивидуальная инвентаризация карточек-упражнений.",
+    "Для глав на страницах 123–187 требуется детальная маршрутизация карточек по современным классам и микронавыкам.",
+    "Не установлено общее число карточек и полный диапазон их внутренних идентификаторов.",
+    "Права на массовое воспроизведение условий карточек не подтверждены; дословные тексты не размещаются."
+  ],
+  "exerciseAudit": {
+    "status": "major-chapter-pages-mapped-card-level-audit-pending",
+    "cardIdentifiersObserved": [
+      "§ 1.7",
+      "§ 1.8",
+      "§ 2.11",
+      "§ 2.12",
+      "§ 2.13"
+    ],
+    "note": "Наблюдаемые идентификаторы карточек не образуют полного реестра; страницы конкретных карточек ещё не установлены."
+  },
+  "nextAudit": "Постранично пройти карточки с первой главы, записать подтверждённый ID карточки и печатную страницу, затем распределить их по темам/умениям. Начать с «О русском языке» и повторения IV класса."
+}
