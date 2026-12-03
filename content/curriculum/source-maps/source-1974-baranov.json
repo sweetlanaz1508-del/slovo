@@ -27,7 +27,8 @@
     "Для деепричастия §§106–111 учебника 1974 года упражнения №620–639 распределены по параграфам, отдельное повторение №640–643 выделено на с.270. Историческая часть 6 класса маршрутизируется в современный 7 класс.",
     "Для наречий §§112–123 упражнения №644–710 уточнены до параграфов, отдельное повторение №712–715 выделено на с.299–300; №711 сохранён как не подтверждённый OCR номер.",
     "В разделе «Предлог» вводное упражнение №716 перед §124 отделено от основного диапазона §§124–128 №717–737; диктант №738 перед началом главы «Союз» вынесен в отдельный заключительный блок.",
-    "В разделе «Союз» упражнения §§129–135 №739–763 распределены по параграфам; блок повторения сведений о предлогах и союзах №764–768 отделён от тематических упражнений. OCR-маркеры не подтверждённые визуально хранятся как sequence locators."
+    "В разделе «Союз» упражнения §§129–135 №739–763 распределены по параграфам; блок повторения сведений о предлогах и союзах №764–768 отделён от тематических упражнений. OCR-маркеры не подтверждённые визуально хранятся как sequence locators.",
+    "В главе «Частица» §§136–142 упражнения №769–812 разнесены по параграфам; повторение на с.340–341 (контрольные вопросы, сочинение №813, диктант №814) выделено отдельным блоком."
   ],
   "mappings": [
     {
@@ -2564,14 +2565,14 @@
       "sourceGroupKey": "Частица",
       "sourceGroupTitle": "Частица",
       "sourcePages": [
-        324,
-        340
+        325,
+        341
       ],
       "sourceParagraphRange": [
         136,
         142
       ],
-      "note": "Частица: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "note": "Частица маршрутизируется в современный 7 класс. Упражнения §§136–142 №769–812 распределены по семи параграфам; повторение на с.340–341, включая контрольные вопросы, сочинение №813 и диктант №814, выделено отдельно.",
       "historicalGrade": 6,
       "targetTopicNumbers": [
         15
@@ -2579,9 +2580,188 @@
       "routeReason": "current-curriculum-grade-7",
       "exerciseRange": [
         769,
-        814
+        812
       ],
-      "exerciseRangeConfidence": "opening 769 and final dictation 814 directly observed"
+      "exerciseRangeConfidence": "opening 769 and final dictation 814 directly observed",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 136,
+          "title": "Частица как часть речи",
+          "pages": [
+            325,
+            325
+          ],
+          "exercises": [
+            769,
+            770
+          ],
+          "alignment": "direct",
+          "confidence": "№769 visible; №770 heading OCR-rendered as «7ЗД» and restored by sequence before §137"
+        },
+        {
+          "paragraph": 137,
+          "title": "Формообразующие частицы",
+          "pages": [
+            326,
+            327
+          ],
+          "exercises": [
+            771,
+            774
+          ],
+          "alignment": "partial",
+          "confidence": "№771, №774 visible; №772 OCR-rendered as «ZZ2*» and №773 as «7И»; section ends before §138"
+        },
+        {
+          "paragraph": 138,
+          "title": "Отрицательные частицы",
+          "pages": [
+            328,
+            329
+          ],
+          "exercises": [
+            775,
+            780
+          ],
+          "alignment": "direct",
+          "confidence": "№775, №777–780 visible; №776 marker OCR-damaged; №780 is the closing dictation before §139"
+        },
+        {
+          "paragraph": 139,
+          "title": "Модальные частицы",
+          "pages": [
+            329,
+            334
+          ],
+          "exercises": [
+            781,
+            793
+          ],
+          "alignment": "direct",
+          "confidence": "№781–793 in the modal-particle block; №790–793 directly visible on pp.333–334"
+        },
+        {
+          "paragraph": 140,
+          "title": "Морфологический разбор частицы",
+          "pages": [
+            334,
+            334
+          ],
+          "exercises": [
+            794,
+            795
+          ],
+          "alignment": "partial",
+          "confidence": "№794 heading OCR-rendered as «5^4»; №795 directly visible before §141"
+        },
+        {
+          "paragraph": 141,
+          "title": "Частица не и приставка не-",
+          "pages": [
+            335,
+            338
+          ],
+          "exercises": [
+            796,
+            807
+          ],
+          "alignment": "direct",
+          "confidence": "№796, №797 and №799–807 visible; intervening task markers may be degraded in extracted text"
+        },
+        {
+          "paragraph": 142,
+          "title": "Частица ни, союз ни—ни и приставка ни-",
+          "pages": [
+            338,
+            339
+          ],
+          "exercises": [
+            808,
+            812
+          ],
+          "alignment": "partial",
+          "confidence": "№809, №812 directly visible; №808 heading is OCR-corrupted, and intermediate tasks remain in sequence range before review"
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение по теме «Частица»",
+        "pages": [
+          340,
+          341
+        ],
+        "controlQuestions": {
+          "pageStart": 340,
+          "pageEnd": 340
+        },
+        "exercises": [
+          813,
+          814
+        ],
+        "alignment": "review-only",
+        "confidence": "№813 composition and №814 dictation directly visible after the control questions; next section «Междометие» begins on p.342"
+      },
+      "ocrExceptions": [
+        {
+          "expected": 770,
+          "ocr": "7ЗД",
+          "resolution": "sequence-restored",
+          "note": "Second exercise at the beginning of the chapter, p.325."
+        },
+        {
+          "expected": 772,
+          "ocr": "ZZ2*",
+          "resolution": "sequence-restored",
+          "note": "Exercise under §137."
+        },
+        {
+          "expected": 773,
+          "ocr": "7И",
+          "resolution": "sequence-restored",
+          "note": "Slogan-writing exercise under §137."
+        },
+        {
+          "expected": 776,
+          "ocr": "7^",
+          "resolution": "sequence-restored",
+          "note": "Exercise after №775 under §138."
+        },
+        {
+          "expected": 794,
+          "ocr": "5^4",
+          "resolution": "sequence-restored",
+          "note": "First exercise after the morphologic-analysis model in §140."
+        },
+        {
+          "expected": 798,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Intervening position within §141 between №797 and later directly visible items."
+        },
+        {
+          "expected": 800,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Position within §141 following №799."
+        },
+        {
+          "expected": 802,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Position within §141 before later visible exercises."
+        },
+        {
+          "expected": 804,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Position within §141 before №807."
+        },
+        {
+          "expected": 808,
+          "ocr": "corrupt section/exercise heading",
+          "resolution": "sequence-restored",
+          "note": "Opening task in §142."
+        }
+      ]
     },
     {
       "targetGrade": 7,
@@ -3768,8 +3948,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-6-particle-exercise-subsections-1974",
-    "description": "Следующий раздел — «Частица» §§136–145, начиная со страницы 325; начальные упражнения №769 и далее. Разнести упражнения по каждому параграфу, отдельно отметить повторение и заключительную проверку; целевой класс — 7-й."
+    "focus": "grade-6-interjection-exercise-subsections-1974",
+    "description": "Следующий раздел — «Междометие» §143, страницы 342–343, упражнения №815–819; затем заключительное повторение §§144–150, страницы 345–352, №822–834. №820–821 остаются неразрешёнными и не назначаются без подтверждения."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -3873,8 +4053,8 @@
         {
           "group": "Частица",
           "pages": [
-            324,
-            340
+            325,
+            341
           ],
           "paragraphs": [
             136,
@@ -3882,9 +4062,9 @@
           ],
           "exercises": [
             769,
-            814
+            812
           ],
-          "confidence": "opening 769 and final dictation 814 directly observed"
+          "confidence": "Paragraph-level ranges for §§136–142; separate review #813–814 on pp.340–341; the following interjection chapter starts p.342."
         },
         {
           "group": "Междометие",
@@ -3922,7 +4102,7 @@
         820,
         821
       ],
-      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными. Деепричастие §§106–111 разнесено по шести параграфам; повторение №640–643 на с.270 выделено отдельно. Наречие §§112–123 разнесено по параграфам; отдельное повторение №712–715 на с.299–300; №711 не найден в проверенной OCR-последовательности. Предлог §§124–128 размечен по пяти параграфам, вводное №716 и заключительное №738 отделены. Союз §§129–135 размечен по параграфам, повторение по предлогам и союзам №764–768 вынесено отдельно.",
+      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными. Деепричастие §§106–111 разнесено по шести параграфам; повторение №640–643 на с.270 выделено отдельно. Наречие §§112–123 разнесено по параграфам; отдельное повторение №712–715 на с.299–300; №711 не найден в проверенной OCR-последовательности. Предлог §§124–128 размечен по пяти параграфам, вводное №716 и заключительное №738 отделены. Союз §§129–135 размечен по параграфам, повторение по предлогам и союзам №764–768 вынесено отдельно. Частица §§136–142 размечена по семи параграфам, повторение №813–814 выделено отдельно.",
       "ocrExceptions": [
         {
           "printedPage": 211,
@@ -5072,6 +5252,185 @@
           "expected": 765,
           "ocr": "2©5",
           "resolution": "sequence-restored"
+        }
+      ],
+      "particleSubsections": [
+        {
+          "paragraph": 136,
+          "title": "Частица как часть речи",
+          "pages": [
+            325,
+            325
+          ],
+          "exercises": [
+            769,
+            770
+          ],
+          "alignment": "direct",
+          "confidence": "№769 visible; №770 heading OCR-rendered as «7ЗД» and restored by sequence before §137"
+        },
+        {
+          "paragraph": 137,
+          "title": "Формообразующие частицы",
+          "pages": [
+            326,
+            327
+          ],
+          "exercises": [
+            771,
+            774
+          ],
+          "alignment": "partial",
+          "confidence": "№771, №774 visible; №772 OCR-rendered as «ZZ2*» and №773 as «7И»; section ends before §138"
+        },
+        {
+          "paragraph": 138,
+          "title": "Отрицательные частицы",
+          "pages": [
+            328,
+            329
+          ],
+          "exercises": [
+            775,
+            780
+          ],
+          "alignment": "direct",
+          "confidence": "№775, №777–780 visible; №776 marker OCR-damaged; №780 is the closing dictation before §139"
+        },
+        {
+          "paragraph": 139,
+          "title": "Модальные частицы",
+          "pages": [
+            329,
+            334
+          ],
+          "exercises": [
+            781,
+            793
+          ],
+          "alignment": "direct",
+          "confidence": "№781–793 in the modal-particle block; №790–793 directly visible on pp.333–334"
+        },
+        {
+          "paragraph": 140,
+          "title": "Морфологический разбор частицы",
+          "pages": [
+            334,
+            334
+          ],
+          "exercises": [
+            794,
+            795
+          ],
+          "alignment": "partial",
+          "confidence": "№794 heading OCR-rendered as «5^4»; №795 directly visible before §141"
+        },
+        {
+          "paragraph": 141,
+          "title": "Частица не и приставка не-",
+          "pages": [
+            335,
+            338
+          ],
+          "exercises": [
+            796,
+            807
+          ],
+          "alignment": "direct",
+          "confidence": "№796, №797 and №799–807 visible; intervening task markers may be degraded in extracted text"
+        },
+        {
+          "paragraph": 142,
+          "title": "Частица ни, союз ни—ни и приставка ни-",
+          "pages": [
+            338,
+            339
+          ],
+          "exercises": [
+            808,
+            812
+          ],
+          "alignment": "partial",
+          "confidence": "№809, №812 directly visible; №808 heading is OCR-corrupted, and intermediate tasks remain in sequence range before review"
+        }
+      ],
+      "particleReview": {
+        "title": "Повторение по теме «Частица»",
+        "pages": [
+          340,
+          341
+        ],
+        "controlQuestions": {
+          "pageStart": 340,
+          "pageEnd": 340
+        },
+        "exercises": [
+          813,
+          814
+        ],
+        "alignment": "review-only",
+        "confidence": "№813 composition and №814 dictation directly visible after the control questions; next section «Междометие» begins on p.342"
+      },
+      "particleOcrExceptions": [
+        {
+          "expected": 770,
+          "ocr": "7ЗД",
+          "resolution": "sequence-restored",
+          "note": "Second exercise at the beginning of the chapter, p.325."
+        },
+        {
+          "expected": 772,
+          "ocr": "ZZ2*",
+          "resolution": "sequence-restored",
+          "note": "Exercise under §137."
+        },
+        {
+          "expected": 773,
+          "ocr": "7И",
+          "resolution": "sequence-restored",
+          "note": "Slogan-writing exercise under §137."
+        },
+        {
+          "expected": 776,
+          "ocr": "7^",
+          "resolution": "sequence-restored",
+          "note": "Exercise after №775 under §138."
+        },
+        {
+          "expected": 794,
+          "ocr": "5^4",
+          "resolution": "sequence-restored",
+          "note": "First exercise after the morphologic-analysis model in §140."
+        },
+        {
+          "expected": 798,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Intervening position within §141 between №797 and later directly visible items."
+        },
+        {
+          "expected": 800,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Position within §141 following №799."
+        },
+        {
+          "expected": 802,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Position within §141 before later visible exercises."
+        },
+        {
+          "expected": 804,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Position within §141 before №807."
+        },
+        {
+          "expected": 808,
+          "ocr": "corrupt section/exercise heading",
+          "resolution": "sequence-restored",
+          "note": "Opening task in §142."
         }
       ]
     },
@@ -8107,7 +8466,7 @@
         820,
         821
       ],
-      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы. Деепричастие §§106–111 уточнено до параграфов: №620–639; повторение №640–643 отдельно. Наречие §§112–123 размечено по параграфам: №644–710; отдельное повторение №712–715. №711 оставлен неподтверждённым. Предлог §§124–128 уточнён до параграфов: №717–737; вводное №716 и заключительный диктант №738 вынесены отдельно. Союз §§129–135 распределён по параграфам: №739–763, а повторение по предлогам и союзам №764–768 выделено отдельно.",
+      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы. Деепричастие §§106–111 уточнено до параграфов: №620–639; повторение №640–643 отдельно. Наречие §§112–123 размечено по параграфам: №644–710; отдельное повторение №712–715. №711 оставлен неподтверждённым. Предлог §§124–128 уточнён до параграфов: №717–737; вводное №716 и заключительный диктант №738 вынесены отдельно. Союз §§129–135 распределён по параграфам: №739–763, а повторение по предлогам и союзам №764–768 выделено отдельно. Частица §§136–142 распределена по параграфам: №769–812; отдельное повторение №813–814 на с.340–341.",
       "gerundSubsections": [
         {
           "paragraph": 106,
@@ -8800,6 +9159,185 @@
           "expected": 765,
           "ocr": "2©5",
           "resolution": "sequence-restored"
+        }
+      ],
+      "particleSubsections": [
+        {
+          "paragraph": 136,
+          "title": "Частица как часть речи",
+          "pages": [
+            325,
+            325
+          ],
+          "exercises": [
+            769,
+            770
+          ],
+          "alignment": "direct",
+          "confidence": "№769 visible; №770 heading OCR-rendered as «7ЗД» and restored by sequence before §137"
+        },
+        {
+          "paragraph": 137,
+          "title": "Формообразующие частицы",
+          "pages": [
+            326,
+            327
+          ],
+          "exercises": [
+            771,
+            774
+          ],
+          "alignment": "partial",
+          "confidence": "№771, №774 visible; №772 OCR-rendered as «ZZ2*» and №773 as «7И»; section ends before §138"
+        },
+        {
+          "paragraph": 138,
+          "title": "Отрицательные частицы",
+          "pages": [
+            328,
+            329
+          ],
+          "exercises": [
+            775,
+            780
+          ],
+          "alignment": "direct",
+          "confidence": "№775, №777–780 visible; №776 marker OCR-damaged; №780 is the closing dictation before §139"
+        },
+        {
+          "paragraph": 139,
+          "title": "Модальные частицы",
+          "pages": [
+            329,
+            334
+          ],
+          "exercises": [
+            781,
+            793
+          ],
+          "alignment": "direct",
+          "confidence": "№781–793 in the modal-particle block; №790–793 directly visible on pp.333–334"
+        },
+        {
+          "paragraph": 140,
+          "title": "Морфологический разбор частицы",
+          "pages": [
+            334,
+            334
+          ],
+          "exercises": [
+            794,
+            795
+          ],
+          "alignment": "partial",
+          "confidence": "№794 heading OCR-rendered as «5^4»; №795 directly visible before §141"
+        },
+        {
+          "paragraph": 141,
+          "title": "Частица не и приставка не-",
+          "pages": [
+            335,
+            338
+          ],
+          "exercises": [
+            796,
+            807
+          ],
+          "alignment": "direct",
+          "confidence": "№796, №797 and №799–807 visible; intervening task markers may be degraded in extracted text"
+        },
+        {
+          "paragraph": 142,
+          "title": "Частица ни, союз ни—ни и приставка ни-",
+          "pages": [
+            338,
+            339
+          ],
+          "exercises": [
+            808,
+            812
+          ],
+          "alignment": "partial",
+          "confidence": "№809, №812 directly visible; №808 heading is OCR-corrupted, and intermediate tasks remain in sequence range before review"
+        }
+      ],
+      "particleReview": {
+        "title": "Повторение по теме «Частица»",
+        "pages": [
+          340,
+          341
+        ],
+        "controlQuestions": {
+          "pageStart": 340,
+          "pageEnd": 340
+        },
+        "exercises": [
+          813,
+          814
+        ],
+        "alignment": "review-only",
+        "confidence": "№813 composition and №814 dictation directly visible after the control questions; next section «Междометие» begins on p.342"
+      },
+      "particleOcrExceptions": [
+        {
+          "expected": 770,
+          "ocr": "7ЗД",
+          "resolution": "sequence-restored",
+          "note": "Second exercise at the beginning of the chapter, p.325."
+        },
+        {
+          "expected": 772,
+          "ocr": "ZZ2*",
+          "resolution": "sequence-restored",
+          "note": "Exercise under §137."
+        },
+        {
+          "expected": 773,
+          "ocr": "7И",
+          "resolution": "sequence-restored",
+          "note": "Slogan-writing exercise under §137."
+        },
+        {
+          "expected": 776,
+          "ocr": "7^",
+          "resolution": "sequence-restored",
+          "note": "Exercise after №775 under §138."
+        },
+        {
+          "expected": 794,
+          "ocr": "5^4",
+          "resolution": "sequence-restored",
+          "note": "First exercise after the morphologic-analysis model in §140."
+        },
+        {
+          "expected": 798,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Intervening position within §141 between №797 and later directly visible items."
+        },
+        {
+          "expected": 800,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Position within §141 following №799."
+        },
+        {
+          "expected": 802,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Position within §141 before later visible exercises."
+        },
+        {
+          "expected": 804,
+          "ocr": "marker not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Position within §141 before №807."
+        },
+        {
+          "expected": 808,
+          "ocr": "corrupt section/exercise heading",
+          "resolution": "sequence-restored",
+          "note": "Opening task in §142."
         }
       ]
     }
