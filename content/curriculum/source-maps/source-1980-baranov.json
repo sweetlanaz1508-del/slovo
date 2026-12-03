@@ -595,7 +595,12 @@
         869,
         888
       ],
-      "exerciseRangeConfidence": "№869 at §156; №888 last numbered exercise before appendices"
+      "exerciseRangeConfidence": "§156 starts the final review; §163 is final orthography block; #888 is last numbered exercise before appendices",
+      "sourceParagraphRange": [
+        156,
+        163
+      ],
+      "paragraphEnd": 163
     }
   ],
   "mappingPolicy": [
@@ -891,17 +896,21 @@
           ]
         }
       ],
-      "note": "Все крупные тематические разделы и итоговое повторение 6 класса имеют групповые локаторы. Итоговый блок §§156 и далее начинается №869 и заканчивается №888 перед приложениями.",
+      "note": "Итоговое повторение занимает §§156–163 и упражнения №869–888. №869 начинается под §156; №888 — последнее нумерованное упражнение перед приложениями.",
       "finalReviewRange": [
         869,
         888
       ],
-      "status": "complete-major-group-locators"
+      "status": "complete-major-group-locators",
+      "finalReviewParagraphRange": [
+        156,
+        163
+      ]
     },
     "grade5UnmappedRange": null
   },
   "nextAudit": {
-    "focus": "topic-level-locators-and-content-permission-review",
-    "description": "Групповые диапазоны изданий 1980 и 1962 годов закрыты; дальнейшее наполнение — точная связь отдельных упражнений и теоретических блоков с подтемами современного плана, а также проверка прав перед любым дословным импортом."
+    "focus": "individual-exercise-to-current-unit-relationships",
+    "description": "Основные групповые диапазоны изданий 1980 и 1962 годов закрыты. Следующий этап — сопоставлять конкретные упражнения с отдельными подтемами современного плана и готовить импорт разрешённых материалов; дословные задания без подтверждённых прав не копировать."
   }
 }
