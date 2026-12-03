@@ -387,7 +387,12 @@
           "section": 44,
           "title": "Наречие",
           "pageStart": 155,
-          "pageEnd": 155
+          "pageEnd": 155,
+          "exerciseRange": [
+            522,
+            523
+          ],
+          "exerciseConfidence": "both exercises directly observed under §44 in the accessible full-text HTML"
         }
       ],
       "sourcePages": [
@@ -448,7 +453,12 @@
           "section": 45,
           "title": "Предложение",
           "pageStart": 156,
-          "pageEnd": 156
+          "pageEnd": 156,
+          "exerciseRange": [
+            524,
+            524
+          ],
+          "exerciseConfidence": "exercise 524 directly observed under §45 in the accessible full-text HTML"
         }
       ],
       "sourcePages": [
@@ -562,13 +572,23 @@
           "section": 44,
           "title": "Наречие",
           "pageStart": 155,
-          "pageEnd": 155
+          "pageEnd": 155,
+          "exerciseRange": [
+            522,
+            523
+          ],
+          "exerciseConfidence": "both exercises directly observed under §44 in the accessible full-text HTML"
         },
         {
           "section": 45,
           "title": "Предложение",
           "pageStart": 156,
-          "pageEnd": 156
+          "pageEnd": 156,
+          "exerciseRange": [
+            524,
+            524
+          ],
+          "exerciseConfidence": "exercise 524 directly observed under §45 in the accessible full-text HTML"
         }
       ],
       "sourcePages": [
@@ -579,8 +599,37 @@
     }
   ],
   "exerciseAudit": {
-    "status": "not-indexed",
-    "note": "В индексе 1957 года номера упражнений не распределялись: оглавление и имеющиеся метаданные не подтверждают границы нумерации. Диапазоны не назначать предположительно."
+    "status": "late-sections-partially-indexed",
+    "confirmed": [
+      {
+        "section": 44,
+        "title": "Наречие",
+        "pages": [
+          155,
+          155
+        ],
+        "exercises": [
+          522,
+          523
+        ],
+        "confidence": "both exercises directly observed under §44 in the accessible full-text HTML"
+      },
+      {
+        "section": 45,
+        "title": "Предложение",
+        "pages": [
+          156,
+          156
+        ],
+        "exercises": [
+          524,
+          524
+        ],
+        "confidence": "exercise 524 directly observed under §45 in the accessible full-text HTML"
+      }
+    ],
+    "observedMaximum": 524,
+    "remaining": "Ранние упражнения §§1–43 не распределены. Доступная полная страница sheba содержит фрагмент только §§44–45; диапазоны ранних разделов не назначать по догадке."
   },
   "gaps": [
     {
