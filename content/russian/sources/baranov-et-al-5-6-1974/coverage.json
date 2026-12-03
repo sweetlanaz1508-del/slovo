@@ -283,6 +283,69 @@
         "cards": [
           "Суффиксальный и приставочно-суффиксальный способы образования существительных"
         ]
+      },
+      {
+        "section": "§ 30",
+        "chapter": "Приставочный способ образования имён существительных",
+        "pages": "80",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Приставочный способ образования имён существительных"
+        ]
+      },
+      {
+        "section": "§ 31",
+        "chapter": "Слитное и раздельное написание НЕ с именами существительными",
+        "pages": "81–83",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Слитное и раздельное написание НЕ с именами существительными"
+        ]
+      },
+      {
+        "section": "§ 33",
+        "chapter": "Правописание ч и щ в суффиксе -чик-/-щик-",
+        "pages": "87–89",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Правописание суффикса -чик-/-щик- в именах существительных"
+        ]
+      },
+      {
+        "section": "§ 34",
+        "chapter": "Правописание гласных в суффиксах -ек-/-ик-",
+        "pages": "90",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Правописание суффиксов -ек- и -ик- в именах существительных"
+        ]
+      },
+      {
+        "section": "§ 35",
+        "chapter": "Гласные после шипящих в суффиксах существительных",
+        "pages": "91",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Буквы о и е после шипящих и ц в суффиксах и окончаниях существительных"
+        ]
+      },
+      {
+        "section": "§ 36",
+        "chapter": "Образование имён существительных путём сложения",
+        "pages": "92–93",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Сложные слова и соединительные гласные"
+        ]
+      },
+      {
+        "section": "§ 37",
+        "chapter": "Образование имён существительных путём перехода прилагательных в существительные",
+        "pages": "94–95",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Переход имён прилагательных в имена существительные"
+        ]
       }
     ],
     "6": [
@@ -366,14 +429,21 @@
       "§ 29",
       "§ 26",
       "§ 28",
-      "§ 32"
+      "§ 32",
+      "§ 30",
+      "§ 31",
+      "§ 33",
+      "§ 34",
+      "§ 35",
+      "§ 36",
+      "§ 37"
     ],
     "grade6": []
   },
   "transferSummary": {
-    "verifiedSourceSections": 22,
-    "existingCardsWithAddedSource": 26,
-    "newCardsCreated": 4,
+    "verifiedSourceSections": 30,
+    "existingCardsWithAddedSource": 28,
+    "newCardsCreated": 9,
     "exercisesImported": 0,
     "assistantCreatedExercises": 0
   }
