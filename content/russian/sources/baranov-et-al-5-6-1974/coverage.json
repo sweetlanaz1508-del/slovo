@@ -32,6 +32,54 @@
   "grades": {
     "5": [
       {
+        "section": "§ 9",
+        "chapter": "Повторение лексических понятий: словарный состав, лексическое значение, однозначность/многозначность, прямое/переносное значение, омонимия, синонимия, антонимия",
+        "pages": "15–18",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARDS",
+        "cards": [
+          "Лексическое значение",
+          "Однозначные и многозначные слова",
+          "Прямое и переносное значение",
+          "Синонимы, антонимы, омонимы"
+        ]
+      },
+      {
+        "section": "§ 10",
+        "chapter": "Общеупотребительные, диалектные и профессиональные слова",
+        "pages": "19–24",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Слова с ограниченной сферой употребления"
+        ]
+      },
+      {
+        "section": "§ 11",
+        "chapter": "Заимствованные слова",
+        "pages": "25–27",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Заимствованная лексика"
+        ]
+      },
+      {
+        "section": "§ 12",
+        "chapter": "Устаревшие и новые слова",
+        "pages": "27–30",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Историзмы, архаизмы и неологизмы"
+        ]
+      },
+      {
+        "section": "§ 13",
+        "chapter": "Фразеологические обороты",
+        "pages": "31–34",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Фразеологизмы"
+        ]
+      },
+      {
         "chapter": "Вводный раздел и повторение",
         "pages": "3–14",
         "status": "MAPPED_FROM_TOC"
@@ -134,5 +182,22 @@
     "status": "NOT_IMPORTED",
     "createdByAssistant": 0
   },
-  "localScanVerification": "PENDING"
+  "localScanVerification": "PENDING",
+  "completedSections": {
+    "grade5": [
+      "§ 9",
+      "§ 10",
+      "§ 11",
+      "§ 12",
+      "§ 13"
+    ],
+    "grade6": []
+  },
+  "transferSummary": {
+    "verifiedSourceSections": 5,
+    "existingCardsWithAddedSource": 9,
+    "newCardsCreated": 0,
+    "exercisesImported": 0,
+    "assistantCreatedExercises": 0
+  }
 }
