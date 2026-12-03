@@ -472,6 +472,87 @@
         "cards": [
           "Образование и правописание сложных имён прилагательных"
         ]
+      },
+      {
+        "section": "§ 52",
+        "chapter": "Имя числительное как часть речи",
+        "pages": "129–130",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Имя числительное как часть речи"
+        ]
+      },
+      {
+        "section": "§ 53",
+        "chapter": "Простые, сложные и составные числительные",
+        "pages": "131",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Простые, сложные и составные числительные"
+        ]
+      },
+      {
+        "section": "§ 54",
+        "chapter": "Разряды количественных числительных",
+        "pages": "132",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Разряды количественных числительных"
+        ]
+      },
+      {
+        "section": "§ 55",
+        "chapter": "Мягкий знак на конце и в середине числительных",
+        "pages": "133",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Мягкий знак на конце и в середине числительных"
+        ]
+      },
+      {
+        "section": "§ 56",
+        "chapter": "Количественные числительные, обозначающие целые числа",
+        "pages": "134–137",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Количественные числительные, обозначающие целые числа"
+        ]
+      },
+      {
+        "section": "§ 57",
+        "chapter": "Дробные числительные",
+        "pages": "138–139",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Дробные числительные"
+        ]
+      },
+      {
+        "section": "§ 58",
+        "chapter": "Собирательные числительные",
+        "pages": "140–142",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Собирательные числительные"
+        ]
+      },
+      {
+        "section": "§ 59",
+        "chapter": "Порядковые числительные",
+        "pages": "143–145",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Порядковые числительные"
+        ]
+      },
+      {
+        "section": "§ 60",
+        "chapter": "Морфологический разбор имени числительного",
+        "pages": "146",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Морфологический разбор имени числительного"
+        ]
       }
     ],
     "6": [
@@ -576,14 +657,23 @@
       "§ 48",
       "§ 49",
       "§ 50",
-      "§ 51"
+      "§ 51",
+      "§ 52",
+      "§ 53",
+      "§ 54",
+      "§ 55",
+      "§ 56",
+      "§ 57",
+      "§ 58",
+      "§ 59",
+      "§ 60"
     ],
     "grade6": []
   },
   "transferSummary": {
-    "verifiedSourceSections": 43,
+    "verifiedSourceSections": 52,
     "existingCardsWithAddedSource": 29,
-    "newCardsCreated": 22,
+    "newCardsCreated": 31,
     "exercisesImported": 0,
     "assistantCreatedExercises": 0
   }
