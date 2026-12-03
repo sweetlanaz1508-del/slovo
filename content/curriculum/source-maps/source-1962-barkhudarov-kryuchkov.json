@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "recordType": "curriculum-source-map",
+  "id": "source-map-barkhudarov-kryuchkov-1962-part-1-modern-curriculum",
+  "source": {
+    "id": "barkhudarov-kryuchkov-russian-grade-5-6-1962-part-1",
+    "title": "Учебник русского языка. Часть первая: Фонетика и морфология",
+    "authors": [
+      "С. Г. Бархударов",
+      "С. Е. Крючков"
+    ],
+    "publicationYear": 1962,
+    "edition": "9-е издание",
+    "part": "Часть первая — Фонетика и морфология",
+    "sourceIndexPath": "content/materials/source-1962-barkhudarov-kryuchkov-grade-05-06-part-1.json",
+    "onlineCopy": "https://djvu.online/file/ZQBOf9PH9B07t"
+  },
+  "targetCurricula": {
+    "5": "content/curriculum/grade-05.json",
+    "6": "content/curriculum/grade-06.json",
+    "7": "content/curriculum/grade-07.json"
+  },
+  "mappings": [
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-PHON-01",
+        "RU5-PHON-02",
+        "RU5-PHON-03",
+        "RU5-PHON-04",
+        "RU5-PHON-05"
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "phonetics",
+      "sourceGroupTitle": "Фонетика",
+      "sourcePages": [
+        17,
+        37
+      ],
+      "sourceParagraphRange": [
+        1,
+        12
+      ],
+      "note": "Фонетический материал первой части: звуки речи, гласные и согласные, слог, ударение, фонетический разбор. Не покрывает автоматически все современные темы графики/орфоэпии без сверки подтем."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-01",
+        "RU5-MORPH-02",
+        "RU5-MORPH-03",
+        "RU5-MORPH-04",
+        "RU5-MORPH-05",
+        "RU5-MORPH-06",
+        "RU5-MORPH-07",
+        "RU5-MORPH-08",
+        "RU5-MORPH-09"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "word-structure",
+      "sourceGroupTitle": "Состав слова",
+      "sourcePages": [
+        39,
+        77
+      ],
+      "sourceParagraphRange": [
+        13,
+        36
+      ],
+      "note": "Морфемный состав, производящая основа, образование слов и разбор. Конкретные орфограммы следует распределять по современным подтемам после просмотра параграфов."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPHO-01"
+      ],
+      "alignment": "review-only",
+      "sourceGroupKey": "parts-of-speech-intro",
+      "sourceGroupTitle": "Части речи",
+      "sourcePages": [
+        78,
+        78
+      ],
+      "sourceParagraphRange": [
+        37,
+        37
+      ],
+      "note": "Вводное понятие о частях речи; использовать как связку перед изучением морфологии."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-NOUN-01",
+        "RU5-NOUN-02",
+        "RU5-NOUN-03",
+        "RU5-NOUN-04",
+        "RU5-NOUN-05",
+        "RU5-NOUN-06",
+        "RU5-NOUN-07",
+        "RU5-NOUN-08",
+        "RU5-NOUN-09",
+        "RU5-NOUN-10",
+        "RU5-NOUN-11"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "sourcePages": [
+        78,
+        118
+      ],
+      "sourceParagraphRange": [
+        38,
+        59
+      ],
+      "note": "Раздел существительного включает грамматические признаки, склонение, особые группы, образование и правописание. Требуется распределение по подтемам при последующем постатейном аудите."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-ADJ-01",
+        "RU5-ADJ-02",
+        "RU5-ADJ-03",
+        "RU5-ADJ-04",
+        "RU5-ADJ-05",
+        "RU5-ADJ-06",
+        "RU5-ADJ-07"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "sourcePages": [
+        121,
+        150
+      ],
+      "sourceParagraphRange": [
+        60,
+        76
+      ],
+      "note": "Разряды, полные и краткие формы, степени сравнения, склонение и морфологический анализ. Отдельные частные правила уточнять по конкретным параграфам."
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-MORPH-NUM-01",
+        "RU6-MORPH-NUM-02",
+        "RU6-MORPH-NUM-03",
+        "RU6-MORPH-NUM-04",
+        "RU6-MORPH-NUM-05"
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "sourcePages": [
+        151,
+        163
+      ],
+      "sourceParagraphRange": [
+        77,
+        89
+      ],
+      "historicalGrade": "shared-5-6",
+      "routeReason": "modern-curriculum-grade-6",
+      "note": "Числительные: разряды, образование, склонение и правописание. Исторический том объединяет 5–6 классы; на платформе раздел направляется по актуальному плану в 6 класс."
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-MORPH-PRON-01",
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-03",
+        "RU6-MORPH-PRON-04",
+        "RU6-MORPH-PRON-05"
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "sourcePages": [
+        164,
+        180
+      ],
+      "sourceParagraphRange": [
+        90,
+        107
+      ],
+      "historicalGrade": "shared-5-6",
+      "routeReason": "modern-curriculum-grade-6",
+      "exerciseRange": [
+        484,
+        523
+      ],
+      "note": "Разряды местоимений, склонение и морфологический анализ. В современной программе связано с разделом местоимения 6 класса."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-VERB-01",
+        "RU5-VERB-02",
+        "RU5-VERB-03",
+        "RU5-VERB-04",
+        "RU5-VERB-05",
+        "RU5-VERB-06",
+        "RU5-VERB-09",
+        "RU5-VERB-10",
+        "RU5-VERB-11",
+        "RU5-VERB-12",
+        "RU5-VERB-13",
+        "RU5-VERB-14"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "sourcePages": [
+        181,
+        215
+      ],
+      "sourceParagraphRange": [
+        108,
+        127
+      ],
+      "exerciseRange": [
+        524,
+        620
+      ],
+      "note": "Глагол, виды и формы, спряжение, времена и правописание. Раздел охватывает также темы 6 класса, поэтому нужен постатейный отбор для обязательного ядра 5 класса."
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-MORPH-VERB-01",
+        "RU6-MORPH-VERB-02",
+        "RU6-MORPH-VERB-03",
+        "RU6-MORPH-VERB-04",
+        "RU6-MORPH-VERB-05",
+        "RU6-MORPH-VERB-06"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "sourcePages": [
+        181,
+        215
+      ],
+      "sourceParagraphRange": [
+        108,
+        127
+      ],
+      "historicalGrade": "shared-5-6",
+      "routeReason": "modern-curriculum-grade-6",
+      "note": "Переходность/непереходность, наклонения и расширенные нормы глагольных форм направляются в современный раздел 6 класса; упражнения пока указаны общим диапазоном глагольного раздела."
+    },
+    {
+      "targetGrade": 7,
+      "targetTopicNumbers": [
+        9
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "participle",
+      "sourceGroupTitle": "Причастие",
+      "sourcePages": [
+        216,
+        235
+      ],
+      "sourceParagraphRange": [
+        128,
+        139
+      ],
+      "exerciseRangeSharedWithNext": [
+        621,
+        687
+      ],
+      "routeReason": "modern-curriculum-grade-7",
+      "note": "Причастие и причастный оборот, формы и правописание. Общий диапазон №621–687 совместно с деепричастием; точная граница пока не выделена."
+    },
+    {
+      "targetGrade": 7,
+      "targetTopicNumbers": [
+        10
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "gerund",
+      "sourceGroupTitle": "Деепричастие",
+      "sourcePages": [
+        236,
+        241
+      ],
+      "sourceParagraphRange": [
+        140,
+        142
+      ],
+      "exerciseRangeSharedWithPrevious": [
+        621,
+        687
+      ],
+      "routeReason": "modern-curriculum-grade-7",
+      "note": "Деепричастие и деепричастный оборот. Общий диапазон №621–687 совместно с причастием; точная граница пока не выделена."
+    },
+    {
+      "targetGrade": 7,
+      "targetTopicNumbers": [
+        11
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "adverb",
+      "sourceGroupTitle": "Наречие",
+      "sourcePages": [
+        242,
+        260
+      ],
+      "sourceParagraphRange": [
+        143,
+        156
+      ],
+      "exerciseRange": [
+        688,
+        734
+      ],
+      "routeReason": "modern-curriculum-grade-7",
+      "note": "Наречие, образование и разряды, морфологический анализ."
+    },
+    {
+      "targetGrade": 7,
+      "targetTopicNumbers": [
+        13
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "preposition",
+      "sourceGroupTitle": "Предлоги",
+      "sourcePages": [
+        261,
+        262
+      ],
+      "sourceParagraphRange": [
+        157,
+        158
+      ],
+      "exerciseRange": [
+        735,
+        750
+      ],
+      "routeReason": "modern-curriculum-grade-7",
+      "note": "Предлоги — часть служебных частей речи, современная маршрутизация в 7 класс."
+    },
+    {
+      "targetGrade": 7,
+      "targetTopicNumbers": [
+        14
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "conjunction",
+      "sourceGroupTitle": "Союзы",
+      "sourcePages": [
+        263,
+        272
+      ],
+      "sourceParagraphRange": [
+        159,
+        161
+      ],
+      "exerciseRange": [
+        751,
+        760
+      ],
+      "routeReason": "modern-curriculum-grade-7",
+      "note": "Союзы, их употребление и разряды."
+    },
+    {
+      "targetGrade": 7,
+      "targetTopicNumbers": [
+        15
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "particle",
+      "sourceGroupTitle": "Частицы",
+      "sourcePages": [
+        273,
+        289
+      ],
+      "sourceParagraphRange": [
+        162,
+        171
+      ],
+      "exerciseRange": [
+        761,
+        802
+      ],
+      "routeReason": "modern-curriculum-grade-7",
+      "note": "Частицы и их употребление, включая отрицательные частицы."
+    },
+    {
+      "targetGrade": 7,
+      "targetTopicNumbers": [
+        16
+      ],
+      "alignment": "direct",
+      "sourceGroupKey": "interjection",
+      "sourceGroupTitle": "Междометие",
+      "sourcePages": [
+        290,
+        292
+      ],
+      "sourceParagraphRange": [
+        172,
+        172
+      ],
+      "exerciseRange": [
+        803,
+        805
+      ],
+      "routeReason": "modern-curriculum-grade-7",
+      "note": "Междометие как часть речи."
+    },
+    {
+      "targetGrade": 7,
+      "targetTopicNumbers": [
+        18
+      ],
+      "alignment": "review-only",
+      "sourceGroupKey": "final-review",
+      "sourceGroupTitle": "Повторительные упражнения",
+      "sourcePages": [
+        293,
+        296
+      ],
+      "exerciseRange": [
+        806,
+        810
+      ],
+      "note": "Отдельный блок повторительных упражнений — использовать для систематизации и контроля."
+    }
+  ],
+  "mappingPolicy": [
+    "Современное тематическое планирование SLOVO определяет целевой класс и структуру размещения.",
+    "Книга 1962 года представляет первую часть для 5–6 классов и не содержит отдельной синтаксической части полного курса.",
+    "Групповые диапазоны упражнений являются локаторами к оригиналу; тексты условий не импортированы.",
+    "Диапазон №621–687 общий для причастия и деепричастия; не следует приписывать все эти упражнения одной из двух тем.",
+    "Ранние упражнения №1–483 пока не распределены по разделам.",
+    "Права на массовое воспроизведение текстов в публичном GitHub не подтверждены."
+  ],
+  "historicalToModernRouting": [
+    {
+      "historicalGrade": "shared-5-6",
+      "targetGrade": 6,
+      "sourceGroups": [
+        "Имя числительное",
+        "Местоимение",
+        "часть раздела «Глагол»"
+      ],
+      "reason": "Часть первая адресована 5–6 классам; числительное, местоимение и расширенные глагольные категории направляются в современные темы 6 класса."
+    },
+    {
+      "historicalGrade": "shared-5-6",
+      "targetGrade": 7,
+      "sourceGroups": [
+        "Причастие",
+        "Деепричастие",
+        "Наречие",
+        "Предлоги",
+        "Союзы",
+        "Частицы",
+        "Междометие"
+      ],
+      "reason": "Эти разделы старой части учебника направляются в соответствующие современные темы 7 класса."
+    }
+  ],
+  "gaps": [
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-TEXT-01",
+        "RU5-TEXT-02",
+        "RU5-TEXT-03",
+        "RU5-TEXT-04",
+        "RU5-TEXT-05",
+        "RU5-TEXT-06",
+        "RU5-TEXT-07",
+        "RU5-TEXT-08"
+      ],
+      "status": "not-covered-as-standalone-topic",
+      "note": "Первая часть охватывает фонетику и морфологию; отдельной системной части по тексту и изложению здесь нет."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-SYN-01",
+        "RU5-SYN-02",
+        "RU5-SYN-03",
+        "RU5-SYN-04",
+        "RU5-SYN-05",
+        "RU5-SYN-06",
+        "RU5-SYN-07",
+        "RU5-SYN-08",
+        "RU5-SYN-09",
+        "RU5-SYN-10",
+        "RU5-SYN-11",
+        "RU5-SYN-12"
+      ],
+      "status": "review-only-in-opening",
+      "note": "Синтаксис и пунктуация встречаются только как повторение изученного; самостоятельной синтаксической части в данном томе нет."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-02",
+        "RU5-LEX-03",
+        "RU5-LEX-04",
+        "RU5-LEX-05",
+        "RU5-LEX-06",
+        "RU5-LEX-07"
+      ],
+      "status": "not-covered-as-standalone-topic",
+      "note": "Отдельная лексикология не относится к содержанию этой первой части по фонетике и морфологии."
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-LEX-01",
+        "RU6-LEX-02",
+        "RU6-LEX-03",
+        "RU6-LEX-04",
+        "RU6-LEX-05",
+        "RU6-LEX-06",
+        "RU6-LEX-07"
+      ],
+      "status": "not-covered-as-standalone-topic",
+      "note": "Лексикология не является самостоятельной частью данного тома; не считать фонетические/морфологические разделы её наполнением."
+    },
+    {
+      "targetGrade": 7,
+      "targetTopicNumbers": [
+        12
+      ],
+      "status": "not-found-as-standalone-topic",
+      "note": "Категория состояния не выделена в содержании этой первой части."
+    }
+  ],
+  "exerciseAudit": {
+    "overallRange": [
+      1,
+      810
+    ],
+    "indexed": [
+      {
+        "group": "Местоимение",
+        "exercises": [
+          484,
+          523
+        ]
+      },
+      {
+        "group": "Глагол",
+        "exercises": [
+          524,
+          620
+        ]
+      },
+      {
+        "group": "Причастие и деепричастие",
+        "exercises": [
+          621,
+          687
+        ],
+        "sharedRange": true
+      },
+      {
+        "group": "Наречие",
+        "exercises": [
+          688,
+          734
+        ]
+      },
+      {
+        "group": "Предлоги",
+        "exercises": [
+          735,
+          750
+        ]
+      },
+      {
+        "group": "Союзы",
+        "exercises": [
+          751,
+          760
+        ]
+      },
+      {
+        "group": "Частицы",
+        "exercises": [
+          761,
+          802
+        ]
+      },
+      {
+        "group": "Междометие",
+        "exercises": [
+          803,
+          805
+        ]
+      },
+      {
+        "group": "Повторительные упражнения",
+        "exercises": [
+          806,
+          810
+        ]
+      }
+    ],
+    "unindexedEarlyRange": [
+      1,
+      483
+    ],
+    "status": "late-sections-indexed-early-sections-pending"
+  },
+  "nextAudit": {
+    "focus": "early-exercise-inventory-1-483",
+    "description": "Разбить №1–483 по разделам фонетики, состава слова, существительного, прилагательного и числительного. Отдельно уточнить внутреннюю границу диапазона №621–687 между причастием и деепричастием."
+  }
+}
