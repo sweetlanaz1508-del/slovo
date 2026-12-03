@@ -19,7 +19,8 @@
     "Диапазон упражнений на уровне тематической группы нельзя автоматически назначать каждой подтеме внутри неё; для точной привязки нужен отдельный проход по параграфам и конкретным номерам.",
     "Материал со статусом review-only используется для повторения, а не как единственный источник нового объяснения.",
     "Материал со статусом partial покрывает только указанные в примечании подтемы. Отсутствующие подтемы нужно дополнять другими источниками.",
-    "Дословные тексты правил и упражнений не включены. Права на массовое воспроизведение в публичном GitHub не подтверждены."
+    "Дословные тексты правил и упражнений не включены. Права на массовое воспроизведение в публичном GitHub не подтверждены.",
+    "Для учебника 1974 года диапазоны упражнений по §§38–51 уточнены до отдельных параграфов. Современные коды RU5-ADJ сохранены на уровне общего раздела; точная привязка каждого исторического параграфа к отдельному коду требует проверки тематической единицы ФРП и не подменяется догадкой."
   ],
   "mappings": [
     {
@@ -170,7 +171,7 @@
       "sourceGroupTitle": "Имя прилагательное",
       "sourcePages": [
         97,
-        127
+        128
       ],
       "sourceParagraphRange": [
         38,
@@ -180,7 +181,274 @@
         230,
         310
       ],
-      "note": "Раздел включает разряды, степени сравнения, склонение, словообразование, НЕ, суффиксы, н/нн и морфологический разбор. Темы, которые современная ФРП относит к 6 классу, маршрутизируются туда отдельно."
+      "note": "Раздел §§38–51 распределён по параграфам: №230–304. Отдельное повторение на с.127–128 содержит №306–310. №305 оставлен как не локализованный номер из-за повреждённого OCR-заголовка. Коды RU5-ADJ относятся к совокупности раздела; соответствие отдельных исторических параграфов отдельным современным кодам не заявляется без постатейной проверки ФРП.",
+      "subsectionExerciseRanges": [
+        {
+          "section": 38,
+          "title": "Повторение изученного в IV классе",
+          "pages": [
+            97,
+            99
+          ],
+          "exercises": [
+            230,
+            237
+          ],
+          "alignment": "review-and-foundation",
+          "confidence": "№230 observed; range ends before §39 and №238"
+        },
+        {
+          "section": 39,
+          "title": "Степени сравнения имён прилагательных",
+          "pages": [
+            100,
+            103
+          ],
+          "exercises": [
+            238,
+            246
+          ],
+          "alignment": "direct",
+          "confidence": "№238 begins under §39; §40 starts after №246"
+        },
+        {
+          "section": 40,
+          "title": "Качественные прилагательные",
+          "pages": [
+            104,
+            105
+          ],
+          "exercises": [
+            247,
+            249
+          ],
+          "alignment": "partial",
+          "confidence": "№249 OCR-restored by sequence before §41 and №250"
+        },
+        {
+          "section": 41,
+          "title": "Относительные прилагательные",
+          "pages": [
+            106,
+            106
+          ],
+          "exercises": [
+            250,
+            253
+          ],
+          "alignment": "direct",
+          "confidence": "№250–253 located between §41 and §42"
+        },
+        {
+          "section": 42,
+          "title": "Притяжательные прилагательные",
+          "pages": [
+            107,
+            108
+          ],
+          "exercises": [
+            254,
+            255
+          ],
+          "alignment": "partial",
+          "confidence": "№255 header OCR-corrupted; sequence between №254 and §43/№256"
+        },
+        {
+          "section": 43,
+          "title": "Переход относительных и притяжательных прилагательных в качественные",
+          "pages": [
+            109,
+            109
+          ],
+          "exercises": [
+            256,
+            261
+          ],
+          "alignment": "direct",
+          "confidence": "№256–261 located before §44"
+        },
+        {
+          "section": 44,
+          "title": "Морфологический разбор имени прилагательного",
+          "pages": [
+            110,
+            111
+          ],
+          "exercises": [
+            262,
+            264
+          ],
+          "alignment": "direct",
+          "confidence": "№262–264 located between §44 and §45"
+        },
+        {
+          "section": 45,
+          "title": "Приставочный способ образования имён прилагательных",
+          "pages": [
+            112,
+            112
+          ],
+          "exercises": [
+            265,
+            267
+          ],
+          "alignment": "direct",
+          "confidence": "№265–267 located before §46"
+        },
+        {
+          "section": 46,
+          "title": "Слитное и раздельное написание не с прилагательными",
+          "pages": [
+            113,
+            115
+          ],
+          "exercises": [
+            268,
+            276
+          ],
+          "alignment": "partial",
+          "confidence": "Range bounded by §47; OCR labels around №271 degraded"
+        },
+        {
+          "section": 47,
+          "title": "Суффиксальный способ образования имён прилагательных",
+          "pages": [
+            116,
+            116
+          ],
+          "exercises": [
+            277,
+            279
+          ],
+          "alignment": "direct",
+          "confidence": "№277–279 located before §48"
+        },
+        {
+          "section": 48,
+          "title": "Буквы о—е после шипящих и ц в суффиксах прилагательных",
+          "pages": [
+            117,
+            118
+          ],
+          "exercises": [
+            280,
+            283
+          ],
+          "alignment": "direct",
+          "confidence": "№280–283 located before §49"
+        },
+        {
+          "section": 49,
+          "title": "Одна и две буквы н в суффиксах прилагательных",
+          "pages": [
+            119,
+            122
+          ],
+          "exercises": [
+            284,
+            294
+          ],
+          "alignment": "partial",
+          "confidence": "№291 header OCR-restored between №290 and №292"
+        },
+        {
+          "section": 50,
+          "title": "Суффиксы -к- и -ск-",
+          "pages": [
+            123,
+            123
+          ],
+          "exercises": [
+            295,
+            297
+          ],
+          "alignment": "partial",
+          "confidence": "№295–297 located; title normalized from explicit rule and examples"
+        },
+        {
+          "section": 51,
+          "title": "Образование прилагательных путём сложения",
+          "pages": [
+            124,
+            126
+          ],
+          "exercises": [
+            298,
+            304
+          ],
+          "alignment": "partial",
+          "confidence": "№298, 303–304 observed; labels №299–302 sequence-restored from OCR"
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение по имени прилагательному",
+        "pages": [
+          127,
+          128
+        ],
+        "exercises": [
+          306,
+          310
+        ],
+        "unresolvedNumbers": [
+          305
+        ],
+        "alignment": "review-only",
+        "confidence": "№306–310 observed after chapter-end questions; №305 is not reliably legible in OCR"
+      },
+      "unresolvedExerciseNumbers": [
+        305
+      ],
+      "ocrExceptions": [
+        {
+          "exercise": 249,
+          "ocrText": "240",
+          "correctedLocator": 249,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 255,
+          "ocrText": "23&Г",
+          "correctedLocator": 255,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 271,
+          "ocrText": "damaged marker (fr7f)",
+          "correctedLocator": 271,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 287,
+          "ocrText": "£87/",
+          "correctedLocator": 287,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 291,
+          "ocrText": "284.",
+          "correctedLocator": 291,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 299,
+          "ocrText": "vjjSl",
+          "correctedLocator": 299,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 300,
+          "ocrText": "800.",
+          "correctedLocator": 300,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 302,
+          "ocrText": "3^2",
+          "correctedLocator": 302,
+          "confidence": "sequence-restored"
+        }
+      ]
     },
     {
       "targetGrade": 5,
@@ -1676,8 +1944,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-5-adjective-exercise-subsections-1974",
-    "description": "После детализации существительного перейти к §§38–51 имени прилагательного: установить границы упражнений по каждому параграфу, отделить самостоятельные блоки повторения и связать материал с современными единицами RU5-ADJ."
+    "focus": "grade-5-numeral-exercise-subsections-1974",
+    "description": "Следующий незавершённый участок индекса — §§52–60 «Имя числительное»: разнести диапазон №311–357 по отдельным параграфам, отдельно отметить повторение, сверить страницы и связать с кодами RU5-MORPH-NUM. Сами условия упражнений не перепечатывать."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -1847,7 +2115,7 @@
       }
     },
     "historicalGrade5": {
-      "status": "lexis-subsections-indexed",
+      "status": "adjective-subsections-indexed-with-numbering-gaps",
       "introductoryReview": [
         4,
         26
@@ -2075,7 +2343,9 @@
         229
       ],
       "unresolvedNumbers": [
-        76
+        76,
+        226,
+        305
       ],
       "nounSubsections": [
         {
@@ -2292,7 +2562,272 @@
       "nounUnresolvedNumbers": [
         226
       ],
-      "nounNote": "Параграфы §§24–37 и отдельное повторение после §37 размечены по упражнениям. №226 не найдено между вопросами повторения и №227, поэтому остаётся открытым."
+      "nounNote": "Параграфы §§24–37 и отдельное повторение после §37 размечены по упражнениям. №226 не найдено между вопросами повторения и №227, поэтому остаётся открытым.",
+      "adjectiveSubsections": [
+        {
+          "section": 38,
+          "title": "Повторение изученного в IV классе",
+          "pages": [
+            97,
+            99
+          ],
+          "exercises": [
+            230,
+            237
+          ],
+          "alignment": "review-and-foundation",
+          "confidence": "№230 observed; range ends before §39 and №238"
+        },
+        {
+          "section": 39,
+          "title": "Степени сравнения имён прилагательных",
+          "pages": [
+            100,
+            103
+          ],
+          "exercises": [
+            238,
+            246
+          ],
+          "alignment": "direct",
+          "confidence": "№238 begins under §39; §40 starts after №246"
+        },
+        {
+          "section": 40,
+          "title": "Качественные прилагательные",
+          "pages": [
+            104,
+            105
+          ],
+          "exercises": [
+            247,
+            249
+          ],
+          "alignment": "partial",
+          "confidence": "№249 OCR-restored by sequence before §41 and №250"
+        },
+        {
+          "section": 41,
+          "title": "Относительные прилагательные",
+          "pages": [
+            106,
+            106
+          ],
+          "exercises": [
+            250,
+            253
+          ],
+          "alignment": "direct",
+          "confidence": "№250–253 located between §41 and §42"
+        },
+        {
+          "section": 42,
+          "title": "Притяжательные прилагательные",
+          "pages": [
+            107,
+            108
+          ],
+          "exercises": [
+            254,
+            255
+          ],
+          "alignment": "partial",
+          "confidence": "№255 header OCR-corrupted; sequence between №254 and §43/№256"
+        },
+        {
+          "section": 43,
+          "title": "Переход относительных и притяжательных прилагательных в качественные",
+          "pages": [
+            109,
+            109
+          ],
+          "exercises": [
+            256,
+            261
+          ],
+          "alignment": "direct",
+          "confidence": "№256–261 located before §44"
+        },
+        {
+          "section": 44,
+          "title": "Морфологический разбор имени прилагательного",
+          "pages": [
+            110,
+            111
+          ],
+          "exercises": [
+            262,
+            264
+          ],
+          "alignment": "direct",
+          "confidence": "№262–264 located between §44 and §45"
+        },
+        {
+          "section": 45,
+          "title": "Приставочный способ образования имён прилагательных",
+          "pages": [
+            112,
+            112
+          ],
+          "exercises": [
+            265,
+            267
+          ],
+          "alignment": "direct",
+          "confidence": "№265–267 located before §46"
+        },
+        {
+          "section": 46,
+          "title": "Слитное и раздельное написание не с прилагательными",
+          "pages": [
+            113,
+            115
+          ],
+          "exercises": [
+            268,
+            276
+          ],
+          "alignment": "partial",
+          "confidence": "Range bounded by §47; OCR labels around №271 degraded"
+        },
+        {
+          "section": 47,
+          "title": "Суффиксальный способ образования имён прилагательных",
+          "pages": [
+            116,
+            116
+          ],
+          "exercises": [
+            277,
+            279
+          ],
+          "alignment": "direct",
+          "confidence": "№277–279 located before §48"
+        },
+        {
+          "section": 48,
+          "title": "Буквы о—е после шипящих и ц в суффиксах прилагательных",
+          "pages": [
+            117,
+            118
+          ],
+          "exercises": [
+            280,
+            283
+          ],
+          "alignment": "direct",
+          "confidence": "№280–283 located before §49"
+        },
+        {
+          "section": 49,
+          "title": "Одна и две буквы н в суффиксах прилагательных",
+          "pages": [
+            119,
+            122
+          ],
+          "exercises": [
+            284,
+            294
+          ],
+          "alignment": "partial",
+          "confidence": "№291 header OCR-restored between №290 and №292"
+        },
+        {
+          "section": 50,
+          "title": "Суффиксы -к- и -ск-",
+          "pages": [
+            123,
+            123
+          ],
+          "exercises": [
+            295,
+            297
+          ],
+          "alignment": "partial",
+          "confidence": "№295–297 located; title normalized from explicit rule and examples"
+        },
+        {
+          "section": 51,
+          "title": "Образование прилагательных путём сложения",
+          "pages": [
+            124,
+            126
+          ],
+          "exercises": [
+            298,
+            304
+          ],
+          "alignment": "partial",
+          "confidence": "№298, 303–304 observed; labels №299–302 sequence-restored from OCR"
+        }
+      ],
+      "adjectiveReview": {
+        "title": "Повторение по имени прилагательному",
+        "pages": [
+          127,
+          128
+        ],
+        "exercises": [
+          306,
+          310
+        ],
+        "unresolvedNumbers": [
+          305
+        ],
+        "alignment": "review-only",
+        "confidence": "№306–310 observed after chapter-end questions; №305 is not reliably legible in OCR"
+      },
+      "adjectiveOcrExceptions": [
+        {
+          "exercise": 249,
+          "ocrText": "240",
+          "correctedLocator": 249,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 255,
+          "ocrText": "23&Г",
+          "correctedLocator": 255,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 271,
+          "ocrText": "damaged marker (fr7f)",
+          "correctedLocator": 271,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 287,
+          "ocrText": "£87/",
+          "correctedLocator": 287,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 291,
+          "ocrText": "284.",
+          "correctedLocator": 291,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 299,
+          "ocrText": "vjjSl",
+          "correctedLocator": 299,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 300,
+          "ocrText": "800.",
+          "correctedLocator": 300,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 302,
+          "ocrText": "3^2",
+          "correctedLocator": 302,
+          "confidence": "sequence-restored"
+        }
+      ],
+      "adjectiveNote": "По §§38–51 упражнения №230–304 распределены по параграфам; №306–310 выделены в отдельное повторение. №305 не назначен из-за нечитаемого OCR-заголовка."
     }
   },
   "exerciseAudit": {
@@ -2525,9 +3060,274 @@
       ],
       "unresolvedNumbers": [
         76,
-        226
+        226,
+        305
       ],
-      "note": "§§9–13 and §§14–23 are now split into separate paragraph-level mappings; №76 and №226 remain unlocated and are not assigned."
+      "note": "Подробная разбивка по параграфам добавлена для лексики §§9–13, словообразования §§14–23, существительного §§24–37 и прилагательного §§38–51. №76, №226 и №305 не распределены предположительно.",
+      "adjectiveSubsectionRanges": [
+        {
+          "section": 38,
+          "title": "Повторение изученного в IV классе",
+          "pages": [
+            97,
+            99
+          ],
+          "exercises": [
+            230,
+            237
+          ],
+          "alignment": "review-and-foundation",
+          "confidence": "№230 observed; range ends before §39 and №238"
+        },
+        {
+          "section": 39,
+          "title": "Степени сравнения имён прилагательных",
+          "pages": [
+            100,
+            103
+          ],
+          "exercises": [
+            238,
+            246
+          ],
+          "alignment": "direct",
+          "confidence": "№238 begins under §39; §40 starts after №246"
+        },
+        {
+          "section": 40,
+          "title": "Качественные прилагательные",
+          "pages": [
+            104,
+            105
+          ],
+          "exercises": [
+            247,
+            249
+          ],
+          "alignment": "partial",
+          "confidence": "№249 OCR-restored by sequence before §41 and №250"
+        },
+        {
+          "section": 41,
+          "title": "Относительные прилагательные",
+          "pages": [
+            106,
+            106
+          ],
+          "exercises": [
+            250,
+            253
+          ],
+          "alignment": "direct",
+          "confidence": "№250–253 located between §41 and §42"
+        },
+        {
+          "section": 42,
+          "title": "Притяжательные прилагательные",
+          "pages": [
+            107,
+            108
+          ],
+          "exercises": [
+            254,
+            255
+          ],
+          "alignment": "partial",
+          "confidence": "№255 header OCR-corrupted; sequence between №254 and §43/№256"
+        },
+        {
+          "section": 43,
+          "title": "Переход относительных и притяжательных прилагательных в качественные",
+          "pages": [
+            109,
+            109
+          ],
+          "exercises": [
+            256,
+            261
+          ],
+          "alignment": "direct",
+          "confidence": "№256–261 located before §44"
+        },
+        {
+          "section": 44,
+          "title": "Морфологический разбор имени прилагательного",
+          "pages": [
+            110,
+            111
+          ],
+          "exercises": [
+            262,
+            264
+          ],
+          "alignment": "direct",
+          "confidence": "№262–264 located between §44 and §45"
+        },
+        {
+          "section": 45,
+          "title": "Приставочный способ образования имён прилагательных",
+          "pages": [
+            112,
+            112
+          ],
+          "exercises": [
+            265,
+            267
+          ],
+          "alignment": "direct",
+          "confidence": "№265–267 located before §46"
+        },
+        {
+          "section": 46,
+          "title": "Слитное и раздельное написание не с прилагательными",
+          "pages": [
+            113,
+            115
+          ],
+          "exercises": [
+            268,
+            276
+          ],
+          "alignment": "partial",
+          "confidence": "Range bounded by §47; OCR labels around №271 degraded"
+        },
+        {
+          "section": 47,
+          "title": "Суффиксальный способ образования имён прилагательных",
+          "pages": [
+            116,
+            116
+          ],
+          "exercises": [
+            277,
+            279
+          ],
+          "alignment": "direct",
+          "confidence": "№277–279 located before §48"
+        },
+        {
+          "section": 48,
+          "title": "Буквы о—е после шипящих и ц в суффиксах прилагательных",
+          "pages": [
+            117,
+            118
+          ],
+          "exercises": [
+            280,
+            283
+          ],
+          "alignment": "direct",
+          "confidence": "№280–283 located before §49"
+        },
+        {
+          "section": 49,
+          "title": "Одна и две буквы н в суффиксах прилагательных",
+          "pages": [
+            119,
+            122
+          ],
+          "exercises": [
+            284,
+            294
+          ],
+          "alignment": "partial",
+          "confidence": "№291 header OCR-restored between №290 and №292"
+        },
+        {
+          "section": 50,
+          "title": "Суффиксы -к- и -ск-",
+          "pages": [
+            123,
+            123
+          ],
+          "exercises": [
+            295,
+            297
+          ],
+          "alignment": "partial",
+          "confidence": "№295–297 located; title normalized from explicit rule and examples"
+        },
+        {
+          "section": 51,
+          "title": "Образование прилагательных путём сложения",
+          "pages": [
+            124,
+            126
+          ],
+          "exercises": [
+            298,
+            304
+          ],
+          "alignment": "partial",
+          "confidence": "№298, 303–304 observed; labels №299–302 sequence-restored from OCR"
+        }
+      ],
+      "adjectiveReview": {
+        "title": "Повторение по имени прилагательному",
+        "pages": [
+          127,
+          128
+        ],
+        "exercises": [
+          306,
+          310
+        ],
+        "unresolvedNumbers": [
+          305
+        ],
+        "alignment": "review-only",
+        "confidence": "№306–310 observed after chapter-end questions; №305 is not reliably legible in OCR"
+      },
+      "adjectiveOcrExceptions": [
+        {
+          "exercise": 249,
+          "ocrText": "240",
+          "correctedLocator": 249,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 255,
+          "ocrText": "23&Г",
+          "correctedLocator": 255,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 271,
+          "ocrText": "damaged marker (fr7f)",
+          "correctedLocator": 271,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 287,
+          "ocrText": "£87/",
+          "correctedLocator": 287,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 291,
+          "ocrText": "284.",
+          "correctedLocator": 291,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 299,
+          "ocrText": "vjjSl",
+          "correctedLocator": 299,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 300,
+          "ocrText": "800.",
+          "correctedLocator": 300,
+          "confidence": "sequence-restored"
+        },
+        {
+          "exercise": 302,
+          "ocrText": "3^2",
+          "correctedLocator": 302,
+          "confidence": "sequence-restored"
+        }
+      ]
     }
   }
 }
