@@ -736,12 +736,275 @@
         40,
         51
       ],
-      "note": "Разряды, степени сравнения, образование, орфография и морфологический разбор прилагательных.",
+      "note": "Раздел прилагательного §§40–51 разнесён по параграфам. Основные упражнения №246–317; отдельное повторение №318–324. Привязка к современным кодам выполнена там, где содержание совпадает напрямую; для отдельных исторических орфографических частных тем отдельного современного кода в плане 5 класса нет, поэтому точное соответствие не заявляется.",
       "exerciseRange": [
         246,
-        324
+        317
       ],
-      "exerciseRangeConfidence": "first #246 at p96; last #324 before numeral section p125"
+      "exerciseRangeConfidence": "first #246 at p96; last #324 before numeral section p125",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 40,
+          "title": "Повторение изученного в IV классе",
+          "pages": [
+            96,
+            98
+          ],
+          "exercises": [
+            246,
+            254
+          ],
+          "alignment": "review-only",
+          "unitCodes": [
+            "RU5-REVIEW-05",
+            "RU5-ADJ-01",
+            "RU5-ADJ-02",
+            "RU5-ADJ-03",
+            "RU5-ADJ-04"
+          ],
+          "confidence": "§40 opens with №246; §41 «Степени сравнения» begins after №254. The section revises adjective definition, agreement, short forms and endings."
+        },
+        {
+          "paragraph": 41,
+          "title": "Степени сравнения имён прилагательных",
+          "pages": [
+            99,
+            102
+          ],
+          "exercises": [
+            255,
+            262
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01",
+            "RU5-ADJ-02"
+          ],
+          "confidence": "§41 begins immediately after №254; exercises №255–262 precede §42 on the topic of adjective categories."
+        },
+        {
+          "paragraph": 42,
+          "title": "Разряды имён прилагательных. Качественные прилагательные",
+          "pages": [
+            103,
+            105
+          ],
+          "exercises": [
+            263,
+            266
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01",
+            "RU5-ADJ-02"
+          ],
+          "confidence": "§42 follows the degree-of-comparison chapter; №266 is the final qualitative-adjective text before §43."
+        },
+        {
+          "paragraph": 43,
+          "title": "Относительные прилагательные",
+          "pages": [
+            106,
+            106
+          ],
+          "exercises": [
+            267,
+            271
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "§43 heading is directly visible before №267; the next chapter is §44 on possessive adjectives."
+        },
+        {
+          "paragraph": 44,
+          "title": "Притяжательные прилагательные",
+          "pages": [
+            107,
+            107
+          ],
+          "exercises": [
+            272,
+            275
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "№272–274 practise possessive adjectives; №275 is the concluding composition before §45."
+        },
+        {
+          "paragraph": 45,
+          "title": "Морфологический разбор имени прилагательного",
+          "pages": [
+            108,
+            108
+          ],
+          "exercises": [
+            276,
+            278
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-07"
+          ],
+          "confidence": "§45 starts after №275; exercises №276–278 precede §46."
+        },
+        {
+          "paragraph": 46,
+          "title": "Способы образования имён прилагательных",
+          "pages": [
+            109,
+            110
+          ],
+          "exercises": [
+            279,
+            284
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-ADJ-01"
+          ],
+          "confidence": "§46 begins after №278; №280–283 are visible under the section and №284 is the boundary task before §47."
+        },
+        {
+          "paragraph": 47,
+          "title": "Слитное и раздельное написание не с прилагательными",
+          "pages": [
+            111,
+            113
+          ],
+          "exercises": [
+            285,
+            291
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-06"
+          ],
+          "confidence": "§47 starts with №285; №289–291 continue the same topic before the next orthographic section."
+        },
+        {
+          "paragraph": 48,
+          "title": "Буквы о и е после шипящих и ц в суффиксах прилагательных",
+          "pages": [
+            114,
+            114
+          ],
+          "exercises": [
+            292,
+            296
+          ],
+          "alignment": "partial",
+          "unitCodes": [
+            "RU5-ADJ-05"
+          ],
+          "confidence": "The section lies between the end of §47 and the directly observed start of §49 at №297; its heading and individual exercise markers are partially degraded in OCR."
+        },
+        {
+          "paragraph": 49,
+          "title": "Одна и две буквы н в суффиксах прилагательных",
+          "pages": [
+            115,
+            118
+          ],
+          "exercises": [
+            297,
+            307
+          ],
+          "alignment": "partial",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "№297–304 are visible in the chapter text; the section ends before §50 and the first visible №308. The remaining boundary positions are kept as a continuous locator range."
+        },
+        {
+          "paragraph": 50,
+          "title": "Суффиксы -к- и -ск-",
+          "pages": [
+            119,
+            119
+          ],
+          "exercises": [
+            308,
+            310
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "№308–310 are directly visible under the -к-/-ск- rule before §51."
+        },
+        {
+          "paragraph": 51,
+          "title": "Дефисное и слитное написание сложных прилагательных",
+          "pages": [
+            120,
+            123
+          ],
+          "exercises": [
+            311,
+            317
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01",
+            "RU5-MORPH-04"
+          ],
+          "confidence": "§51 begins at №311 and includes the complex-adjective tasks through №317; the general review begins at №318."
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение и обобщение по теме «Имя прилагательное»",
+        "pages": [
+          123,
+          124
+        ],
+        "controlQuestions": {
+          "numbered": false
+        },
+        "exercises": [
+          318,
+          324
+        ],
+        "alignment": "review-only",
+        "unitCodes": [
+          "RU5-REVIEW-05",
+          "RU5-ADJ-01",
+          "RU5-ADJ-02",
+          "RU5-ADJ-03",
+          "RU5-ADJ-04",
+          "RU5-ADJ-05",
+          "RU5-ADJ-06",
+          "RU5-ADJ-07"
+        ],
+        "confidence": "№318 directly asks learners to review §§40–46 and prepare a structured report on adjectives; the block continues through the last numbered task №324 before the numeral chapter begins with №325."
+      },
+      "auditCaveats": [
+        {
+          "range": [
+            292,
+            296
+          ],
+          "reason": "OCR does not consistently retain the full section heading and all exercise labels for §48; locators are bounded between the end of §47 and the start of §49/№297."
+        },
+        {
+          "range": [
+            305,
+            307
+          ],
+          "reason": "The sequence is bounded by the visible №297–304 in §49 and the next section's directly visible №308, but these intermediate exercise headings are not all legible in the extracted text."
+        },
+        {
+          "range": [
+            318,
+            324
+          ],
+          "reason": "The review block starts with the explicit review instruction №318; the final bound is the start of numeral §52 and exercise №325."
+        }
+      ]
     },
     {
       "targetGrade": 6,
@@ -1175,7 +1438,8 @@
     "Дословные тексты правил и упражнений не включены; права на массовое воспроизведение в публичном GitHub не подтверждены.",
     "Для издания 1980 года §9 «Стили речи» (упражнения №39–41) отделён от повторения IV класса (№4–38). Лексический раздел начинается с §10, а не с §9, и размечен до §§10–14.",
     "Для издания 1980 года упражнения §15–§26 разнесены по параграфам. Отдельное повторение с контрольными вопросами и заданиями №157–166 следует после §26 и не включается в его диапазон №153–156.",
-    "В издании 1980 года глава «Имя существительное» §§27–39 заканчивается упражнением №238. Отдельный блок повторения с контрольными вопросами и заданиями №239–245 предшествует началу прилагательного с №246."
+    "В издании 1980 года глава «Имя существительное» §§27–39 заканчивается упражнением №238. Отдельный блок повторения с контрольными вопросами и заданиями №239–245 предшествует началу прилагательного с №246.",
+    "Для издания 1980 года упражнения по прилагательному §§40–51 разнесены по параграфам; итоговое повторение №318–324 выделено отдельно. Там, где номера промежуточных упражнений не подтверждаются OCR полностью, оставлены последовательностные локаторы с оговорками."
   ],
   "historicalToModernRouting": [
     {
@@ -1388,7 +1652,7 @@
           "confidence": "first #525 at §83; last #547 before VI class"
         }
       ],
-      "note": "Групповые диапазоны №1–547 закрывают 5 класс без пропусков и пересечений; вводные упражнения и повторение разделены отдельно. Это навигационные локаторы, не полный импорт условий заданий. §9 «Стили речи» (№39–41) отделён от повторения IV класса (№4–38); лексика §§10–14 размечена по каждому параграфу. §§15–26 словообразования и орфографии распределены по параграфам; упражнения №157–166 выделены как отдельное повторение после §26. Имя существительное §§27–39 распределено по параграфам; отдельное повторение №239–245 не включено в §39.",
+      "note": "Имя прилагательное §§40–51 распределено по 12 параграфам: №246–317; повторение №318–324 отделено. Для §48 и части №305–307 указаны OCR-оговорки.",
       "styleSection": {
         "paragraph": 9,
         "title": "Стили речи",
@@ -1938,7 +2202,270 @@
           "RU5-NOUN-11"
         ],
         "confidence": "The heading «Повторение. Контрольные вопросы и задания» follows №238; №239–245 are review tasks and the next subject «Имя прилагательное» starts at №246."
-      }
+      },
+      "adjectiveSubsections": [
+        {
+          "paragraph": 40,
+          "title": "Повторение изученного в IV классе",
+          "pages": [
+            96,
+            98
+          ],
+          "exercises": [
+            246,
+            254
+          ],
+          "alignment": "review-only",
+          "unitCodes": [
+            "RU5-REVIEW-05",
+            "RU5-ADJ-01",
+            "RU5-ADJ-02",
+            "RU5-ADJ-03",
+            "RU5-ADJ-04"
+          ],
+          "confidence": "§40 opens with №246; §41 «Степени сравнения» begins after №254. The section revises adjective definition, agreement, short forms and endings."
+        },
+        {
+          "paragraph": 41,
+          "title": "Степени сравнения имён прилагательных",
+          "pages": [
+            99,
+            102
+          ],
+          "exercises": [
+            255,
+            262
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01",
+            "RU5-ADJ-02"
+          ],
+          "confidence": "§41 begins immediately after №254; exercises №255–262 precede §42 on the topic of adjective categories."
+        },
+        {
+          "paragraph": 42,
+          "title": "Разряды имён прилагательных. Качественные прилагательные",
+          "pages": [
+            103,
+            105
+          ],
+          "exercises": [
+            263,
+            266
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01",
+            "RU5-ADJ-02"
+          ],
+          "confidence": "§42 follows the degree-of-comparison chapter; №266 is the final qualitative-adjective text before §43."
+        },
+        {
+          "paragraph": 43,
+          "title": "Относительные прилагательные",
+          "pages": [
+            106,
+            106
+          ],
+          "exercises": [
+            267,
+            271
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "§43 heading is directly visible before №267; the next chapter is §44 on possessive adjectives."
+        },
+        {
+          "paragraph": 44,
+          "title": "Притяжательные прилагательные",
+          "pages": [
+            107,
+            107
+          ],
+          "exercises": [
+            272,
+            275
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "№272–274 practise possessive adjectives; №275 is the concluding composition before §45."
+        },
+        {
+          "paragraph": 45,
+          "title": "Морфологический разбор имени прилагательного",
+          "pages": [
+            108,
+            108
+          ],
+          "exercises": [
+            276,
+            278
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-07"
+          ],
+          "confidence": "§45 starts after №275; exercises №276–278 precede §46."
+        },
+        {
+          "paragraph": 46,
+          "title": "Способы образования имён прилагательных",
+          "pages": [
+            109,
+            110
+          ],
+          "exercises": [
+            279,
+            284
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-ADJ-01"
+          ],
+          "confidence": "§46 begins after №278; №280–283 are visible under the section and №284 is the boundary task before §47."
+        },
+        {
+          "paragraph": 47,
+          "title": "Слитное и раздельное написание не с прилагательными",
+          "pages": [
+            111,
+            113
+          ],
+          "exercises": [
+            285,
+            291
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-06"
+          ],
+          "confidence": "§47 starts with №285; №289–291 continue the same topic before the next orthographic section."
+        },
+        {
+          "paragraph": 48,
+          "title": "Буквы о и е после шипящих и ц в суффиксах прилагательных",
+          "pages": [
+            114,
+            114
+          ],
+          "exercises": [
+            292,
+            296
+          ],
+          "alignment": "partial",
+          "unitCodes": [
+            "RU5-ADJ-05"
+          ],
+          "confidence": "The section lies between the end of §47 and the directly observed start of §49 at №297; its heading and individual exercise markers are partially degraded in OCR."
+        },
+        {
+          "paragraph": 49,
+          "title": "Одна и две буквы н в суффиксах прилагательных",
+          "pages": [
+            115,
+            118
+          ],
+          "exercises": [
+            297,
+            307
+          ],
+          "alignment": "partial",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "№297–304 are visible in the chapter text; the section ends before §50 and the first visible №308. The remaining boundary positions are kept as a continuous locator range."
+        },
+        {
+          "paragraph": 50,
+          "title": "Суффиксы -к- и -ск-",
+          "pages": [
+            119,
+            119
+          ],
+          "exercises": [
+            308,
+            310
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "№308–310 are directly visible under the -к-/-ск- rule before §51."
+        },
+        {
+          "paragraph": 51,
+          "title": "Дефисное и слитное написание сложных прилагательных",
+          "pages": [
+            120,
+            123
+          ],
+          "exercises": [
+            311,
+            317
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01",
+            "RU5-MORPH-04"
+          ],
+          "confidence": "§51 begins at №311 and includes the complex-adjective tasks through №317; the general review begins at №318."
+        }
+      ],
+      "adjectiveReview": {
+        "title": "Повторение и обобщение по теме «Имя прилагательное»",
+        "pages": [
+          123,
+          124
+        ],
+        "controlQuestions": {
+          "numbered": false
+        },
+        "exercises": [
+          318,
+          324
+        ],
+        "alignment": "review-only",
+        "unitCodes": [
+          "RU5-REVIEW-05",
+          "RU5-ADJ-01",
+          "RU5-ADJ-02",
+          "RU5-ADJ-03",
+          "RU5-ADJ-04",
+          "RU5-ADJ-05",
+          "RU5-ADJ-06",
+          "RU5-ADJ-07"
+        ],
+        "confidence": "№318 directly asks learners to review §§40–46 and prepare a structured report on adjectives; the block continues through the last numbered task №324 before the numeral chapter begins with №325."
+      },
+      "adjectiveAuditCaveats": [
+        {
+          "range": [
+            292,
+            296
+          ],
+          "reason": "OCR does not consistently retain the full section heading and all exercise labels for §48; locators are bounded between the end of §47 and the start of §49/№297."
+        },
+        {
+          "range": [
+            305,
+            307
+          ],
+          "reason": "The sequence is bounded by the visible №297–304 in §49 and the next section's directly visible №308, but these intermediate exercise headings are not all legible in the extracted text."
+        },
+        {
+          "range": [
+            318,
+            324
+          ],
+          "reason": "The review block starts with the explicit review instruction №318; the final bound is the start of numeral §52 and exercise №325."
+        }
+      ]
     },
     "grade6": {
       "exactRanges": [
@@ -2041,5 +2568,277 @@
   "nextAudit": {
     "focus": "grade-5-adjective-exercise-subsections-1980",
     "description": "Следующая глава — «Имя прилагательное» §§40–51, страницы 96–124, упражнения №246–324. Разнести упражнения по параграфам, отдельно выделить повторение и заключительные задания, не перепечатывать условия."
+  },
+  "exerciseInventoryAudit": {
+    "historicalGrade5": {
+      "adjectiveSubsections": [
+        {
+          "paragraph": 40,
+          "title": "Повторение изученного в IV классе",
+          "pages": [
+            96,
+            98
+          ],
+          "exercises": [
+            246,
+            254
+          ],
+          "alignment": "review-only",
+          "unitCodes": [
+            "RU5-REVIEW-05",
+            "RU5-ADJ-01",
+            "RU5-ADJ-02",
+            "RU5-ADJ-03",
+            "RU5-ADJ-04"
+          ],
+          "confidence": "§40 opens with №246; §41 «Степени сравнения» begins after №254. The section revises adjective definition, agreement, short forms and endings."
+        },
+        {
+          "paragraph": 41,
+          "title": "Степени сравнения имён прилагательных",
+          "pages": [
+            99,
+            102
+          ],
+          "exercises": [
+            255,
+            262
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01",
+            "RU5-ADJ-02"
+          ],
+          "confidence": "§41 begins immediately after №254; exercises №255–262 precede §42 on the topic of adjective categories."
+        },
+        {
+          "paragraph": 42,
+          "title": "Разряды имён прилагательных. Качественные прилагательные",
+          "pages": [
+            103,
+            105
+          ],
+          "exercises": [
+            263,
+            266
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01",
+            "RU5-ADJ-02"
+          ],
+          "confidence": "§42 follows the degree-of-comparison chapter; №266 is the final qualitative-adjective text before §43."
+        },
+        {
+          "paragraph": 43,
+          "title": "Относительные прилагательные",
+          "pages": [
+            106,
+            106
+          ],
+          "exercises": [
+            267,
+            271
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "§43 heading is directly visible before №267; the next chapter is §44 on possessive adjectives."
+        },
+        {
+          "paragraph": 44,
+          "title": "Притяжательные прилагательные",
+          "pages": [
+            107,
+            107
+          ],
+          "exercises": [
+            272,
+            275
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "№272–274 practise possessive adjectives; №275 is the concluding composition before §45."
+        },
+        {
+          "paragraph": 45,
+          "title": "Морфологический разбор имени прилагательного",
+          "pages": [
+            108,
+            108
+          ],
+          "exercises": [
+            276,
+            278
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-07"
+          ],
+          "confidence": "§45 starts after №275; exercises №276–278 precede §46."
+        },
+        {
+          "paragraph": 46,
+          "title": "Способы образования имён прилагательных",
+          "pages": [
+            109,
+            110
+          ],
+          "exercises": [
+            279,
+            284
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-ADJ-01"
+          ],
+          "confidence": "§46 begins after №278; №280–283 are visible under the section and №284 is the boundary task before §47."
+        },
+        {
+          "paragraph": 47,
+          "title": "Слитное и раздельное написание не с прилагательными",
+          "pages": [
+            111,
+            113
+          ],
+          "exercises": [
+            285,
+            291
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-06"
+          ],
+          "confidence": "§47 starts with №285; №289–291 continue the same topic before the next orthographic section."
+        },
+        {
+          "paragraph": 48,
+          "title": "Буквы о и е после шипящих и ц в суффиксах прилагательных",
+          "pages": [
+            114,
+            114
+          ],
+          "exercises": [
+            292,
+            296
+          ],
+          "alignment": "partial",
+          "unitCodes": [
+            "RU5-ADJ-05"
+          ],
+          "confidence": "The section lies between the end of §47 and the directly observed start of §49 at №297; its heading and individual exercise markers are partially degraded in OCR."
+        },
+        {
+          "paragraph": 49,
+          "title": "Одна и две буквы н в суффиксах прилагательных",
+          "pages": [
+            115,
+            118
+          ],
+          "exercises": [
+            297,
+            307
+          ],
+          "alignment": "partial",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "№297–304 are visible in the chapter text; the section ends before §50 and the first visible №308. The remaining boundary positions are kept as a continuous locator range."
+        },
+        {
+          "paragraph": 50,
+          "title": "Суффиксы -к- и -ск-",
+          "pages": [
+            119,
+            119
+          ],
+          "exercises": [
+            308,
+            310
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "№308–310 are directly visible under the -к-/-ск- rule before §51."
+        },
+        {
+          "paragraph": 51,
+          "title": "Дефисное и слитное написание сложных прилагательных",
+          "pages": [
+            120,
+            123
+          ],
+          "exercises": [
+            311,
+            317
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-ADJ-01",
+            "RU5-MORPH-04"
+          ],
+          "confidence": "§51 begins at №311 and includes the complex-adjective tasks through №317; the general review begins at №318."
+        }
+      ],
+      "adjectiveReview": {
+        "title": "Повторение и обобщение по теме «Имя прилагательное»",
+        "pages": [
+          123,
+          124
+        ],
+        "controlQuestions": {
+          "numbered": false
+        },
+        "exercises": [
+          318,
+          324
+        ],
+        "alignment": "review-only",
+        "unitCodes": [
+          "RU5-REVIEW-05",
+          "RU5-ADJ-01",
+          "RU5-ADJ-02",
+          "RU5-ADJ-03",
+          "RU5-ADJ-04",
+          "RU5-ADJ-05",
+          "RU5-ADJ-06",
+          "RU5-ADJ-07"
+        ],
+        "confidence": "№318 directly asks learners to review §§40–46 and prepare a structured report on adjectives; the block continues through the last numbered task №324 before the numeral chapter begins with №325."
+      },
+      "adjectiveAuditCaveats": [
+        {
+          "range": [
+            292,
+            296
+          ],
+          "reason": "OCR does not consistently retain the full section heading and all exercise labels for §48; locators are bounded between the end of §47 and the start of §49/№297."
+        },
+        {
+          "range": [
+            305,
+            307
+          ],
+          "reason": "The sequence is bounded by the visible №297–304 in §49 and the next section's directly visible №308, but these intermediate exercise headings are not all legible in the extracted text."
+        },
+        {
+          "range": [
+            318,
+            324
+          ],
+          "reason": "The review block starts with the explicit review instruction №318; the final bound is the start of numeral §52 and exercise №325."
+        }
+      ],
+      "note": "Имя прилагательное §§40–51 детализировано по параграфам; отдельное повторение №318–324 не включается в §51."
+    }
+  },
+  "next": {
+    "focus": "grade-5-numeral-exercise-subsections-1980",
+    "description": "Следующая глава — «Имя числительное» §§52–60, страницы 125–143, упражнения №325–376. Разнести упражнения по параграфам, отдельно выделить повторение и OCR-оговорки."
   }
 }
