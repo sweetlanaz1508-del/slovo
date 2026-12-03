@@ -24,7 +24,8 @@
     "Для числительных §§52–60 учебника 1974 года локаторы №311–357 уточнены до отдельных параграфов. Историческая часть книги для 5 класса маршрутизируется в современный 6 класс по тематическому плану; не переносить номер исторического класса как целевой автоматически.",
     "Для главы «Глагол» §§71–81 учебника 1974 года упражнения №421–491 распределены по параграфам, а итоговое повторение №492–495 выделено отдельно. Не подтверждённые OCR номера №435, №437 и №445 оставлены как открытые вопросы, не назначаются по догадке.",
     "Во второй части тома вводные упражнения №518–520 («О русском языке») отделены от повторения §§86–90, которое начинается с №521. Разбивка причастия §§91–105 ведётся отдельно от повторения №616–619.",
-    "Для деепричастия §§106–111 учебника 1974 года упражнения №620–639 распределены по параграфам, отдельное повторение №640–643 выделено на с.270. Историческая часть 6 класса маршрутизируется в современный 7 класс."
+    "Для деепричастия §§106–111 учебника 1974 года упражнения №620–639 распределены по параграфам, отдельное повторение №640–643 выделено на с.270. Историческая часть 6 класса маршрутизируется в современный 7 класс.",
+    "Для наречий §§112–123 упражнения №644–710 уточнены до параграфов, отдельное повторение №712–715 выделено на с.299–300; №711 сохранён как не подтверждённый OCR номер."
   ],
   "mappings": [
     {
@@ -1922,13 +1923,13 @@
       "sourceGroupTitle": "Наречие",
       "sourcePages": [
         271,
-        299
+        300
       ],
       "sourceParagraphRange": [
         112,
         123
       ],
-      "note": "Наречие: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "note": "Наречие маршрутизируется в современный 7 класс. Упражнения §§112–123 №644–710 распределены по 12 параграфам; отдельное повторение на с.299–300 — №712–715. №711 не подтверждён доступным OCR и не приписан предположительно.",
       "historicalGrade": 6,
       "targetTopicNumbers": [
         11
@@ -1936,9 +1937,261 @@
       "routeReason": "current-curriculum-grade-7",
       "exerciseRange": [
         644,
-        715
+        710
       ],
-      "exerciseRangeConfidence": "opening 644 and final dictation 715 directly observed"
+      "exerciseRangeConfidence": "opening 644 and final dictation 715 directly observed",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 112,
+          "title": "Наречие как часть речи",
+          "pages": [
+            271,
+            276
+          ],
+          "exercises": [
+            644,
+            654
+          ],
+          "alignment": "direct",
+          "confidence": "Chapter opening and exercise numbers through the end of §112; #646 OCR-damaged and recorded separately"
+        },
+        {
+          "paragraph": 113,
+          "title": "Степени сравнения наречий",
+          "pages": [
+            277,
+            278
+          ],
+          "exercises": [
+            655,
+            658
+          ],
+          "alignment": "direct",
+          "confidence": "№655–657 visible; №658 OCR-rendered as «653^» and restored by sequence before §114"
+        },
+        {
+          "paragraph": 114,
+          "title": "Морфологический разбор наречия",
+          "pages": [
+            279,
+            279
+          ],
+          "exercises": [
+            659,
+            661
+          ],
+          "alignment": "direct",
+          "confidence": "№660 visible; №659 and №661 headings OCR-damaged; section bounded by §115"
+        },
+        {
+          "paragraph": 115,
+          "title": "Суффиксальный способ образования наречий",
+          "pages": [
+            280,
+            282
+          ],
+          "exercises": [
+            662,
+            669
+          ],
+          "alignment": "partial",
+          "confidence": "№662 and №665–669 visible; intermediate tasks №663–664 have degraded or missing number markers in extracted text"
+        },
+        {
+          "paragraph": 116,
+          "title": "Приставочный способ образования наречий. Слитное и раздельное написание не с наречиями на -о (-е)",
+          "pages": [
+            283,
+            286
+          ],
+          "exercises": [
+            670,
+            677
+          ],
+          "alignment": "partial",
+          "confidence": "№670–672 and №674–677 visible; intermediate task №673 marker not reliably extracted"
+        },
+        {
+          "paragraph": 117,
+          "title": "Отрицательные наречия",
+          "pages": [
+            287,
+            287
+          ],
+          "exercises": [
+            678,
+            682
+          ],
+          "alignment": "partial",
+          "confidence": "№678 and №680–682 visible; intermediate task №679 marker not clearly recovered"
+        },
+        {
+          "paragraph": 118,
+          "title": "Приставочно-суффиксальный способ образования наречий",
+          "pages": [
+            288,
+            289
+          ],
+          "exercises": [
+            683,
+            685
+          ],
+          "alignment": "direct",
+          "confidence": "№683–685 visible in §118"
+        },
+        {
+          "paragraph": 119,
+          "title": "Буквы о и а на конце наречий",
+          "pages": [
+            290,
+            291
+          ],
+          "exercises": [
+            686,
+            690
+          ],
+          "alignment": "partial",
+          "confidence": "№686–687 and №689–690 visible; intermediate №688 marker not recovered"
+        },
+        {
+          "paragraph": 120,
+          "title": "Дефис в наречиях",
+          "pages": [
+            292,
+            293
+          ],
+          "exercises": [
+            691,
+            698
+          ],
+          "alignment": "partial",
+          "confidence": "№691–696 and №698 visible; №697 OCR-rendered as «097» and restored by sequence"
+        },
+        {
+          "paragraph": 121,
+          "title": "Неморфологические способы образования наречий",
+          "pages": [
+            294,
+            295
+          ],
+          "exercises": [
+            699,
+            702
+          ],
+          "alignment": "direct",
+          "confidence": "№699–702 visible under §121"
+        },
+        {
+          "paragraph": 122,
+          "title": "Слитное и раздельное написание приставок в наречиях",
+          "pages": [
+            296,
+            298
+          ],
+          "exercises": [
+            703,
+            708
+          ],
+          "alignment": "direct",
+          "confidence": "№703–708 visible in §122"
+        },
+        {
+          "paragraph": 123,
+          "title": "Мягкий знак после шипящих на конце наречий",
+          "pages": [
+            299,
+            299
+          ],
+          "exercises": [
+            709,
+            710
+          ],
+          "alignment": "partial",
+          "confidence": "№709 visible; following dictation marker OCR-rendered as «71Е» and restored as №710; #711 not confirmed before the review block"
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение по теме «Наречие»",
+        "pages": [
+          299,
+          300
+        ],
+        "controlQuestions": {
+          "pageStart": 299,
+          "pageEnd": 300
+        },
+        "exercises": [
+          712,
+          715
+        ],
+        "alignment": "review-only",
+        "confidence": "№712–715 directly visible after the control questions; the preceding item after №710 is not reliably numbered in OCR"
+      },
+      "unresolvedExerciseNumbers": [
+        711
+      ],
+      "ocrExceptions": [
+        {
+          "expected": 646,
+          "ocr": "64fh",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 658,
+          "ocr": "653^",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 659,
+          "ocr": "QfcQh",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 661,
+          "ocr": "66 Р",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 663,
+          "ocr": "marker not clearly extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 664,
+          "ocr": "marker not clearly extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 673,
+          "ocr": "intermediate marker not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 679,
+          "ocr": "intermediate marker not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 688,
+          "ocr": "marker not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 697,
+          "ocr": "097.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 710,
+          "ocr": "71Е",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 711,
+          "ocr": "not found between #710 and review #712",
+          "resolution": "unresolved"
+        }
+      ]
     },
     {
       "targetGrade": 7,
@@ -3206,8 +3459,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-6-adverb-exercise-subsections-1974",
-    "description": "Следующая глава — «Наречие» §§112–123, страницы 271–299, упражнения №644–715. Разнести упражнения по параграфам, отдельно выделить повторение и OCR-оговорки; современный целевой класс — 7-й."
+    "focus": "grade-6-preposition-exercise-subsections-1974",
+    "description": "Следующий раздел — «Служебные части речи. Предлог» §§124–128, страницы 301–309, упражнения №716–738. Разнести задания по параграфам и отдельно отметить повторительные блоки; целевой класс — 7-й."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -3264,7 +3517,7 @@
           "group": "Наречие",
           "pages": [
             271,
-            299
+            300
           ],
           "paragraphs": [
             112,
@@ -3272,9 +3525,9 @@
           ],
           "exercises": [
             644,
-            715
+            710
           ],
-          "confidence": "opening 644 and final dictation 715 directly observed"
+          "confidence": "Paragraph-level ranges added for §§112–123; separate review #712–715 on pp.299–300; #711 unresolved"
         },
         {
           "group": "Служебные части речи. Предлог",
@@ -3360,7 +3613,7 @@
         820,
         821
       ],
-      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными. Деепричастие §§106–111 разнесено по шести параграфам; повторение №640–643 на с.270 выделено отдельно.",
+      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными. Деепричастие §§106–111 разнесено по шести параграфам; повторение №640–643 на с.270 выделено отдельно. Наречие §§112–123 разнесено по параграфам; отдельное повторение №712–715 на с.299–300; №711 не найден в проверенной OCR-последовательности.",
       "ocrExceptions": [
         {
           "printedPage": 211,
@@ -3952,6 +4205,258 @@
           "resolution": "sequence-restored",
           "note": "Final composition task before §112 «Наречие» begins."
         }
+      ],
+      "adverbSubsections": [
+        {
+          "paragraph": 112,
+          "title": "Наречие как часть речи",
+          "pages": [
+            271,
+            276
+          ],
+          "exercises": [
+            644,
+            654
+          ],
+          "alignment": "direct",
+          "confidence": "Chapter opening and exercise numbers through the end of §112; #646 OCR-damaged and recorded separately"
+        },
+        {
+          "paragraph": 113,
+          "title": "Степени сравнения наречий",
+          "pages": [
+            277,
+            278
+          ],
+          "exercises": [
+            655,
+            658
+          ],
+          "alignment": "direct",
+          "confidence": "№655–657 visible; №658 OCR-rendered as «653^» and restored by sequence before §114"
+        },
+        {
+          "paragraph": 114,
+          "title": "Морфологический разбор наречия",
+          "pages": [
+            279,
+            279
+          ],
+          "exercises": [
+            659,
+            661
+          ],
+          "alignment": "direct",
+          "confidence": "№660 visible; №659 and №661 headings OCR-damaged; section bounded by §115"
+        },
+        {
+          "paragraph": 115,
+          "title": "Суффиксальный способ образования наречий",
+          "pages": [
+            280,
+            282
+          ],
+          "exercises": [
+            662,
+            669
+          ],
+          "alignment": "partial",
+          "confidence": "№662 and №665–669 visible; intermediate tasks №663–664 have degraded or missing number markers in extracted text"
+        },
+        {
+          "paragraph": 116,
+          "title": "Приставочный способ образования наречий. Слитное и раздельное написание не с наречиями на -о (-е)",
+          "pages": [
+            283,
+            286
+          ],
+          "exercises": [
+            670,
+            677
+          ],
+          "alignment": "partial",
+          "confidence": "№670–672 and №674–677 visible; intermediate task №673 marker not reliably extracted"
+        },
+        {
+          "paragraph": 117,
+          "title": "Отрицательные наречия",
+          "pages": [
+            287,
+            287
+          ],
+          "exercises": [
+            678,
+            682
+          ],
+          "alignment": "partial",
+          "confidence": "№678 and №680–682 visible; intermediate task №679 marker not clearly recovered"
+        },
+        {
+          "paragraph": 118,
+          "title": "Приставочно-суффиксальный способ образования наречий",
+          "pages": [
+            288,
+            289
+          ],
+          "exercises": [
+            683,
+            685
+          ],
+          "alignment": "direct",
+          "confidence": "№683–685 visible in §118"
+        },
+        {
+          "paragraph": 119,
+          "title": "Буквы о и а на конце наречий",
+          "pages": [
+            290,
+            291
+          ],
+          "exercises": [
+            686,
+            690
+          ],
+          "alignment": "partial",
+          "confidence": "№686–687 and №689–690 visible; intermediate №688 marker not recovered"
+        },
+        {
+          "paragraph": 120,
+          "title": "Дефис в наречиях",
+          "pages": [
+            292,
+            293
+          ],
+          "exercises": [
+            691,
+            698
+          ],
+          "alignment": "partial",
+          "confidence": "№691–696 and №698 visible; №697 OCR-rendered as «097» and restored by sequence"
+        },
+        {
+          "paragraph": 121,
+          "title": "Неморфологические способы образования наречий",
+          "pages": [
+            294,
+            295
+          ],
+          "exercises": [
+            699,
+            702
+          ],
+          "alignment": "direct",
+          "confidence": "№699–702 visible under §121"
+        },
+        {
+          "paragraph": 122,
+          "title": "Слитное и раздельное написание приставок в наречиях",
+          "pages": [
+            296,
+            298
+          ],
+          "exercises": [
+            703,
+            708
+          ],
+          "alignment": "direct",
+          "confidence": "№703–708 visible in §122"
+        },
+        {
+          "paragraph": 123,
+          "title": "Мягкий знак после шипящих на конце наречий",
+          "pages": [
+            299,
+            299
+          ],
+          "exercises": [
+            709,
+            710
+          ],
+          "alignment": "partial",
+          "confidence": "№709 visible; following dictation marker OCR-rendered as «71Е» and restored as №710; #711 not confirmed before the review block"
+        }
+      ],
+      "adverbReview": {
+        "title": "Повторение по теме «Наречие»",
+        "pages": [
+          299,
+          300
+        ],
+        "controlQuestions": {
+          "pageStart": 299,
+          "pageEnd": 300
+        },
+        "exercises": [
+          712,
+          715
+        ],
+        "alignment": "review-only",
+        "confidence": "№712–715 directly visible after the control questions; the preceding item after №710 is not reliably numbered in OCR"
+      },
+      "adverbOcrExceptions": [
+        {
+          "expected": 646,
+          "ocr": "64fh",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 658,
+          "ocr": "653^",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 659,
+          "ocr": "QfcQh",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 661,
+          "ocr": "66 Р",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 663,
+          "ocr": "marker not clearly extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 664,
+          "ocr": "marker not clearly extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 673,
+          "ocr": "intermediate marker not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 679,
+          "ocr": "intermediate marker not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 688,
+          "ocr": "marker not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 697,
+          "ocr": "097.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 710,
+          "ocr": "71Е",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 711,
+          "ocr": "not found between #710 and review #712",
+          "resolution": "unresolved"
+        }
+      ],
+      "adverbUnresolvedNumbers": [
+        711
       ]
     },
     "historicalGrade5": {
@@ -6986,7 +7491,7 @@
         820,
         821
       ],
-      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы. Деепричастие §§106–111 уточнено до параграфов: №620–639; повторение №640–643 отдельно.",
+      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы. Деепричастие §§106–111 уточнено до параграфов: №620–639; повторение №640–643 отдельно. Наречие §§112–123 размечено по параграфам: №644–710; отдельное повторение №712–715. №711 оставлен неподтверждённым.",
       "gerundSubsections": [
         {
           "paragraph": 106,
@@ -7120,6 +7625,258 @@
           "ocr": "Q&L",
           "resolution": "sequence-restored",
           "note": "Final composition task before §112 «Наречие» begins."
+        }
+      ],
+      "adverbSubsections": [
+        {
+          "paragraph": 112,
+          "title": "Наречие как часть речи",
+          "pages": [
+            271,
+            276
+          ],
+          "exercises": [
+            644,
+            654
+          ],
+          "alignment": "direct",
+          "confidence": "Chapter opening and exercise numbers through the end of §112; #646 OCR-damaged and recorded separately"
+        },
+        {
+          "paragraph": 113,
+          "title": "Степени сравнения наречий",
+          "pages": [
+            277,
+            278
+          ],
+          "exercises": [
+            655,
+            658
+          ],
+          "alignment": "direct",
+          "confidence": "№655–657 visible; №658 OCR-rendered as «653^» and restored by sequence before §114"
+        },
+        {
+          "paragraph": 114,
+          "title": "Морфологический разбор наречия",
+          "pages": [
+            279,
+            279
+          ],
+          "exercises": [
+            659,
+            661
+          ],
+          "alignment": "direct",
+          "confidence": "№660 visible; №659 and №661 headings OCR-damaged; section bounded by §115"
+        },
+        {
+          "paragraph": 115,
+          "title": "Суффиксальный способ образования наречий",
+          "pages": [
+            280,
+            282
+          ],
+          "exercises": [
+            662,
+            669
+          ],
+          "alignment": "partial",
+          "confidence": "№662 and №665–669 visible; intermediate tasks №663–664 have degraded or missing number markers in extracted text"
+        },
+        {
+          "paragraph": 116,
+          "title": "Приставочный способ образования наречий. Слитное и раздельное написание не с наречиями на -о (-е)",
+          "pages": [
+            283,
+            286
+          ],
+          "exercises": [
+            670,
+            677
+          ],
+          "alignment": "partial",
+          "confidence": "№670–672 and №674–677 visible; intermediate task №673 marker not reliably extracted"
+        },
+        {
+          "paragraph": 117,
+          "title": "Отрицательные наречия",
+          "pages": [
+            287,
+            287
+          ],
+          "exercises": [
+            678,
+            682
+          ],
+          "alignment": "partial",
+          "confidence": "№678 and №680–682 visible; intermediate task №679 marker not clearly recovered"
+        },
+        {
+          "paragraph": 118,
+          "title": "Приставочно-суффиксальный способ образования наречий",
+          "pages": [
+            288,
+            289
+          ],
+          "exercises": [
+            683,
+            685
+          ],
+          "alignment": "direct",
+          "confidence": "№683–685 visible in §118"
+        },
+        {
+          "paragraph": 119,
+          "title": "Буквы о и а на конце наречий",
+          "pages": [
+            290,
+            291
+          ],
+          "exercises": [
+            686,
+            690
+          ],
+          "alignment": "partial",
+          "confidence": "№686–687 and №689–690 visible; intermediate №688 marker not recovered"
+        },
+        {
+          "paragraph": 120,
+          "title": "Дефис в наречиях",
+          "pages": [
+            292,
+            293
+          ],
+          "exercises": [
+            691,
+            698
+          ],
+          "alignment": "partial",
+          "confidence": "№691–696 and №698 visible; №697 OCR-rendered as «097» and restored by sequence"
+        },
+        {
+          "paragraph": 121,
+          "title": "Неморфологические способы образования наречий",
+          "pages": [
+            294,
+            295
+          ],
+          "exercises": [
+            699,
+            702
+          ],
+          "alignment": "direct",
+          "confidence": "№699–702 visible under §121"
+        },
+        {
+          "paragraph": 122,
+          "title": "Слитное и раздельное написание приставок в наречиях",
+          "pages": [
+            296,
+            298
+          ],
+          "exercises": [
+            703,
+            708
+          ],
+          "alignment": "direct",
+          "confidence": "№703–708 visible in §122"
+        },
+        {
+          "paragraph": 123,
+          "title": "Мягкий знак после шипящих на конце наречий",
+          "pages": [
+            299,
+            299
+          ],
+          "exercises": [
+            709,
+            710
+          ],
+          "alignment": "partial",
+          "confidence": "№709 visible; following dictation marker OCR-rendered as «71Е» and restored as №710; #711 not confirmed before the review block"
+        }
+      ],
+      "adverbReview": {
+        "title": "Повторение по теме «Наречие»",
+        "pages": [
+          299,
+          300
+        ],
+        "controlQuestions": {
+          "pageStart": 299,
+          "pageEnd": 300
+        },
+        "exercises": [
+          712,
+          715
+        ],
+        "alignment": "review-only",
+        "confidence": "№712–715 directly visible after the control questions; the preceding item after №710 is not reliably numbered in OCR"
+      },
+      "adverbUnresolvedNumbers": [
+        711
+      ],
+      "adverbOcrExceptions": [
+        {
+          "expected": 646,
+          "ocr": "64fh",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 658,
+          "ocr": "653^",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 659,
+          "ocr": "QfcQh",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 661,
+          "ocr": "66 Р",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 663,
+          "ocr": "marker not clearly extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 664,
+          "ocr": "marker not clearly extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 673,
+          "ocr": "intermediate marker not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 679,
+          "ocr": "intermediate marker not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 688,
+          "ocr": "marker not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 697,
+          "ocr": "097.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 710,
+          "ocr": "71Е",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 711,
+          "ocr": "not found between #710 and review #712",
+          "resolution": "unresolved"
         }
       ]
     }
