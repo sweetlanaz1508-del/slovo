@@ -709,16 +709,47 @@
       "rightsStatus": "unknown",
       "transferStatus": "structure-indexed-card-level-audit-pending",
       "exerciseAudit": {
-        "status": "major-section-page-anchors-indexed-card-level-audit-pending",
+        "status": "five-card-headings-confirmed-card-level-audit-pending",
         "observedCardIdentifiers": [
-          "§ 1.7",
-          "§ 1.8",
-          "§ 2.11",
-          "§ 2.12",
-          "§ 2.13"
+          {
+            "id": "§ 1.7",
+            "title": "Узнавание в тексте однокоренных слов",
+            "sectionKey": "language",
+            "page": null,
+            "targetGrade": 5
+          },
+          {
+            "id": "§ 1.8",
+            "title": "Разграничение самостоятельных и служебных частей речи",
+            "sectionKey": "language",
+            "page": null,
+            "targetGrade": 5
+          },
+          {
+            "id": "§ 2.11",
+            "title": "Определение орфограмм в корнях слов",
+            "sectionKey": "grade-4-review",
+            "page": null,
+            "targetGrade": 5
+          },
+          {
+            "id": "§ 2.12",
+            "title": "Выбор ё, о, е после шипящих и ц",
+            "sectionKey": "grade-4-review",
+            "page": null,
+            "targetGrade": 5
+          },
+          {
+            "id": "§ 2.13",
+            "title": "Выбор и — ы после ц в корне",
+            "sectionKey": "grade-4-review",
+            "page": null,
+            "targetGrade": 5
+          }
         ],
         "cardCount": null,
-        "note": "Карточки поштучно не проиндексированы; внутренний диапазон не установлен."
+        "note": "Первые пять карточек имеют подтверждённые заголовки и предварительные тематические связи; страницы не установлены. Полный список карточек и общий диапазон остаются неизвестными.",
+        "confirmedCardCount": 5
       }
     }
   ],
