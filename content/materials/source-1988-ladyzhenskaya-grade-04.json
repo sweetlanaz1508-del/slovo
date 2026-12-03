@@ -27,12 +27,12 @@
   },
   "transfer": {
     "status": "structure-and-partial-exercise-index",
-    "scope": "Полный индекс страниц и 116 параграфов; навигационные диапазоны упражнений §§1–96; отдельные блоки повторения после §§51, 74, 88 и 93; вводные материалы, тематические части и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
+    "scope": "Полный индекс страниц и 116 параграфов; навигационные диапазоны упражнений §§1–102; отдельные блоки повторения после §§51, 74, 88 и 93; вводные материалы, тематические части и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
     "publishableVerbatimText": false,
     "note": "Публичный GitHub-репозиторий не является местом для полной перепечатки книги или массового переноса её упражнений без подтверждённого разрешения правообладателя. Для содержательного наполнения нужны подтверждённые права/лицензия либо отдельный законно распространяемый источник.",
-    "exerciseInventory": "В §§1–96 проиндексированы диапазоны упражнений №13–87 и №89–607; №88 не локализовано в доступном OCR. После §93 блок повторения включает семь ненумерованных контрольных вопросов и задания №585–589. §94 — №590–594 (OCR искажает №590 как «530», №594 как «694»); §95 — №595–606; §96 — №607. Прочие OCR-оговорки ранних разделов сохранены. §§97–116 ещё не проиндексированы.",
+    "exerciseInventory": "В §§1–102 проиндексированы диапазоны упражнений №13–87 и №89–643; №88 не локализовано в доступном OCR. После §93 блок повторения содержит 7 ненумерованных контрольных вопросов и №585–589. §§97–102: §97 — №608–618 (ряд номеров OCR искажает); §98 — №619–626; §99 — №627–630; §100 — №631–634 (№633/634 искажены OCR); §101 — №635–639 (№638/639 повреждены OCR); §102 — №640–643 (№641 искажено OCR). §§103–116 ещё не проиндексированы.",
     "generatedExercises": false,
     "inventedRules": false
   },
@@ -1236,7 +1236,20 @@
         "page": 250,
         "domain": "morphology",
         "pageEnd": 253,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 608,
+          "last": 618,
+          "firstPage": 250,
+          "lastPage": 253,
+          "confidence": "sequence-restored-with-ocr-noise",
+          "ocrNumberIssues": [
+            608,
+            609,
+            614,
+            615,
+            618
+          ]
+        }
       },
       {
         "number": 98,
@@ -1244,7 +1257,17 @@
         "page": 254,
         "domain": "orthography",
         "pageEnd": 256,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 619,
+          "last": 626,
+          "firstPage": 254,
+          "lastPage": 256,
+          "confidence": "checked-by-OCR-section-boundary",
+          "ocrNumberIssues": [
+            620,
+            624
+          ]
+        }
       },
       {
         "number": 99,
@@ -1252,7 +1275,13 @@
         "page": 257,
         "domain": "morphology",
         "pageEnd": 258,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 627,
+          "last": 630,
+          "firstPage": 257,
+          "lastPage": 258,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 100,
@@ -1260,7 +1289,17 @@
         "page": 259,
         "domain": "morphology",
         "pageEnd": 260,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 631,
+          "last": 634,
+          "firstPage": 259,
+          "lastPage": 260,
+          "confidence": "sequence-restored-with-ocr-noise",
+          "ocrNumberIssues": [
+            633,
+            634
+          ]
+        }
       },
       {
         "number": 101,
@@ -1268,7 +1307,17 @@
         "page": 261,
         "domain": "orthography",
         "pageEnd": 263,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 635,
+          "last": 639,
+          "firstPage": 261,
+          "lastPage": 263,
+          "confidence": "checked-by-OCR-section-boundary",
+          "ocrNumberIssues": [
+            638,
+            639
+          ]
+        }
       },
       {
         "number": 102,
@@ -1276,7 +1325,16 @@
         "page": 264,
         "domain": "speech_development",
         "pageEnd": 264,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 640,
+          "last": 643,
+          "firstPage": 264,
+          "lastPage": 264,
+          "confidence": "checked-by-OCR-section-boundary",
+          "ocrNumberIssues": [
+            641
+          ]
+        }
       },
       {
         "number": 103,
@@ -1468,7 +1526,10 @@
       "После §93 следует отдельный блок «Повторение. Контрольные вопросы и задания» на с. 242–243 с пятью ненумерованными вопросами; он внесён отдельно перед §94, не присоединён к диапазону упражнений §93.",
       "После пяти-семи ненумерованных контрольных вопросов по имени прилагательному следуют упражнения №585–589 (с. 242–243); они включены в отдельный блок повторения после §93.",
       "§94 начинается после заданий №585–589. OCR искажает первое упражнение раздела как «530»; по сквозной последовательности после №589 это №590. OCR искажает №594 как «694»; диапазон §94 — №590–594.",
-      "Для §95 подтверждён диапазон №595–606; §96 «Рассказ» содержит №607 и занимает печатные с. 248–249."
+      "Для §95 подтверждён диапазон №595–606; §96 «Рассказ» содержит №607 и занимает печатные с. 248–249.",
+      "Для §§97–102 внесены диапазоны: §97 — №608–618; §98 — №619–626; §99 — №627–630; §100 — №631–634; §101 — №635–639; §102 — №640–643.",
+      "OCR искажает номера в §§97–102: №608 распознано как «60S», №609 как «909», №614 как «6)4», №615 как «6IS», №618 как «в 18»; №620 как «020», №624 как «024»; в §§100–101 также искажены №633–634 и №638–639; №641 распознано как «64|». Диапазоны восстановлены по последовательности и границам параграфов.",
+      "§100 занимает страницы 259–260; §101 начинается на с. 261. №635 относится к началу §101, а не к §100."
     ],
     "units": [
       {
@@ -1657,7 +1718,8 @@
       "sections 89–93: printed pages 226–242; exercise-number boundaries 546–584",
       "review block after §93: printed pages 242–243; five unnumbered control questions",
       "sections 94–96: printed pages 244–249; exercise-number boundaries 590–607",
-      "review block after §93: printed pages 242–243 and following, seven unnumbered control questions plus exercises 585–589"
+      "review block after §93: printed pages 242–243 and following, seven unnumbered control questions plus exercises 585–589",
+      "sections 97–102: printed pages 250–264; exercise-number boundaries 608–643"
     ],
     "extractionMethod": "Searchable OCR text of a digital scan; original page text is not reproduced in this repository.",
     "citations": [
