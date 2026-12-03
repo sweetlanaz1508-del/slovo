@@ -260,20 +260,21 @@
       "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/05 класс/1980_Баранов и др_Русский язык_5–6 классы_7-е издание.djvu",
       "sourceIndexPath": "content/materials/source-1980-baranov-grade-05-06.json",
       "sourceMapPath": "content/curriculum/source-maps/source-1980-baranov.json",
-      "mappingCount": 21,
+      "mappingCount": 22,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-and-grade-06-major-ranges-indexed",
+      "transferStatus": "grade-05-opening-review-and-lexis-subsections-indexed",
       "exerciseAudit": {
-        "status": "major-topic-ranges-indexed",
+        "status": "grade-05-opening-review-and-lexis-subsections-indexed",
         "grades": [
           {
             "grade": 5,
-            "status": "all-major-topic-groups-indexed",
+            "status": "opening-review-and-lexis-subsections-indexed",
             "groups": 9,
             "range": [
               1,
               547
-            ]
+            ],
+            "remaining": "§§15–88 major ranges indexed; paragraph-level exercise localization in progress."
           },
           {
             "grade": 6,
