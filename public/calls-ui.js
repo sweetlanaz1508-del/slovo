@@ -60,7 +60,7 @@ export function createCallsUi(ctx) {
     const link = await api(`/api/students/${studentId}/call-link`).catch(() => null);
     const full = link ? `${(window.SLOVO_BASE || location.origin)}${link.path}` : '';
     el.innerHTML = `
-      <div class="card mt">
+      <div class="card mt" id="call-card">
         <h3>Звонок ученика</h3>
         ${link ? `
           <p class="small">Отправьте эту ссылку один раз. Ученик открывает её, видит только звонок и нажимает на него — регистрация не нужна.</p>

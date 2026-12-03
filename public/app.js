@@ -260,6 +260,7 @@ async function renderStudentCard(studentId) {
         <p class="page-sub">${s.grade} класс · статус: ${esc({ active: 'занимается', paused: 'пауза', finished: 'завершён' }[s.status] || s.status)}${s.guardianContact ? ` · ${esc(s.guardianContact)}` : ''}${s.defaultRate ? ` · ${esc(s.defaultRate)} ₽ за занятие` : ''}</p>
       </div>
       <div class="toolbar" style="margin:0">
+        <button class="btn" id="to-link">Ссылка для ученика</button>
         <button class="btn" id="to-diag">Провести диагностику-урок</button>
         <button class="btn" id="to-timeline">Динамика</button>
         <button class="btn" id="edit">Изменить</button>
@@ -312,7 +313,7 @@ async function renderStudentCard(studentId) {
 
     <div class="grid two" style="margin-top:14px">
       <div class="card">
-        <h3>Подключение к кабинету</h3>
+        <h3 id="access-card">Подключение к кабинету</h3>
         <div id="connect-box"><div class="small">Проверяю…</div></div>
         <details class="mt"><summary class="small" style="cursor:pointer">Технические настройки доступа</summary><div id="account-box" style="margin-top:10px"><div class="small">Проверяю…</div></div></details>
       </div>
@@ -331,6 +332,7 @@ async function renderStudentCard(studentId) {
   view.querySelector('#back').onclick = () => navigate('students');
   view.querySelector('#edit').onclick = () => openStudentDialog(s);
   view.querySelector('#to-timeline').onclick = () => workView.timelineDialog(s.id).catch((e) => toast(e.message));
+  view.querySelector('#to-link').onclick = () => { const t = view.querySelector('#call-card') || view.querySelector('#access-card'); if (t) { t.scrollIntoView({ behavior: 'smooth', block: 'center' }); t.classList.add('flash'); setTimeout(() => t.classList.remove('flash'), 1600); } };
   view.querySelector('#to-diag').onclick = () => { state.diagStudent = s.id; navigate('diagnostic'); };
   view.querySelector('#add-diag').onclick = () => openDiagnosticDialog(s.id);
 
