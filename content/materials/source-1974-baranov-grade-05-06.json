@@ -34,7 +34,7 @@
     "bibliographicVerification": "title-page-and-contents-of-full-digital-copy"
   },
   "transfer": {
-    "status": "historical-grade-5-and-grade-6-substantive-chapters-indexed-final-review-awaiting-audit",
+    "status": "complete-historical-grade-5-and-grade-6-volume-indexed-with-documented-numbering-gaps",
     "scope": "Для исторической части 5 класса подробно размечены все крупные разделы по параграфам: лексика §§9–13, словообразование §§14–23, существительное §§24–37, прилагательное §§38–51, числительное §§52–60, местоимение §§61–70 и глагол §§71–81. Главы числительного, местоимения и глагола маршрутизируются в современный 6 класс по карте SLOVO. Отдельные повторительные блоки сохраняются отдельно; дословные условия упражнений не импортируются.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -2271,7 +2271,7 @@
         ]
       },
       "grade6": {
-        "status": "grade-6-interjection-subsection-indexed-final-review-awaiting-audit",
+        "status": "full-historical-grade-5-and-grade-6-volume-indexed-with-numbering-and-ocr-gaps",
         "openingMaterial": {
           "title": "О русском языке",
           "pageStart": 211,
@@ -3767,7 +3767,7 @@
           {
             "key": "finalReview",
             "title": "Повторение и обобщение пройденного в IV–VI классах",
-            "pageStart": 345,
+            "pageStart": 344,
             "pageEnd": 352,
             "paragraphRange": [
               144,
@@ -3776,16 +3776,194 @@
             "exerciseRefs": {
               "first": 822,
               "last": 834,
-              "confidence": "§144 starts p345; §§148–150 are explicitly numbered; №822 and №834 are first/last directly observed"
+              "confidence": "№822–826, №829–830 and №832–834 visible; №827–828 and №831 not recovered; №820–821 absent before first numbered review task"
+            },
+            "exerciseRange": [
+              822,
+              834
+            ],
+            "subsectionRanges": [
+              {
+                "paragraph": 144,
+                "title": "Русский язык и разделы науки о нём",
+                "pages": [
+                  344,
+                  345
+                ],
+                "exercises": [],
+                "alignment": "review-only",
+                "confidence": "Conceptual review questions and a table; no numbered exercise located under §144. The sequence gap №820–821 between §143 and №822 remains unresolved."
+              },
+              {
+                "paragraph": 145,
+                "title": "Фонетика. Графика",
+                "pages": [
+                  345,
+                  346
+                ],
+                "exercises": [
+                  822,
+                  822
+                ],
+                "alignment": "direct",
+                "confidence": "№822 directly visible under the phonetics/graphics review; exercise continues onto the following page"
+              },
+              {
+                "paragraph": 146,
+                "title": "Лексика. Фразеология",
+                "pages": [
+                  346,
+                  347
+                ],
+                "exercises": [
+                  823,
+                  824
+                ],
+                "alignment": "direct",
+                "confidence": "№823 and №824 directly visible in the lexical and phraseological review"
+              },
+              {
+                "paragraph": 147,
+                "title": "Словообразование",
+                "pages": [
+                  347,
+                  349
+                ],
+                "exercises": [
+                  825,
+                  829
+                ],
+                "alignment": "partial",
+                "confidence": "№825, №826 and №829 visible; markers №827–828 not recovered between №826 and №829, left unassigned"
+              },
+              {
+                "paragraph": 148,
+                "title": "Морфология",
+                "pages": [
+                  349,
+                  350
+                ],
+                "exercises": [
+                  830,
+                  830
+                ],
+                "alignment": "partial",
+                "confidence": "№830 directly visible; №831 not recovered between №830 and the next section №149/№832, left unassigned"
+              },
+              {
+                "paragraph": 149,
+                "title": "Синтаксис. Пунктуация",
+                "pages": [
+                  350,
+                  351
+                ],
+                "exercises": [
+                  832,
+                  832
+                ],
+                "alignment": "direct",
+                "confidence": "§149 and №832 directly visible on p.351; no exercise №831 marker located"
+              },
+              {
+                "paragraph": 150,
+                "title": "Орфография",
+                "pages": [
+                  352,
+                  352
+                ],
+                "exercises": [
+                  833,
+                  834
+                ],
+                "alignment": "direct",
+                "confidence": "№833 and final №834 directly visible in the orthography review"
+              }
+            ],
+            "unresolvedExerciseNumbers": [
+              {
+                "number": 820,
+                "context": "Between the end of §143 (№819) and the beginning of the IV–VI review (§144/№822).",
+                "status": "not located in full digital text",
+                "assignment": null
+              },
+              {
+                "number": 821,
+                "context": "Between the end of §143 (№819) and the beginning of the IV–VI review (§144/№822).",
+                "status": "not located in full digital text",
+                "assignment": null
+              },
+              {
+                "number": 827,
+                "context": "Within §147, between №826 and №829.",
+                "status": "not located in extracted OCR",
+                "assignment": null
+              },
+              {
+                "number": 828,
+                "context": "Within §147, between №826 and №829.",
+                "status": "not located in extracted OCR",
+                "assignment": null
+              },
+              {
+                "number": 831,
+                "context": "Between №830 and §149/№832; exact section placement unconfirmed.",
+                "status": "not located in extracted OCR",
+                "assignment": null
+              }
+            ],
+            "ocrExceptions": [
+              {
+                "expected": 827,
+                "ocr": "no matching exercise-heading text in extracted OCR",
+                "resolution": "unresolved",
+                "note": "Gap between №826 and №829; do not invent a task."
+              },
+              {
+                "expected": 828,
+                "ocr": "no matching exercise-heading text in extracted OCR",
+                "resolution": "unresolved",
+                "note": "Gap between №826 and №829; do not invent a task."
+              },
+              {
+                "expected": 831,
+                "ocr": "no matching exercise-heading text in extracted OCR",
+                "resolution": "unresolved",
+                "note": "Gap between №830 and №832; section placement cannot be confirmed."
+              },
+              {
+                "expected": 833,
+                "ocr": "833»",
+                "resolution": "normalized",
+                "note": "Header punctuation/noise normalized; exercise number is legible."
+              },
+              {
+                "expected": 834,
+                "ocr": "834^",
+                "resolution": "normalized",
+                "note": "Header punctuation/noise normalized; final exercise number is legible."
+              }
+            ],
+            "openingReview": {
+              "paragraph": 144,
+              "title": "Русский язык и разделы науки о нём",
+              "page": [
+                344,
+                345
+              ],
+              "numberedExercises": [],
+              "note": "Conceptual questions/table are present, but no №820 or №821 heading is found; do not assign them here."
             }
           }
         ],
         "numberingCoverage": "Указатели внесены для №518–819 и №822–834; №820–821 не локализованы в проверенной OCR-копии.",
         "unresolvedNumbers": [
           820,
-          821
+          821,
+          827,
+          828,
+          831
         ],
-        "note": "В начале исторической части 6 класса вводный материал на с.211–212 содержит №518–520; №519 OCR ошибочно распознаёт как «619». §§86–90 повторения IV–V классов занимают с.213–220 и упражнения №521–540. Причастие §§91–105 (с.221–258) размечено по параграфам и упражнениям №541–615; отдельное повторение на с.259 — №616–619. Остальные главы пока имеют групповые диапазоны. №820–821 остаются не обнаруженными в конце тома. Деепричастие §§106–111 разнесено по параграфам: №620–639; отдельное повторение на с.270 — №640–643. Повреждённые маркеры №621, №622, №634, №640 и №643 отмечены отдельно. Наречие §§112–123 разнесено по параграфам: основные локаторы №644–710; отдельное повторение на с.299–300 — №712–715. №711 не удалось подтвердить по OCR между диктантом №710 и блоком повторения; номер не назначен предположительно. Раздел «Предлог» §§124–128 распределён по пяти параграфам: №717–737. Вводный материал №716 перед §124 вынесен отдельно; заключительный диктант №738 на с.310 также выделен отдельно. №726, №731 и №737 имеют OCR-оговорки. Союз §§129–135 разнесён по параграфам: основные упражнения №739–763. Отдельное повторение сведений о предлогах и союзах на с.323–324 содержит №764–768. OCR-оговорки сохранены для №742, 746, 748–749, 751–753, 756–757, 759, 761, 763 и 765. Частица §§136–142 распределена по семи параграфам: №769–812. Отдельное повторение на с.340–341 — контрольные вопросы, №813 (сочинение) и №814 (диктант). Структурный раздел заканчивается на с.341; междометие начинается на с.342. OCR-оговорки перечислены отдельно. Междометие §143 уточнено до одного параграфа: упражнения №815–819; глава начинается на с.342 и заканчивается до итогового повторения IV–VI классов.",
+        "note": "В начале исторической части 6 класса вводный материал на с.211–212 содержит №518–520; №519 OCR ошибочно распознаёт как «619». §§86–90 повторения IV–V классов занимают с.213–220 и упражнения №521–540. Причастие §§91–105 (с.221–258) размечено по параграфам и упражнениям №541–615; отдельное повторение на с.259 — №616–619. Остальные главы пока имеют групповые диапазоны. №820–821 остаются не обнаруженными в конце тома. Деепричастие §§106–111 разнесено по параграфам: №620–639; отдельное повторение на с.270 — №640–643. Повреждённые маркеры №621, №622, №634, №640 и №643 отмечены отдельно. Наречие §§112–123 разнесено по параграфам: основные локаторы №644–710; отдельное повторение на с.299–300 — №712–715. №711 не удалось подтвердить по OCR между диктантом №710 и блоком повторения; номер не назначен предположительно. Раздел «Предлог» §§124–128 распределён по пяти параграфам: №717–737. Вводный материал №716 перед §124 вынесен отдельно; заключительный диктант №738 на с.310 также выделен отдельно. №726, №731 и №737 имеют OCR-оговорки. Союз §§129–135 разнесён по параграфам: основные упражнения №739–763. Отдельное повторение сведений о предлогах и союзах на с.323–324 содержит №764–768. OCR-оговорки сохранены для №742, 746, 748–749, 751–753, 756–757, 759, 761, 763 и 765. Частица §§136–142 распределена по семи параграфам: №769–812. Отдельное повторение на с.340–341 — контрольные вопросы, №813 (сочинение) и №814 (диктант). Структурный раздел заканчивается на с.341; междометие начинается на с.342. OCR-оговорки перечислены отдельно. Междометие §143 уточнено до одного параграфа: упражнения №815–819; глава начинается на с.342 и заканчивается до итогового повторения IV–VI классов. Итоговое повторение §§144–150 разнесено по семи параграфам: №822–834; §144 содержит концептуальные вопросы без найденного номерного задания. №820–821 не обнаружены между №819 и №822; №827–828 не восстановлены между №826 и №829; №831 не восстановлен между №830 и №832. Все пять номеров оставлены без назначения и внесены в unresolved audit.",
         "ocrExceptions": [
           {
             "expected": 519,
@@ -3937,8 +4115,8 @@
           "note": "№820–821 не найдены в доступной полной цифровой копии между №819 и №822. Не добавлять их как задания и не назначать темам без другого подтверждения."
         },
         "nextAudit": {
-          "focus": "grade-6-final-review-exercise-subsections-1974",
-          "description": "Завершить итоговое повторение §§144–150 на страницах 344–352: разнести №822–834 по тематическим параграфам, проверить неотмеченные OCR позиции №820–821, 827–828 и 831, не приписывая их наугад. Завершить индекс, карту программы и реестр источников."
+          "focus": "complete-source-1974-volume-index",
+          "description": "Индексирование этого тома завершено по всем основным главам и итоговым разделам. Открыты только проверочные лакуны нумерации/OCR: в 5 классе №76, №226, №305, №435, №437, №445; в 6 классе №711, №820–821, №827–828, №831. Не создавать по ним заданий до визуальной сверки с оригинальными страницами/экземпляром."
         },
         "gerundSubsectionRanges": [
           {
@@ -4828,6 +5006,167 @@
             "alignment": "direct",
             "confidence": "№815–819 are individually visible in the source; the chapter continues across pp.342–344 and ends before the IV–VI review begins"
           }
+        ],
+        "finalReviewSubsections": [
+          {
+            "paragraph": 144,
+            "title": "Русский язык и разделы науки о нём",
+            "pages": [
+              344,
+              345
+            ],
+            "exercises": [],
+            "alignment": "review-only",
+            "confidence": "Conceptual review questions and a table; no numbered exercise located under §144. The sequence gap №820–821 between §143 and №822 remains unresolved."
+          },
+          {
+            "paragraph": 145,
+            "title": "Фонетика. Графика",
+            "pages": [
+              345,
+              346
+            ],
+            "exercises": [
+              822,
+              822
+            ],
+            "alignment": "direct",
+            "confidence": "№822 directly visible under the phonetics/graphics review; exercise continues onto the following page"
+          },
+          {
+            "paragraph": 146,
+            "title": "Лексика. Фразеология",
+            "pages": [
+              346,
+              347
+            ],
+            "exercises": [
+              823,
+              824
+            ],
+            "alignment": "direct",
+            "confidence": "№823 and №824 directly visible in the lexical and phraseological review"
+          },
+          {
+            "paragraph": 147,
+            "title": "Словообразование",
+            "pages": [
+              347,
+              349
+            ],
+            "exercises": [
+              825,
+              829
+            ],
+            "alignment": "partial",
+            "confidence": "№825, №826 and №829 visible; markers №827–828 not recovered between №826 and №829, left unassigned"
+          },
+          {
+            "paragraph": 148,
+            "title": "Морфология",
+            "pages": [
+              349,
+              350
+            ],
+            "exercises": [
+              830,
+              830
+            ],
+            "alignment": "partial",
+            "confidence": "№830 directly visible; №831 not recovered between №830 and the next section №149/№832, left unassigned"
+          },
+          {
+            "paragraph": 149,
+            "title": "Синтаксис. Пунктуация",
+            "pages": [
+              350,
+              351
+            ],
+            "exercises": [
+              832,
+              832
+            ],
+            "alignment": "direct",
+            "confidence": "§149 and №832 directly visible on p.351; no exercise №831 marker located"
+          },
+          {
+            "paragraph": 150,
+            "title": "Орфография",
+            "pages": [
+              352,
+              352
+            ],
+            "exercises": [
+              833,
+              834
+            ],
+            "alignment": "direct",
+            "confidence": "№833 and final №834 directly visible in the orthography review"
+          }
+        ],
+        "finalReviewUnresolvedNumbers": [
+          {
+            "number": 820,
+            "context": "Between the end of §143 (№819) and the beginning of the IV–VI review (§144/№822).",
+            "status": "not located in full digital text",
+            "assignment": null
+          },
+          {
+            "number": 821,
+            "context": "Between the end of §143 (№819) and the beginning of the IV–VI review (§144/№822).",
+            "status": "not located in full digital text",
+            "assignment": null
+          },
+          {
+            "number": 827,
+            "context": "Within §147, between №826 and №829.",
+            "status": "not located in extracted OCR",
+            "assignment": null
+          },
+          {
+            "number": 828,
+            "context": "Within §147, between №826 and №829.",
+            "status": "not located in extracted OCR",
+            "assignment": null
+          },
+          {
+            "number": 831,
+            "context": "Between №830 and §149/№832; exact section placement unconfirmed.",
+            "status": "not located in extracted OCR",
+            "assignment": null
+          }
+        ],
+        "finalReviewOcrExceptions": [
+          {
+            "expected": 827,
+            "ocr": "no matching exercise-heading text in extracted OCR",
+            "resolution": "unresolved",
+            "note": "Gap between №826 and №829; do not invent a task."
+          },
+          {
+            "expected": 828,
+            "ocr": "no matching exercise-heading text in extracted OCR",
+            "resolution": "unresolved",
+            "note": "Gap between №826 and №829; do not invent a task."
+          },
+          {
+            "expected": 831,
+            "ocr": "no matching exercise-heading text in extracted OCR",
+            "resolution": "unresolved",
+            "note": "Gap between №830 and №832; section placement cannot be confirmed."
+          },
+          {
+            "expected": 833,
+            "ocr": "833»",
+            "resolution": "normalized",
+            "note": "Header punctuation/noise normalized; exercise number is legible."
+          },
+          {
+            "expected": 834,
+            "ocr": "834^",
+            "resolution": "normalized",
+            "note": "Header punctuation/noise normalized; final exercise number is legible."
+          }
         ]
       },
       "numberingCoverage": "В 5 классе групповые диапазоны №1–517; подробная разбивка по параграфам для лексики, словообразования, существительного и прилагательного. Не локализованы №76, №226 и №305. В 6 классе указатели №518–819 и №822–834; №820–821 не найдены.",
@@ -4840,11 +5179,11 @@
         445
       ],
       "nextAudit": {
-        "focus": "grade-6-final-review-exercise-subsections-1974",
-        "description": "Завершить итоговое повторение §§144–150 на страницах 344–352: разнести №822–834 по тематическим параграфам, проверить неотмеченные OCR позиции №820–821, 827–828 и 831, не приписывая их наугад. Завершить индекс, карту программы и реестр источников."
+        "focus": "complete-source-1974-volume-index",
+        "description": "Индексирование этого тома завершено по всем основным главам и итоговым разделам. Открыты только проверочные лакуны нумерации/OCR: в 5 классе №76, №226, №305, №435, №437, №445; в 6 классе №711, №820–821, №827–828, №831. Не создавать по ним заданий до визуальной сверки с оригинальными страницами/экземпляром."
       }
     },
-    "completionNote": "Для исторической части 5 класса подробно размечены лексика §§9–13, словообразование §§14–23, существительное §§24–37, прилагательное §§38–51 и числительное §§52–60. Глава числительного: №311–357 распределены по параграфам §§52–60; отдельное повторение на с.147 — №355–357. Маркеры №311, 318, 321, 328–330, 336–338, 341, 347 и 351 имеют OCR-оговорки и требуют визуальной сверки; сомнительные позиции оставлены как последовательностные навигационные локаторы. В предыдущих главах остаются неразрешённые №76, №226 и №305. Для 6 класса сохранены групповые диапазоны №518–819 и №822–834 с лакуной №820–821. Условия упражнений и правила не перепечатывались. Глава местоимения §§61–70: упражнения №358–416 распределены по десяти параграфам; отдельное повторение на с.172 — №417–420. OCR-маркеры №359, 364, 377, 383, 388, 391, 397–398, 400, 402, 404, 406, 408, 411, 414 и 418 требуют визуальной сверки. Историческая часть книги 5 класса маршрутизируется в современный 6 класс. Последняя крупная глава исторической части 5 класса — глагол §§71–81, страницы 173–199: упражнения №421–491 разнесены по параграфам. Итоговое повторение по глаголу на с.199–200 содержит №492–495 и вынесено отдельно. Номера №435, №437, №445 не подтверждены доступным OCR и оставлены неразрешёнными; №451, №481, №482, №487, №490 и №493 имеют отдельные оговорки OCR. Таким образом, все крупные разделы исторической части 5 класса имеют детализацию до параграфов, но несколько локаторов всё ещё требуют просмотра скана. В исторической части 6 класса уточнено начало: вводный материал содержит №518–520; повторение §§86–90 начинается только с №521 и заканчивается №540 (с.213–220). Причастие §§91–105: №541–615 распределены по 15 параграфам, а отдельное повторение на с.259 включает №616–619. Повреждённые и отсутствующие OCR-маркеры вынесены в отдельные списки; они не используются для сочинения или восстановления текстов заданий. Деепричастие §§106–111: упражнения №620–639 распределены по шести параграфам, итоговое повторение на с.270 включает №640–643. Раздел маршрутизирован в современный 7 класс. OCR-оговорки №621, №622, №634, №640 и №643 сохранены отдельно. Наречие §§112–123 размечено по 12 параграфам: упражнения №644–710 распределены по разделам, отдельное повторение на с.299–300 включает №712–715. №711 не подтверждён доступным OCR и оставлен открытым. Раздел маршрутизирован в современный 7 класс; текст упражнений не перепечатывался. Предлог §§124–128 размечен по пяти параграфам: №717–737. Вводное задание №716 перед §124 выделено отдельно; заключительный диктант №738 на с.310 вынесен в отдельный блок. OCR-оговорки для №726, №731 и №737 сохранены отдельно. Раздел маршрутизирован в современный 7 класс. Союз §§129–135 детализирован по семи параграфам: упражнения №739–763. Повторение сведений о предлогах и союзах на с.323–324 содержит №764–768 и вынесено отдельно. Нечитаемые OCR-маркеры перечислены как sequence locators; тексты упражнений не перепечатывались. Раздел направлен в современный 7 класс. Частица §§136–142 детализирована до семи параграфов: упражнения №769–812. Отдельное повторение на с.340–341 включает контрольные вопросы, №813 (сочинение) и №814 (диктант). Глава заканчивается на с.341, следующий раздел «Междометие» начинается на с.342. OCR-маркеры отмечены отдельно; условия упражнений не перепечатывались. Междометие §143: упражнения №815–819 подтверждены по каждому заголовку; страницы 342–344. Следующий и последний блок тома — итоговое повторение §§144–150, №822–834; номера №820–821 остаются не найденными в тексте, дополнительные OCR-разрывы проверяются отдельно."
+    "completionNote": "Для исторической части 5 класса подробно размечены лексика §§9–13, словообразование §§14–23, существительное §§24–37, прилагательное §§38–51 и числительное §§52–60. Глава числительного: №311–357 распределены по параграфам §§52–60; отдельное повторение на с.147 — №355–357. Маркеры №311, 318, 321, 328–330, 336–338, 341, 347 и 351 имеют OCR-оговорки и требуют визуальной сверки; сомнительные позиции оставлены как последовательностные навигационные локаторы. В предыдущих главах остаются неразрешённые №76, №226 и №305. Для 6 класса сохранены групповые диапазоны №518–819 и №822–834 с лакуной №820–821. Условия упражнений и правила не перепечатывались. Глава местоимения §§61–70: упражнения №358–416 распределены по десяти параграфам; отдельное повторение на с.172 — №417–420. OCR-маркеры №359, 364, 377, 383, 388, 391, 397–398, 400, 402, 404, 406, 408, 411, 414 и 418 требуют визуальной сверки. Историческая часть книги 5 класса маршрутизируется в современный 6 класс. Последняя крупная глава исторической части 5 класса — глагол §§71–81, страницы 173–199: упражнения №421–491 разнесены по параграфам. Итоговое повторение по глаголу на с.199–200 содержит №492–495 и вынесено отдельно. Номера №435, №437, №445 не подтверждены доступным OCR и оставлены неразрешёнными; №451, №481, №482, №487, №490 и №493 имеют отдельные оговорки OCR. Таким образом, все крупные разделы исторической части 5 класса имеют детализацию до параграфов, но несколько локаторов всё ещё требуют просмотра скана. В исторической части 6 класса уточнено начало: вводный материал содержит №518–520; повторение §§86–90 начинается только с №521 и заканчивается №540 (с.213–220). Причастие §§91–105: №541–615 распределены по 15 параграфам, а отдельное повторение на с.259 включает №616–619. Повреждённые и отсутствующие OCR-маркеры вынесены в отдельные списки; они не используются для сочинения или восстановления текстов заданий. Деепричастие §§106–111: упражнения №620–639 распределены по шести параграфам, итоговое повторение на с.270 включает №640–643. Раздел маршрутизирован в современный 7 класс. OCR-оговорки №621, №622, №634, №640 и №643 сохранены отдельно. Наречие §§112–123 размечено по 12 параграфам: упражнения №644–710 распределены по разделам, отдельное повторение на с.299–300 включает №712–715. №711 не подтверждён доступным OCR и оставлен открытым. Раздел маршрутизирован в современный 7 класс; текст упражнений не перепечатывался. Предлог §§124–128 размечен по пяти параграфам: №717–737. Вводное задание №716 перед §124 выделено отдельно; заключительный диктант №738 на с.310 вынесен в отдельный блок. OCR-оговорки для №726, №731 и №737 сохранены отдельно. Раздел маршрутизирован в современный 7 класс. Союз §§129–135 детализирован по семи параграфам: упражнения №739–763. Повторение сведений о предлогах и союзах на с.323–324 содержит №764–768 и вынесено отдельно. Нечитаемые OCR-маркеры перечислены как sequence locators; тексты упражнений не перепечатывались. Раздел направлен в современный 7 класс. Частица §§136–142 детализирована до семи параграфов: упражнения №769–812. Отдельное повторение на с.340–341 включает контрольные вопросы, №813 (сочинение) и №814 (диктант). Глава заканчивается на с.341, следующий раздел «Междометие» начинается на с.342. OCR-маркеры отмечены отдельно; условия упражнений не перепечатывались. Междометие §143: упражнения №815–819 подтверждены по каждому заголовку; страницы 342–344. Следующий и последний блок тома — итоговое повторение §§144–150, №822–834; номера №820–821 остаются не найденными в тексте, дополнительные OCR-разрывы проверяются отдельно. Итоговое повторение IV–VI классов §§144–150 (с.344–352) размечено по семи параграфам: №822–834. §144 содержит вопросы и таблицу без найденного номерного упражнения. Номера №820–821, №827–828 и №831 не найдены в доступном OCR/тексте и не назначены параграфам предположительно. Таким образом, весь том 1974 года охвачен индексом, картой соответствия тематическому плану и реестром; открытые позиции нумерации сохранены для отдельной визуальной проверки."
   },
   "structure": {
     "contentsSource": "Оглавление полного цифрового экземпляра (печатные страницы 380–383) сверено с печатными номерами страниц и структурой текста; титульные данные проверены отдельно.",
@@ -9472,7 +9811,7 @@
           },
           {
             "title": "Повторение и обобщение пройденного в IV–VI классах",
-            "pageStart": 345,
+            "pageStart": 344,
             "pageEnd": 352,
             "paragraphRange": [
               144,
@@ -9481,31 +9820,235 @@
             "topics": [
               {
                 "title": "Русский язык и разделы науки о нём",
-                "pageStart": 345
+                "pageStart": 344,
+                "pageEnd": 345,
+                "paragraph": 144,
+                "exerciseRange": []
               },
               {
                 "title": "Фонетика. Графика",
-                "pageStart": 345
+                "pageStart": 345,
+                "pageEnd": 346,
+                "paragraph": 145,
+                "exerciseRange": [
+                  822,
+                  822
+                ]
               },
               {
                 "title": "Лексика. Фразеология",
-                "pageStart": 346
+                "pageStart": 346,
+                "pageEnd": 347,
+                "paragraph": 146,
+                "exerciseRange": [
+                  823,
+                  824
+                ]
               },
               {
                 "title": "Словообразование",
-                "pageStart": 347
+                "pageStart": 347,
+                "pageEnd": 349,
+                "paragraph": 147,
+                "exerciseRange": [
+                  825,
+                  829
+                ]
               },
               {
                 "title": "Морфология",
-                "pageStart": 349
+                "pageStart": 349,
+                "pageEnd": 350,
+                "paragraph": 148,
+                "exerciseRange": [
+                  830,
+                  830
+                ]
               },
               {
                 "title": "Синтаксис. Пунктуация",
-                "pageStart": 351
+                "pageStart": 350,
+                "pageEnd": 351,
+                "paragraph": 149,
+                "exerciseRange": [
+                  832,
+                  832
+                ]
               },
               {
                 "title": "Орфография",
-                "pageStart": 352
+                "pageStart": 352,
+                "pageEnd": 352,
+                "paragraph": 150,
+                "exerciseRange": [
+                  833,
+                  834
+                ]
+              }
+            ],
+            "exerciseRange": [
+              822,
+              834
+            ],
+            "exerciseRangeBreakdown": [
+              {
+                "paragraph": 144,
+                "title": "Русский язык и разделы науки о нём",
+                "pages": [
+                  344,
+                  345
+                ],
+                "exercises": [],
+                "alignment": "review-only",
+                "confidence": "Conceptual review questions and a table; no numbered exercise located under §144. The sequence gap №820–821 between §143 and №822 remains unresolved."
+              },
+              {
+                "paragraph": 145,
+                "title": "Фонетика. Графика",
+                "pages": [
+                  345,
+                  346
+                ],
+                "exercises": [
+                  822,
+                  822
+                ],
+                "alignment": "direct",
+                "confidence": "№822 directly visible under the phonetics/graphics review; exercise continues onto the following page"
+              },
+              {
+                "paragraph": 146,
+                "title": "Лексика. Фразеология",
+                "pages": [
+                  346,
+                  347
+                ],
+                "exercises": [
+                  823,
+                  824
+                ],
+                "alignment": "direct",
+                "confidence": "№823 and №824 directly visible in the lexical and phraseological review"
+              },
+              {
+                "paragraph": 147,
+                "title": "Словообразование",
+                "pages": [
+                  347,
+                  349
+                ],
+                "exercises": [
+                  825,
+                  829
+                ],
+                "alignment": "partial",
+                "confidence": "№825, №826 and №829 visible; markers №827–828 not recovered between №826 and №829, left unassigned"
+              },
+              {
+                "paragraph": 148,
+                "title": "Морфология",
+                "pages": [
+                  349,
+                  350
+                ],
+                "exercises": [
+                  830,
+                  830
+                ],
+                "alignment": "partial",
+                "confidence": "№830 directly visible; №831 not recovered between №830 and the next section №149/№832, left unassigned"
+              },
+              {
+                "paragraph": 149,
+                "title": "Синтаксис. Пунктуация",
+                "pages": [
+                  350,
+                  351
+                ],
+                "exercises": [
+                  832,
+                  832
+                ],
+                "alignment": "direct",
+                "confidence": "§149 and №832 directly visible on p.351; no exercise №831 marker located"
+              },
+              {
+                "paragraph": 150,
+                "title": "Орфография",
+                "pages": [
+                  352,
+                  352
+                ],
+                "exercises": [
+                  833,
+                  834
+                ],
+                "alignment": "direct",
+                "confidence": "№833 and final №834 directly visible in the orthography review"
+              }
+            ],
+            "unresolvedExerciseNumbers": [
+              {
+                "number": 820,
+                "context": "Between the end of §143 (№819) and the beginning of the IV–VI review (§144/№822).",
+                "status": "not located in full digital text",
+                "assignment": null
+              },
+              {
+                "number": 821,
+                "context": "Between the end of §143 (№819) and the beginning of the IV–VI review (§144/№822).",
+                "status": "not located in full digital text",
+                "assignment": null
+              },
+              {
+                "number": 827,
+                "context": "Within §147, between №826 and №829.",
+                "status": "not located in extracted OCR",
+                "assignment": null
+              },
+              {
+                "number": 828,
+                "context": "Within §147, between №826 and №829.",
+                "status": "not located in extracted OCR",
+                "assignment": null
+              },
+              {
+                "number": 831,
+                "context": "Between №830 and §149/№832; exact section placement unconfirmed.",
+                "status": "not located in extracted OCR",
+                "assignment": null
+              }
+            ],
+            "ocrExceptions": [
+              {
+                "expected": 827,
+                "ocr": "no matching exercise-heading text in extracted OCR",
+                "resolution": "unresolved",
+                "note": "Gap between №826 and №829; do not invent a task."
+              },
+              {
+                "expected": 828,
+                "ocr": "no matching exercise-heading text in extracted OCR",
+                "resolution": "unresolved",
+                "note": "Gap between №826 and №829; do not invent a task."
+              },
+              {
+                "expected": 831,
+                "ocr": "no matching exercise-heading text in extracted OCR",
+                "resolution": "unresolved",
+                "note": "Gap between №830 and №832; section placement cannot be confirmed."
+              },
+              {
+                "expected": 833,
+                "ocr": "833»",
+                "resolution": "normalized",
+                "note": "Header punctuation/noise normalized; exercise number is legible."
+              },
+              {
+                "expected": 834,
+                "ocr": "834^",
+                "resolution": "normalized",
+                "note": "Header punctuation/noise normalized; final exercise number is legible."
               }
             ]
           }
