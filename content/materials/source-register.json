@@ -323,7 +323,7 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1990-baranov-grade-09.json",
       "mappingCount": 15,
       "rightsStatus": "unknown",
-      "transferStatus": "full-table-of-contents-indexed-exercise-locators-partial",
+      "transferStatus": "toc-major-exercise-ranges-and-subordinate-clause-subtopic-page-mapping-indexed",
       "exerciseAudit": {
         "status": "main-and-review-ranges-indexed",
         "overallRange": [
@@ -334,7 +334,128 @@
           136,
           137
         ],
-        "sectionCount": 16
+        "sectionCount": 16,
+        "sectionDetail": {
+          "sections6to8": {
+            "targetGrade": 9,
+            "targetTopicNumber": 9,
+            "sectionExerciseRanges": [
+              [
+                45,
+                48
+              ],
+              [
+                49,
+                64
+              ],
+              [
+                65,
+                129
+              ]
+            ],
+            "subtopics": [
+              {
+                "order": 1,
+                "title": "Придаточные образа действия и степени",
+                "pageStart": 32,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 2,
+                "title": "Придаточные места",
+                "pageStart": 36,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 3,
+                "title": "Придаточные времени",
+                "pageStart": 37,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 4,
+                "title": "Придаточные условия",
+                "pageStart": 41,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 5,
+                "title": "Придаточные причины",
+                "pageStart": 42,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 6,
+                "title": "Придаточные цели",
+                "pageStart": 43,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 7,
+                "title": "Придаточные сравнительные",
+                "pageStart": 44,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 8,
+                "title": "Придаточные уступительные",
+                "pageStart": 46,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 9,
+                "title": "Придаточные следствия",
+                "pageStart": 49,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              }
+            ]
+          },
+          "section9": {
+            "range": [
+              130,
+              135
+            ],
+            "status": "directly-verified",
+            "targetTopicNumber": 10
+          }
+        },
+        "note": " §§6–8 дополнены девятью тематико-страничными якорями для обстоятельственных придаточных; номера упражнений по подтипам не дробились."
       }
     }
   ],
