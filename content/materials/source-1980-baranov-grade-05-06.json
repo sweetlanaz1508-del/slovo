@@ -28,7 +28,7 @@
     "editionNote": "На титульных данных указано: 7-е переработанное издание. На обороте титульного листа стоят © издательства «Просвещение», 1974, и © 1980, с изменениями. Это самостоятельное издание; пагинация, параграфы и номера упражнений не совпадают с книгой 1974 года."
   },
   "transfer": {
-    "status": "grade-05-opening-review-lexis-word-formation-noun-and-adjective-subsections-indexed-grade-06-major-ranges-indexed",
+    "status": "grade-05-opening-review-lexis-word-formation-noun-adjective-and-numeral-subsections-indexed-grade-06-major-ranges-indexed",
     "scope": "Перенесена структура оглавления двух классов с печатными страницами, разделами и проверенными номерами параграфов в опорных точках. Зафиксированы отдельные локаторы упражнений 5-го класса и переход к 6-му классу. Дословные тексты правил, условий упражнений, диктантов и ответы не перепечатывались.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -36,11 +36,11 @@
     "note": "Публичный GitHub не используется для массовой перепечатки учебника без подтверждённого разрешения правообладателя. В индексе размещены библиографические сведения, названия разделов, страницы, номера параграфов и навигационные номера упражнений.",
     "generatedExercises": false,
     "inventedRules": false,
-    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163, упражнения №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход. Для издания 1980 года уточнено начало разделения: §9 «Стили речи» (с.18, №39–41) отделён от повторения IV класса, которое заканчивается №38. Лексический блок относится к §§10–14 и детализирован: §10 №42–51, §11 №52–60, §12 №61–65, §13 №66–72, §14 №73–82. Тексты упражнений не перепечатывались. Словообразование и орфография §§15–26 детализированы: №83–156 распределены по 12 параграфам. Отдельный блок повторения «Контрольные вопросы и задания» содержит №157–166 и не включён в §26. В особенности §26 заканчивается №156, после которого в книге явно начинается повторение. Тематические блоки сопоставлены с отдельными кодами RU5-MORPH и RU5-REVIEW-02. Имя существительное §§27–39 детализировано: №167–238 распределены по 13 параграфам; самостоятельное повторение после §39 включает контрольные вопросы и задания №239–245. Тексты упражнений не перепечатывались, сохранены только проверенные ссылки на оригинал. Имя прилагательное §§40–51 в издании 1980 года разнесено по 12 параграфам: №246–317. Самостоятельный блок повторения и обобщения №318–324 вынесен отдельно. Оговорки по OCR сохранены для §§48–49 и границы повторения; условия упражнений, правила и ответы не перепечатывались.",
+    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163, упражнения №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход. Для издания 1980 года уточнено начало разделения: §9 «Стили речи» (с.18, №39–41) отделён от повторения IV класса, которое заканчивается №38. Лексический блок относится к §§10–14 и детализирован: §10 №42–51, §11 №52–60, §12 №61–65, §13 №66–72, §14 №73–82. Тексты упражнений не перепечатывались. Словообразование и орфография §§15–26 детализированы: №83–156 распределены по 12 параграфам. Отдельный блок повторения «Контрольные вопросы и задания» содержит №157–166 и не включён в §26. В особенности §26 заканчивается №156, после которого в книге явно начинается повторение. Тематические блоки сопоставлены с отдельными кодами RU5-MORPH и RU5-REVIEW-02. Имя существительное §§27–39 детализировано: №167–238 распределены по 13 параграфам; самостоятельное повторение после §39 включает контрольные вопросы и задания №239–245. Тексты упражнений не перепечатывались, сохранены только проверенные ссылки на оригинал. Имя прилагательное §§40–51 в издании 1980 года разнесено по 12 параграфам: №246–317. Самостоятельный блок повторения и обобщения №318–324 вынесен отдельно. Оговорки по OCR сохранены для §§48–49 и границы повторения; условия упражнений, правила и ответы не перепечатывались. Имя числительное §§52–60 издания 1980 года детализировано по девяти параграфам: №325–376. Последовательность упражнений распределена по заголовкам §52–§60, №376 непосредственно предшествует §61 «Местоимение». Оговорки OCR для №335, №360, №366, №370 и №371 сохранены; тексты упражнений не перепечатывались.",
     "exerciseInventory": {
       "status": "grade-05-and-grade-06-major-ranges-indexed",
       "grade5": {
-        "status": "grade-05-opening-review-lexis-word-formation-noun-and-adjective-subsections-indexed",
+        "status": "grade-05-opening-review-lexis-word-formation-noun-adjective-and-numeral-subsections-indexed",
         "observedOverallRange": [
           1,
           547
@@ -981,7 +981,202 @@
               325,
               376
             ],
-            "confidence": "first №325 at p125; last №376 before pronoun"
+            "confidence": "§§52–60 split by printed headings; №325–376 are located across nine paragraphs. OCR exceptions are documented and not treated as source text.",
+            "subsectionRanges": [
+              {
+                "paragraph": 52,
+                "title": "Имя числительное как часть речи",
+                "pages": [
+                  125,
+                  126
+                ],
+                "exercises": [
+                  325,
+                  327
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01"
+                ],
+                "confidence": "№325–327 are printed under §52; §53 begins before №328."
+              },
+              {
+                "paragraph": 53,
+                "title": "Простые и составные числительные",
+                "pages": [
+                  127,
+                  127
+                ],
+                "exercises": [
+                  328,
+                  331
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01",
+                  "RU6-MORPH-NUM-02"
+                ],
+                "confidence": "§53 opens with №328; №331 is the last task before §54."
+              },
+              {
+                "paragraph": 54,
+                "title": "Разряды количественных числительных",
+                "pages": [
+                  128,
+                  129
+                ],
+                "exercises": [
+                  332,
+                  333
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01"
+                ],
+                "confidence": "§54 introduces whole, fractional and collective cardinal numerals; exercises №332–333 precede §55."
+              },
+              {
+                "paragraph": 55,
+                "title": "Мягкий знак на конце и в середине числительных",
+                "pages": [
+                  130,
+                  131
+                ],
+                "exercises": [
+                  334,
+                  336
+                ],
+                "alignment": "partial",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-04"
+                ],
+                "confidence": "№334 and №336 are visible in the §55 block; the intervening word-list task is retained as №335 by sequence because its OCR heading is degraded."
+              },
+              {
+                "paragraph": 56,
+                "title": "Числительные, обозначающие целые числа",
+                "pages": [
+                  132,
+                  137
+                ],
+                "exercises": [
+                  337,
+                  347
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01",
+                  "RU6-MORPH-NUM-03",
+                  "RU6-MORPH-NUM-04"
+                ],
+                "confidence": "§56 heading directly precedes №337; №339–346 cover declension of whole numerals, and №347 is the concluding selective retelling before §57."
+              },
+              {
+                "paragraph": 57,
+                "title": "Дробные числительные",
+                "pages": [
+                  138,
+                  139
+                ],
+                "exercises": [
+                  348,
+                  351
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01",
+                  "RU6-MORPH-NUM-03"
+                ],
+                "confidence": "§57 opens before №348; №348–350 cover fractional numerals and №351 is the dictation before §58."
+              },
+              {
+                "paragraph": 58,
+                "title": "Собирательные числительные",
+                "pages": [
+                  139,
+                  140
+                ],
+                "exercises": [
+                  352,
+                  358
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01",
+                  "RU6-MORPH-NUM-03"
+                ],
+                "confidence": "§58 opens before №352; exercises №352–357 develop collective numerals and №358 is the closing dictation before §59."
+              },
+              {
+                "paragraph": 59,
+                "title": "Порядковые числительные",
+                "pages": [
+                  140,
+                  141
+                ],
+                "exercises": [
+                  359,
+                  367
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01",
+                  "RU6-MORPH-NUM-03",
+                  "RU6-MORPH-NUM-04"
+                ],
+                "confidence": "§59 heading directly precedes №359; №365–367 are the closing writing/essay tasks before §60."
+              },
+              {
+                "paragraph": 60,
+                "title": "Морфологический разбор имени числительного",
+                "pages": [
+                  141,
+                  143
+                ],
+                "exercises": [
+                  368,
+                  376
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-05",
+                  "RU6-MORPH-NUM-04"
+                ],
+                "confidence": "§60 begins with the morphological-analysis plan; exercises №368–376 close the chapter before §61 «Местоимение»."
+              }
+            ],
+            "ocrExceptions": [
+              {
+                "expected": 335,
+                "ocr": "exercise heading not recovered between №334 and №336",
+                "resolution": "sequence-restored",
+                "note": "Word-list exercise belongs to the §55 spelling block; keep the locator provisional until visual scan check."
+              },
+              {
+                "expected": 360,
+                "ocr": "one extracted fragment reads «369» while the sequence and adjacent exercise headings require №360",
+                "resolution": "sequence-restored",
+                "note": "Do not renumber the source; retain №360 as the sequence locator and verify the scan if available."
+              },
+              {
+                "expected": 366,
+                "ocr": "heading not recovered in the current OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "№367 explicitly refers to exercises 365 and 366; retain the sequence position without creating or replacing exercise text."
+              },
+              {
+                "expected": 370,
+                "ocr": "heading not recovered in the current OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "The §60 sequence moves from №369 to №372 in the available OCR extract; check the printed page before treating the marker as confirmed."
+              },
+              {
+                "expected": 371,
+                "ocr": "heading not recovered in the current OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "The §60 sequence moves from №369 to №372 in the available OCR extract; check the printed page before treating the marker as confirmed."
+              }
+            ]
           },
           {
             "key": "pronoun",
@@ -1033,7 +1228,7 @@
           }
         ],
         "coverage": "№1–547 distributed contiguously by major source groups, including intro, grade-4 review and final grade-5 review",
-        "note": "Это групповые навигационные диапазоны по разделам. Они не означают, что текст каждого задания загружен или что каждое задание уже назначено каждой подтеме современного тематического плана. Отдельно выделен §9 «Стили речи» (с.18, №39–41); повторение IV класса скорректировано до №4–38. Лексика §§10–14 разнесена по пяти параграфам (№42–82). Словообразование и орфография §§15–26 размечены по каждому параграфу; отдельное итоговое повторение №157–166 вынесено из §26. Подробная разбивка существительного добавлена по 13 параграфам, №167–238; отдельное повторение №239–245 вынесено в самостоятельный блок. Имя прилагательное §§40–51 детализировано: основные упражнения №246–317 распределены по 12 параграфам, отдельное повторение №318–324 выделено самостоятельно. Для §48 и части упражнений §49 оставлены оговорки по OCR-границам; сомнительные диапазоны не перепечатаны и не расширены за пределы следующего подтверждённого номера.",
+        "note": "Это групповые навигационные диапазоны по разделам. Они не означают, что текст каждого задания загружен или что каждое задание уже назначено каждой подтеме современного тематического плана. Отдельно выделен §9 «Стили речи» (с.18, №39–41); повторение IV класса скорректировано до №4–38. Лексика §§10–14 разнесена по пяти параграфам (№42–82). Словообразование и орфография §§15–26 размечены по каждому параграфу; отдельное итоговое повторение №157–166 вынесено из §26. Подробная разбивка существительного добавлена по 13 параграфам, №167–238; отдельное повторение №239–245 вынесено в самостоятельный блок. Имя прилагательное §§40–51 детализировано: основные упражнения №246–317 распределены по 12 параграфам, отдельное повторение №318–324 выделено самостоятельно. Для §48 и части упражнений §49 оставлены оговорки по OCR-границам; сомнительные диапазоны не перепечатаны и не расширены за пределы следующего подтверждённого номера. Имя числительное §§52–60 детализировано: №325–376 распределены по девяти параграфам. В §55 номер №335 восстановлен по последовательности, №360 и №366 имеют отдельные OCR-оговорки, а для №370–371 требуется сверка заголовков на скане. Отдельного блока контрольного повторения между §60 и §61 в источнике не найдено; №376 завершает главу перед местоимением.",
         "nextAudit": {
           "focus": "grade-5-adjective-exercise-subsections-1980",
           "description": "Следующая глава — «Имя прилагательное» §§40–51, страницы 96–124, упражнения №246–324. Разнести упражнения по параграфам; отдельно выделить повторение IV класса и итоговые задания, точно сверить формы степеней сравнения, суффиксы и правописание окончаний."
@@ -1764,6 +1959,201 @@
             ],
             "reason": "The review block starts with the explicit review instruction №318; the final bound is the start of numeral §52 and exercise №325."
           }
+        ],
+        "numeralSubsectionRanges": [
+          {
+            "paragraph": 52,
+            "title": "Имя числительное как часть речи",
+            "pages": [
+              125,
+              126
+            ],
+            "exercises": [
+              325,
+              327
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-NUM-01"
+            ],
+            "confidence": "№325–327 are printed under §52; §53 begins before №328."
+          },
+          {
+            "paragraph": 53,
+            "title": "Простые и составные числительные",
+            "pages": [
+              127,
+              127
+            ],
+            "exercises": [
+              328,
+              331
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-NUM-01",
+              "RU6-MORPH-NUM-02"
+            ],
+            "confidence": "§53 opens with №328; №331 is the last task before §54."
+          },
+          {
+            "paragraph": 54,
+            "title": "Разряды количественных числительных",
+            "pages": [
+              128,
+              129
+            ],
+            "exercises": [
+              332,
+              333
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-NUM-01"
+            ],
+            "confidence": "§54 introduces whole, fractional and collective cardinal numerals; exercises №332–333 precede §55."
+          },
+          {
+            "paragraph": 55,
+            "title": "Мягкий знак на конце и в середине числительных",
+            "pages": [
+              130,
+              131
+            ],
+            "exercises": [
+              334,
+              336
+            ],
+            "alignment": "partial",
+            "unitCodes": [
+              "RU6-MORPH-NUM-04"
+            ],
+            "confidence": "№334 and №336 are visible in the §55 block; the intervening word-list task is retained as №335 by sequence because its OCR heading is degraded."
+          },
+          {
+            "paragraph": 56,
+            "title": "Числительные, обозначающие целые числа",
+            "pages": [
+              132,
+              137
+            ],
+            "exercises": [
+              337,
+              347
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-NUM-01",
+              "RU6-MORPH-NUM-03",
+              "RU6-MORPH-NUM-04"
+            ],
+            "confidence": "§56 heading directly precedes №337; №339–346 cover declension of whole numerals, and №347 is the concluding selective retelling before §57."
+          },
+          {
+            "paragraph": 57,
+            "title": "Дробные числительные",
+            "pages": [
+              138,
+              139
+            ],
+            "exercises": [
+              348,
+              351
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-NUM-01",
+              "RU6-MORPH-NUM-03"
+            ],
+            "confidence": "§57 opens before №348; №348–350 cover fractional numerals and №351 is the dictation before §58."
+          },
+          {
+            "paragraph": 58,
+            "title": "Собирательные числительные",
+            "pages": [
+              139,
+              140
+            ],
+            "exercises": [
+              352,
+              358
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-NUM-01",
+              "RU6-MORPH-NUM-03"
+            ],
+            "confidence": "§58 opens before №352; exercises №352–357 develop collective numerals and №358 is the closing dictation before §59."
+          },
+          {
+            "paragraph": 59,
+            "title": "Порядковые числительные",
+            "pages": [
+              140,
+              141
+            ],
+            "exercises": [
+              359,
+              367
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-NUM-01",
+              "RU6-MORPH-NUM-03",
+              "RU6-MORPH-NUM-04"
+            ],
+            "confidence": "§59 heading directly precedes №359; №365–367 are the closing writing/essay tasks before §60."
+          },
+          {
+            "paragraph": 60,
+            "title": "Морфологический разбор имени числительного",
+            "pages": [
+              141,
+              143
+            ],
+            "exercises": [
+              368,
+              376
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-NUM-05",
+              "RU6-MORPH-NUM-04"
+            ],
+            "confidence": "§60 begins with the morphological-analysis plan; exercises №368–376 close the chapter before §61 «Местоимение»."
+          }
+        ],
+        "numeralOcrExceptions": [
+          {
+            "expected": 335,
+            "ocr": "exercise heading not recovered between №334 and №336",
+            "resolution": "sequence-restored",
+            "note": "Word-list exercise belongs to the §55 spelling block; keep the locator provisional until visual scan check."
+          },
+          {
+            "expected": 360,
+            "ocr": "one extracted fragment reads «369» while the sequence and adjacent exercise headings require №360",
+            "resolution": "sequence-restored",
+            "note": "Do not renumber the source; retain №360 as the sequence locator and verify the scan if available."
+          },
+          {
+            "expected": 366,
+            "ocr": "heading not recovered in the current OCR excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "№367 explicitly refers to exercises 365 and 366; retain the sequence position without creating or replacing exercise text."
+          },
+          {
+            "expected": 370,
+            "ocr": "heading not recovered in the current OCR excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "The §60 sequence moves from №369 to №372 in the available OCR extract; check the printed page before treating the marker as confirmed."
+          },
+          {
+            "expected": 371,
+            "ocr": "heading not recovered in the current OCR excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "The §60 sequence moves from №369 to №372 in the available OCR extract; check the printed page before treating the marker as confirmed."
+          }
         ]
       },
       "grade6": {
@@ -2021,8 +2411,8 @@
         ]
       },
       "nextAudit": {
-        "focus": "grade-5-numeral-exercise-subsections-1980",
-        "description": "Следующая глава — «Имя числительное» §§52–60, страницы 125–143, упражнения №325–376. Разнести упражнения по параграфам; отдельно выделить повторение и сверить границы каждого параграфа, не перепечатывая условия."
+        "focus": "grade-5-pronoun-exercise-subsections-1980",
+        "description": "Следующая глава — «Местоимение» §§61–71, страницы 144–169, упражнения №377–444. Разнести упражнения по параграфам, отдельно отметить повторительные и заключительные задания, сохранить OCR-оговорки и маршрутизировать тему по современному плану 6 класса."
       }
     }
   },
@@ -3379,46 +3769,299 @@
               52,
               60
             ],
-            "paragraphRangeConfidence": "§52 подтверждён текстом; §61 — начало местоимения.",
+            "paragraphRangeConfidence": "All nine section headings (§§52–60) are present in the OCR copy; exercise transitions are mapped to the next printed section heading. A few individual markers remain OCR-degraded.",
             "topics": [
               {
                 "title": "Имя числительное как часть речи",
-                "pageStart": 125
+                "paragraph": 52,
+                "pageStart": 125,
+                "pageEnd": 126,
+                "exerciseRange": [
+                  325,
+                  327
+                ]
               },
               {
-                "title": "Простые, сложные и составные числительные",
-                "pageStart": 127
+                "title": "Простые и составные числительные",
+                "paragraph": 53,
+                "pageStart": 127,
+                "pageEnd": 127,
+                "exerciseRange": [
+                  328,
+                  331
+                ]
               },
               {
-                "title": "Количественные и порядковые числительные",
-                "pageStart": 127
+                "title": "Разряды количественных числительных",
+                "paragraph": 54,
+                "pageStart": 128,
+                "pageEnd": 129,
+                "exerciseRange": [
+                  332,
+                  333
+                ]
               },
               {
-                "title": "Дробные и собирательные числительные",
-                "pageStart": 128
+                "title": "Мягкий знак на конце и в середине числительных",
+                "paragraph": 55,
+                "pageStart": 130,
+                "pageEnd": 131,
+                "exerciseRange": [
+                  334,
+                  336
+                ]
               },
               {
-                "title": "Мягкий знак в середине числительных",
-                "pageStart": 130
+                "title": "Числительные, обозначающие целые числа",
+                "paragraph": 56,
+                "pageStart": 132,
+                "pageEnd": 137,
+                "exerciseRange": [
+                  337,
+                  347
+                ]
               },
               {
-                "title": "Буква и в окончаниях количественных числительных от 11 до 19",
-                "pageStart": 132
+                "title": "Дробные числительные",
+                "paragraph": 57,
+                "pageStart": 138,
+                "pageEnd": 139,
+                "exerciseRange": [
+                  348,
+                  351
+                ]
               },
               {
-                "title": "Склонение и правописание числительных",
-                "pageStart": 134
+                "title": "Собирательные числительные",
+                "paragraph": 58,
+                "pageStart": 139,
+                "pageEnd": 140,
+                "exerciseRange": [
+                  352,
+                  358
+                ]
               },
               {
-                "title": "Морфологический разбор числительного",
-                "pageStart": 141
+                "title": "Порядковые числительные",
+                "paragraph": 59,
+                "pageStart": 140,
+                "pageEnd": 141,
+                "exerciseRange": [
+                  359,
+                  367
+                ]
+              },
+              {
+                "title": "Морфологический разбор имени числительного",
+                "paragraph": 60,
+                "pageStart": 141,
+                "pageEnd": 143,
+                "exerciseRange": [
+                  368,
+                  376
+                ]
               }
             ],
             "exerciseRange": [
               325,
               376
             ],
-            "exerciseRangeConfidence": "first #325 at p125; last #376 before pronoun section p144"
+            "exerciseRangeConfidence": "first #325 at p125; last #376 before pronoun section p144",
+            "exerciseRangeBreakdown": [
+              {
+                "paragraph": 52,
+                "title": "Имя числительное как часть речи",
+                "pages": [
+                  125,
+                  126
+                ],
+                "exercises": [
+                  325,
+                  327
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01"
+                ],
+                "confidence": "№325–327 are printed under §52; §53 begins before №328."
+              },
+              {
+                "paragraph": 53,
+                "title": "Простые и составные числительные",
+                "pages": [
+                  127,
+                  127
+                ],
+                "exercises": [
+                  328,
+                  331
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01",
+                  "RU6-MORPH-NUM-02"
+                ],
+                "confidence": "§53 opens with №328; №331 is the last task before §54."
+              },
+              {
+                "paragraph": 54,
+                "title": "Разряды количественных числительных",
+                "pages": [
+                  128,
+                  129
+                ],
+                "exercises": [
+                  332,
+                  333
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01"
+                ],
+                "confidence": "§54 introduces whole, fractional and collective cardinal numerals; exercises №332–333 precede §55."
+              },
+              {
+                "paragraph": 55,
+                "title": "Мягкий знак на конце и в середине числительных",
+                "pages": [
+                  130,
+                  131
+                ],
+                "exercises": [
+                  334,
+                  336
+                ],
+                "alignment": "partial",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-04"
+                ],
+                "confidence": "№334 and №336 are visible in the §55 block; the intervening word-list task is retained as №335 by sequence because its OCR heading is degraded."
+              },
+              {
+                "paragraph": 56,
+                "title": "Числительные, обозначающие целые числа",
+                "pages": [
+                  132,
+                  137
+                ],
+                "exercises": [
+                  337,
+                  347
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01",
+                  "RU6-MORPH-NUM-03",
+                  "RU6-MORPH-NUM-04"
+                ],
+                "confidence": "§56 heading directly precedes №337; №339–346 cover declension of whole numerals, and №347 is the concluding selective retelling before §57."
+              },
+              {
+                "paragraph": 57,
+                "title": "Дробные числительные",
+                "pages": [
+                  138,
+                  139
+                ],
+                "exercises": [
+                  348,
+                  351
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01",
+                  "RU6-MORPH-NUM-03"
+                ],
+                "confidence": "§57 opens before №348; №348–350 cover fractional numerals and №351 is the dictation before §58."
+              },
+              {
+                "paragraph": 58,
+                "title": "Собирательные числительные",
+                "pages": [
+                  139,
+                  140
+                ],
+                "exercises": [
+                  352,
+                  358
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01",
+                  "RU6-MORPH-NUM-03"
+                ],
+                "confidence": "§58 opens before №352; exercises №352–357 develop collective numerals and №358 is the closing dictation before §59."
+              },
+              {
+                "paragraph": 59,
+                "title": "Порядковые числительные",
+                "pages": [
+                  140,
+                  141
+                ],
+                "exercises": [
+                  359,
+                  367
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-01",
+                  "RU6-MORPH-NUM-03",
+                  "RU6-MORPH-NUM-04"
+                ],
+                "confidence": "§59 heading directly precedes №359; №365–367 are the closing writing/essay tasks before §60."
+              },
+              {
+                "paragraph": 60,
+                "title": "Морфологический разбор имени числительного",
+                "pages": [
+                  141,
+                  143
+                ],
+                "exercises": [
+                  368,
+                  376
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-NUM-05",
+                  "RU6-MORPH-NUM-04"
+                ],
+                "confidence": "§60 begins with the morphological-analysis plan; exercises №368–376 close the chapter before §61 «Местоимение»."
+              }
+            ],
+            "ocrExceptions": [
+              {
+                "expected": 335,
+                "ocr": "exercise heading not recovered between №334 and №336",
+                "resolution": "sequence-restored",
+                "note": "Word-list exercise belongs to the §55 spelling block; keep the locator provisional until visual scan check."
+              },
+              {
+                "expected": 360,
+                "ocr": "one extracted fragment reads «369» while the sequence and adjacent exercise headings require №360",
+                "resolution": "sequence-restored",
+                "note": "Do not renumber the source; retain №360 as the sequence locator and verify the scan if available."
+              },
+              {
+                "expected": 366,
+                "ocr": "heading not recovered in the current OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "№367 explicitly refers to exercises 365 and 366; retain the sequence position without creating or replacing exercise text."
+              },
+              {
+                "expected": 370,
+                "ocr": "heading not recovered in the current OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "The §60 sequence moves from №369 to №372 in the available OCR extract; check the printed page before treating the marker as confirmed."
+              },
+              {
+                "expected": 371,
+                "ocr": "heading not recovered in the current OCR excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "The §60 sequence moves from №369 to №372 in the available OCR extract; check the printed page before treating the marker as confirmed."
+              }
+            ]
           },
           {
             "key": "pronoun",
