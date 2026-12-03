@@ -262,19 +262,19 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1980-baranov.json",
       "mappingCount": 22,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-verb-subsections-indexed-grade-06-major-ranges-indexed",
+      "transferStatus": "grade-05-all-major-groups-subsection-indexed-with-documented-ocr-gaps-grade-06-major-ranges-indexed",
       "exerciseAudit": {
-        "status": "grade-05-subsection-indexing-final-review-pending-grade-06-major-ranges-indexed",
+        "status": "grade-05-complete-grade-06-major-ranges-indexed",
         "grades": [
           {
             "grade": 5,
-            "status": "opening-review-lexis-word-formation-noun-adjective-numeral-pronoun-and-verb-subsections-indexed",
+            "status": "all-major-groups-subsection-indexed-with-documented-ocr-gaps",
             "groups": 9,
             "range": [
               1,
               547
             ],
-            "remaining": "§§40–88 major ranges indexed; paragraph-level exercise localization in progress.",
+            "remaining": "All major grade-5 sections §§9–88 are paragraph-indexed; only OCR locator checks remain.",
             "unresolved": [
               516,
               517,
@@ -293,7 +293,14 @@
           }
         ],
         "remaining": "Early grade-5 ranges mapped by sections, not yet by every individual unit/skill.",
-        "note": "В части 5 класса детализированы лексика §§10–14, словообразование и орфография §§15–26, существительное §§27–39, прилагательное §§40–51, числительное §§52–60, местоимение §§61–71 и глагол §§72–82. Отдельные блоки повторения выделены. Остался итоговый повторительный раздел §§83–88."
+        "note": "Историческая часть 5 класса издания 1980 года детализирована по параграфам во всех основных группах, включая итоговое повторение §§83–88. Остаются только OCR-локаторы без подтверждённых заголовков; часть 6 класса пока имеет групповые диапазоны.",
+        "unresolved": [
+          538,
+          539,
+          540,
+          542,
+          544
+        ]
       }
     },
     {
