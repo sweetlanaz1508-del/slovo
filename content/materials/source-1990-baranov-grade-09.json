@@ -34,110 +34,149 @@
     "generatedExercises": false,
     "inventedRules": false,
     "exerciseInventory": {
-      "status": "partial-locators",
+      "status": "main-and-review-exercise-ranges-indexed",
       "confirmed": [
         {
           "section": 1,
-          "title": "Международное значение русского языка",
-          "page": 3,
-          "exerciseRange": [
+          "range": [
             1,
             1
           ],
-          "confidence": "exercise 1 directly observed at opening"
+          "confidence": "directly observed"
+        },
+        {
+          "section": 2,
+          "range": [
+            2,
+            6
+          ],
+          "confidence": "initial review sequence before section 3; still a sequence-based locator"
         },
         {
           "section": 3,
-          "exerciseRange": [
+          "range": [
             7,
             8
           ],
-          "confidence": "verified by section start and next section transition"
+          "confidence": "section starts at #7; section 4 starts at #9"
         },
         {
           "section": 4,
-          "exerciseRange": [
+          "range": [
             9,
             21
           ],
-          "confidence": "verified by section start and next section transition"
+          "confidence": "section starts at #9; section 5 starts at #22"
         },
         {
           "section": 5,
-          "exerciseRange": [
+          "range": [
             22,
             44
           ],
-          "confidence": "verified by section start and next section transition"
+          "confidence": "section starts at #22; section 6 begins with #45"
         },
         {
           "section": 6,
-          "exerciseRange": [
+          "range": [
             45,
             48
           ],
-          "confidence": "verified by section start and next section transition"
+          "confidence": "section 6 includes #45; section 7 starts at #49"
         },
         {
           "section": 7,
-          "exerciseRange": [
+          "range": [
             49,
             64
           ],
-          "confidence": "verified by section start and next section transition"
+          "confidence": "section starts at #49; section 8 starts at #65"
         },
         {
           "section": 8,
-          "exerciseRange": [
+          "range": [
             65,
             129
           ],
-          "confidence": "verified by section start and next section transition"
+          "confidence": "section starts at #65; section 9 starts at #130"
         },
         {
           "section": 9,
-          "exerciseRange": [
+          "range": [
             130,
             135
           ],
-          "confidence": "directly-verified"
+          "confidence": "directly verified"
         },
         {
           "section": 10,
-          "exerciseRange": [
+          "range": [
             138,
             141
           ],
-          "confidence": "verified by section start and next section transition"
+          "confidence": "section 10 starts at #138; section 11 starts at #142"
         },
         {
           "section": 11,
-          "exerciseRange": [
+          "range": [
             142,
             149
           ],
-          "confidence": "verified by section start and next section transition"
+          "confidence": "section 11 starts at #142; section 12 starts at #150"
         },
         {
           "section": 12,
-          "exerciseRange": [
+          "range": [
             150,
             158
           ],
-          "confidence": "verified by section start and next section transition"
-        }
-      ],
-      "note": "Диапазоны №7–158 для §§3–12 распределены по фактическим заголовкам и граничным номерам: где начало или конец не был виден напрямую, граница восстановлена по следующему заголовку и сквозной нумерации. Для §9 непосредственно подтверждён диапазон №130–135. Упражнения разделов 14–16 и повторения пока не распределены.",
-      "openEnded": [
+          "confidence": "section 12 starts at #150; section 13 starts at #159"
+        },
         {
           "section": 13,
-          "firstExercise": 159,
-          "lastExercise": null,
-          "note": "§13 начинается с №159; конечный номер в текущем проходе не проверен."
+          "range": [
+            159,
+            170
+          ],
+          "confidence": "section 13 starts at #159; section 14 starts at #171"
+        },
+        {
+          "section": 14,
+          "range": [
+            171,
+            176
+          ],
+          "confidence": "section 14 starts at #171; section 15 starts at #177"
+        },
+        {
+          "section": 15,
+          "range": [
+            177,
+            179
+          ],
+          "confidence": "section 15 starts at #177; section 16 starts at #180"
+        },
+        {
+          "section": 16,
+          "range": [
+            180,
+            180
+          ],
+          "confidence": "№180 is the last exercise before the review section"
+        },
+        {
+          "section": "review",
+          "range": [
+            181,
+            293
+          ],
+          "confidence": "first and last numbers directly observed; appendix starts after №293"
         }
-      ]
+      ],
+      "note": "Навигационные диапазоны упражнений для всех §§1–16 и блока повторения внесены. Ранние границы §§2–8 частично восстановлены по последовательности и начальным номерам следующей главы; №130–135 для §9 и поздние разделы подтверждены переходами между заголовками. Упражнения не перепечатывались.",
+      "openEnded": []
     },
-    "completionNote": "Оглавление, все 16 параграфов и повторительные разделы проиндексированы. Для §1 и §§3–12 добавлены навигационные локаторы упражнений; §13 начинается с №159, но его конец не проверен. Разделы 14–16, повторение и приложения пока не имеют полной инвентаризации упражнений. Дословные тексты заданий и правил не импортированы."
+    "completionNote": "Оглавление, 16 параграфов, блок повторения и приложения проиндексированы. Навигационные диапазоны охватывают упражнения №1–293; часть ранних границ восстановлена по последовательности между заголовками, а №130–135 (§9), №159–180 (§§13–16) и повторение №181–293 сверены по фактическому тексту. Полные условия упражнений и тексты правил не импортированы."
   },
   "structure": {
     "contentsSource": "Полное оглавление цифровой копии, строки 6256–6335; титульный лист и выходные данные проверены отдельно.",
@@ -341,9 +380,9 @@
             "pageStart": 67,
             "exerciseRange": {
               "first": 159,
-              "last": null
+              "last": 170
             },
-            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
+            "exerciseRangeConfidence": "§13 begins at №159; §14 begins at №171"
           }
         ]
       },
@@ -356,17 +395,32 @@
           {
             "number": 14,
             "title": "Роль языка в жизни общества. Язык как исторически развивающееся явление",
-            "pageStart": 73
+            "pageStart": 73,
+            "exerciseRange": {
+              "first": 171,
+              "last": 176
+            },
+            "exerciseRangeConfidence": "§14 begins at №171; §15 begins at №177"
           },
           {
             "number": 15,
             "title": "Русский язык — язык межнационального общения народов СССР. Место русского языка среди языков мира",
-            "pageStart": 76
+            "pageStart": 76,
+            "exerciseRange": {
+              "first": 177,
+              "last": 179
+            },
+            "exerciseRangeConfidence": "§15 begins at №177; §16 begins at №180"
           },
           {
             "number": 16,
             "title": "Русский литературный язык и его стили",
-            "pageStart": 79
+            "pageStart": 79,
+            "exerciseRange": {
+              "first": 180,
+              "last": 180
+            },
+            "exerciseRangeConfidence": "№180 is the final exercise before the review section"
           }
         ]
       },
@@ -412,7 +466,12 @@
             "title": "Синтаксис. Пунктуация",
             "pageStart": 114
           }
-        ]
+        ],
+        "exerciseRange": [
+          181,
+          293
+        ],
+        "exerciseRangeConfidence": "first exercise №181 and last exercise №293 directly observed in the digital text before the appendix"
       },
       {
         "key": "punctuation-reference",
