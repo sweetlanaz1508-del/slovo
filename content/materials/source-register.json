@@ -262,9 +262,9 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1980-baranov.json",
       "mappingCount": 22,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-complete-grade-06-opening-review-major-sections-and-interjection-page-anchors-final-review-pending",
+      "transferStatus": "grade-05-complete-grade-06-major-sections-indexed-final-review-partially-indexed",
       "exerciseAudit": {
-        "status": "grade-05-complete-grade-06-final-review-detail-pending",
+        "status": "grade-05-complete-grade-06-final-review-partially-indexed",
         "grades": [
           {
             "grade": 5,
@@ -284,17 +284,17 @@
           },
           {
             "grade": 6,
-            "status": "opening-review-major-section-page-anchors-indexed-final-review-pending",
+            "status": "major-section-page-anchors-indexed-final-review-partial",
             "groups": 11,
             "range": [
               548,
               888
             ],
-            "note": "В части 6 класса вводный и повторительный блоки отделены; причастие, деепричастие, наречие, предлог, союз, частица и междометие внесены с тематическими и страничными якорями и общими диапазонами упражнений. Последний повторительный раздел §§156–163 ожидает детализации."
+            "note": "Все основные главы части 6 класса внесены с тематическими/страничными якорями и общими диапазонами упражнений. В итоговом повторении §§156–163 подтверждены только §156 и §157; требуется визуальная сверка оставшихся заголовков и распределения №869–888."
           }
         ],
         "remaining": "Early grade-5 ranges mapped by sections, not yet by every individual unit/skill.",
-        "note": "Историческая часть 5 класса издания 1980 года детализирована полностью. В части 6 класса все основные тематические группы имеют тематико-страничные якоря; завершается итоговое повторение §§156–163.",
+        "note": "Историческая часть 5 класса издания 1980 года детализирована полностью. Основные главы части 6 класса внесены; заключительное повторение §§156–163 размечено частично, остаётся проверка по страницам оригинала.",
         "unresolved": [
           538,
           539,
