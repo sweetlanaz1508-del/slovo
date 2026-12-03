@@ -28,7 +28,7 @@
     "editionNote": "На титульных данных указано: 7-е переработанное издание. На обороте титульного листа стоят © издательства «Просвещение», 1974, и © 1980, с изменениями. Это самостоятельное издание; пагинация, параграфы и номера упражнений не совпадают с книгой 1974 года."
   },
   "transfer": {
-    "status": "grade-05-opening-review-lexis-word-formation-noun-adjective-and-numeral-subsections-indexed-grade-06-major-ranges-indexed",
+    "status": "grade-05-opening-review-lexis-word-formation-noun-adjective-numeral-and-pronoun-subsections-indexed-grade-06-major-ranges-indexed",
     "scope": "Перенесена структура оглавления двух классов с печатными страницами, разделами и проверенными номерами параграфов в опорных точках. Зафиксированы отдельные локаторы упражнений 5-го класса и переход к 6-му классу. Дословные тексты правил, условий упражнений, диктантов и ответы не перепечатывались.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -36,11 +36,11 @@
     "note": "Публичный GitHub не используется для массовой перепечатки учебника без подтверждённого разрешения правообладателя. В индексе размещены библиографические сведения, названия разделов, страницы, номера параграфов и навигационные номера упражнений.",
     "generatedExercises": false,
     "inventedRules": false,
-    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163, упражнения №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход. Для издания 1980 года уточнено начало разделения: §9 «Стили речи» (с.18, №39–41) отделён от повторения IV класса, которое заканчивается №38. Лексический блок относится к §§10–14 и детализирован: §10 №42–51, §11 №52–60, §12 №61–65, §13 №66–72, §14 №73–82. Тексты упражнений не перепечатывались. Словообразование и орфография §§15–26 детализированы: №83–156 распределены по 12 параграфам. Отдельный блок повторения «Контрольные вопросы и задания» содержит №157–166 и не включён в §26. В особенности §26 заканчивается №156, после которого в книге явно начинается повторение. Тематические блоки сопоставлены с отдельными кодами RU5-MORPH и RU5-REVIEW-02. Имя существительное §§27–39 детализировано: №167–238 распределены по 13 параграфам; самостоятельное повторение после §39 включает контрольные вопросы и задания №239–245. Тексты упражнений не перепечатывались, сохранены только проверенные ссылки на оригинал. Имя прилагательное §§40–51 в издании 1980 года разнесено по 12 параграфам: №246–317. Самостоятельный блок повторения и обобщения №318–324 вынесен отдельно. Оговорки по OCR сохранены для §§48–49 и границы повторения; условия упражнений, правила и ответы не перепечатывались. Имя числительное §§52–60 издания 1980 года детализировано по девяти параграфам: №325–376. Последовательность упражнений распределена по заголовкам §52–§60, №376 непосредственно предшествует §61 «Местоимение». Оговорки OCR для №335, №360, №366, №370 и №371 сохранены; тексты упражнений не перепечатывались.",
+    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163, упражнения №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход. Для издания 1980 года уточнено начало разделения: §9 «Стили речи» (с.18, №39–41) отделён от повторения IV класса, которое заканчивается №38. Лексический блок относится к §§10–14 и детализирован: §10 №42–51, §11 №52–60, §12 №61–65, §13 №66–72, §14 №73–82. Тексты упражнений не перепечатывались. Словообразование и орфография §§15–26 детализированы: №83–156 распределены по 12 параграфам. Отдельный блок повторения «Контрольные вопросы и задания» содержит №157–166 и не включён в §26. В особенности §26 заканчивается №156, после которого в книге явно начинается повторение. Тематические блоки сопоставлены с отдельными кодами RU5-MORPH и RU5-REVIEW-02. Имя существительное §§27–39 детализировано: №167–238 распределены по 13 параграфам; самостоятельное повторение после §39 включает контрольные вопросы и задания №239–245. Тексты упражнений не перепечатывались, сохранены только проверенные ссылки на оригинал. Имя прилагательное §§40–51 в издании 1980 года разнесено по 12 параграфам: №246–317. Самостоятельный блок повторения и обобщения №318–324 вынесен отдельно. Оговорки по OCR сохранены для §§48–49 и границы повторения; условия упражнений, правила и ответы не перепечатывались. Имя числительное §§52–60 издания 1980 года детализировано по девяти параграфам: №325–376. Последовательность упражнений распределена по заголовкам §52–§60, №376 непосредственно предшествует §61 «Местоимение». Оговорки OCR для №335, №360, №366, №370 и №371 сохранены; тексты упражнений не перепечатывались. Местоимение §§61–71 издания 1980 года детализировано по параграфам: упражнения №377–437. Самостоятельное повторение и контрольные задания после §71 включают №438–444 и вынесены в отдельный блок. Неясные OCR-маркеры сохранены в списке оговорок; условия упражнений не перепечатывались.",
     "exerciseInventory": {
       "status": "grade-05-and-grade-06-major-ranges-indexed",
       "grade5": {
-        "status": "grade-05-opening-review-lexis-word-formation-noun-adjective-and-numeral-subsections-indexed",
+        "status": "grade-05-opening-review-lexis-word-formation-noun-adjective-numeral-and-pronoun-subsections-indexed",
         "observedOverallRange": [
           1,
           547
@@ -1192,7 +1192,259 @@
               377,
               444
             ],
-            "confidence": "№444 directly observed before «Глагол» (§72); first verb exercise №445"
+            "confidence": "§§61–71 distributed by printed headings and exercise transitions; separate review №438–444 identified after §71.",
+            "subsectionRanges": [
+              {
+                "paragraph": 61,
+                "title": "Местоимение как часть речи",
+                "exercises": [
+                  377,
+                  380
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-01",
+                  "RU6-MORPH-PRON-05"
+                ],
+                "confidence": "§61 heading and exercises №377–380 are visible; №380 is the last task before §62."
+              },
+              {
+                "paragraph": 62,
+                "title": "Разряды местоимений. Личные местоимения",
+                "exercises": [
+                  381,
+                  386
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-03"
+                ],
+                "confidence": "§62 heading precedes №381; №381–386 cover personal pronouns and their use."
+              },
+              {
+                "paragraph": 63,
+                "title": "Возвратное местоимение себя",
+                "exercises": [
+                  387,
+                  390
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-03",
+                  "RU6-MORPH-PRON-04"
+                ],
+                "confidence": "The self-pronoun insertion, phraseological and editing exercises are grouped before the question-pronoun block; №389–390 directly visible."
+              },
+              {
+                "paragraph": 64,
+                "title": "Вопросительные местоимения",
+                "exercises": [
+                  391,
+                  396
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-03"
+                ],
+                "confidence": "Exercises №392–395 on forms and declension, plus №396 with question forms, precede §65."
+              },
+              {
+                "paragraph": 65,
+                "title": "Относительные местоимения",
+                "exercises": [
+                  397,
+                  400
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-05"
+                ],
+                "confidence": "§65 heading and exercises №397–400 directly visible in the OCR extract."
+              },
+              {
+                "paragraph": 66,
+                "title": "Неопределённые местоимения",
+                "exercises": [
+                  401,
+                  405
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-04"
+                ],
+                "confidence": "The indefinite-pronoun exercises precede §67; №404–405 are directly visible."
+              },
+              {
+                "paragraph": 67,
+                "title": "Отрицательные местоимения",
+                "exercises": [
+                  406,
+                  414
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-04"
+                ],
+                "confidence": "§67 begins with №406; spelling tasks continue through the closing dictation №414 before §68."
+              },
+              {
+                "paragraph": 68,
+                "title": "Притяжательные местоимения",
+                "exercises": [
+                  415,
+                  421
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-03",
+                  "RU6-MORPH-PRON-04"
+                ],
+                "confidence": "§68 heading precedes №415; exercises include possessive forms and their distinction from personal pronouns; №421 closes the section."
+              },
+              {
+                "paragraph": 69,
+                "title": "Указательные местоимения",
+                "exercises": [
+                  422,
+                  425
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-05"
+                ],
+                "confidence": "§69 heading precedes №422; №423–425 deal with demonstrative pronouns and their textual reference."
+              },
+              {
+                "paragraph": 70,
+                "title": "Определительные местоимения",
+                "exercises": [
+                  426,
+                  434
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-03"
+                ],
+                "confidence": "§70 heading is visible before №430; №430, №432–434 directly visible, with other sequence positions retained pending scan confirmation."
+              },
+              {
+                "paragraph": 71,
+                "title": "Морфологический разбор местоимения",
+                "exercises": [
+                  435,
+                  437
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-03"
+                ],
+                "confidence": "§71 morphological-analysis plan and №435–436 are visible; №437 is the final sequence position before the separate review block."
+              }
+            ],
+            "reviewBlock": {
+              "title": "Повторение. Контрольные вопросы и задания по теме «Местоимение»",
+              "pages": [
+                168,
+                169
+              ],
+              "controlQuestions": {
+                "numbered": false
+              },
+              "exercises": [
+                438,
+                444
+              ],
+              "alignment": "review-only",
+              "unitCodes": [
+                "RU6-MORPH-PRON-01",
+                "RU6-MORPH-PRON-02",
+                "RU6-MORPH-PRON-03",
+                "RU6-MORPH-PRON-04",
+                "RU6-MORPH-PRON-05"
+              ],
+              "confidence": "The review heading and control questions follow §71; numbered review tasks №438–444 close the chapter before §72 «Глагол»."
+            },
+            "ocrExceptions": [
+              {
+                "expected": 387,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Opening task position in §63 before the visible self-pronoun and phraseology exercises."
+              },
+              {
+                "expected": 388,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Exercise position in §63 before directly visible №389–390."
+              },
+              {
+                "expected": 391,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Opening exercise position in §64; №392–396 are represented in the retrieved text."
+              },
+              {
+                "expected": 401,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Opening task position in §66 before the visible indefinite-pronoun work."
+              },
+              {
+                "expected": 402,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 403,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 418,
+                "ocr": "heading not recovered between №417 and №419",
+                "resolution": "intermediate-sequence-locator",
+                "note": "The source text continues with the formal address rule for вы/ваш before №419."
+              },
+              {
+                "expected": 426,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 427,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 428,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 429,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 431,
+                "ocr": "heading not recovered between №430 and №432",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 437,
+                "ocr": "heading not recovered after №436 and before the review block",
+                "resolution": "intermediate-sequence-locator"
+              }
+            ]
           },
           {
             "key": "verb",
@@ -1228,7 +1480,7 @@
           }
         ],
         "coverage": "№1–547 distributed contiguously by major source groups, including intro, grade-4 review and final grade-5 review",
-        "note": "Это групповые навигационные диапазоны по разделам. Они не означают, что текст каждого задания загружен или что каждое задание уже назначено каждой подтеме современного тематического плана. Отдельно выделен §9 «Стили речи» (с.18, №39–41); повторение IV класса скорректировано до №4–38. Лексика §§10–14 разнесена по пяти параграфам (№42–82). Словообразование и орфография §§15–26 размечены по каждому параграфу; отдельное итоговое повторение №157–166 вынесено из §26. Подробная разбивка существительного добавлена по 13 параграфам, №167–238; отдельное повторение №239–245 вынесено в самостоятельный блок. Имя прилагательное §§40–51 детализировано: основные упражнения №246–317 распределены по 12 параграфам, отдельное повторение №318–324 выделено самостоятельно. Для §48 и части упражнений §49 оставлены оговорки по OCR-границам; сомнительные диапазоны не перепечатаны и не расширены за пределы следующего подтверждённого номера. Имя числительное §§52–60 детализировано: №325–376 распределены по девяти параграфам. В §55 номер №335 восстановлен по последовательности, №360 и №366 имеют отдельные OCR-оговорки, а для №370–371 требуется сверка заголовков на скане. Отдельного блока контрольного повторения между §60 и §61 в источнике не найдено; №376 завершает главу перед местоимением.",
+        "note": "Это групповые навигационные диапазоны по разделам. Они не означают, что текст каждого задания загружен или что каждое задание уже назначено каждой подтеме современного тематического плана. Отдельно выделен §9 «Стили речи» (с.18, №39–41); повторение IV класса скорректировано до №4–38. Лексика §§10–14 разнесена по пяти параграфам (№42–82). Словообразование и орфография §§15–26 размечены по каждому параграфу; отдельное итоговое повторение №157–166 вынесено из §26. Подробная разбивка существительного добавлена по 13 параграфам, №167–238; отдельное повторение №239–245 вынесено в самостоятельный блок. Имя прилагательное §§40–51 детализировано: основные упражнения №246–317 распределены по 12 параграфам, отдельное повторение №318–324 выделено самостоятельно. Для §48 и части упражнений §49 оставлены оговорки по OCR-границам; сомнительные диапазоны не перепечатаны и не расширены за пределы следующего подтверждённого номера. Имя числительное §§52–60 детализировано: №325–376 распределены по девяти параграфам. В §55 номер №335 восстановлен по последовательности, №360 и №366 имеют отдельные OCR-оговорки, а для №370–371 требуется сверка заголовков на скане. Отдельного блока контрольного повторения между §60 и §61 в источнике не найдено; №376 завершает главу перед местоимением. Местоимение §§61–71 издания 1980 года разнесено по параграфам: №377–437. Отдельное повторение с контрольными вопросами содержит №438–444. OCR-оговорки оставлены для №387–388, 391, 401–403, 418, 426–429, 431 и 437; это навигационные локаторы, а не восстановленный текст заданий.",
         "nextAudit": {
           "focus": "grade-5-adjective-exercise-subsections-1980",
           "description": "Следующая глава — «Имя прилагательное» §§40–51, страницы 96–124, упражнения №246–324. Разнести упражнения по параграфам; отдельно выделить повторение IV класса и итоговые задания, точно сверить формы степеней сравнения, суффиксы и правописание окончаний."
@@ -2154,6 +2406,258 @@
             "resolution": "intermediate-sequence-locator",
             "note": "The §60 sequence moves from №369 to №372 in the available OCR extract; check the printed page before treating the marker as confirmed."
           }
+        ],
+        "pronounSubsectionRanges": [
+          {
+            "paragraph": 61,
+            "title": "Местоимение как часть речи",
+            "exercises": [
+              377,
+              380
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-01",
+              "RU6-MORPH-PRON-05"
+            ],
+            "confidence": "§61 heading and exercises №377–380 are visible; №380 is the last task before §62."
+          },
+          {
+            "paragraph": 62,
+            "title": "Разряды местоимений. Личные местоимения",
+            "exercises": [
+              381,
+              386
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-02",
+              "RU6-MORPH-PRON-03"
+            ],
+            "confidence": "§62 heading precedes №381; №381–386 cover personal pronouns and their use."
+          },
+          {
+            "paragraph": 63,
+            "title": "Возвратное местоимение себя",
+            "exercises": [
+              387,
+              390
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-02",
+              "RU6-MORPH-PRON-03",
+              "RU6-MORPH-PRON-04"
+            ],
+            "confidence": "The self-pronoun insertion, phraseological and editing exercises are grouped before the question-pronoun block; №389–390 directly visible."
+          },
+          {
+            "paragraph": 64,
+            "title": "Вопросительные местоимения",
+            "exercises": [
+              391,
+              396
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-02",
+              "RU6-MORPH-PRON-03"
+            ],
+            "confidence": "Exercises №392–395 on forms and declension, plus №396 with question forms, precede §65."
+          },
+          {
+            "paragraph": 65,
+            "title": "Относительные местоимения",
+            "exercises": [
+              397,
+              400
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-02",
+              "RU6-MORPH-PRON-05"
+            ],
+            "confidence": "§65 heading and exercises №397–400 directly visible in the OCR extract."
+          },
+          {
+            "paragraph": 66,
+            "title": "Неопределённые местоимения",
+            "exercises": [
+              401,
+              405
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-02",
+              "RU6-MORPH-PRON-04"
+            ],
+            "confidence": "The indefinite-pronoun exercises precede §67; №404–405 are directly visible."
+          },
+          {
+            "paragraph": 67,
+            "title": "Отрицательные местоимения",
+            "exercises": [
+              406,
+              414
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-02",
+              "RU6-MORPH-PRON-04"
+            ],
+            "confidence": "§67 begins with №406; spelling tasks continue through the closing dictation №414 before §68."
+          },
+          {
+            "paragraph": 68,
+            "title": "Притяжательные местоимения",
+            "exercises": [
+              415,
+              421
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-02",
+              "RU6-MORPH-PRON-03",
+              "RU6-MORPH-PRON-04"
+            ],
+            "confidence": "§68 heading precedes №415; exercises include possessive forms and their distinction from personal pronouns; №421 closes the section."
+          },
+          {
+            "paragraph": 69,
+            "title": "Указательные местоимения",
+            "exercises": [
+              422,
+              425
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-02",
+              "RU6-MORPH-PRON-05"
+            ],
+            "confidence": "§69 heading precedes №422; №423–425 deal with demonstrative pronouns and their textual reference."
+          },
+          {
+            "paragraph": 70,
+            "title": "Определительные местоимения",
+            "exercises": [
+              426,
+              434
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-02",
+              "RU6-MORPH-PRON-03"
+            ],
+            "confidence": "§70 heading is visible before №430; №430, №432–434 directly visible, with other sequence positions retained pending scan confirmation."
+          },
+          {
+            "paragraph": 71,
+            "title": "Морфологический разбор местоимения",
+            "exercises": [
+              435,
+              437
+            ],
+            "alignment": "direct",
+            "unitCodes": [
+              "RU6-MORPH-PRON-03"
+            ],
+            "confidence": "§71 morphological-analysis plan and №435–436 are visible; №437 is the final sequence position before the separate review block."
+          }
+        ],
+        "pronounReviewBlock": {
+          "title": "Повторение. Контрольные вопросы и задания по теме «Местоимение»",
+          "pages": [
+            168,
+            169
+          ],
+          "controlQuestions": {
+            "numbered": false
+          },
+          "exercises": [
+            438,
+            444
+          ],
+          "alignment": "review-only",
+          "unitCodes": [
+            "RU6-MORPH-PRON-01",
+            "RU6-MORPH-PRON-02",
+            "RU6-MORPH-PRON-03",
+            "RU6-MORPH-PRON-04",
+            "RU6-MORPH-PRON-05"
+          ],
+          "confidence": "The review heading and control questions follow §71; numbered review tasks №438–444 close the chapter before §72 «Глагол»."
+        },
+        "pronounOcrExceptions": [
+          {
+            "expected": 387,
+            "ocr": "heading not recovered in the excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "Opening task position in §63 before the visible self-pronoun and phraseology exercises."
+          },
+          {
+            "expected": 388,
+            "ocr": "heading not recovered in the excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "Exercise position in §63 before directly visible №389–390."
+          },
+          {
+            "expected": 391,
+            "ocr": "heading not recovered in the excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "Opening exercise position in §64; №392–396 are represented in the retrieved text."
+          },
+          {
+            "expected": 401,
+            "ocr": "heading not recovered in the excerpt",
+            "resolution": "intermediate-sequence-locator",
+            "note": "Opening task position in §66 before the visible indefinite-pronoun work."
+          },
+          {
+            "expected": 402,
+            "ocr": "heading not recovered in the excerpt",
+            "resolution": "intermediate-sequence-locator"
+          },
+          {
+            "expected": 403,
+            "ocr": "heading not recovered in the excerpt",
+            "resolution": "intermediate-sequence-locator"
+          },
+          {
+            "expected": 418,
+            "ocr": "heading not recovered between №417 and №419",
+            "resolution": "intermediate-sequence-locator",
+            "note": "The source text continues with the formal address rule for вы/ваш before №419."
+          },
+          {
+            "expected": 426,
+            "ocr": "heading not recovered in the excerpt",
+            "resolution": "intermediate-sequence-locator"
+          },
+          {
+            "expected": 427,
+            "ocr": "heading not recovered in the excerpt",
+            "resolution": "intermediate-sequence-locator"
+          },
+          {
+            "expected": 428,
+            "ocr": "heading not recovered in the excerpt",
+            "resolution": "intermediate-sequence-locator"
+          },
+          {
+            "expected": 429,
+            "ocr": "heading not recovered in the excerpt",
+            "resolution": "intermediate-sequence-locator"
+          },
+          {
+            "expected": 431,
+            "ocr": "heading not recovered between №430 and №432",
+            "resolution": "intermediate-sequence-locator"
+          },
+          {
+            "expected": 437,
+            "ocr": "heading not recovered after №436 and before the review block",
+            "resolution": "intermediate-sequence-locator"
+          }
         ]
       },
       "grade6": {
@@ -2411,8 +2915,8 @@
         ]
       },
       "nextAudit": {
-        "focus": "grade-5-pronoun-exercise-subsections-1980",
-        "description": "Следующая глава — «Местоимение» §§61–71, страницы 144–169, упражнения №377–444. Разнести упражнения по параграфам, отдельно отметить повторительные и заключительные задания, сохранить OCR-оговорки и маршрутизировать тему по современному плану 6 класса."
+        "focus": "grade-5-verb-exercise-subsections-1980",
+        "description": "Следующая глава — «Глагол» §§72–82, страницы 170–198, упражнения №445–524. Разнести упражнения по параграфам и отдельно выделить повторительные блоки; современный маршрут раздела содержит связи с 5-м и 6-м классами по разным подтемам."
       }
     }
   },
@@ -4076,38 +4580,366 @@
             "topics": [
               {
                 "title": "Местоимение как часть речи",
-                "pageStart": 145
+                "paragraph": 61,
+                "pageStart": 145,
+                "exerciseRange": [
+                  377,
+                  380
+                ]
               },
               {
-                "title": "Личные и возвратные местоимения",
-                "pageStart": 146
+                "title": "Разряды местоимений. Личные местоимения",
+                "paragraph": 62,
+                "pageStart": 146,
+                "exerciseRange": [
+                  381,
+                  386
+                ]
               },
               {
-                "title": "Вопросительные и относительные местоимения",
-                "pageStart": 151
+                "title": "Возвратное местоимение себя",
+                "paragraph": 63,
+                "exerciseRange": [
+                  387,
+                  390
+                ]
               },
               {
-                "title": "Неопределённые и отрицательные местоимения",
-                "pageStart": 154
+                "title": "Вопросительные местоимения",
+                "paragraph": 64,
+                "pageStart": 151,
+                "exerciseRange": [
+                  391,
+                  396
+                ]
               },
               {
-                "title": "Притяжательные, указательные и определительные местоимения",
-                "pageStart": 159
+                "title": "Относительные местоимения",
+                "paragraph": 65,
+                "exerciseRange": [
+                  397,
+                  400
+                ]
+              },
+              {
+                "title": "Неопределённые местоимения",
+                "paragraph": 66,
+                "pageStart": 154,
+                "exerciseRange": [
+                  401,
+                  405
+                ]
+              },
+              {
+                "title": "Отрицательные местоимения",
+                "paragraph": 67,
+                "exerciseRange": [
+                  406,
+                  414
+                ]
+              },
+              {
+                "title": "Притяжательные местоимения",
+                "paragraph": 68,
+                "pageStart": 159,
+                "exerciseRange": [
+                  415,
+                  421
+                ]
+              },
+              {
+                "title": "Указательные местоимения",
+                "paragraph": 69,
+                "exerciseRange": [
+                  422,
+                  425
+                ]
+              },
+              {
+                "title": "Определительные местоимения",
+                "paragraph": 70,
+                "exerciseRange": [
+                  426,
+                  434
+                ]
               },
               {
                 "title": "Морфологический разбор местоимения",
-                "pageStart": 167
+                "paragraph": 71,
+                "pageStart": 167,
+                "exerciseRange": [
+                  435,
+                  437
+                ]
               },
               {
-                "title": "Правописание местоимений",
-                "pageStart": 168
+                "title": "Повторение. Контрольные вопросы и задания",
+                "pageStart": 168,
+                "pageEnd": 169,
+                "exerciseRange": [
+                  438,
+                  444
+                ],
+                "reviewBlock": true
               }
             ],
             "exerciseRange": [
               377,
               444
             ],
-            "exerciseRangeConfidence": "№444 is directly observed immediately before the next section heading «Глагол. §72» and first verb exercise №445"
+            "exerciseRangeConfidence": "№444 is directly observed immediately before the next section heading «Глагол. §72» and first verb exercise №445",
+            "exerciseRangeBreakdown": [
+              {
+                "paragraph": 61,
+                "title": "Местоимение как часть речи",
+                "exercises": [
+                  377,
+                  380
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-01",
+                  "RU6-MORPH-PRON-05"
+                ],
+                "confidence": "§61 heading and exercises №377–380 are visible; №380 is the last task before §62."
+              },
+              {
+                "paragraph": 62,
+                "title": "Разряды местоимений. Личные местоимения",
+                "exercises": [
+                  381,
+                  386
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-03"
+                ],
+                "confidence": "§62 heading precedes №381; №381–386 cover personal pronouns and their use."
+              },
+              {
+                "paragraph": 63,
+                "title": "Возвратное местоимение себя",
+                "exercises": [
+                  387,
+                  390
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-03",
+                  "RU6-MORPH-PRON-04"
+                ],
+                "confidence": "The self-pronoun insertion, phraseological and editing exercises are grouped before the question-pronoun block; №389–390 directly visible."
+              },
+              {
+                "paragraph": 64,
+                "title": "Вопросительные местоимения",
+                "exercises": [
+                  391,
+                  396
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-03"
+                ],
+                "confidence": "Exercises №392–395 on forms and declension, plus №396 with question forms, precede §65."
+              },
+              {
+                "paragraph": 65,
+                "title": "Относительные местоимения",
+                "exercises": [
+                  397,
+                  400
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-05"
+                ],
+                "confidence": "§65 heading and exercises №397–400 directly visible in the OCR extract."
+              },
+              {
+                "paragraph": 66,
+                "title": "Неопределённые местоимения",
+                "exercises": [
+                  401,
+                  405
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-04"
+                ],
+                "confidence": "The indefinite-pronoun exercises precede §67; №404–405 are directly visible."
+              },
+              {
+                "paragraph": 67,
+                "title": "Отрицательные местоимения",
+                "exercises": [
+                  406,
+                  414
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-04"
+                ],
+                "confidence": "§67 begins with №406; spelling tasks continue through the closing dictation №414 before §68."
+              },
+              {
+                "paragraph": 68,
+                "title": "Притяжательные местоимения",
+                "exercises": [
+                  415,
+                  421
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-03",
+                  "RU6-MORPH-PRON-04"
+                ],
+                "confidence": "§68 heading precedes №415; exercises include possessive forms and their distinction from personal pronouns; №421 closes the section."
+              },
+              {
+                "paragraph": 69,
+                "title": "Указательные местоимения",
+                "exercises": [
+                  422,
+                  425
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-05"
+                ],
+                "confidence": "§69 heading precedes №422; №423–425 deal with demonstrative pronouns and their textual reference."
+              },
+              {
+                "paragraph": 70,
+                "title": "Определительные местоимения",
+                "exercises": [
+                  426,
+                  434
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-02",
+                  "RU6-MORPH-PRON-03"
+                ],
+                "confidence": "§70 heading is visible before №430; №430, №432–434 directly visible, with other sequence positions retained pending scan confirmation."
+              },
+              {
+                "paragraph": 71,
+                "title": "Морфологический разбор местоимения",
+                "exercises": [
+                  435,
+                  437
+                ],
+                "alignment": "direct",
+                "unitCodes": [
+                  "RU6-MORPH-PRON-03"
+                ],
+                "confidence": "§71 morphological-analysis plan and №435–436 are visible; №437 is the final sequence position before the separate review block."
+              }
+            ],
+            "reviewBlock": {
+              "title": "Повторение. Контрольные вопросы и задания по теме «Местоимение»",
+              "pages": [
+                168,
+                169
+              ],
+              "controlQuestions": {
+                "numbered": false
+              },
+              "exercises": [
+                438,
+                444
+              ],
+              "alignment": "review-only",
+              "unitCodes": [
+                "RU6-MORPH-PRON-01",
+                "RU6-MORPH-PRON-02",
+                "RU6-MORPH-PRON-03",
+                "RU6-MORPH-PRON-04",
+                "RU6-MORPH-PRON-05"
+              ],
+              "confidence": "The review heading and control questions follow §71; numbered review tasks №438–444 close the chapter before §72 «Глагол»."
+            },
+            "ocrExceptions": [
+              {
+                "expected": 387,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Opening task position in §63 before the visible self-pronoun and phraseology exercises."
+              },
+              {
+                "expected": 388,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Exercise position in §63 before directly visible №389–390."
+              },
+              {
+                "expected": 391,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Opening exercise position in §64; №392–396 are represented in the retrieved text."
+              },
+              {
+                "expected": 401,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator",
+                "note": "Opening task position in §66 before the visible indefinite-pronoun work."
+              },
+              {
+                "expected": 402,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 403,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 418,
+                "ocr": "heading not recovered between №417 and №419",
+                "resolution": "intermediate-sequence-locator",
+                "note": "The source text continues with the formal address rule for вы/ваш before №419."
+              },
+              {
+                "expected": 426,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 427,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 428,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 429,
+                "ocr": "heading not recovered in the excerpt",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 431,
+                "ocr": "heading not recovered between №430 and №432",
+                "resolution": "intermediate-sequence-locator"
+              },
+              {
+                "expected": 437,
+                "ocr": "heading not recovered after №436 and before the review block",
+                "resolution": "intermediate-sequence-locator"
+              }
+            ]
           },
           {
             "key": "verb",
