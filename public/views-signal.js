@@ -109,8 +109,14 @@ export function createSignalView(ctx, opts = {}) {
     const dayList = data.lessons.filter((x) => x.status !== 'moved' && offOf(x.startsAt) === ui.day).sort(byStart);
     const bar = ui.home ? `<div class="sg-bar"><span class="sg-date">${esc(dateStr)}</span></div>` : `<div class="sg-bar"><button class="sg-b2" data-back>← К расписанию</button><span class="sg-date">Подготовка урока</span></div>`;
     if (!l) {
-      view.innerHTML = `<div class="sg"><div class="sg-wrap">${bar}<h1 class="sg-h">Уроков пока нет</h1>
-        <p class="sg-mu">Нажмите «+ Урок» или «+ Ученик» — всё появится здесь.</p><div class="sg-row"><button class="sg-b1" data-add>+ Урок</button><button class="sg-b2" data-addst>+ Ученик</button></div></div></div>`;
+      const hasSt = (data.students || []).length > 0;
+      view.innerHTML = `<div class="sg"><div class="sg-wrap">${bar}<h1 class="sg-h">${hasSt ? 'Назначьте первый урок' : 'Начнём с первого ученика'}</h1>
+        <p class="sg-mu">Три шага — и платформа начнёт работать на вас.</p>
+        <ol class="sg-steps">
+          <li class="${hasSt ? 'done' : 'now'}"><span class="sg-sn1">${hasSt ? '✓' : '1'}</span><div><b>Добавьте ученика</b><small>Имя, класс и цель — этого достаточно.</small></div><button class="sg-b1" data-addst>+ Ученик</button></li>
+          <li class="${hasSt ? 'now' : ''}"><span class="sg-sn1">2</span><div><b>Назначьте урок</b><small>Дата, время и тема. Появится в расписании.</small></div><button class="${hasSt ? 'sg-b1' : 'sg-b2'}" data-add>+ Урок</button></li>
+          <li><span class="sg-sn1">3</span><div><b>Отправьте ученику ссылку</b><small>В карточке ученика кнопка «Ссылка для ученика» — он зайдёт без регистрации.</small></div><button class="sg-b2" data-gostudents>К ученикам</button></li>
+        </ol></div></div>`;
       return bind();
     }
     const st = new Date(l.startsAt);
@@ -303,6 +309,7 @@ export function createSignalView(ctx, opts = {}) {
       b = g('[data-sel]'); if (b) { ui.sel = b.dataset.sel; const l = cur(); if (l) setDay(offOf(l.startsAt)); ui.step = 0; ui.edit = false; ui.foc = null; ui.rem = false; await loadPlan(); render(); view.querySelector('.sg-flow')?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
       b = g('[data-step]'); if (b && !g('[data-noact]')) { ui.step = Number(b.dataset.step); ui.foc = null; render(); return; }
       if (g('[data-add]')) { const d = dateOf(ui.day); openLessonDialog(null, `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T16:00:00`); return; }
+      if (g('[data-gostudents]')) { document.querySelector('[data-route="students"]')?.click(); return; }
       if (g('[data-addst]')) { openStudentDialog(null, () => reload()); return; }
       if (g('[data-lib]')) { ctx.navigate('base'); return; }
       if (g('[data-back]')) { ctx.navigate('lessons'); return; }
