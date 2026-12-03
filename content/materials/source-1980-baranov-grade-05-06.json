@@ -28,7 +28,7 @@
     "editionNote": "На титульных данных указано: 7-е переработанное издание. На обороте титульного листа стоят © издательства «Просвещение», 1974, и © 1980, с изменениями. Это самостоятельное издание; пагинация, параграфы и номера упражнений не совпадают с книгой 1974 года."
   },
   "transfer": {
-    "status": "grade-05-and-grade-06-major-exercise-ranges-indexed-final-review-open",
+    "status": "grade-05-major-ranges-indexed-grade-06-final-review-open",
     "scope": "Перенесена структура оглавления двух классов с печатными страницами, разделами и проверенными номерами параграфов в опорных точках. Зафиксированы отдельные локаторы упражнений 5-го класса и переход к 6-му классу. Дословные тексты правил, условий упражнений, диктантов и ответы не перепечатывались.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -36,28 +36,177 @@
     "note": "Публичный GitHub не используется для массовой перепечатки учебника без подтверждённого разрешения правообладателя. В индексе размещены библиографические сведения, названия разделов, страницы, номера параграфов и навигационные номера упражнений.",
     "generatedExercises": false,
     "inventedRules": false,
-    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений с общей нумерацией 1–547; подробная разбивка ранних разделов требует отдельного прохода. Для исторической части 6 класса внесены диапазоны основных тем №548–868 и начало итогового повторения с №869. №761 выделено как самостоятельный переходный материал по служебным частям речи. Конечный номер итогового повторения пока не подтверждён. Дословные задания и правила не перепечатывались; новые задания не создавались.",
+    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547: начальный материал и повторение, лексика, словообразование, существительное, прилагательное, числительное, местоимение, глагол и итоговое повторение. Групповые локаторы не означают, что текстовые условия упражнений загружены или каждое задание связано с каждой подтемой. Для исторической части 6 класса сохранены ранее внесённые диапазоны №548–868 и открытый итоговый блок с №869; его конечный номер ещё не проверен.",
     "exerciseInventory": {
-      "status": "grade-05-and-grade-06-partial-grouped-index",
+      "status": "grade-05-major-ranges-indexed-grade-06-final-review-open",
       "grade5": {
-        "status": "partially-indexed-by-major-section",
+        "status": "all-major-topic-groups-indexed",
         "observedOverallRange": [
           1,
           547
         ],
-        "openingRange": [
-          1,
-          3
+        "openingMaterial": {
+          "pageStart": 3,
+          "pageEnd": 3,
+          "exerciseRange": [
+            1,
+            3
+          ]
+        },
+        "groups": [
+          {
+            "key": "opening-and-grade-4-review",
+            "title": "О русском языке и повторение изученного в IV классе",
+            "pages": [
+              3,
+              18
+            ],
+            "paragraphs": null,
+            "exerciseRange": [
+              1,
+              41
+            ],
+            "confidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42"
+          },
+          {
+            "key": "lexis-and-phraseology",
+            "title": "Лексика и фразеология",
+            "pages": [
+              19,
+              37
+            ],
+            "paragraphs": [
+              9,
+              14
+            ],
+            "exerciseRange": [
+              42,
+              82
+            ],
+            "confidence": "first exercise #42 at p19; last exercise #82 before word-formation section p38"
+          },
+          {
+            "key": "word-formation-and-orthography",
+            "title": "Словообразование и орфография",
+            "pages": [
+              38,
+              67
+            ],
+            "paragraphs": [
+              15,
+              26
+            ],
+            "exerciseRange": [
+              83,
+              166
+            ],
+            "confidence": "first #83 at p38; last #166 before morphology/noun section p68"
+          },
+          {
+            "key": "noun",
+            "title": "Имя существительное",
+            "pages": [
+              68,
+              95
+            ],
+            "paragraphs": [
+              27,
+              39
+            ],
+            "exerciseRange": [
+              167,
+              245
+            ],
+            "confidence": "first #167 at p68; last #245 before adjective section p96"
+          },
+          {
+            "key": "adjective",
+            "title": "Имя прилагательное",
+            "pages": [
+              96,
+              124
+            ],
+            "paragraphs": [
+              40,
+              51
+            ],
+            "exerciseRange": [
+              246,
+              324
+            ],
+            "confidence": "first #246 at p96; last #324 before numeral section p125"
+          },
+          {
+            "key": "numeral",
+            "title": "Имя числительное",
+            "pages": [
+              125,
+              143
+            ],
+            "paragraphs": [
+              52,
+              60
+            ],
+            "exerciseRange": [
+              325,
+              376
+            ],
+            "confidence": "first #325 at p125; last #376 before pronoun section p144"
+          },
+          {
+            "key": "pronoun",
+            "title": "Местоимение",
+            "pages": [
+              144,
+              169
+            ],
+            "paragraphs": [
+              61,
+              71
+            ],
+            "exerciseRange": [
+              377,
+              444
+            ],
+            "confidence": "first #377 at p144; next section §72 verb opens with #445; final pronoun locator #444 restored by sequence between #443 and #445"
+          },
+          {
+            "key": "verb",
+            "title": "Глагол",
+            "pages": [
+              170,
+              198
+            ],
+            "paragraphs": [
+              72,
+              82
+            ],
+            "exerciseRange": [
+              445,
+              524
+            ],
+            "confidence": "first #445 under §72; final two exercises #523–524 precede final-review §83"
+          },
+          {
+            "key": "final-review",
+            "title": "Повторение и обобщение изученного в V классе",
+            "pages": [
+              199,
+              206
+            ],
+            "paragraphs": [
+              83,
+              88
+            ],
+            "exerciseRange": [
+              525,
+              547
+            ],
+            "confidence": "№525 opens §83; №547 is last exercise before heading «VI класс»"
+          }
         ],
-        "verbClosingRange": [
-          519,
-          524
-        ],
-        "finalReviewRange": [
-          525,
-          547
-        ],
-        "note": "Непрерывная нумерация в пределах 5 класса до №547 подтверждена; подробная разбивка упражнений по ранним крупным разделам ещё не составлена. Отдельные диапазоны не выводить только по арифметическому предположению."
+        "coverage": "№1–547 distributed across opening/review plus 8 thematic/review groups, no gaps in group ranges",
+        "note": "Это групповые навигационные диапазоны. Они не назначают каждое упражнение каждой подтеме; для точной привязки к единицам современного тематического плана необходима проверка конкретного упражнения. №444 перед началом §72 с №445 восстановлен по последовательности, это не отдельная прямая OCR-фиксация."
       },
       "grade6": {
         "status": "major-topic-exercise-ranges-indexed-final-review-open",
@@ -360,7 +509,12 @@
                 "pageStart": 18
               }
             ],
-            "alignmentNote": "Начальные упражнения и повторение знаний начальной школы. В современной платформе использовать преимущественно как повторение и диагностику, не как единственный новый учебный материал."
+            "alignmentNote": "Начальные упражнения и повторение знаний начальной школы. В современной платформе использовать преимущественно как повторение и диагностику, не как единственный новый учебный материал.",
+            "exerciseRange": [
+              1,
+              41
+            ],
+            "exerciseRangeConfidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42"
           },
           {
             "key": "lexis-and-phraseology",
@@ -401,7 +555,16 @@
                 "pageStart": 33
               }
             ],
-            "alignmentNote": "Тема хорошо поддерживает лексическое ядро 5 класса; отдельную тему паронимов не считать подтверждённой только по этому оглавлению."
+            "alignmentNote": "Тема хорошо поддерживает лексическое ядро 5 класса; отдельную тему паронимов не считать подтверждённой только по этому оглавлению.",
+            "exerciseRange": [
+              42,
+              82
+            ],
+            "exerciseRangeConfidence": "first exercise #42 at p19; last exercise #82 before word-formation section p38",
+            "paragraphRange": [
+              9,
+              14
+            ]
           },
           {
             "key": "word-formation-and-orthography",
@@ -454,7 +617,12 @@
                 "title": "Разбор слова по составу и словообразовательный разбор",
                 "pageStart": 63
               }
-            ]
+            ],
+            "exerciseRange": [
+              83,
+              166
+            ],
+            "exerciseRangeConfidence": "first #83 at p38; last #166 before morphology/noun section p68"
           },
           {
             "key": "noun",
@@ -503,7 +671,12 @@
                 "title": "Дефисное и слитное написание слов с пол-",
                 "pageStart": 93
               }
-            ]
+            ],
+            "exerciseRange": [
+              167,
+              245
+            ],
+            "exerciseRangeConfidence": "first #167 at p68; last #245 before adjective section p96"
           },
           {
             "key": "adjective",
@@ -552,7 +725,12 @@
                 "title": "Дефис в сложных прилагательных",
                 "pageStart": 120
               }
-            ]
+            ],
+            "exerciseRange": [
+              246,
+              324
+            ],
+            "exerciseRangeConfidence": "first #246 at p96; last #324 before numeral section p125"
           },
           {
             "key": "numeral",
@@ -597,7 +775,12 @@
                 "title": "Морфологический разбор числительного",
                 "pageStart": 141
               }
-            ]
+            ],
+            "exerciseRange": [
+              325,
+              376
+            ],
+            "exerciseRangeConfidence": "first #325 at p125; last #376 before pronoun section p144"
           },
           {
             "key": "pronoun",
@@ -638,7 +821,12 @@
                 "title": "Правописание местоимений",
                 "pageStart": 168
               }
-            ]
+            ],
+            "exerciseRange": [
+              377,
+              444
+            ],
+            "exerciseRangeConfidence": "first #377 at p144; next section §72 verb opens with #445; final pronoun locator #444 restored by sequence between #443 and #445"
           },
           {
             "key": "verb",
@@ -690,7 +878,12 @@
                 "last": 524,
                 "note": "Заключительные упражнения темы глагола: контроль орфограмм, диктант и обобщение §§72–81."
               }
-            ]
+            ],
+            "exerciseRange": [
+              445,
+              524
+            ],
+            "exerciseRangeConfidence": "first #445 under §72; final two exercises #523–524 precede final-review §83"
           },
           {
             "key": "final-review",
@@ -727,28 +920,177 @@
               525,
               547
             ],
-            "exerciseRangeConfidence": "начало №525 видно сразу после §83; последнее упражнение 5 класса — №547; 6 класс начинается с №548."
+            "exerciseRangeConfidence": "№525 opens §83 final review; №547 last exercise before grade-6 heading p207"
           }
         ],
         "exerciseInventory": {
-          "status": "partially-indexed-by-major-section",
+          "status": "all-major-topic-groups-indexed",
           "observedOverallRange": [
             1,
             547
           ],
-          "openingRange": [
-            1,
-            3
+          "openingMaterial": {
+            "pageStart": 3,
+            "pageEnd": 3,
+            "exerciseRange": [
+              1,
+              3
+            ]
+          },
+          "groups": [
+            {
+              "key": "opening-and-grade-4-review",
+              "title": "О русском языке и повторение изученного в IV классе",
+              "pages": [
+                3,
+                18
+              ],
+              "paragraphs": null,
+              "exerciseRange": [
+                1,
+                41
+              ],
+              "confidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42"
+            },
+            {
+              "key": "lexis-and-phraseology",
+              "title": "Лексика и фразеология",
+              "pages": [
+                19,
+                37
+              ],
+              "paragraphs": [
+                9,
+                14
+              ],
+              "exerciseRange": [
+                42,
+                82
+              ],
+              "confidence": "first exercise #42 at p19; last exercise #82 before word-formation section p38"
+            },
+            {
+              "key": "word-formation-and-orthography",
+              "title": "Словообразование и орфография",
+              "pages": [
+                38,
+                67
+              ],
+              "paragraphs": [
+                15,
+                26
+              ],
+              "exerciseRange": [
+                83,
+                166
+              ],
+              "confidence": "first #83 at p38; last #166 before morphology/noun section p68"
+            },
+            {
+              "key": "noun",
+              "title": "Имя существительное",
+              "pages": [
+                68,
+                95
+              ],
+              "paragraphs": [
+                27,
+                39
+              ],
+              "exerciseRange": [
+                167,
+                245
+              ],
+              "confidence": "first #167 at p68; last #245 before adjective section p96"
+            },
+            {
+              "key": "adjective",
+              "title": "Имя прилагательное",
+              "pages": [
+                96,
+                124
+              ],
+              "paragraphs": [
+                40,
+                51
+              ],
+              "exerciseRange": [
+                246,
+                324
+              ],
+              "confidence": "first #246 at p96; last #324 before numeral section p125"
+            },
+            {
+              "key": "numeral",
+              "title": "Имя числительное",
+              "pages": [
+                125,
+                143
+              ],
+              "paragraphs": [
+                52,
+                60
+              ],
+              "exerciseRange": [
+                325,
+                376
+              ],
+              "confidence": "first #325 at p125; last #376 before pronoun section p144"
+            },
+            {
+              "key": "pronoun",
+              "title": "Местоимение",
+              "pages": [
+                144,
+                169
+              ],
+              "paragraphs": [
+                61,
+                71
+              ],
+              "exerciseRange": [
+                377,
+                444
+              ],
+              "confidence": "first #377 at p144; next section §72 verb opens with #445; final pronoun locator #444 restored by sequence between #443 and #445"
+            },
+            {
+              "key": "verb",
+              "title": "Глагол",
+              "pages": [
+                170,
+                198
+              ],
+              "paragraphs": [
+                72,
+                82
+              ],
+              "exerciseRange": [
+                445,
+                524
+              ],
+              "confidence": "first #445 under §72; final two exercises #523–524 precede final-review §83"
+            },
+            {
+              "key": "final-review",
+              "title": "Повторение и обобщение изученного в V классе",
+              "pages": [
+                199,
+                206
+              ],
+              "paragraphs": [
+                83,
+                88
+              ],
+              "exerciseRange": [
+                525,
+                547
+              ],
+              "confidence": "№525 opens §83; №547 is last exercise before heading «VI класс»"
+            }
           ],
-          "verbClosingRange": [
-            519,
-            524
-          ],
-          "finalReviewRange": [
-            525,
-            547
-          ],
-          "note": "Непрерывная нумерация в пределах 5 класса до №547 подтверждена; подробная разбивка упражнений по ранним крупным разделам ещё не составлена. Отдельные диапазоны не выводить только по арифметическому предположению."
+          "coverage": "№1–547 distributed across opening/review plus 8 thematic/review groups, no gaps in group ranges",
+          "note": "Это групповые навигационные диапазоны. Они не назначают каждое упражнение каждой подтеме; для точной привязки к единицам современного тематического плана необходима проверка конкретного упражнения. №444 перед началом §72 с №445 восстановлен по последовательности, это не отдельная прямая OCR-фиксация."
         }
       },
       {
