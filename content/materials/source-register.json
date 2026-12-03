@@ -262,19 +262,25 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1980-baranov.json",
       "mappingCount": 22,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-adjective-numeral-and-pronoun-subsections-indexed-grade-06-major-ranges-indexed",
+      "transferStatus": "grade-05-verb-subsections-indexed-grade-06-major-ranges-indexed",
       "exerciseAudit": {
-        "status": "grade-05-subsection-indexing-in-progress-grade-06-major-ranges-indexed",
+        "status": "grade-05-subsection-indexing-final-review-pending-grade-06-major-ranges-indexed",
         "grades": [
           {
             "grade": 5,
-            "status": "opening-review-lexis-word-formation-noun-adjective-numeral-and-pronoun-subsections-indexed",
+            "status": "opening-review-lexis-word-formation-noun-adjective-numeral-pronoun-and-verb-subsections-indexed",
             "groups": 9,
             "range": [
               1,
               547
             ],
-            "remaining": "§§40–88 major ranges indexed; paragraph-level exercise localization in progress."
+            "remaining": "§§40–88 major ranges indexed; paragraph-level exercise localization in progress.",
+            "unresolved": [
+              516,
+              517,
+              518,
+              522
+            ]
           },
           {
             "grade": 6,
@@ -287,7 +293,7 @@
           }
         ],
         "remaining": "Early grade-5 ranges mapped by sections, not yet by every individual unit/skill.",
-        "note": "В части 5 класса детализированы лексика §§10–14, словообразование и орфография §§15–26, существительное §§27–39, прилагательное §§40–51, числительное §§52–60 и местоимение §§61–71; все отдельные повторительные блоки вынесены отдельно. Глагол и итоговое повторение пока имеют групповые диапазоны."
+        "note": "В части 5 класса детализированы лексика §§10–14, словообразование и орфография §§15–26, существительное §§27–39, прилагательное §§40–51, числительное §§52–60, местоимение §§61–71 и глагол §§72–82. Отдельные блоки повторения выделены. Остался итоговый повторительный раздел §§83–88."
       }
     },
     {
