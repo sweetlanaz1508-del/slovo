@@ -26,7 +26,8 @@
     "Во второй части тома вводные упражнения №518–520 («О русском языке») отделены от повторения §§86–90, которое начинается с №521. Разбивка причастия §§91–105 ведётся отдельно от повторения №616–619.",
     "Для деепричастия §§106–111 учебника 1974 года упражнения №620–639 распределены по параграфам, отдельное повторение №640–643 выделено на с.270. Историческая часть 6 класса маршрутизируется в современный 7 класс.",
     "Для наречий §§112–123 упражнения №644–710 уточнены до параграфов, отдельное повторение №712–715 выделено на с.299–300; №711 сохранён как не подтверждённый OCR номер.",
-    "В разделе «Предлог» вводное упражнение №716 перед §124 отделено от основного диапазона §§124–128 №717–737; диктант №738 перед началом главы «Союз» вынесен в отдельный заключительный блок."
+    "В разделе «Предлог» вводное упражнение №716 перед §124 отделено от основного диапазона §§124–128 №717–737; диктант №738 перед началом главы «Союз» вынесен в отдельный заключительный блок.",
+    "В разделе «Союз» упражнения §§129–135 №739–763 распределены по параграфам; блок повторения сведений о предлогах и союзах №764–768 отделён от тематических упражнений. OCR-маркеры не подтверждённые визуально хранятся как sequence locators."
   ],
   "mappings": [
     {
@@ -2348,13 +2349,13 @@
       "sourceGroupTitle": "Союз",
       "sourcePages": [
         310,
-        323
+        324
       ],
       "sourceParagraphRange": [
         129,
         135
       ],
-      "note": "Союз: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "note": "Союз маршрутизируется в современный 7 класс. Упражнения §§129–135 №739–763 распределены по семи параграфам; отдельное повторение сведений о предлогах и союзах на с.323–324 — №764–768. OCR-неясности сохранены отдельно, без восстановления текста заданий.",
       "historicalGrade": 6,
       "targetTopicNumbers": [
         14
@@ -2362,9 +2363,198 @@
       "routeReason": "current-curriculum-grade-7",
       "exerciseRange": [
         739,
-        768
+        763
       ],
-      "exerciseRangeConfidence": "opening 739 after §129 and final dictation 768 directly observed"
+      "exerciseRangeConfidence": "opening 739 after §129 and final dictation 768 directly observed",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 129,
+          "title": "Союз как часть речи",
+          "pages": [
+            310,
+            311
+          ],
+          "exercises": [
+            739,
+            740
+          ],
+          "alignment": "direct",
+          "confidence": "№739–740 visible after §129 opening"
+        },
+        {
+          "paragraph": 130,
+          "title": "Простые и составные союзы",
+          "pages": [
+            312,
+            313
+          ],
+          "exercises": [
+            741,
+            742
+          ],
+          "alignment": "partial",
+          "confidence": "№741 directly visible; №742 is the intervening sequence position before §131, its OCR heading was not recovered"
+        },
+        {
+          "paragraph": 131,
+          "title": "Союзы сочинительные и подчинительные",
+          "pages": [
+            313,
+            314
+          ],
+          "exercises": [
+            743,
+            744
+          ],
+          "alignment": "direct",
+          "confidence": "№743–744 visible before §132"
+        },
+        {
+          "paragraph": 132,
+          "title": "Сочинительные союзы",
+          "pages": [
+            314,
+            316
+          ],
+          "exercises": [
+            745,
+            750
+          ],
+          "alignment": "partial",
+          "confidence": "№745, №747 and №750 visible; №746 marker OCR-rendered as «5^», intermediate №748–749 headings are unclear in extracted text"
+        },
+        {
+          "paragraph": 133,
+          "title": "Подчинительные союзы",
+          "pages": [
+            317,
+            318
+          ],
+          "exercises": [
+            751,
+            753
+          ],
+          "alignment": "partial",
+          "confidence": "№752 heading OCR-rendered as «^^752»; №751 and №753 markers are not clearly recovered before §134"
+        },
+        {
+          "paragraph": 134,
+          "title": "Морфологический разбор союза",
+          "pages": [
+            318,
+            319
+          ],
+          "exercises": [
+            754,
+            756
+          ],
+          "alignment": "partial",
+          "confidence": "№754–755 visible; №756 retained as the intervening sequence position before §135, but its heading is not recovered"
+        },
+        {
+          "paragraph": 135,
+          "title": "Слитное написание союзов",
+          "pages": [
+            320,
+            322
+          ],
+          "exercises": [
+            757,
+            763
+          ],
+          "alignment": "partial",
+          "confidence": "№758, №760 and №762 visible; #757 OCR-rendered as «3^?», #761 as «76у», and #759/#763 headings are unclear"
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение сведений о предлогах и союзах",
+        "pages": [
+          323,
+          324
+        ],
+        "controlQuestions": {
+          "pageStart": 323,
+          "pageEnd": 323
+        },
+        "exercises": [
+          764,
+          768
+        ],
+        "alignment": "review-only",
+        "confidence": "№764, №766, №767 and №768 visible; №765 OCR-rendered as «2©5»; control questions precede the exercises"
+      },
+      "ocrExceptions": [
+        {
+          "expected": 742,
+          "ocr": "heading not recovered",
+          "resolution": "sequence-restored",
+          "note": "Intervening exercise position after №741 and before §131/№743."
+        },
+        {
+          "expected": 746,
+          "ocr": "5^",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 748,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 749,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 751,
+          "ocr": "heading not recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Sequence position at the beginning of §133 before №752."
+        },
+        {
+          "expected": 752,
+          "ocr": "^^752",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 753,
+          "ocr": "heading not recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Intervening exercise position before §134."
+        },
+        {
+          "expected": 756,
+          "ocr": "heading not recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Intervening position after №755 and before §135."
+        },
+        {
+          "expected": 757,
+          "ocr": "3^?",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 759,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 761,
+          "ocr": "76у",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 763,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Final position in §135 before the review section."
+        },
+        {
+          "expected": 765,
+          "ocr": "2©5",
+          "resolution": "sequence-restored"
+        }
+      ]
     },
     {
       "targetGrade": 7,
@@ -3578,8 +3768,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-6-conjunction-exercise-subsections-1974",
-    "description": "Следующий раздел — «Союз» §§129–135, страницы 310–323, упражнения №739–768. Разнести упражнения по параграфам и отдельно выделить повторение сведений о предлогах и союзах; целевой класс — 7-й."
+    "focus": "grade-6-particle-exercise-subsections-1974",
+    "description": "Следующий раздел — «Частица» §§136–145, начиная со страницы 325; начальные упражнения №769 и далее. Разнести упражнения по каждому параграфу, отдельно отметить повторение и заключительную проверку; целевой класс — 7-й."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -3668,7 +3858,7 @@
           "group": "Союз",
           "pages": [
             310,
-            323
+            324
           ],
           "paragraphs": [
             129,
@@ -3676,9 +3866,9 @@
           ],
           "exercises": [
             739,
-            768
+            763
           ],
-          "confidence": "opening 739 after §129 and final dictation 768 directly observed"
+          "confidence": "Paragraph-level ranges for §§129–135; combined review №764–768 on pp.323–324"
         },
         {
           "group": "Частица",
@@ -3732,7 +3922,7 @@
         820,
         821
       ],
-      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными. Деепричастие §§106–111 разнесено по шести параграфам; повторение №640–643 на с.270 выделено отдельно. Наречие §§112–123 разнесено по параграфам; отдельное повторение №712–715 на с.299–300; №711 не найден в проверенной OCR-последовательности. Предлог §§124–128 размечен по пяти параграфам, вводное №716 и заключительное №738 отделены.",
+      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными. Деепричастие §§106–111 разнесено по шести параграфам; повторение №640–643 на с.270 выделено отдельно. Наречие §§112–123 разнесено по параграфам; отдельное повторение №712–715 на с.299–300; №711 не найден в проверенной OCR-последовательности. Предлог §§124–128 размечен по пяти параграфам, вводное №716 и заключительное №738 отделены. Союз §§129–135 размечен по параграфам, повторение по предлогам и союзам №764–768 вынесено отдельно.",
       "ocrExceptions": [
         {
           "printedPage": 211,
@@ -4693,6 +4883,195 @@
           "ocr": "heading not recovered",
           "resolution": "sequence-restored",
           "note": "Follow-up task after №736 and before the concluding dictation №738."
+        }
+      ],
+      "conjunctionSubsections": [
+        {
+          "paragraph": 129,
+          "title": "Союз как часть речи",
+          "pages": [
+            310,
+            311
+          ],
+          "exercises": [
+            739,
+            740
+          ],
+          "alignment": "direct",
+          "confidence": "№739–740 visible after §129 opening"
+        },
+        {
+          "paragraph": 130,
+          "title": "Простые и составные союзы",
+          "pages": [
+            312,
+            313
+          ],
+          "exercises": [
+            741,
+            742
+          ],
+          "alignment": "partial",
+          "confidence": "№741 directly visible; №742 is the intervening sequence position before §131, its OCR heading was not recovered"
+        },
+        {
+          "paragraph": 131,
+          "title": "Союзы сочинительные и подчинительные",
+          "pages": [
+            313,
+            314
+          ],
+          "exercises": [
+            743,
+            744
+          ],
+          "alignment": "direct",
+          "confidence": "№743–744 visible before §132"
+        },
+        {
+          "paragraph": 132,
+          "title": "Сочинительные союзы",
+          "pages": [
+            314,
+            316
+          ],
+          "exercises": [
+            745,
+            750
+          ],
+          "alignment": "partial",
+          "confidence": "№745, №747 and №750 visible; №746 marker OCR-rendered as «5^», intermediate №748–749 headings are unclear in extracted text"
+        },
+        {
+          "paragraph": 133,
+          "title": "Подчинительные союзы",
+          "pages": [
+            317,
+            318
+          ],
+          "exercises": [
+            751,
+            753
+          ],
+          "alignment": "partial",
+          "confidence": "№752 heading OCR-rendered as «^^752»; №751 and №753 markers are not clearly recovered before §134"
+        },
+        {
+          "paragraph": 134,
+          "title": "Морфологический разбор союза",
+          "pages": [
+            318,
+            319
+          ],
+          "exercises": [
+            754,
+            756
+          ],
+          "alignment": "partial",
+          "confidence": "№754–755 visible; №756 retained as the intervening sequence position before §135, but its heading is not recovered"
+        },
+        {
+          "paragraph": 135,
+          "title": "Слитное написание союзов",
+          "pages": [
+            320,
+            322
+          ],
+          "exercises": [
+            757,
+            763
+          ],
+          "alignment": "partial",
+          "confidence": "№758, №760 and №762 visible; #757 OCR-rendered as «3^?», #761 as «76у», and #759/#763 headings are unclear"
+        }
+      ],
+      "conjunctionReview": {
+        "title": "Повторение сведений о предлогах и союзах",
+        "pages": [
+          323,
+          324
+        ],
+        "controlQuestions": {
+          "pageStart": 323,
+          "pageEnd": 323
+        },
+        "exercises": [
+          764,
+          768
+        ],
+        "alignment": "review-only",
+        "confidence": "№764, №766, №767 and №768 visible; №765 OCR-rendered as «2©5»; control questions precede the exercises"
+      },
+      "conjunctionOcrExceptions": [
+        {
+          "expected": 742,
+          "ocr": "heading not recovered",
+          "resolution": "sequence-restored",
+          "note": "Intervening exercise position after №741 and before §131/№743."
+        },
+        {
+          "expected": 746,
+          "ocr": "5^",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 748,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 749,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 751,
+          "ocr": "heading not recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Sequence position at the beginning of §133 before №752."
+        },
+        {
+          "expected": 752,
+          "ocr": "^^752",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 753,
+          "ocr": "heading not recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Intervening exercise position before §134."
+        },
+        {
+          "expected": 756,
+          "ocr": "heading not recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Intervening position after №755 and before §135."
+        },
+        {
+          "expected": 757,
+          "ocr": "3^?",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 759,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 761,
+          "ocr": "76у",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 763,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Final position in §135 before the review section."
+        },
+        {
+          "expected": 765,
+          "ocr": "2©5",
+          "resolution": "sequence-restored"
         }
       ]
     },
@@ -7728,7 +8107,7 @@
         820,
         821
       ],
-      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы. Деепричастие §§106–111 уточнено до параграфов: №620–639; повторение №640–643 отдельно. Наречие §§112–123 размечено по параграфам: №644–710; отдельное повторение №712–715. №711 оставлен неподтверждённым. Предлог §§124–128 уточнён до параграфов: №717–737; вводное №716 и заключительный диктант №738 вынесены отдельно.",
+      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы. Деепричастие §§106–111 уточнено до параграфов: №620–639; повторение №640–643 отдельно. Наречие §§112–123 размечено по параграфам: №644–710; отдельное повторение №712–715. №711 оставлен неподтверждённым. Предлог §§124–128 уточнён до параграфов: №717–737; вводное №716 и заключительный диктант №738 вынесены отдельно. Союз §§129–135 распределён по параграфам: №739–763, а повторение по предлогам и союзам №764–768 выделено отдельно.",
       "gerundSubsections": [
         {
           "paragraph": 106,
@@ -8232,6 +8611,195 @@
           "ocr": "heading not recovered",
           "resolution": "sequence-restored",
           "note": "Follow-up task after №736 and before the concluding dictation №738."
+        }
+      ],
+      "conjunctionSubsections": [
+        {
+          "paragraph": 129,
+          "title": "Союз как часть речи",
+          "pages": [
+            310,
+            311
+          ],
+          "exercises": [
+            739,
+            740
+          ],
+          "alignment": "direct",
+          "confidence": "№739–740 visible after §129 opening"
+        },
+        {
+          "paragraph": 130,
+          "title": "Простые и составные союзы",
+          "pages": [
+            312,
+            313
+          ],
+          "exercises": [
+            741,
+            742
+          ],
+          "alignment": "partial",
+          "confidence": "№741 directly visible; №742 is the intervening sequence position before §131, its OCR heading was not recovered"
+        },
+        {
+          "paragraph": 131,
+          "title": "Союзы сочинительные и подчинительные",
+          "pages": [
+            313,
+            314
+          ],
+          "exercises": [
+            743,
+            744
+          ],
+          "alignment": "direct",
+          "confidence": "№743–744 visible before §132"
+        },
+        {
+          "paragraph": 132,
+          "title": "Сочинительные союзы",
+          "pages": [
+            314,
+            316
+          ],
+          "exercises": [
+            745,
+            750
+          ],
+          "alignment": "partial",
+          "confidence": "№745, №747 and №750 visible; №746 marker OCR-rendered as «5^», intermediate №748–749 headings are unclear in extracted text"
+        },
+        {
+          "paragraph": 133,
+          "title": "Подчинительные союзы",
+          "pages": [
+            317,
+            318
+          ],
+          "exercises": [
+            751,
+            753
+          ],
+          "alignment": "partial",
+          "confidence": "№752 heading OCR-rendered as «^^752»; №751 and №753 markers are not clearly recovered before §134"
+        },
+        {
+          "paragraph": 134,
+          "title": "Морфологический разбор союза",
+          "pages": [
+            318,
+            319
+          ],
+          "exercises": [
+            754,
+            756
+          ],
+          "alignment": "partial",
+          "confidence": "№754–755 visible; №756 retained as the intervening sequence position before §135, but its heading is not recovered"
+        },
+        {
+          "paragraph": 135,
+          "title": "Слитное написание союзов",
+          "pages": [
+            320,
+            322
+          ],
+          "exercises": [
+            757,
+            763
+          ],
+          "alignment": "partial",
+          "confidence": "№758, №760 and №762 visible; #757 OCR-rendered as «3^?», #761 as «76у», and #759/#763 headings are unclear"
+        }
+      ],
+      "conjunctionReview": {
+        "title": "Повторение сведений о предлогах и союзах",
+        "pages": [
+          323,
+          324
+        ],
+        "controlQuestions": {
+          "pageStart": 323,
+          "pageEnd": 323
+        },
+        "exercises": [
+          764,
+          768
+        ],
+        "alignment": "review-only",
+        "confidence": "№764, №766, №767 and №768 visible; №765 OCR-rendered as «2©5»; control questions precede the exercises"
+      },
+      "conjunctionOcrExceptions": [
+        {
+          "expected": 742,
+          "ocr": "heading not recovered",
+          "resolution": "sequence-restored",
+          "note": "Intervening exercise position after №741 and before §131/№743."
+        },
+        {
+          "expected": 746,
+          "ocr": "5^",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 748,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 749,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 751,
+          "ocr": "heading not recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Sequence position at the beginning of §133 before №752."
+        },
+        {
+          "expected": 752,
+          "ocr": "^^752",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 753,
+          "ocr": "heading not recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Intervening exercise position before §134."
+        },
+        {
+          "expected": 756,
+          "ocr": "heading not recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Intervening position after №755 and before §135."
+        },
+        {
+          "expected": 757,
+          "ocr": "3^?",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 759,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 761,
+          "ocr": "76у",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 763,
+          "ocr": "heading not clearly recovered",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Final position in §135 before the review section."
+        },
+        {
+          "expected": 765,
+          "ocr": "2©5",
+          "resolution": "sequence-restored"
         }
       ]
     }
