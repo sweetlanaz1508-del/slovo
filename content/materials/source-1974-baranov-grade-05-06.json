@@ -34,8 +34,8 @@
     "bibliographicVerification": "title-page-and-contents-of-full-digital-copy"
   },
   "transfer": {
-    "status": "grade-05-exercise-range-indexed-grade-06-pending",
-    "scope": "Полное оглавление всего тома разложено по 5-му и 6-му классам. Для 5-го класса дополнительно внесены навигационные диапазоны упражнений №1–517 по вводному материалу, тематическим блокам и итоговому повторению. Упражнения 6-го класса ещё не индексированы.",
+    "status": "grade-05-and-grade-06-exercise-ranges-indexed",
+    "scope": "Полное оглавление тома разложено по современному маршруту SLOVO. Для исторической части 5 класса внесены диапазоны упражнений №1–517; для исторической части 6 класса внесены групповые диапазоны №518–819 и №822–834, с отдельной оговоркой по №820–821. Исторические классы старого учебника сопоставлены с современными тематическими планами 5–7 классов.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
     "publishableVerbatimText": false,
@@ -43,7 +43,7 @@
     "generatedExercises": false,
     "inventedRules": false,
     "exerciseInventory": {
-      "status": "grade-05-indexed-grade-06-pending",
+      "status": "grade-05-and-grade-06-indexed",
       "grade5": {
         "status": "numbered-exercise-range-indexed",
         "openingMaterial": {
@@ -198,11 +198,162 @@
         "note": "Это навигационные указатели номеров и страниц оригинала, а не копирование условий упражнений. Номерные диапазоны распределены последовательно; граничные номера большинства тематических групп проверены в OCR, а в двух группах начало диапазона подтверждено непрерывной нумерацией после предыдущего раздела. Сами задания не импортированы."
       },
       "grade6": {
-        "status": "not-indexed",
-        "note": "Вводный материал 6 класса начинается на печатной странице 211 с упражнения №518. Полная инвентаризация упражнений 6 класса — следующий отдельный проход."
+        "status": "numbered-exercise-ranges-indexed-with-two-unresolved-sequence-numbers",
+        "openingMaterial": {
+          "title": "О русском языке",
+          "pageStart": 211,
+          "pageEnd": 212,
+          "exerciseRefs": {
+            "first": 518,
+            "last": 518,
+            "confidence": "directly-observed-at-grade-6-opening"
+          }
+        },
+        "groups": [
+          {
+            "key": "initialReview",
+            "title": "Повторение изученного в IV–V классах",
+            "pageStart": 213,
+            "pageEnd": 218,
+            "paragraphRange": [
+              86,
+              90
+            ],
+            "exerciseRefs": {
+              "first": 519,
+              "last": 540,
+              "confidence": "first number normalized by sequence after 518; last number 540 directly observed at page 218"
+            }
+          },
+          {
+            "key": "participle",
+            "title": "Морфология. Причастие",
+            "pageStart": 221,
+            "pageEnd": 259,
+            "paragraphRange": [
+              91,
+              105
+            ],
+            "exerciseRefs": {
+              "first": 541,
+              "last": 619,
+              "confidence": "opening 541 directly observed at §91; ending range follows last visible sequence before §106"
+            }
+          },
+          {
+            "key": "gerund",
+            "title": "Деепричастие",
+            "pageStart": 260,
+            "pageEnd": 270,
+            "paragraphRange": [
+              106,
+              111
+            ],
+            "exerciseRefs": {
+              "first": 620,
+              "last": 643,
+              "confidence": "opening 620 directly observed; terminal 643 follows the next chapter number 644"
+            }
+          },
+          {
+            "key": "adverb",
+            "title": "Наречие",
+            "pageStart": 271,
+            "pageEnd": 299,
+            "paragraphRange": [
+              112,
+              123
+            ],
+            "exerciseRefs": {
+              "first": 644,
+              "last": 715,
+              "confidence": "opening 644 and final dictation 715 directly observed"
+            }
+          },
+          {
+            "key": "preposition",
+            "title": "Служебные части речи. Предлог",
+            "pageStart": 301,
+            "pageEnd": 309,
+            "paragraphRange": [
+              124,
+              128
+            ],
+            "exerciseRefs": {
+              "first": 716,
+              "last": 738,
+              "confidence": "opening 716 and final dictation 738 directly observed before §129"
+            }
+          },
+          {
+            "key": "conjunction",
+            "title": "Союз",
+            "pageStart": 310,
+            "pageEnd": 323,
+            "paragraphRange": [
+              129,
+              135
+            ],
+            "exerciseRefs": {
+              "first": 739,
+              "last": 768,
+              "confidence": "opening 739 after §129 and final dictation 768 directly observed"
+            }
+          },
+          {
+            "key": "particle",
+            "title": "Частица",
+            "pageStart": 324,
+            "pageEnd": 340,
+            "paragraphRange": [
+              136,
+              142
+            ],
+            "exerciseRefs": {
+              "first": 769,
+              "last": 814,
+              "confidence": "opening 769 and final dictation 814 directly observed"
+            }
+          },
+          {
+            "key": "interjection",
+            "title": "Междометие",
+            "pageStart": 342,
+            "pageEnd": 343,
+            "paragraphRange": [
+              143
+            ],
+            "exerciseRefs": {
+              "first": 815,
+              "last": 819,
+              "confidence": "§143 and exercises 818–819 observed; range 815–817 follows sequence"
+            }
+          },
+          {
+            "key": "finalReview",
+            "title": "Повторение и обобщение пройденного в IV–VI классах",
+            "pageStart": 345,
+            "pageEnd": 352,
+            "paragraphRange": [
+              144,
+              150
+            ],
+            "exerciseRefs": {
+              "first": 822,
+              "last": 834,
+              "confidence": "§144 starts p345; §§148–150 are explicitly numbered; №822 and №834 are first/last directly observed"
+            }
+          }
+        ],
+        "numberingCoverage": "Указатели внесены для №518–819 и №822–834; №820–821 не локализованы в проверенной OCR-копии.",
+        "unresolvedNumbers": [
+          820,
+          821
+        ],
+        "note": "Это навигационные диапазоны по тематическим группам, не дословные задания. Часть крайних номеров восстановлена по последовательности между непосредственно видимыми номерами и заголовками соседних разделов. Номера 820–821 не приписываются ни одному разделу без подтверждения."
       }
     },
-    "completionNote": "Оглавление полного тома перенесено. Навигационная индексация номеров упражнений завершена для 5-го класса (№1–517), включая итоговые повторительные параграфы §§82–85. 6-й класс начинается с печатной с. 211 и упражнения №518; его упражнения ещё не проиндексированы. Дословное содержание учебника не импортировано; права на массовое воспроизведение в публичном GitHub не подтверждены."
+    "completionNote": "Навигационная индексация упражнений внесена для обеих частей тома: 5 класс — №1–517; 6 класс — №518–819 и №822–834. №820–821 не локализованы по проверенному OCR и оставлены открытым вопросом. Структура разделов 6 класса уточнена по полному оглавлению: §143 — междометие, итоговое повторение — §§144–150. Дословное содержание учебника не импортировано; права на массовое воспроизведение в публичном GitHub не подтверждены."
   },
   "structure": {
     "contentsSource": "Оглавление полного цифрового экземпляра (печатные страницы 380–383) сверено с печатными номерами страниц и структурой текста; титульные данные проверены отдельно.",
@@ -884,7 +1035,7 @@
         "pageStart": 211,
         "pageEnd": 352,
         "paragraphRanges": {
-          "review": [
+          "initialReview": [
             86,
             90
           ],
@@ -910,13 +1061,13 @@
           ],
           "particle": [
             136,
-            141
-          ],
-          "interjection": [
             142
           ],
+          "interjection": [
+            143
+          ],
           "finalReview": [
-            146,
+            144,
             150
           ]
         },
@@ -1210,7 +1361,7 @@
             "pageEnd": 340,
             "paragraphRange": [
               136,
-              141
+              142
             ],
             "topics": [
               {
@@ -1252,7 +1403,7 @@
             "pageStart": 342,
             "pageEnd": 343,
             "paragraphRange": [
-              142
+              143
             ],
             "topics": [
               {
@@ -1266,7 +1417,7 @@
             "pageStart": 345,
             "pageEnd": 352,
             "paragraphRange": [
-              146,
+              144,
               150
             ],
             "topics": [
@@ -1301,10 +1452,161 @@
             ]
           }
         ],
-        "paragraphRangesStatus": "partially-corrected; §143–145 require separate confirmation",
+        "paragraphRangesStatus": "corrected-from-full-table-of-contents-and-printed-headings",
         "exerciseInventory": {
-          "status": "not-indexed",
-          "note": "Вводный материал 6 класса начинается на печатной странице 211 с упражнения №518. Полная инвентаризация упражнений 6 класса — следующий отдельный проход."
+          "status": "numbered-exercise-ranges-indexed-with-two-unresolved-sequence-numbers",
+          "openingMaterial": {
+            "title": "О русском языке",
+            "pageStart": 211,
+            "pageEnd": 212,
+            "exerciseRefs": {
+              "first": 518,
+              "last": 518,
+              "confidence": "directly-observed-at-grade-6-opening"
+            }
+          },
+          "groups": [
+            {
+              "key": "initialReview",
+              "title": "Повторение изученного в IV–V классах",
+              "pageStart": 213,
+              "pageEnd": 218,
+              "paragraphRange": [
+                86,
+                90
+              ],
+              "exerciseRefs": {
+                "first": 519,
+                "last": 540,
+                "confidence": "first number normalized by sequence after 518; last number 540 directly observed at page 218"
+              }
+            },
+            {
+              "key": "participle",
+              "title": "Морфология. Причастие",
+              "pageStart": 221,
+              "pageEnd": 259,
+              "paragraphRange": [
+                91,
+                105
+              ],
+              "exerciseRefs": {
+                "first": 541,
+                "last": 619,
+                "confidence": "opening 541 directly observed at §91; ending range follows last visible sequence before §106"
+              }
+            },
+            {
+              "key": "gerund",
+              "title": "Деепричастие",
+              "pageStart": 260,
+              "pageEnd": 270,
+              "paragraphRange": [
+                106,
+                111
+              ],
+              "exerciseRefs": {
+                "first": 620,
+                "last": 643,
+                "confidence": "opening 620 directly observed; terminal 643 follows the next chapter number 644"
+              }
+            },
+            {
+              "key": "adverb",
+              "title": "Наречие",
+              "pageStart": 271,
+              "pageEnd": 299,
+              "paragraphRange": [
+                112,
+                123
+              ],
+              "exerciseRefs": {
+                "first": 644,
+                "last": 715,
+                "confidence": "opening 644 and final dictation 715 directly observed"
+              }
+            },
+            {
+              "key": "preposition",
+              "title": "Служебные части речи. Предлог",
+              "pageStart": 301,
+              "pageEnd": 309,
+              "paragraphRange": [
+                124,
+                128
+              ],
+              "exerciseRefs": {
+                "first": 716,
+                "last": 738,
+                "confidence": "opening 716 and final dictation 738 directly observed before §129"
+              }
+            },
+            {
+              "key": "conjunction",
+              "title": "Союз",
+              "pageStart": 310,
+              "pageEnd": 323,
+              "paragraphRange": [
+                129,
+                135
+              ],
+              "exerciseRefs": {
+                "first": 739,
+                "last": 768,
+                "confidence": "opening 739 after §129 and final dictation 768 directly observed"
+              }
+            },
+            {
+              "key": "particle",
+              "title": "Частица",
+              "pageStart": 324,
+              "pageEnd": 340,
+              "paragraphRange": [
+                136,
+                142
+              ],
+              "exerciseRefs": {
+                "first": 769,
+                "last": 814,
+                "confidence": "opening 769 and final dictation 814 directly observed"
+              }
+            },
+            {
+              "key": "interjection",
+              "title": "Междометие",
+              "pageStart": 342,
+              "pageEnd": 343,
+              "paragraphRange": [
+                143
+              ],
+              "exerciseRefs": {
+                "first": 815,
+                "last": 819,
+                "confidence": "§143 and exercises 818–819 observed; range 815–817 follows sequence"
+              }
+            },
+            {
+              "key": "finalReview",
+              "title": "Повторение и обобщение пройденного в IV–VI классах",
+              "pageStart": 345,
+              "pageEnd": 352,
+              "paragraphRange": [
+                144,
+                150
+              ],
+              "exerciseRefs": {
+                "first": 822,
+                "last": 834,
+                "confidence": "§144 starts p345; §§148–150 are explicitly numbered; №822 and №834 are first/last directly observed"
+              }
+            }
+          ],
+          "numberingCoverage": "Указатели внесены для №518–819 и №822–834; №820–821 не локализованы в проверенной OCR-копии.",
+          "unresolvedNumbers": [
+            820,
+            821
+          ],
+          "note": "Это навигационные диапазоны по тематическим группам, не дословные задания. Часть крайних номеров восстановлена по последовательности между непосредственно видимыми номерами и заголовками соседних разделов. Номера 820–821 не приписываются ни одному разделу без подтверждения."
         }
       }
     ],
@@ -1374,7 +1676,8 @@
       "Страницы и названия тем взяты из оглавления. Номера диапазонов параграфов в gradeParts нормализованы по последовательности разделов; для отдельных подпунктов, где номер плохо распознан OCR, не проставлялись выдуманные локальные номера.",
       "Самостоятельные блоки «Повторение», контрольные вопросы, приложения и словарь показаны отдельно от тематических разделов. Тексты упражнений не импортированы.",
       "В открытой индексируемой OCR-копии PDF (imwerden) проверяемый текст обрывается на печатной с. 199; объём и полнота Dropbox OCR-PDF этим не подтверждаются. В Dropbox отдельно существует полный DJVU-файл, использованный как полный цифровой источник.",
-      "После §81 «Глагол» идёт итоговое повторение V класса на печатных с. 202–210: разделы §§82–85, упражнения №496–517. Заголовок «6 класс» и упражнение №518 начинаются на с. 211. Поэтому pageEnd 5 класса = 210, pageStart 6 класса = 211; первая тематическая часть 6 класса «Повторение изученного в IV–V классах» начинается отдельно на с. 213, с §86."
+      "После §81 «Глагол» идёт итоговое повторение V класса на печатных с. 202–210: разделы §§82–85, упражнения №496–517. Заголовок «6 класс» и упражнение №518 начинаются на с. 211. Поэтому pageEnd 5 класса = 210, pageStart 6 класса = 211; первая тематическая часть 6 класса «Повторение изученного в IV–V классах» начинается отдельно на с. 213, с §86.",
+      "Полная проверка части 6 класса уточнила нумерацию: §143 «Междометие как часть речи» (с. 342), итоговое повторение IV–VI классов начинается с §144 на с. 345, затем §§145–150; в оглавлении явно видны §§148–150 (морфология, синтаксис/пунктуация, орфография). Упражнения №820–821 не обнаружены в проверенной OCR-копии между №819 (междометие) и №822 (итоговое повторение) и не распределены предположительно."
     ],
     "allNumberedSectionsRange": [
       1,
