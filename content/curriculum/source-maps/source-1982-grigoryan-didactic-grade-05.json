@@ -334,6 +334,73 @@
         208
       ],
       "note": "Итоговое повторение. Использовать для проверки/закрепления; не считать новым тематическим покрытием."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPH-01",
+        "RU5-MORPH-02"
+      ],
+      "alignment": "partial-card-heading-confirmed",
+      "sourceGroupKey": "language",
+      "sourceGroupTitle": "О русском языке",
+      "cardId": "§ 1.7",
+      "cardTitle": "Узнавание в тексте однокоренных слов",
+      "sourcePages": null,
+      "note": "Карточка предлагает выделить однокоренные слова и формы одного слова; печатная страница не установлена. Идентификатор и заголовок подтверждены цифровым текстом; печатная страница не установлена."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPHO-01"
+      ],
+      "alignment": "partial-card-heading-confirmed",
+      "sourceGroupKey": "language",
+      "sourceGroupTitle": "О русском языке",
+      "cardId": "§ 1.8",
+      "cardTitle": "Разграничение самостоятельных и служебных частей речи",
+      "sourcePages": null,
+      "note": "Карточка предлагает различить слова, называющие предмет/явление, и слова для связи; печатная страница не установлена. Идентификатор и заголовок подтверждены цифровым текстом; печатная страница не установлена."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPH-05",
+        "RU5-MORPH-06"
+      ],
+      "alignment": "partial-card-heading-confirmed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "cardId": "§ 2.11",
+      "cardTitle": "Определение орфограмм в корнях слов",
+      "sourcePages": null,
+      "note": "Карточка содержит текст с пропусками и работу с корневыми орфограммами; печатная страница не установлена. Идентификатор и заголовок подтверждены цифровым текстом; печатная страница не установлена."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPH-07"
+      ],
+      "alignment": "partial-card-heading-confirmed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "cardId": "§ 2.12",
+      "cardTitle": "Выбор ё, о, е после шипящих и ц",
+      "sourcePages": null,
+      "note": "Карточка посвящена выбору гласных после шипящих и ц; печатная страница не установлена. Идентификатор и заголовок подтверждены цифровым текстом; печатная страница не установлена."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPH-07"
+      ],
+      "alignment": "partial-card-heading-confirmed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "cardId": "§ 2.13",
+      "cardTitle": "Выбор и — ы после ц в корне",
+      "sourcePages": null,
+      "note": "Карточка посвящена выбору и/ы после ц в корне; печатная страница не установлена. Идентификатор и заголовок подтверждены цифровым текстом; печатная страница не установлена."
     }
   ],
   "historicalToModernRouting": [
@@ -365,15 +432,16 @@
     "Права на массовое воспроизведение условий карточек не подтверждены; дословные тексты не размещаются."
   ],
   "exerciseAudit": {
-    "status": "major-chapter-pages-mapped-card-level-audit-pending",
-    "cardIdentifiersObserved": [
+    "status": "five-card-headings-mapped",
+    "cardIdentifiers": [
       "§ 1.7",
       "§ 1.8",
       "§ 2.11",
       "§ 2.12",
       "§ 2.13"
     ],
-    "note": "Наблюдаемые идентификаторы карточек не образуют полного реестра; страницы конкретных карточек ещё не установлены."
+    "printedPagesNotEstablished": true,
+    "remainingCardInventory": "not-complete"
   },
   "nextAudit": "Постранично пройти карточки с первой главы, записать подтверждённый ID карточки и печатную страницу, затем распределить их по темам/умениям. Начать с «О русском языке» и повторения IV класса."
 }
