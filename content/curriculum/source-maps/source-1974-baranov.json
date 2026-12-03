@@ -23,7 +23,8 @@
     "Для учебника 1974 года диапазоны упражнений по §§38–51 уточнены до отдельных параграфов. Современные коды RU5-ADJ сохранены на уровне общего раздела; точная привязка каждого исторического параграфа к отдельному коду требует проверки тематической единицы ФРП и не подменяется догадкой.",
     "Для числительных §§52–60 учебника 1974 года локаторы №311–357 уточнены до отдельных параграфов. Историческая часть книги для 5 класса маршрутизируется в современный 6 класс по тематическому плану; не переносить номер исторического класса как целевой автоматически.",
     "Для главы «Глагол» §§71–81 учебника 1974 года упражнения №421–491 распределены по параграфам, а итоговое повторение №492–495 выделено отдельно. Не подтверждённые OCR номера №435, №437 и №445 оставлены как открытые вопросы, не назначаются по догадке.",
-    "Во второй части тома вводные упражнения №518–520 («О русском языке») отделены от повторения §§86–90, которое начинается с №521. Разбивка причастия §§91–105 ведётся отдельно от повторения №616–619."
+    "Во второй части тома вводные упражнения №518–520 («О русском языке») отделены от повторения §§86–90, которое начинается с №521. Разбивка причастия §§91–105 ведётся отдельно от повторения №616–619.",
+    "Для деепричастия §§106–111 учебника 1974 года упражнения №620–639 распределены по параграфам, отдельное повторение №640–643 выделено на с.270. Историческая часть 6 класса маршрутизируется в современный 7 класс."
   ],
   "mappings": [
     {
@@ -1759,13 +1760,13 @@
       "sourceGroupTitle": "Деепричастие",
       "sourcePages": [
         260,
-        270
+        269
       ],
       "sourceParagraphRange": [
         106,
         111
       ],
-      "note": "Деепричастие: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "note": "Деепричастие маршрутизируется в современный 7 класс. Упражнения §§106–111 №620–639 распределены по шести параграфам; отдельное повторение на с.270 — №640–643. OCR-оговорки сохранены отдельно.",
       "historicalGrade": 6,
       "targetTopicNumbers": [
         10
@@ -1773,9 +1774,144 @@
       "routeReason": "current-curriculum-grade-7",
       "exerciseRange": [
         620,
-        643
+        639
       ],
-      "exerciseRangeConfidence": "opening 620 directly observed; terminal 643 follows the next chapter number 644"
+      "exerciseRangeConfidence": "opening 620 directly observed; terminal 643 follows the next chapter number 644",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 106,
+          "title": "Понятие о деепричастии",
+          "pages": [
+            260,
+            262
+          ],
+          "exercises": [
+            620,
+            622
+          ],
+          "alignment": "direct",
+          "confidence": "№620 and OCR-restored №622 visible; intermediate application task is retained as №621 by sequence"
+        },
+        {
+          "paragraph": 107,
+          "title": "Раздельное написание не с деепричастиями",
+          "pages": [
+            262,
+            263
+          ],
+          "exercises": [
+            623,
+            623
+          ],
+          "alignment": "direct",
+          "confidence": "№623 directly visible under §107"
+        },
+        {
+          "paragraph": 108,
+          "title": "Деепричастия несовершенного вида",
+          "pages": [
+            263,
+            264
+          ],
+          "exercises": [
+            624,
+            626
+          ],
+          "alignment": "direct",
+          "confidence": "№624–626 directly visible before §109"
+        },
+        {
+          "paragraph": 109,
+          "title": "Деепричастия совершенного вида",
+          "pages": [
+            265,
+            267
+          ],
+          "exercises": [
+            627,
+            634
+          ],
+          "alignment": "partial",
+          "confidence": "№627–633 visible; final sports-description task OCR-rendered as «б'Хг» and restored as №634"
+        },
+        {
+          "paragraph": 110,
+          "title": "Понятие о деепричастном обороте",
+          "pages": [
+            268,
+            269
+          ],
+          "exercises": [
+            635,
+            637
+          ],
+          "alignment": "direct",
+          "confidence": "№635–637 directly visible before §111"
+        },
+        {
+          "paragraph": 111,
+          "title": "Морфологический разбор деепричастия",
+          "pages": [
+            269,
+            269
+          ],
+          "exercises": [
+            638,
+            639
+          ],
+          "alignment": "direct",
+          "confidence": "№638–639 directly visible; review block follows on p.270"
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение по теме «Деепричастие»",
+        "pages": [
+          270,
+          270
+        ],
+        "controlQuestions": {
+          "pageStart": 270,
+          "pageEnd": 270
+        },
+        "exercises": [
+          640,
+          643
+        ],
+        "alignment": "review-only",
+        "confidence": "№641 and №642 visible; first task OCR-rendered as «6^» and restored as №640, final composition marker OCR-rendered as «Q&L» and restored as №643"
+      },
+      "ocrExceptions": [
+        {
+          "expected": 621,
+          "ocr": "no legible number marker",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Task follows №620 and precedes the text-analysis task №622 in §106."
+        },
+        {
+          "expected": 622,
+          "ocr": "G22",
+          "resolution": "sequence-restored",
+          "note": "Text-analysis task in §106."
+        },
+        {
+          "expected": 634,
+          "ocr": "б'Хг",
+          "resolution": "sequence-restored",
+          "note": "Final sports-language task in §109 before §110."
+        },
+        {
+          "expected": 640,
+          "ocr": "6^",
+          "resolution": "sequence-restored",
+          "note": "First exercise after review control questions on p.270."
+        },
+        {
+          "expected": 643,
+          "ocr": "Q&L",
+          "resolution": "sequence-restored",
+          "note": "Final composition task before §112 «Наречие» begins."
+        }
+      ]
     },
     {
       "targetGrade": 7,
@@ -3070,8 +3206,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-6-gerund-exercise-subsections-1974",
-    "description": "Следующий участок — «Деепричастие» §§106–111, страницы 260–270, упражнения №620–643; разнести по параграфам и отдельно показать повторение. Современный целевой класс — 7-й."
+    "focus": "grade-6-adverb-exercise-subsections-1974",
+    "description": "Следующая глава — «Наречие» §§112–123, страницы 271–299, упражнения №644–715. Разнести упражнения по параграфам, отдельно выделить повторение и OCR-оговорки; современный целевой класс — 7-й."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -3112,7 +3248,7 @@
           "group": "Деепричастие",
           "pages": [
             260,
-            270
+            269
           ],
           "paragraphs": [
             106,
@@ -3120,9 +3256,9 @@
           ],
           "exercises": [
             620,
-            643
+            639
           ],
-          "confidence": "opening 620 directly observed; terminal 643 follows the next chapter number 644"
+          "confidence": "Detailed paragraph-level ranges added for §§106–111; separate review №640–643 on p.270"
         },
         {
           "group": "Наречие",
@@ -3224,7 +3360,7 @@
         820,
         821
       ],
-      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными.",
+      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными. Деепричастие §§106–111 разнесено по шести параграфам; повторение №640–643 на с.270 выделено отдельно.",
       "ocrExceptions": [
         {
           "printedPage": 211,
@@ -3680,6 +3816,141 @@
           "expected": 615,
           "ocr": "644k",
           "resolution": "sequence-restored"
+        }
+      ],
+      "gerundSubsections": [
+        {
+          "paragraph": 106,
+          "title": "Понятие о деепричастии",
+          "pages": [
+            260,
+            262
+          ],
+          "exercises": [
+            620,
+            622
+          ],
+          "alignment": "direct",
+          "confidence": "№620 and OCR-restored №622 visible; intermediate application task is retained as №621 by sequence"
+        },
+        {
+          "paragraph": 107,
+          "title": "Раздельное написание не с деепричастиями",
+          "pages": [
+            262,
+            263
+          ],
+          "exercises": [
+            623,
+            623
+          ],
+          "alignment": "direct",
+          "confidence": "№623 directly visible under §107"
+        },
+        {
+          "paragraph": 108,
+          "title": "Деепричастия несовершенного вида",
+          "pages": [
+            263,
+            264
+          ],
+          "exercises": [
+            624,
+            626
+          ],
+          "alignment": "direct",
+          "confidence": "№624–626 directly visible before §109"
+        },
+        {
+          "paragraph": 109,
+          "title": "Деепричастия совершенного вида",
+          "pages": [
+            265,
+            267
+          ],
+          "exercises": [
+            627,
+            634
+          ],
+          "alignment": "partial",
+          "confidence": "№627–633 visible; final sports-description task OCR-rendered as «б'Хг» and restored as №634"
+        },
+        {
+          "paragraph": 110,
+          "title": "Понятие о деепричастном обороте",
+          "pages": [
+            268,
+            269
+          ],
+          "exercises": [
+            635,
+            637
+          ],
+          "alignment": "direct",
+          "confidence": "№635–637 directly visible before §111"
+        },
+        {
+          "paragraph": 111,
+          "title": "Морфологический разбор деепричастия",
+          "pages": [
+            269,
+            269
+          ],
+          "exercises": [
+            638,
+            639
+          ],
+          "alignment": "direct",
+          "confidence": "№638–639 directly visible; review block follows on p.270"
+        }
+      ],
+      "gerundReview": {
+        "title": "Повторение по теме «Деепричастие»",
+        "pages": [
+          270,
+          270
+        ],
+        "controlQuestions": {
+          "pageStart": 270,
+          "pageEnd": 270
+        },
+        "exercises": [
+          640,
+          643
+        ],
+        "alignment": "review-only",
+        "confidence": "№641 and №642 visible; first task OCR-rendered as «6^» and restored as №640, final composition marker OCR-rendered as «Q&L» and restored as №643"
+      },
+      "gerundOcrExceptions": [
+        {
+          "expected": 621,
+          "ocr": "no legible number marker",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Task follows №620 and precedes the text-analysis task №622 in §106."
+        },
+        {
+          "expected": 622,
+          "ocr": "G22",
+          "resolution": "sequence-restored",
+          "note": "Text-analysis task in §106."
+        },
+        {
+          "expected": 634,
+          "ocr": "б'Хг",
+          "resolution": "sequence-restored",
+          "note": "Final sports-language task in §109 before §110."
+        },
+        {
+          "expected": 640,
+          "ocr": "6^",
+          "resolution": "sequence-restored",
+          "note": "First exercise after review control questions on p.270."
+        },
+        {
+          "expected": 643,
+          "ocr": "Q&L",
+          "resolution": "sequence-restored",
+          "note": "Final composition task before §112 «Наречие» begins."
         }
       ]
     },
@@ -6715,7 +6986,142 @@
         820,
         821
       ],
-      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы."
+      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы. Деепричастие §§106–111 уточнено до параграфов: №620–639; повторение №640–643 отдельно.",
+      "gerundSubsections": [
+        {
+          "paragraph": 106,
+          "title": "Понятие о деепричастии",
+          "pages": [
+            260,
+            262
+          ],
+          "exercises": [
+            620,
+            622
+          ],
+          "alignment": "direct",
+          "confidence": "№620 and OCR-restored №622 visible; intermediate application task is retained as №621 by sequence"
+        },
+        {
+          "paragraph": 107,
+          "title": "Раздельное написание не с деепричастиями",
+          "pages": [
+            262,
+            263
+          ],
+          "exercises": [
+            623,
+            623
+          ],
+          "alignment": "direct",
+          "confidence": "№623 directly visible under §107"
+        },
+        {
+          "paragraph": 108,
+          "title": "Деепричастия несовершенного вида",
+          "pages": [
+            263,
+            264
+          ],
+          "exercises": [
+            624,
+            626
+          ],
+          "alignment": "direct",
+          "confidence": "№624–626 directly visible before §109"
+        },
+        {
+          "paragraph": 109,
+          "title": "Деепричастия совершенного вида",
+          "pages": [
+            265,
+            267
+          ],
+          "exercises": [
+            627,
+            634
+          ],
+          "alignment": "partial",
+          "confidence": "№627–633 visible; final sports-description task OCR-rendered as «б'Хг» and restored as №634"
+        },
+        {
+          "paragraph": 110,
+          "title": "Понятие о деепричастном обороте",
+          "pages": [
+            268,
+            269
+          ],
+          "exercises": [
+            635,
+            637
+          ],
+          "alignment": "direct",
+          "confidence": "№635–637 directly visible before §111"
+        },
+        {
+          "paragraph": 111,
+          "title": "Морфологический разбор деепричастия",
+          "pages": [
+            269,
+            269
+          ],
+          "exercises": [
+            638,
+            639
+          ],
+          "alignment": "direct",
+          "confidence": "№638–639 directly visible; review block follows on p.270"
+        }
+      ],
+      "gerundReview": {
+        "title": "Повторение по теме «Деепричастие»",
+        "pages": [
+          270,
+          270
+        ],
+        "controlQuestions": {
+          "pageStart": 270,
+          "pageEnd": 270
+        },
+        "exercises": [
+          640,
+          643
+        ],
+        "alignment": "review-only",
+        "confidence": "№641 and №642 visible; first task OCR-rendered as «6^» and restored as №640, final composition marker OCR-rendered as «Q&L» and restored as №643"
+      },
+      "gerundOcrExceptions": [
+        {
+          "expected": 621,
+          "ocr": "no legible number marker",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Task follows №620 and precedes the text-analysis task №622 in §106."
+        },
+        {
+          "expected": 622,
+          "ocr": "G22",
+          "resolution": "sequence-restored",
+          "note": "Text-analysis task in §106."
+        },
+        {
+          "expected": 634,
+          "ocr": "б'Хг",
+          "resolution": "sequence-restored",
+          "note": "Final sports-language task in §109 before §110."
+        },
+        {
+          "expected": 640,
+          "ocr": "6^",
+          "resolution": "sequence-restored",
+          "note": "First exercise after review control questions on p.270."
+        },
+        {
+          "expected": 643,
+          "ocr": "Q&L",
+          "resolution": "sequence-restored",
+          "note": "Final composition task before §112 «Наречие» begins."
+        }
+      ]
     }
   }
 }
