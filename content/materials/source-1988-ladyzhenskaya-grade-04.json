@@ -27,12 +27,12 @@
   },
   "transfer": {
     "status": "structure-and-partial-exercise-index",
-    "scope": "Полный индекс параграфов и страниц; навигационные диапазоны номеров упражнений §§1–39; оглавление, вводные страницы, тематические части и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
+    "scope": "Полный индекс страниц и 116 параграфов; навигационные диапазоны упражнений §§1–51; отдельный блок повторения после §51; вводные материалы, тематические части и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
     "publishableVerbatimText": false,
     "note": "Публичный GitHub-репозиторий не является местом для полной перепечатки книги или массового переноса её упражнений без подтверждённого разрешения правообладателя. Для содержательного наполнения нужны подтверждённые права/лицензия либо отдельный законно распространяемый источник.",
-    "exerciseInventory": "В §§1–39 подтверждены диапазоны упражнений №13–87 и №89–237. №88 по доступному OCR не локализовано. №197 в §33 восстановлен по последовательной нумерации (OCR не распознал); в §38 OCR отображает №228 перед №227, что, вероятно, связано с порядком извлечения колонок — оба номера сохранены, но порядок требует проверки по скану. §§40–116 ещё не проиндексированы по номерам заданий.",
+    "exerciseInventory": "В §§1–51 проиндексированы диапазоны упражнений №13–87 и №89–299; упражнение №88 в доступном OCR не локализовано. В §40 диапазон №245–249 сохранён, но №248 не распознан OCR и требует сверки по изображению страницы. №197 в §33 восстановлен по последовательной нумерации; в §38 порядок №227/228 требует сверки с изображением. После §51 отдельно зафиксирован блок повторения на с. 129–131 с заданиями №300–303. §§52–116 ещё не проиндексированы по номерам заданий.",
     "generatedExercises": false,
     "inventedRules": false
   },
@@ -515,7 +515,14 @@
         "page": 107,
         "domain": "phonetics",
         "pageEnd": 108,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 245,
+          "last": 249,
+          "confidence": "checked-by-OCR-section-boundary",
+          "missingInOcr": [
+            248
+          ]
+        }
       },
       {
         "number": 41,
@@ -523,7 +530,11 @@
         "page": 109,
         "domain": "phonetics",
         "pageEnd": 110,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 250,
+          "last": 257,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 42,
@@ -531,7 +542,11 @@
         "page": 111,
         "domain": "phonetics",
         "pageEnd": 111,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 258,
+          "last": 261,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 43,
@@ -539,7 +554,11 @@
         "page": 112,
         "domain": "speech_development",
         "pageEnd": 113,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 262,
+          "last": 262,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 44,
@@ -547,7 +566,11 @@
         "page": 114,
         "domain": "phonetics",
         "pageEnd": 114,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 263,
+          "last": 266,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 45,
@@ -555,7 +578,11 @@
         "page": 115,
         "domain": "graphics",
         "pageEnd": 118,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 267,
+          "last": 276,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 46,
@@ -563,7 +590,11 @@
         "page": 119,
         "domain": "orthography",
         "pageEnd": 119,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 277,
+          "last": 280,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 47,
@@ -571,7 +602,11 @@
         "page": 120,
         "domain": "speech_development",
         "pageEnd": 121,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 281,
+          "last": 282,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 48,
@@ -579,7 +614,11 @@
         "page": 122,
         "domain": "orthography",
         "pageEnd": 124,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 283,
+          "last": 290,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 49,
@@ -587,7 +626,11 @@
         "page": 125,
         "domain": "graphics",
         "pageEnd": 126,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 291,
+          "last": 295,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 50,
@@ -595,7 +638,11 @@
         "page": 127,
         "domain": "phonetics",
         "pageEnd": 127,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 296,
+          "last": 298,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 51,
@@ -603,7 +650,11 @@
         "page": 128,
         "domain": "phonetics",
         "pageEnd": 131,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 299,
+          "last": 299,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 52,
@@ -1177,7 +1228,11 @@
       "№197 в начале §33 не распознан OCR; начальный номер восстановлен по последовательности между №196 и видимым №198. В отличие от остальных упражнений §33 это не прямое OCR-подтверждение.",
       "Для §§34–39 внесены диапазоны: §34 — №206–208; §35 — №209–211; §36 — №212–222; §37 — №223–226; §38 — №227–233; §39 — №234–237.",
       "§37 фактически начинается на печатной с. 93 (перед заголовком в теле книги указан номер страницы 93); OCR оглавления распознал значение как 91. В поле page сохранена фактическая страница 93, в tocPageOcr — значение 91 из распознанного оглавления.",
-      "В §38 OCR выдаёт заголовок §38 и №228 до №227. Оба номера относятся к разделу «Прямая речь», но порядок их расположения нужно сверить по изображению страницы; индекс хранит числовой диапазон №227–233."
+      "В §38 OCR выдаёт заголовок §38 и №228 до №227. Оба номера относятся к разделу «Прямая речь», но порядок их расположения нужно сверить по изображению страницы; индекс хранит числовой диапазон №227–233.",
+      "Для §§40–51 внесены диапазоны упражнений: §40 — №245–249 (№248 не обнаружен в OCR); §41 — №250–257; §42 — №258–261; §43 — №262; §44 — №263–266; §45 — №267–276; §46 — №277–280; §47 — №281–282; §48 — №283–290; §49 — №291–295; §50 — №296–298; §51 — №299.",
+      "№257 относится к §41 и расположен перед заголовком §42 на следующей печатной странице. §42 начинается с №258.",
+      "№280 — последнее упражнение §46; §47 начинается после него и содержит №281–282.",
+      "После §51 (№299) начинается отдельный блок «Повторение. Контрольные вопросы и задания» на с. 129–131 с упражнениями №300–303; эти задания вынесены в interstitialBlocks и не присвоены §51."
     ],
     "units": [
       {
@@ -1248,6 +1303,21 @@
         "pageStart": 11,
         "pageEnd": 12
       }
+    ],
+    "interstitialBlocks": [
+      {
+        "id": "review-after-section-51",
+        "title": "Повторение. Контрольные вопросы и задания",
+        "beforeSection": 52,
+        "pageStart": 129,
+        "pageEnd": 131,
+        "exerciseRefs": {
+          "first": 300,
+          "last": 303,
+          "confidence": "checked-by-OCR-block-boundary"
+        },
+        "note": "Отдельный блок повторения после §51; задания №300–303 не принадлежат §51 и не входят в диапазон упражнений параграфа."
+      }
     ]
   },
   "textbookMarkers": [
@@ -1296,7 +1366,9 @@
       "§4 page-start confirmed as printed page 22",
       "sections 17–22: printed pages 47–63; exercise-number boundaries 112–149",
       "sections 23–33: printed pages 64–86; exercise-number boundaries 150–205",
-      "sections 34–39: printed pages 87–103; exercise-number boundaries 206–237"
+      "sections 34–39: printed pages 87–103; exercise-number boundaries 206–237",
+      "sections 40–51: printed pages 107–128; exercise-number boundaries 245–299",
+      "interstitial review block after §51: printed pages 129–131; exercises 300–303"
     ],
     "extractionMethod": "Searchable OCR text of a digital scan; original page text is not reproduced in this repository.",
     "citations": [
