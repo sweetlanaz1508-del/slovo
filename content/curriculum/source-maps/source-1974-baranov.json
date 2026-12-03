@@ -140,8 +140,8 @@
       "sourceGroupKey": "wordFormation",
       "sourceGroupTitle": "Словообразование",
       "sourcePages": [
-        36,
-        65
+        38,
+        64
       ],
       "sourceParagraphRange": [
         14,
@@ -149,9 +149,10 @@
       ],
       "exerciseRange": [
         71,
-        161
+        146
       ],
-      "note": "Разделы по составу слова, производящей основе, способам словообразования, приставкам, сложению и разбору. Орфографические частные правила брать только в пределах явно названных тем."
+      "note": "Разделы по составу слова, производящей основе, способам словообразования, приставкам, сложению и разбору. Орфографические частные правила брать только в пределах явно названных тем.",
+      "exerciseRangeConfidence": "paragraphs §§14–23: #71–146; separate review #147–151 handled as review-only"
     },
     {
       "targetGrade": 5,
@@ -170,17 +171,18 @@
       "sourceGroupTitle": "Имя существительное",
       "sourcePages": [
         68,
-        96
+        95
       ],
       "sourceParagraphRange": [
         24,
         37
       ],
       "exerciseRange": [
-        162,
+        152,
         229
       ],
-      "note": "Тема существительного содержит склонение, особые группы существительных, словообразование, НЕ и морфологический разбор. Для базовых собственных/нарицательных и одушевлённости использовать только как повторение, если конкретное упражнение это подтверждает."
+      "note": "Тема существительного содержит склонение, особые группы существительных, словообразование, НЕ и морфологический разбор. Для базовых собственных/нарицательных и одушевлённости использовать только как повторение, если конкретное упражнение это подтверждает.",
+      "exerciseRangeConfidence": "§24 starts with №152 on p68; №229 last before adjective section"
     },
     {
       "targetGrade": 5,
@@ -194,17 +196,18 @@
       "sourceGroupTitle": "Имя существительное",
       "sourcePages": [
         68,
-        96
+        95
       ],
       "sourceParagraphRange": [
         24,
         37
       ],
       "exerciseRange": [
-        162,
+        152,
         229
       ],
-      "note": "Только повторение ранее изученных признаков существительного; в оглавлении нет отдельного нового параграфа на эти категории."
+      "note": "Только повторение ранее изученных признаков существительного; в оглавлении нет отдельного нового параграфа на эти категории.",
+      "exerciseRangeConfidence": "§24 starts with №152 on p68; №229 last before adjective section"
     },
     {
       "targetGrade": 5,
@@ -327,8 +330,8 @@
       "sourceGroupKey": "wordFormation",
       "sourceGroupTitle": "Словообразование",
       "sourcePages": [
-        36,
-        65
+        38,
+        64
       ],
       "sourceParagraphRange": [
         14,
@@ -336,11 +339,12 @@
       ],
       "exerciseRange": [
         71,
-        161
+        146
       ],
       "note": "Словообразование, производящая основа, способы образования, сложные/сложносокращённые слова и чередование -кас-/-кос-, -гор-/-гар-, -лаг-/-лож-.",
       "historicalGrade": 5,
-      "routeReason": "current-curriculum-grade-6"
+      "routeReason": "current-curriculum-grade-6",
+      "exerciseRangeConfidence": "paragraphs §§14–23: #71–146; separate review #147–151 handled as review-only"
     },
     {
       "targetGrade": 6,
@@ -353,19 +357,20 @@
       "sourceGroupTitle": "Имя существительное",
       "sourcePages": [
         68,
-        96
+        95
       ],
       "sourceParagraphRange": [
         24,
         37
       ],
       "exerciseRange": [
-        162,
+        152,
         229
       ],
       "note": "Поддерживает словообразование существительных, специальные группы, нормы и морфологический разбор. Сопоставлять с составом обязательной темы 6 класса.",
       "historicalGrade": 5,
-      "routeReason": "current-curriculum-grade-6"
+      "routeReason": "current-curriculum-grade-6",
+      "exerciseRangeConfidence": "§24 starts with №152 on p68; №229 last before adjective section"
     },
     {
       "targetGrade": 6,
@@ -778,6 +783,30 @@
         70
       ],
       "note": "Самостоятельный блок повторения после фразеологии; упражнения №68–70."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-01",
+        "RU5-MORPH-02",
+        "RU5-MORPH-03",
+        "RU5-MORPH-04",
+        "RU5-MORPH-08"
+      ],
+      "alignment": "review-only",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation-review",
+      "sourceGroupTitle": "Повторение по словообразованию после §23",
+      "sourcePages": [
+        65,
+        67
+      ],
+      "sourceParagraphRange": null,
+      "exerciseRange": [
+        147,
+        151
+      ],
+      "note": "Самостоятельный блок контрольных вопросов и заданий после §23; использовать для повторения/диагностики, не считать новой теорией."
     }
   ],
   "historicalToModernRouting": [
@@ -919,8 +948,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-5-word-formation-exercise-subsections",
-    "description": "После завершения детализации лексики продолжить по §14–23 «Словообразование» в части 5 класса: найти границы упражнений для каждого параграфа и сопоставить локаторы с современными подтемами."
+    "focus": "noun-topic-exercise-subsections-1974",
+    "description": "Детализировать параграфы §24–37 раздела существительного по упражнениям №152–229 и сопоставить их с подтемами современного плана; затем перейти к прилагательным."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -1181,7 +1210,145 @@
           "confidence": "separate review block after §13"
         }
       ],
-      "note": "§9 №27–35 — повторение, §10 №36–46, §11 №47–51, §12 №52–60, §13 №61–67, отдельное повторение после §13 №68–70. Упражнения указаны как навигационные локаторы."
+      "note": "§§14–23 словообразования: №71–146; отдельное повторение после §23: №147–151; существительное §24–37: №152–229. Номер №76 между §14 и §15 не локализован в доступном OCR.",
+      "wordFormationSubsections": [
+        {
+          "paragraph": 14,
+          "title": "Повторение изученного в IV классе",
+          "page": 36,
+          "exercises": [
+            71,
+            75
+          ],
+          "alignment": "review-only",
+          "confidence": "№72 and №74 directly visible; №75 is last before §15"
+        },
+        {
+          "paragraph": 15,
+          "title": "Буквы о и а в корнях -кос-/-кас-, -гор-/-гар-",
+          "page": 38,
+          "exercises": [
+            77,
+            84
+          ],
+          "alignment": "partial",
+          "confidence": "№77 appears under §15; №84 last before §16"
+        },
+        {
+          "paragraph": 16,
+          "title": "Производящая основа",
+          "page": 42,
+          "exercises": [
+            85,
+            94
+          ],
+          "alignment": "direct",
+          "confidence": "§16 begins at p42; №94 last before §17"
+        },
+        {
+          "paragraph": 17,
+          "title": "Морфологический способ образования слов",
+          "page": 45,
+          "exercises": [
+            95,
+            102
+          ],
+          "alignment": "direct",
+          "confidence": "§17 begins at p45; §18 begins with №103"
+        },
+        {
+          "paragraph": 18,
+          "title": "Буквы ы и и после приставок",
+          "page": 48,
+          "exercises": [
+            103,
+            105
+          ],
+          "alignment": "partial",
+          "confidence": "§18 begins with №103; §19 follows with №106"
+        },
+        {
+          "paragraph": 19,
+          "title": "Гласные в приставках пре- и при-",
+          "page": 49,
+          "exercises": [
+            106,
+            120
+          ],
+          "alignment": "partial",
+          "confidence": "§19 begins at p49; §20 begins after №120"
+        },
+        {
+          "paragraph": 20,
+          "title": "Сложение — разновидность морфологического способа образования слов",
+          "page": 55,
+          "exercises": [
+            121,
+            126
+          ],
+          "alignment": "partial",
+          "confidence": "§20 begins at p55; §21 follows after №126"
+        },
+        {
+          "paragraph": 21,
+          "title": "Сложносокращённые слова",
+          "page": 57,
+          "exercises": [
+            127,
+            133
+          ],
+          "alignment": "partial",
+          "confidence": "§21 starts at p57; §22 begins at p60 after this numbered block"
+        },
+        {
+          "paragraph": 22,
+          "title": "Неморфологические способы образования слов",
+          "page": 60,
+          "exercises": [
+            134,
+            140
+          ],
+          "alignment": "partial",
+          "confidence": "§22 begins at p60 with №134; §23 begins after №140"
+        },
+        {
+          "paragraph": 23,
+          "title": "Разбор слова по составу и словообразовательный разбор слова",
+          "page": 63,
+          "exercises": [
+            141,
+            146
+          ],
+          "alignment": "direct",
+          "confidence": "§23 begins with №141 on p63; review starts at p65"
+        },
+        {
+          "paragraph": null,
+          "title": "Повторение по словообразованию после §23",
+          "page": 65,
+          "exercises": [
+            147,
+            151
+          ],
+          "alignment": "review-only",
+          "confidence": "separate review block before §24 begins on p68"
+        }
+      ],
+      "wordFormationCore": [
+        71,
+        146
+      ],
+      "wordFormationReview": [
+        147,
+        151
+      ],
+      "noun": [
+        152,
+        229
+      ],
+      "unresolvedNumbers": [
+        76
+      ]
     }
   }
 }
