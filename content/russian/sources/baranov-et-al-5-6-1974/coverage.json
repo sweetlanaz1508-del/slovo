@@ -346,6 +346,69 @@
         "cards": [
           "Переход имён прилагательных в имена существительные"
         ]
+      },
+      {
+        "section": "§ 38",
+        "chapter": "Повторение изученного об имени прилагательном: значение, вопросы, изменение по родам, числам и падежам, краткая форма",
+        "pages": "97",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Имя прилагательное"
+        ]
+      },
+      {
+        "section": "§ 39",
+        "chapter": "Степени сравнения имён прилагательных: сравнительная и превосходная, простые и составные формы",
+        "pages": "100–103",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Степени сравнения имён прилагательных"
+        ]
+      },
+      {
+        "section": "§ 40",
+        "chapter": "Качественные прилагательные и их грамматические признаки",
+        "pages": "104–105",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Качественные прилагательные"
+        ]
+      },
+      {
+        "section": "§ 41",
+        "chapter": "Относительные прилагательные: значение и отличительные признаки",
+        "pages": "106",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Относительные прилагательные"
+        ]
+      },
+      {
+        "section": "§ 42",
+        "chapter": "Притяжательные прилагательные: значение, суффиксы и особенности форм",
+        "pages": "107–108",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Притяжательные прилагательные"
+        ]
+      },
+      {
+        "section": "§ 43",
+        "chapter": "Переход относительных и притяжательных прилагательных в качественные",
+        "pages": "109",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Переход относительных и притяжательных прилагательных в качественные"
+        ]
+      },
+      {
+        "section": "§ 44",
+        "chapter": "Морфологический разбор имени прилагательного",
+        "pages": "110–111",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Морфологический разбор имени прилагательного"
+        ]
       }
     ],
     "6": [
@@ -436,14 +499,21 @@
       "§ 34",
       "§ 35",
       "§ 36",
-      "§ 37"
+      "§ 37",
+      "§ 38",
+      "§ 39",
+      "§ 40",
+      "§ 41",
+      "§ 42",
+      "§ 43",
+      "§ 44"
     ],
     "grade6": []
   },
   "transferSummary": {
-    "verifiedSourceSections": 29,
-    "existingCardsWithAddedSource": 28,
-    "newCardsCreated": 9,
+    "verifiedSourceSections": 36,
+    "existingCardsWithAddedSource": 29,
+    "newCardsCreated": 15,
     "exercisesImported": 0,
     "assistantCreatedExercises": 0
   }
