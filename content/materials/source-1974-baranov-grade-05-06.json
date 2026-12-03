@@ -34,7 +34,7 @@
     "bibliographicVerification": "title-page-and-contents-of-full-digital-copy"
   },
   "transfer": {
-    "status": "grade-05-word-formation-subsections-indexed-noun-corrected-grade-06-ranges-indexed",
+    "status": "grade-05-lexis-word-formation-and-noun-subsections-indexed-grade-06-ranges-indexed",
     "scope": "Полное оглавление тома разложено по современному маршруту SLOVO. Для исторической части 5 класса внесены диапазоны упражнений №1–517; для исторической части 6 класса внесены групповые диапазоны №518–819 и №822–834, с отдельной оговоркой по №820–821. Исторические классы старого учебника сопоставлены с современными тематическими планами 5–7 классов.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -43,9 +43,9 @@
     "generatedExercises": false,
     "inventedRules": false,
     "exerciseInventory": {
-      "status": "grade-05-word-formation-subsections-indexed-noun-corrected-grade-06-ranges-indexed",
+      "status": "grade-05-lexis-word-formation-and-noun-subsections-indexed",
       "grade5": {
-        "status": "word-formation-subsections-indexed-noun-range-corrected",
+        "status": "noun-subsections-indexed-with-numbering-gap",
         "openingMaterial": {
           "title": "О русском языке",
           "pageStart": 3,
@@ -311,8 +311,190 @@
             "exerciseRefs": {
               "first": 152,
               "last": 229,
-              "confidence": "§24 begins with №152; №229 last before adjective section"
-            }
+              "confidence": "§24 begins with №152; adjective section starts after №229"
+            },
+            "subsectionRanges": [
+              {
+                "paragraph": 24,
+                "title": "Повторение изученного в IV классе",
+                "pageStart": 68,
+                "pageEnd": 70,
+                "exerciseRange": [
+                  152,
+                  159
+                ],
+                "alignment": "review-only",
+                "confidence": "§25 begins at p71 after exercise №159"
+              },
+              {
+                "paragraph": 25,
+                "title": "Разносклоняемые имена существительные",
+                "pageStart": 71,
+                "pageEnd": 71,
+                "exerciseRange": [
+                  160,
+                  164
+                ],
+                "alignment": "partial",
+                "confidence": "№160 begins under §25; №164* is last before §26 begins"
+              },
+              {
+                "paragraph": 26,
+                "title": "Несклоняемые имена существительные",
+                "pageStart": 72,
+                "pageEnd": 73,
+                "exerciseRange": [
+                  165,
+                  168
+                ],
+                "alignment": "partial",
+                "confidence": "§26 begins p72; №168 last before §27"
+              },
+              {
+                "paragraph": 27,
+                "title": "Род несклоняемых имён существительных",
+                "pageStart": 74,
+                "pageEnd": 76,
+                "exerciseRange": [
+                  169,
+                  173
+                ],
+                "alignment": "partial",
+                "confidence": "§27 begins after №168; §28 starts with №174"
+              },
+              {
+                "paragraph": 28,
+                "title": "Имена существительные общего рода",
+                "pageStart": 77,
+                "pageEnd": 77,
+                "exerciseRange": [
+                  174,
+                  177
+                ],
+                "alignment": "partial",
+                "confidence": "№174 under §28; §29 follows after №177"
+              },
+              {
+                "paragraph": 29,
+                "title": "Морфологический разбор имени существительного",
+                "pageStart": 78,
+                "pageEnd": 79,
+                "exerciseRange": [
+                  178,
+                  181
+                ],
+                "alignment": "direct",
+                "confidence": "§29 starts p78; №181 is the last composition before §30"
+              },
+              {
+                "paragraph": 30,
+                "title": "Приставочный способ образования имён существительных",
+                "pageStart": 80,
+                "pageEnd": 80,
+                "exerciseRange": [
+                  182,
+                  185
+                ],
+                "alignment": "partial",
+                "confidence": "№182 directly under §30; §31 begins next"
+              },
+              {
+                "paragraph": 31,
+                "title": "Слитное и раздельное написание не с существительными",
+                "pageStart": 81,
+                "pageEnd": 82,
+                "exerciseRange": [
+                  186,
+                  190
+                ],
+                "alignment": "direct",
+                "confidence": "§31 begins p81; §32 begins after №190"
+              },
+              {
+                "paragraph": 32,
+                "title": "Суффиксальный и приставочно-суффиксальный способы образования имён существительных",
+                "pageStart": 83,
+                "pageEnd": 86,
+                "exerciseRange": [
+                  191,
+                  201
+                ],
+                "alignment": "partial",
+                "confidence": "№191 begins under §32; §33 begins after №201"
+              },
+              {
+                "paragraph": 33,
+                "title": "Буквы щ и ч в суффиксе -щик- (-чик-)",
+                "pageStart": 87,
+                "pageEnd": 89,
+                "exerciseRange": [
+                  202,
+                  209
+                ],
+                "alignment": "partial",
+                "confidence": "§33 starts p87; §34 begins after №209"
+              },
+              {
+                "paragraph": 34,
+                "title": "Правописание гласных в суффиксах существительных -ек, -ик",
+                "pageStart": 90,
+                "pageEnd": 90,
+                "exerciseRange": [
+                  210,
+                  211
+                ],
+                "alignment": "partial",
+                "confidence": "§34 p90; §35 begins with №212"
+              },
+              {
+                "paragraph": 35,
+                "title": "Гласные после шипящих в суффиксах существительных",
+                "pageStart": 91,
+                "pageEnd": 92,
+                "exerciseRange": [
+                  212,
+                  214
+                ],
+                "alignment": "partial",
+                "confidence": "§35 begins with №212; §36 begins at p93 with №215"
+              },
+              {
+                "paragraph": 36,
+                "title": "Образование имён существительных путём сложения",
+                "pageStart": 93,
+                "pageEnd": 93,
+                "exerciseRange": [
+                  215,
+                  220
+                ],
+                "alignment": "partial",
+                "confidence": "№215–220 visible before §37"
+              },
+              {
+                "paragraph": 37,
+                "title": "Образование имён существительных путём перехода прилагательных в существительные",
+                "pageStart": 94,
+                "pageEnd": 95,
+                "exerciseRange": [
+                  221,
+                  225
+                ],
+                "alignment": "partial",
+                "confidence": "§37 begins p94; №225 last exercise before review questions"
+              },
+              {
+                "paragraph": null,
+                "title": "Повторение по имени существительному",
+                "pageStart": 96,
+                "pageEnd": 96,
+                "exerciseRange": [
+                  227,
+                  229
+                ],
+                "alignment": "review-only",
+                "confidence": "№227–229 appear after the unnumbered review questions; №226 not located"
+              }
+            ]
           },
           {
             "key": "adjective",
@@ -390,11 +572,12 @@
             }
           }
         ],
-        "numberingCoverage": "№1–517; introductory §§1–8 review ends at №26, lexical §§9–13 and separate review covers №27–70; later group ranges unchanged.",
+        "numberingCoverage": "№1–517 distributed in major groups; known unlocated exercise numbers: №76 (word-formation transition) and №226 (after the §37 noun-review questions).",
         "totalIndexedNumbers": 517,
-        "note": "Словообразование §§14–23 детализировано: №71–146; отдельное повторение после §23 №147–151. §24 в разделе существительного начинается с №152, весь блок существительного до начала прилагательного заканчивается №229. Номер №76 между §14 и §15 в цифровом OCR не локализован; диапазон §15 указан как №77–84 и не включает предполагаемый №76.",
+        "note": "Лексика и словообразование ранее детализированы. Теперь существительное §§24–37 разбито по упражнениям: §24 №152–159; §25 №160–164; §26 №165–168; §27 №169–173; §28 №174–177; §29 №178–181; §30 №182–185; §31 №186–190; §32 №191–201; §33 №202–209; §34 №210–211; §35 №212–214; §36 №215–220; §37 №221–225; отдельное повторение после §37 №227–229. №226 не найдено в OCR.",
         "unresolvedNumbers": [
-          76
+          76,
+          226
         ]
       },
       "grade6": {
@@ -568,7 +751,7 @@
         }
       }
     },
-    "completionNote": "В части 5 класса детализированы лексика §§9–13 (№27–67 и отдельное повторение №68–70) и словообразование §§14–23 (№71–146, отдельное повторение №147–151). Номер №76 между §14 и §15 в цифровом OCR не локализован. Раздел существительного начинается в §24 с №152 и заканчивается №229 перед началом прилагательного. Для части 6 класса сохраняются групповые диапазоны №518–819 и №822–834, с объяснённой лакуной №820–821. Условия заданий не перепечатывались."
+    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–517. Подробно размечены лексика §§9–13, словообразование §§14–23 и существительное §§24–37 по параграфам. В главе существительного: §24 №152–159; §25 №160–164; §26 №165–168; §27 №169–173; §28 №174–177; §29 №178–181; §30 №182–185; §31 №186–190; §32 №191–201; §33 №202–209; §34 №210–211; §35 №212–214; §36 №215–220; §37 №221–225; отдельное повторение №227–229. №226 не локализовано в доступном OCR и оставлено как открытая позиция. №76 также остаётся не найденным между §14 и §15. Для части 6 класса внесены диапазоны №518–819 и №822–834 с объяснённой лакуной №820–821. Это навигационные локаторы, а не импорт условий упражнений."
   },
   "structure": {
     "contentsSource": "Оглавление полного цифрового экземпляра (печатные страницы 380–383) сверено с печатными номерами страниц и структурой текста; титульные данные проверены отдельно.",
@@ -1084,59 +1267,157 @@
             "topics": [
               {
                 "title": "Повторение изученного в IV классе",
-                "pageStart": 68
+                "pageStart": 68,
+                "paragraph": 24,
+                "exerciseRange": [
+                  152,
+                  159
+                ],
+                "exerciseRangeConfidence": "§25 begins at p71 after exercise №159",
+                "alignment": "review-only"
               },
               {
                 "title": "Разносклоняемые имена существительные",
-                "pageStart": 71
+                "pageStart": 71,
+                "paragraph": 25,
+                "exerciseRange": [
+                  160,
+                  164
+                ],
+                "exerciseRangeConfidence": "№160 begins under §25; №164* is last before §26 begins",
+                "alignment": "partial"
               },
               {
                 "title": "Несклоняемые имена существительные",
-                "pageStart": 72
+                "pageStart": 72,
+                "paragraph": 26,
+                "exerciseRange": [
+                  165,
+                  168
+                ],
+                "exerciseRangeConfidence": "§26 begins p72; №168 last before §27",
+                "alignment": "partial"
               },
               {
                 "title": "Род несклоняемых имён существительных",
-                "pageStart": 74
+                "pageStart": 74,
+                "paragraph": 27,
+                "exerciseRange": [
+                  169,
+                  173
+                ],
+                "exerciseRangeConfidence": "§27 begins after №168; §28 starts with №174",
+                "alignment": "partial"
               },
               {
                 "title": "Имена существительные общего рода",
-                "pageStart": 77
+                "pageStart": 77,
+                "paragraph": 28,
+                "exerciseRange": [
+                  174,
+                  177
+                ],
+                "exerciseRangeConfidence": "№174 under §28; §29 follows after №177",
+                "alignment": "partial"
               },
               {
                 "title": "Морфологический разбор имени существительного",
-                "pageStart": 78
+                "pageStart": 78,
+                "paragraph": 29,
+                "exerciseRange": [
+                  178,
+                  181
+                ],
+                "exerciseRangeConfidence": "§29 starts p78; №181 is the last composition before §30",
+                "alignment": "direct"
               },
               {
                 "title": "Приставочный способ образования имён существительных",
-                "pageStart": 80
+                "pageStart": 80,
+                "paragraph": 30,
+                "exerciseRange": [
+                  182,
+                  185
+                ],
+                "exerciseRangeConfidence": "№182 directly under §30; §31 begins next",
+                "alignment": "partial"
               },
               {
                 "title": "Слитное и раздельное написание не с существительными",
-                "pageStart": 81
+                "pageStart": 81,
+                "paragraph": 31,
+                "exerciseRange": [
+                  186,
+                  190
+                ],
+                "exerciseRangeConfidence": "§31 begins p81; §32 begins after №190",
+                "alignment": "direct"
               },
               {
                 "title": "Суффиксальный и приставочно-суффиксальный способы образования имён существительных",
-                "pageStart": 83
+                "pageStart": 83,
+                "paragraph": 32,
+                "exerciseRange": [
+                  191,
+                  201
+                ],
+                "exerciseRangeConfidence": "№191 begins under §32; §33 begins after №201",
+                "alignment": "partial"
               },
               {
                 "title": "Буквы щ и ч в суффиксе -щик- (-чик-)",
-                "pageStart": 87
+                "pageStart": 87,
+                "paragraph": 33,
+                "exerciseRange": [
+                  202,
+                  209
+                ],
+                "exerciseRangeConfidence": "§33 starts p87; §34 begins after №209",
+                "alignment": "partial"
               },
               {
                 "title": "Правописание гласных в суффиксах существительных -ек, -ик",
-                "pageStart": 90
+                "pageStart": 90,
+                "paragraph": 34,
+                "exerciseRange": [
+                  210,
+                  211
+                ],
+                "exerciseRangeConfidence": "§34 p90; §35 begins with №212",
+                "alignment": "partial"
               },
               {
                 "title": "Гласные после шипящих в суффиксах существительных",
-                "pageStart": 91
+                "pageStart": 91,
+                "paragraph": 35,
+                "exerciseRange": [
+                  212,
+                  214
+                ],
+                "exerciseRangeConfidence": "§35 begins with №212; §36 begins at p93 with №215",
+                "alignment": "partial"
               },
               {
                 "title": "Образование имён существительных путём сложения",
-                "pageStart": 93
+                "pageStart": 93,
+                "paragraph": 36,
+                "exerciseRange": [
+                  215,
+                  220
+                ],
+                "exerciseRangeConfidence": "№215–220 visible before §37",
+                "alignment": "partial"
               },
               {
                 "title": "Образование имён существительных путём перехода прилагательных в существительные",
-                "pageStart": 94
+                "pageStart": 94,
+                "paragraph": 37,
+                "exerciseRange": [
+                  221,
+                  225
+                ],
+                "exerciseRangeConfidence": "§37 begins p94; №225 last exercise before review questions",
+                "alignment": "partial"
               },
               {
                 "title": "Повторение",
@@ -1147,7 +1428,371 @@
               152,
               229
             ],
-            "exerciseRangeConfidence": "§24 begins with №152 on p68; №229 is final exercise before heading «Имя прилагательное» on p97"
+            "exerciseRangeConfidence": "§24–37 split by paragraph headings; post-§37 review exercises №227–229 separate; №226 unresolved",
+            "paragraphExerciseRanges": [
+              {
+                "paragraph": 24,
+                "title": "Повторение изученного в IV классе",
+                "pageStart": 68,
+                "pageEnd": 70,
+                "exerciseRange": [
+                  152,
+                  159
+                ],
+                "alignment": "review-only",
+                "confidence": "§25 begins at p71 after exercise №159"
+              },
+              {
+                "paragraph": 25,
+                "title": "Разносклоняемые имена существительные",
+                "pageStart": 71,
+                "pageEnd": 71,
+                "exerciseRange": [
+                  160,
+                  164
+                ],
+                "alignment": "partial",
+                "confidence": "№160 begins under §25; №164* is last before §26 begins"
+              },
+              {
+                "paragraph": 26,
+                "title": "Несклоняемые имена существительные",
+                "pageStart": 72,
+                "pageEnd": 73,
+                "exerciseRange": [
+                  165,
+                  168
+                ],
+                "alignment": "partial",
+                "confidence": "§26 begins p72; №168 last before §27"
+              },
+              {
+                "paragraph": 27,
+                "title": "Род несклоняемых имён существительных",
+                "pageStart": 74,
+                "pageEnd": 76,
+                "exerciseRange": [
+                  169,
+                  173
+                ],
+                "alignment": "partial",
+                "confidence": "§27 begins after №168; §28 starts with №174"
+              },
+              {
+                "paragraph": 28,
+                "title": "Имена существительные общего рода",
+                "pageStart": 77,
+                "pageEnd": 77,
+                "exerciseRange": [
+                  174,
+                  177
+                ],
+                "alignment": "partial",
+                "confidence": "№174 under §28; §29 follows after №177"
+              },
+              {
+                "paragraph": 29,
+                "title": "Морфологический разбор имени существительного",
+                "pageStart": 78,
+                "pageEnd": 79,
+                "exerciseRange": [
+                  178,
+                  181
+                ],
+                "alignment": "direct",
+                "confidence": "§29 starts p78; №181 is the last composition before §30"
+              },
+              {
+                "paragraph": 30,
+                "title": "Приставочный способ образования имён существительных",
+                "pageStart": 80,
+                "pageEnd": 80,
+                "exerciseRange": [
+                  182,
+                  185
+                ],
+                "alignment": "partial",
+                "confidence": "№182 directly under §30; §31 begins next"
+              },
+              {
+                "paragraph": 31,
+                "title": "Слитное и раздельное написание не с существительными",
+                "pageStart": 81,
+                "pageEnd": 82,
+                "exerciseRange": [
+                  186,
+                  190
+                ],
+                "alignment": "direct",
+                "confidence": "§31 begins p81; §32 begins after №190"
+              },
+              {
+                "paragraph": 32,
+                "title": "Суффиксальный и приставочно-суффиксальный способы образования имён существительных",
+                "pageStart": 83,
+                "pageEnd": 86,
+                "exerciseRange": [
+                  191,
+                  201
+                ],
+                "alignment": "partial",
+                "confidence": "№191 begins under §32; §33 begins after №201"
+              },
+              {
+                "paragraph": 33,
+                "title": "Буквы щ и ч в суффиксе -щик- (-чик-)",
+                "pageStart": 87,
+                "pageEnd": 89,
+                "exerciseRange": [
+                  202,
+                  209
+                ],
+                "alignment": "partial",
+                "confidence": "§33 starts p87; §34 begins after №209"
+              },
+              {
+                "paragraph": 34,
+                "title": "Правописание гласных в суффиксах существительных -ек, -ик",
+                "pageStart": 90,
+                "pageEnd": 90,
+                "exerciseRange": [
+                  210,
+                  211
+                ],
+                "alignment": "partial",
+                "confidence": "§34 p90; §35 begins with №212"
+              },
+              {
+                "paragraph": 35,
+                "title": "Гласные после шипящих в суффиксах существительных",
+                "pageStart": 91,
+                "pageEnd": 92,
+                "exerciseRange": [
+                  212,
+                  214
+                ],
+                "alignment": "partial",
+                "confidence": "§35 begins with №212; §36 begins at p93 with №215"
+              },
+              {
+                "paragraph": 36,
+                "title": "Образование имён существительных путём сложения",
+                "pageStart": 93,
+                "pageEnd": 93,
+                "exerciseRange": [
+                  215,
+                  220
+                ],
+                "alignment": "partial",
+                "confidence": "№215–220 visible before §37"
+              },
+              {
+                "paragraph": 37,
+                "title": "Образование имён существительных путём перехода прилагательных в существительные",
+                "pageStart": 94,
+                "pageEnd": 95,
+                "exerciseRange": [
+                  221,
+                  225
+                ],
+                "alignment": "partial",
+                "confidence": "§37 begins p94; №225 last exercise before review questions"
+              },
+              {
+                "paragraph": null,
+                "title": "Повторение по имени существительному",
+                "pageStart": 96,
+                "pageEnd": 96,
+                "exerciseRange": [
+                  227,
+                  229
+                ],
+                "alignment": "review-only",
+                "confidence": "№227–229 appear after the unnumbered review questions; №226 not located"
+              }
+            ],
+            "exerciseRangeBreakdown": [
+              {
+                "paragraph": 24,
+                "title": "Повторение изученного в IV классе",
+                "pageStart": 68,
+                "pageEnd": 70,
+                "exerciseRange": [
+                  152,
+                  159
+                ],
+                "alignment": "review-only",
+                "confidence": "§25 begins at p71 after exercise №159"
+              },
+              {
+                "paragraph": 25,
+                "title": "Разносклоняемые имена существительные",
+                "pageStart": 71,
+                "pageEnd": 71,
+                "exerciseRange": [
+                  160,
+                  164
+                ],
+                "alignment": "partial",
+                "confidence": "№160 begins under §25; №164* is last before §26 begins"
+              },
+              {
+                "paragraph": 26,
+                "title": "Несклоняемые имена существительные",
+                "pageStart": 72,
+                "pageEnd": 73,
+                "exerciseRange": [
+                  165,
+                  168
+                ],
+                "alignment": "partial",
+                "confidence": "§26 begins p72; №168 last before §27"
+              },
+              {
+                "paragraph": 27,
+                "title": "Род несклоняемых имён существительных",
+                "pageStart": 74,
+                "pageEnd": 76,
+                "exerciseRange": [
+                  169,
+                  173
+                ],
+                "alignment": "partial",
+                "confidence": "§27 begins after №168; §28 starts with №174"
+              },
+              {
+                "paragraph": 28,
+                "title": "Имена существительные общего рода",
+                "pageStart": 77,
+                "pageEnd": 77,
+                "exerciseRange": [
+                  174,
+                  177
+                ],
+                "alignment": "partial",
+                "confidence": "№174 under §28; §29 follows after №177"
+              },
+              {
+                "paragraph": 29,
+                "title": "Морфологический разбор имени существительного",
+                "pageStart": 78,
+                "pageEnd": 79,
+                "exerciseRange": [
+                  178,
+                  181
+                ],
+                "alignment": "direct",
+                "confidence": "§29 starts p78; №181 is the last composition before §30"
+              },
+              {
+                "paragraph": 30,
+                "title": "Приставочный способ образования имён существительных",
+                "pageStart": 80,
+                "pageEnd": 80,
+                "exerciseRange": [
+                  182,
+                  185
+                ],
+                "alignment": "partial",
+                "confidence": "№182 directly under §30; §31 begins next"
+              },
+              {
+                "paragraph": 31,
+                "title": "Слитное и раздельное написание не с существительными",
+                "pageStart": 81,
+                "pageEnd": 82,
+                "exerciseRange": [
+                  186,
+                  190
+                ],
+                "alignment": "direct",
+                "confidence": "§31 begins p81; §32 begins after №190"
+              },
+              {
+                "paragraph": 32,
+                "title": "Суффиксальный и приставочно-суффиксальный способы образования имён существительных",
+                "pageStart": 83,
+                "pageEnd": 86,
+                "exerciseRange": [
+                  191,
+                  201
+                ],
+                "alignment": "partial",
+                "confidence": "№191 begins under §32; §33 begins after №201"
+              },
+              {
+                "paragraph": 33,
+                "title": "Буквы щ и ч в суффиксе -щик- (-чик-)",
+                "pageStart": 87,
+                "pageEnd": 89,
+                "exerciseRange": [
+                  202,
+                  209
+                ],
+                "alignment": "partial",
+                "confidence": "§33 starts p87; §34 begins after №209"
+              },
+              {
+                "paragraph": 34,
+                "title": "Правописание гласных в суффиксах существительных -ек, -ик",
+                "pageStart": 90,
+                "pageEnd": 90,
+                "exerciseRange": [
+                  210,
+                  211
+                ],
+                "alignment": "partial",
+                "confidence": "§34 p90; §35 begins with №212"
+              },
+              {
+                "paragraph": 35,
+                "title": "Гласные после шипящих в суффиксах существительных",
+                "pageStart": 91,
+                "pageEnd": 92,
+                "exerciseRange": [
+                  212,
+                  214
+                ],
+                "alignment": "partial",
+                "confidence": "§35 begins with №212; §36 begins at p93 with №215"
+              },
+              {
+                "paragraph": 36,
+                "title": "Образование имён существительных путём сложения",
+                "pageStart": 93,
+                "pageEnd": 93,
+                "exerciseRange": [
+                  215,
+                  220
+                ],
+                "alignment": "partial",
+                "confidence": "№215–220 visible before §37"
+              },
+              {
+                "paragraph": 37,
+                "title": "Образование имён существительных путём перехода прилагательных в существительные",
+                "pageStart": 94,
+                "pageEnd": 95,
+                "exerciseRange": [
+                  221,
+                  225
+                ],
+                "alignment": "partial",
+                "confidence": "§37 begins p94; №225 last exercise before review questions"
+              },
+              {
+                "paragraph": null,
+                "title": "Повторение по имени существительному",
+                "pageStart": 96,
+                "pageEnd": 96,
+                "exerciseRange": [
+                  227,
+                  229
+                ],
+                "alignment": "review-only",
+                "confidence": "№227–229 appear after the unnumbered review questions; №226 not located"
+              }
+            ]
           },
           {
             "title": "Имя прилагательное",
@@ -1414,7 +2059,7 @@
           }
         ],
         "exerciseInventory": {
-          "status": "word-formation-subsections-indexed-noun-range-corrected",
+          "status": "noun-subsections-indexed-with-numbering-gap",
           "openingMaterial": {
             "title": "О русском языке",
             "pageStart": 3,
@@ -1680,8 +2325,190 @@
               "exerciseRefs": {
                 "first": 152,
                 "last": 229,
-                "confidence": "§24 begins with №152; №229 last before adjective section"
-              }
+                "confidence": "§24 begins with №152; adjective section starts after №229"
+              },
+              "subsectionRanges": [
+                {
+                  "paragraph": 24,
+                  "title": "Повторение изученного в IV классе",
+                  "pageStart": 68,
+                  "pageEnd": 70,
+                  "exerciseRange": [
+                    152,
+                    159
+                  ],
+                  "alignment": "review-only",
+                  "confidence": "§25 begins at p71 after exercise №159"
+                },
+                {
+                  "paragraph": 25,
+                  "title": "Разносклоняемые имена существительные",
+                  "pageStart": 71,
+                  "pageEnd": 71,
+                  "exerciseRange": [
+                    160,
+                    164
+                  ],
+                  "alignment": "partial",
+                  "confidence": "№160 begins under §25; №164* is last before §26 begins"
+                },
+                {
+                  "paragraph": 26,
+                  "title": "Несклоняемые имена существительные",
+                  "pageStart": 72,
+                  "pageEnd": 73,
+                  "exerciseRange": [
+                    165,
+                    168
+                  ],
+                  "alignment": "partial",
+                  "confidence": "§26 begins p72; №168 last before §27"
+                },
+                {
+                  "paragraph": 27,
+                  "title": "Род несклоняемых имён существительных",
+                  "pageStart": 74,
+                  "pageEnd": 76,
+                  "exerciseRange": [
+                    169,
+                    173
+                  ],
+                  "alignment": "partial",
+                  "confidence": "§27 begins after №168; §28 starts with №174"
+                },
+                {
+                  "paragraph": 28,
+                  "title": "Имена существительные общего рода",
+                  "pageStart": 77,
+                  "pageEnd": 77,
+                  "exerciseRange": [
+                    174,
+                    177
+                  ],
+                  "alignment": "partial",
+                  "confidence": "№174 under §28; §29 follows after №177"
+                },
+                {
+                  "paragraph": 29,
+                  "title": "Морфологический разбор имени существительного",
+                  "pageStart": 78,
+                  "pageEnd": 79,
+                  "exerciseRange": [
+                    178,
+                    181
+                  ],
+                  "alignment": "direct",
+                  "confidence": "§29 starts p78; №181 is the last composition before §30"
+                },
+                {
+                  "paragraph": 30,
+                  "title": "Приставочный способ образования имён существительных",
+                  "pageStart": 80,
+                  "pageEnd": 80,
+                  "exerciseRange": [
+                    182,
+                    185
+                  ],
+                  "alignment": "partial",
+                  "confidence": "№182 directly under §30; §31 begins next"
+                },
+                {
+                  "paragraph": 31,
+                  "title": "Слитное и раздельное написание не с существительными",
+                  "pageStart": 81,
+                  "pageEnd": 82,
+                  "exerciseRange": [
+                    186,
+                    190
+                  ],
+                  "alignment": "direct",
+                  "confidence": "§31 begins p81; §32 begins after №190"
+                },
+                {
+                  "paragraph": 32,
+                  "title": "Суффиксальный и приставочно-суффиксальный способы образования имён существительных",
+                  "pageStart": 83,
+                  "pageEnd": 86,
+                  "exerciseRange": [
+                    191,
+                    201
+                  ],
+                  "alignment": "partial",
+                  "confidence": "№191 begins under §32; §33 begins after №201"
+                },
+                {
+                  "paragraph": 33,
+                  "title": "Буквы щ и ч в суффиксе -щик- (-чик-)",
+                  "pageStart": 87,
+                  "pageEnd": 89,
+                  "exerciseRange": [
+                    202,
+                    209
+                  ],
+                  "alignment": "partial",
+                  "confidence": "§33 starts p87; §34 begins after №209"
+                },
+                {
+                  "paragraph": 34,
+                  "title": "Правописание гласных в суффиксах существительных -ек, -ик",
+                  "pageStart": 90,
+                  "pageEnd": 90,
+                  "exerciseRange": [
+                    210,
+                    211
+                  ],
+                  "alignment": "partial",
+                  "confidence": "§34 p90; §35 begins with №212"
+                },
+                {
+                  "paragraph": 35,
+                  "title": "Гласные после шипящих в суффиксах существительных",
+                  "pageStart": 91,
+                  "pageEnd": 92,
+                  "exerciseRange": [
+                    212,
+                    214
+                  ],
+                  "alignment": "partial",
+                  "confidence": "§35 begins with №212; §36 begins at p93 with №215"
+                },
+                {
+                  "paragraph": 36,
+                  "title": "Образование имён существительных путём сложения",
+                  "pageStart": 93,
+                  "pageEnd": 93,
+                  "exerciseRange": [
+                    215,
+                    220
+                  ],
+                  "alignment": "partial",
+                  "confidence": "№215–220 visible before §37"
+                },
+                {
+                  "paragraph": 37,
+                  "title": "Образование имён существительных путём перехода прилагательных в существительные",
+                  "pageStart": 94,
+                  "pageEnd": 95,
+                  "exerciseRange": [
+                    221,
+                    225
+                  ],
+                  "alignment": "partial",
+                  "confidence": "§37 begins p94; №225 last exercise before review questions"
+                },
+                {
+                  "paragraph": null,
+                  "title": "Повторение по имени существительному",
+                  "pageStart": 96,
+                  "pageEnd": 96,
+                  "exerciseRange": [
+                    227,
+                    229
+                  ],
+                  "alignment": "review-only",
+                  "confidence": "№227–229 appear after the unnumbered review questions; №226 not located"
+                }
+              ]
             },
             {
               "key": "adjective",
@@ -1759,11 +2586,12 @@
               }
             }
           ],
-          "numberingCoverage": "№1–517; introductory §§1–8 review ends at №26, lexical §§9–13 and separate review covers №27–70; later group ranges unchanged.",
+          "numberingCoverage": "№1–517 distributed in major groups; known unlocated exercise numbers: №76 (word-formation transition) and №226 (after the §37 noun-review questions).",
           "totalIndexedNumbers": 517,
-          "note": "Словообразование §§14–23 детализировано: №71–146; отдельное повторение после §23 №147–151. §24 в разделе существительного начинается с №152, весь блок существительного до начала прилагательного заканчивается №229. Номер №76 между §14 и §15 в цифровом OCR не локализован; диапазон §15 указан как №77–84 и не включает предполагаемый №76.",
+          "note": "Лексика и словообразование ранее детализированы. Теперь существительное §§24–37 разбито по упражнениям: §24 №152–159; §25 №160–164; §26 №165–168; §27 №169–173; §28 №174–177; §29 №178–181; §30 №182–185; §31 №186–190; §32 №191–201; §33 №202–209; §34 №210–211; §35 №212–214; §36 №215–220; §37 №221–225; отдельное повторение после §37 №227–229. №226 не найдено в OCR.",
           "unresolvedNumbers": [
-            76
+            76,
+            226
           ]
         }
       },
