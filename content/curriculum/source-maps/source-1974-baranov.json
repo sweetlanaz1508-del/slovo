@@ -876,9 +876,246 @@
         358,
         420
       ],
-      "note": "Местоимение, разряды, склонение и правописание; текстовая функция местоимений в оглавлении отдельно не выделена.",
+      "note": "Глава размещена в исторической части учебника для 5 класса, но по современному тематическому плану SLOVO маршрутизируется в 6 класс (RU6-MORPH-PRON-01–04). Упражнения №358–416 распределены по §§61–70; отдельное повторение на с.172 — №417–420. OCR-маркеры сохранены отдельно; тексты заданий не импортированы.",
       "historicalGrade": 5,
-      "routeReason": "current-curriculum-grade-6"
+      "routeReason": "current-curriculum-grade-6",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 61,
+          "title": "Местоимение как часть речи",
+          "pages": [
+            148,
+            150
+          ],
+          "exercises": [
+            358,
+            361
+          ],
+          "alignment": "direct",
+          "confidence": "№358–361 located before §62 begins on p.151"
+        },
+        {
+          "paragraph": 62,
+          "title": "Личные местоимения. Возвратное местоимение себя",
+          "pages": [
+            151,
+            154
+          ],
+          "exercises": [
+            362,
+            373
+          ],
+          "alignment": "direct",
+          "confidence": "№362–373 located between §62 and §63"
+        },
+        {
+          "paragraph": 63,
+          "title": "Вопросительные местоимения",
+          "pages": [
+            155,
+            155
+          ],
+          "exercises": [
+            374,
+            377
+          ],
+          "alignment": "partial",
+          "confidence": "№374–376 and the following declined-form exercise located; final number marker OCR-damaged"
+        },
+        {
+          "paragraph": 64,
+          "title": "Относительные местоимения",
+          "pages": [
+            156,
+            157
+          ],
+          "exercises": [
+            378,
+            381
+          ],
+          "alignment": "direct",
+          "confidence": "№378–381 located before §65"
+        },
+        {
+          "paragraph": 65,
+          "title": "Неопределённые местоимения",
+          "pages": [
+            158,
+            159
+          ],
+          "exercises": [
+            382,
+            386
+          ],
+          "alignment": "partial",
+          "confidence": "№382–384 and №386 visible; intermediate composition/text exercise marker is degraded"
+        },
+        {
+          "paragraph": 66,
+          "title": "Отрицательные местоимения",
+          "pages": [
+            160,
+            162
+          ],
+          "exercises": [
+            387,
+            395
+          ],
+          "alignment": "partial",
+          "confidence": "№387–395 sequence present; OCR damages №388 and №391 headings"
+        },
+        {
+          "paragraph": 67,
+          "title": "Притяжательные местоимения",
+          "pages": [
+            163,
+            165
+          ],
+          "exercises": [
+            396,
+            403
+          ],
+          "alignment": "partial",
+          "confidence": "№396, №399, №401, №403 visible; several intermediate labels are OCR-degraded"
+        },
+        {
+          "paragraph": 68,
+          "title": "Указательные местоимения",
+          "pages": [
+            166,
+            167
+          ],
+          "exercises": [
+            404,
+            409
+          ],
+          "alignment": "partial",
+          "confidence": "№405, №407, №409 visible; №404, №406 and №408 headings are OCR-degraded"
+        },
+        {
+          "paragraph": 69,
+          "title": "Определительные местоимения",
+          "pages": [
+            168,
+            169
+          ],
+          "exercises": [
+            410,
+            415
+          ],
+          "alignment": "partial",
+          "confidence": "№410, №412, №413, №415 visible; №411 and №414 markers are OCR-degraded"
+        },
+        {
+          "paragraph": 70,
+          "title": "Морфологический разбор местоимения",
+          "pages": [
+            170,
+            171
+          ],
+          "exercises": [
+            416,
+            416
+          ],
+          "alignment": "direct",
+          "confidence": "№416 directly observed under §70"
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение по местоимению",
+        "pages": [
+          172,
+          172
+        ],
+        "exercises": [
+          417,
+          420
+        ],
+        "alignment": "review-only",
+        "confidence": "№417, №419 and №420 visible; the intermediate task before №419 is retained as №418 by sequence"
+      },
+      "ocrExceptions": [
+        {
+          "expectedLocator": 359,
+          "ocrText": "heading appears as «мэ»/damaged",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 364,
+          "ocrText": "Л$64",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 377,
+          "ocrText": "ъб.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 383,
+          "ocrText": "38,3",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 388,
+          "ocrText": "ЭЙ8",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 391,
+          "ocrText": "39L",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 397,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 398,
+          "ocrText": "898<",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 400,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 402,
+          "ocrText": "4^^.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 404,
+          "ocrText": "494.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 406,
+          "ocrText": "ъб.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 408,
+          "ocrText": "40&",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 411,
+          "ocrText": "444.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 414,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 418,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        }
+      ]
     },
     {
       "targetGrade": 6,
@@ -2154,8 +2391,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-5-pronoun-exercise-subsections-1974",
-    "description": "Следующий участок — §§61–70 «Местоимение», исторический диапазон №358–420 (современная маршрутизация — 6 класс). Уточнить упражнения по отдельным параграфам, страницы и повторительные блоки; не перепечатывать условия."
+    "focus": "grade-5-verb-exercise-subsections-1974",
+    "description": "Следующий участок — глава «Глагол» с §71 и упражнения №421 и далее; завершить историческую часть для 5 класса, разнести упражнения до границы следующего крупного блока и сопоставить с современным планом 6 класса. Не перепечатывать задания."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -2325,7 +2562,7 @@
       }
     },
     "historicalGrade5": {
-      "status": "numeral-subsections-indexed-with-ocr-review",
+      "status": "pronoun-subsections-indexed-with-ocr-review",
       "introductoryReview": [
         4,
         26
@@ -3246,7 +3483,245 @@
           "resolution": "intermediate-sequence-locator"
         }
       ],
-      "numeralNote": "По §§52–60 упражнения №311–357 распределены по параграфам; №355–357 выделены в повторение. OCR-маркеры и промежуточные позиции №320, 330, 338, 341 и 351 требуют визуальной проверки."
+      "numeralNote": "По §§52–60 упражнения №311–357 распределены по параграфам; №355–357 выделены в повторение. OCR-маркеры и промежуточные позиции №320, 330, 338, 341 и 351 требуют визуальной проверки.",
+      "pronounSubsections": [
+        {
+          "paragraph": 61,
+          "title": "Местоимение как часть речи",
+          "pages": [
+            148,
+            150
+          ],
+          "exercises": [
+            358,
+            361
+          ],
+          "alignment": "direct",
+          "confidence": "№358–361 located before §62 begins on p.151"
+        },
+        {
+          "paragraph": 62,
+          "title": "Личные местоимения. Возвратное местоимение себя",
+          "pages": [
+            151,
+            154
+          ],
+          "exercises": [
+            362,
+            373
+          ],
+          "alignment": "direct",
+          "confidence": "№362–373 located between §62 and §63"
+        },
+        {
+          "paragraph": 63,
+          "title": "Вопросительные местоимения",
+          "pages": [
+            155,
+            155
+          ],
+          "exercises": [
+            374,
+            377
+          ],
+          "alignment": "partial",
+          "confidence": "№374–376 and the following declined-form exercise located; final number marker OCR-damaged"
+        },
+        {
+          "paragraph": 64,
+          "title": "Относительные местоимения",
+          "pages": [
+            156,
+            157
+          ],
+          "exercises": [
+            378,
+            381
+          ],
+          "alignment": "direct",
+          "confidence": "№378–381 located before §65"
+        },
+        {
+          "paragraph": 65,
+          "title": "Неопределённые местоимения",
+          "pages": [
+            158,
+            159
+          ],
+          "exercises": [
+            382,
+            386
+          ],
+          "alignment": "partial",
+          "confidence": "№382–384 and №386 visible; intermediate composition/text exercise marker is degraded"
+        },
+        {
+          "paragraph": 66,
+          "title": "Отрицательные местоимения",
+          "pages": [
+            160,
+            162
+          ],
+          "exercises": [
+            387,
+            395
+          ],
+          "alignment": "partial",
+          "confidence": "№387–395 sequence present; OCR damages №388 and №391 headings"
+        },
+        {
+          "paragraph": 67,
+          "title": "Притяжательные местоимения",
+          "pages": [
+            163,
+            165
+          ],
+          "exercises": [
+            396,
+            403
+          ],
+          "alignment": "partial",
+          "confidence": "№396, №399, №401, №403 visible; several intermediate labels are OCR-degraded"
+        },
+        {
+          "paragraph": 68,
+          "title": "Указательные местоимения",
+          "pages": [
+            166,
+            167
+          ],
+          "exercises": [
+            404,
+            409
+          ],
+          "alignment": "partial",
+          "confidence": "№405, №407, №409 visible; №404, №406 and №408 headings are OCR-degraded"
+        },
+        {
+          "paragraph": 69,
+          "title": "Определительные местоимения",
+          "pages": [
+            168,
+            169
+          ],
+          "exercises": [
+            410,
+            415
+          ],
+          "alignment": "partial",
+          "confidence": "№410, №412, №413, №415 visible; №411 and №414 markers are OCR-degraded"
+        },
+        {
+          "paragraph": 70,
+          "title": "Морфологический разбор местоимения",
+          "pages": [
+            170,
+            171
+          ],
+          "exercises": [
+            416,
+            416
+          ],
+          "alignment": "direct",
+          "confidence": "№416 directly observed under §70"
+        }
+      ],
+      "pronounReview": {
+        "title": "Повторение по местоимению",
+        "pages": [
+          172,
+          172
+        ],
+        "exercises": [
+          417,
+          420
+        ],
+        "alignment": "review-only",
+        "confidence": "№417, №419 and №420 visible; the intermediate task before №419 is retained as №418 by sequence"
+      },
+      "pronounOcrExceptions": [
+        {
+          "expectedLocator": 359,
+          "ocrText": "heading appears as «мэ»/damaged",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 364,
+          "ocrText": "Л$64",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 377,
+          "ocrText": "ъб.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 383,
+          "ocrText": "38,3",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 388,
+          "ocrText": "ЭЙ8",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 391,
+          "ocrText": "39L",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 397,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 398,
+          "ocrText": "898<",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 400,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 402,
+          "ocrText": "4^^.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 404,
+          "ocrText": "494.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 406,
+          "ocrText": "ъб.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 408,
+          "ocrText": "40&",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 411,
+          "ocrText": "444.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 414,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 418,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        }
+      ],
+      "pronounNote": "По §§61–70 упражнения №358–416 распределены по параграфам; №417–420 выделены в повторение. Некоторые номера восстановлены по последовательности из-за OCR-повреждений."
     }
   },
   "exerciseAudit": {
@@ -3482,7 +3957,7 @@
         226,
         305
       ],
-      "note": "Подробная разбивка по параграфам зафиксирована для лексики §§9–13, словообразования §§14–23, существительного §§24–37, прилагательного §§38–51 и числительного §§52–60. №76, №226 и №305 остаются неразрешёнными в предыдущих блоках; OCR-маркеры в главе числительного не следует считать дословно подтверждёнными до просмотра сканов.",
+      "note": "Подробная разбивка по параграфам зафиксирована для лексики §§9–13, словообразования §§14–23, существительного §§24–37, прилагательного §§38–51, числительного §§52–60 и местоимения §§61–70. Неразрешённые №76, №226, №305 относятся к предыдущим главам; повреждённые OCR-заголовки местоимений перечислены отдельно.",
       "adjectiveSubsectionRanges": [
         {
           "section": 38,
@@ -3951,6 +4426,243 @@
         },
         {
           "expectedLocator": 351,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        }
+      ],
+      "pronounSubsectionRanges": [
+        {
+          "paragraph": 61,
+          "title": "Местоимение как часть речи",
+          "pages": [
+            148,
+            150
+          ],
+          "exercises": [
+            358,
+            361
+          ],
+          "alignment": "direct",
+          "confidence": "№358–361 located before §62 begins on p.151"
+        },
+        {
+          "paragraph": 62,
+          "title": "Личные местоимения. Возвратное местоимение себя",
+          "pages": [
+            151,
+            154
+          ],
+          "exercises": [
+            362,
+            373
+          ],
+          "alignment": "direct",
+          "confidence": "№362–373 located between §62 and §63"
+        },
+        {
+          "paragraph": 63,
+          "title": "Вопросительные местоимения",
+          "pages": [
+            155,
+            155
+          ],
+          "exercises": [
+            374,
+            377
+          ],
+          "alignment": "partial",
+          "confidence": "№374–376 and the following declined-form exercise located; final number marker OCR-damaged"
+        },
+        {
+          "paragraph": 64,
+          "title": "Относительные местоимения",
+          "pages": [
+            156,
+            157
+          ],
+          "exercises": [
+            378,
+            381
+          ],
+          "alignment": "direct",
+          "confidence": "№378–381 located before §65"
+        },
+        {
+          "paragraph": 65,
+          "title": "Неопределённые местоимения",
+          "pages": [
+            158,
+            159
+          ],
+          "exercises": [
+            382,
+            386
+          ],
+          "alignment": "partial",
+          "confidence": "№382–384 and №386 visible; intermediate composition/text exercise marker is degraded"
+        },
+        {
+          "paragraph": 66,
+          "title": "Отрицательные местоимения",
+          "pages": [
+            160,
+            162
+          ],
+          "exercises": [
+            387,
+            395
+          ],
+          "alignment": "partial",
+          "confidence": "№387–395 sequence present; OCR damages №388 and №391 headings"
+        },
+        {
+          "paragraph": 67,
+          "title": "Притяжательные местоимения",
+          "pages": [
+            163,
+            165
+          ],
+          "exercises": [
+            396,
+            403
+          ],
+          "alignment": "partial",
+          "confidence": "№396, №399, №401, №403 visible; several intermediate labels are OCR-degraded"
+        },
+        {
+          "paragraph": 68,
+          "title": "Указательные местоимения",
+          "pages": [
+            166,
+            167
+          ],
+          "exercises": [
+            404,
+            409
+          ],
+          "alignment": "partial",
+          "confidence": "№405, №407, №409 visible; №404, №406 and №408 headings are OCR-degraded"
+        },
+        {
+          "paragraph": 69,
+          "title": "Определительные местоимения",
+          "pages": [
+            168,
+            169
+          ],
+          "exercises": [
+            410,
+            415
+          ],
+          "alignment": "partial",
+          "confidence": "№410, №412, №413, №415 visible; №411 and №414 markers are OCR-degraded"
+        },
+        {
+          "paragraph": 70,
+          "title": "Морфологический разбор местоимения",
+          "pages": [
+            170,
+            171
+          ],
+          "exercises": [
+            416,
+            416
+          ],
+          "alignment": "direct",
+          "confidence": "№416 directly observed under §70"
+        }
+      ],
+      "pronounReview": {
+        "title": "Повторение по местоимению",
+        "pages": [
+          172,
+          172
+        ],
+        "exercises": [
+          417,
+          420
+        ],
+        "alignment": "review-only",
+        "confidence": "№417, №419 and №420 visible; the intermediate task before №419 is retained as №418 by sequence"
+      },
+      "pronounOcrExceptions": [
+        {
+          "expectedLocator": 359,
+          "ocrText": "heading appears as «мэ»/damaged",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 364,
+          "ocrText": "Л$64",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 377,
+          "ocrText": "ъб.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 383,
+          "ocrText": "38,3",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 388,
+          "ocrText": "ЭЙ8",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 391,
+          "ocrText": "39L",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 397,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 398,
+          "ocrText": "898<",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 400,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 402,
+          "ocrText": "4^^.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 404,
+          "ocrText": "494.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 406,
+          "ocrText": "ъб.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 408,
+          "ocrText": "40&",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 411,
+          "ocrText": "444.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 414,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 418,
           "ocrText": "heading not reliably extracted",
           "resolution": "intermediate-sequence-locator"
         }
