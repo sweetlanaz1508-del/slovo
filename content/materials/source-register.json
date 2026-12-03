@@ -323,7 +323,7 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1990-baranov-grade-09.json",
       "mappingCount": 15,
       "rightsStatus": "unknown",
-      "transferStatus": "toc-major-exercise-ranges-subordinate-clause-subtopics-and-review-topic-pages-indexed",
+      "transferStatus": "toc-exercise-ranges-subordinate-clause-subtopics-review-topics-and-reference-materials-indexed",
       "exerciseAudit": {
         "status": "main-and-review-ranges-indexed",
         "overallRange": [
@@ -455,7 +455,7 @@
             "targetTopicNumber": 10
           }
         },
-        "note": " §§6–8 дополнены девятью тематико-страничными якорями для обстоятельственных придаточных; номера упражнений по подтипам не дробились. Повторение №181–293 дополнено девятью тематико-страничными блоками на с.83–123, связанными с современной темой №14; внутренние номера упражнений по подтемам не разделены.",
+        "note": " §§6–8 дополнены девятью тематико-страничными якорями для обстоятельственных придаточных; номера упражнений по подтипам не дробились. Повторение №181–293 дополнено девятью тематико-страничными блоками на с.83–123, связанными с современной темой №14; внутренние номера упражнений по подтемам не разделены. Справочник пунктуации с.124–133 и приложения с.134–141 включены как справочные ресурсы/алгоритмы разбора, без вымышленных упражнений.",
         "reviewTopicBlocks": [
           {
             "order": 1,
@@ -651,6 +651,24 @@
             }
           ],
           "note": "Девять тематических блоков повторения закреплены по печатным страницам. Внутренние границы упражнений между блоками не распределены: доступное оглавление не даёт номеров переходов, а полный OCR-текст пока не извлечён."
+        },
+        "referenceMaterials": {
+          "punctuation": {
+            "pages": [
+              124,
+              133
+            ],
+            "resourceType": "reference",
+            "numberedExercises": false
+          },
+          "appendices": {
+            "pages": [
+              134,
+              141
+            ],
+            "resourceType": "reference-and-analysis-algorithms",
+            "numberedExercises": false
+          }
         }
       }
     }
