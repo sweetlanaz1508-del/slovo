@@ -1019,7 +1019,16 @@
         820,
         821
       ],
-      "note": "Групповые указатели для части 6 класса внесены; номера 820–821 не распределяются без OCR/скан-подтверждения."
+      "note": "Групповые указатели для части 6 класса внесены; номера 820–821 не распределяются без OCR/скан-подтверждения.",
+      "ocrExceptions": [
+        {
+          "printedPage": 211,
+          "ocrText": "619",
+          "correctedLocator": "519",
+          "reason": "OCR digit error; restored by continuous sequence between №518 and №541",
+          "confidence": "sequence-restored"
+        }
+      ]
     }
   }
 }
