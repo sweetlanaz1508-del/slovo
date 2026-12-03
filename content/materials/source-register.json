@@ -262,13 +262,13 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1980-baranov.json",
       "mappingCount": 22,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-opening-review-lexis-word-formation-and-noun-subsections-indexed",
+      "transferStatus": "grade-05-adjective-subsections-indexed-grade-06-major-ranges-indexed",
       "exerciseAudit": {
-        "status": "grade-05-opening-review-lexis-word-formation-and-noun-subsections-indexed",
+        "status": "grade-05-subsection-indexing-in-progress-grade-06-major-ranges-indexed",
         "grades": [
           {
             "grade": 5,
-            "status": "opening-review-lexis-word-formation-and-noun-subsections-indexed",
+            "status": "opening-review-lexis-word-formation-noun-and-adjective-subsections-indexed",
             "groups": 9,
             "range": [
               1,
@@ -286,7 +286,8 @@
             ]
           }
         ],
-        "remaining": "Early grade-5 ranges mapped by sections, not yet by every individual unit/skill."
+        "remaining": "Early grade-5 ranges mapped by sections, not yet by every individual unit/skill.",
+        "note": "В части 5 класса детализированы лексика §§10–14, словообразование и орфография §§15–26, существительное §§27–39 и прилагательное §§40–51; самостоятельные повторительные блоки выделены отдельно. Остальные главы пока имеют групповые диапазоны."
       }
     },
     {
