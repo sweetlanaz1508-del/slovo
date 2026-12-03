@@ -1019,7 +1019,7 @@
         820,
         821
       ],
-      "note": "Групповые указатели для части 6 класса внесены; номера 820–821 не распределяются без OCR/скан-подтверждения.",
+      "note": "Групповые диапазоны всех крупных разделов учтены. №820–821 отсутствуют в проверенном цифровом тексте между §143 (до №819) и §145 (начиная с №822); §144 содержит ненумерованные вопросы для повторения.",
       "ocrExceptions": [
         {
           "printedPage": 211,
@@ -1028,7 +1028,12 @@
           "reason": "OCR digit error; restored by continuous sequence between №518 and №541",
           "confidence": "sequence-restored"
         }
-      ]
+      ],
+      "unresolvedNumberAudit": {
+        "status": "not-found-in-full-digital-text-between-819-and-822",
+        "context": "§143 ends with №815–819; §144 contains unnumbered review questions; §145 starts with exercise №822.",
+        "note": "Do not invent or assign exercises №820–821 without a second confirming source."
+      }
     }
   }
 }
