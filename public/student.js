@@ -222,7 +222,7 @@ async function paintApp() {
   const next = o.upcomingLessons[0];
   const nextMore = o.upcomingLessons.slice(1, 3);
   const ageBand = p.grade <= 4 ? 'junior' : p.grade <= 8 ? 'middle' : 'senior';
-  const DOCK = [['home', '🏠', 'Главная'], ['topics', '🗺️', 'Мои темы'], ['tasks', '✏️', 'Домашняя работа'], ['progress', '⭐', 'Мои результаты'], ['settings', '🎨', 'Настройки']];
+  const DOCK = [['home', '🏠', 'Главная'], ['topics', '🗺️', 'Мои темы'], ['schedule', '📅', 'Занятия'], ['tasks', '✏️', 'Домашняя работа'], ['progress', '⭐', 'Мои результаты'], ['settings', '🎨', 'Настройки']];
   app.innerHTML = `
     <div class="w" data-age="${ageBand}">
       <header class="w-top">
@@ -272,6 +272,7 @@ async function paintApp() {
 
   const body = app.querySelector('#st-body');
   if (state.tab === 'home') paintHome(body);
+  if (state.tab === 'schedule') import('/student-schedule.js').then((m) => m.paintSchedule(body, api, state));
   if (state.tab === 'tasks') paintTasks(body);
   if (state.tab === 'topics') cabinet.paintTopics(body);
   if (state.tab === 'progress') cabinet.paintProgress(body);

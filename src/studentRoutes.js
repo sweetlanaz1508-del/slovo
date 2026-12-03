@@ -160,7 +160,7 @@ export function registerStudentRoutes(api) {
     return db
       .prepare(
         `SELECT id, starts_at, duration_min, topic, status, format, meeting_url, objective
-         FROM lessons WHERE student_id = ? ORDER BY starts_at DESC LIMIT 50`,
+         FROM lessons WHERE student_id = ? ORDER BY starts_at DESC LIMIT 300`,
       )
       .all(studentId)
       .map((r) => ({
