@@ -1,0 +1,984 @@
+{
+  "schemaVersion": 1,
+  "recordType": "curriculum-source-map",
+  "id": "source-map-zakhozhurnikova-rozhdestvensky-1967-grade-4-modern-curriculum",
+  "source": {
+    "id": "zakhozhurnikova-rozhdestvensky-russian-grade-4-1967",
+    "title": "Русский язык: учебник для четвёртого класса начальной школы",
+    "authors": [
+      "Мария Леонидовна Закожурникова",
+      "Николай Сергеевич Рождественский"
+    ],
+    "publicationYear": 1967,
+    "edition": "13-е издание; печатается по тексту переработанного 7-го издания",
+    "sourceIndexPath": "content/materials/source-1967-zakhozhurnikova-rozhdestvensky-grade-04.json"
+  },
+  "targetCurriculum": "content/curriculum/grade-04.json",
+  "mappings": [
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        12
+      ],
+      "alignment": "direct",
+      "sourceGroupTitle": "§1. Предложение",
+      "sourceSections": [
+        1
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 1,
+          "title": "Предложение",
+          "pageStart": 4,
+          "pageEnd": 4,
+          "exerciseRange": [
+            1,
+            10
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        4,
+        4
+      ],
+      "note": "Предложение и повторение базового синтаксиса."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        5
+      ],
+      "alignment": "direct",
+      "sourceGroupTitle": "Состав слова",
+      "sourceSections": [
+        2,
+        35
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 2,
+          "title": "Состав слова",
+          "pageStart": 8,
+          "pageEnd": 8,
+          "exerciseRange": [
+            11,
+            36
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 35,
+          "title": "Состав слова",
+          "pageStart": 148,
+          "pageEnd": 148,
+          "exerciseRange": [
+            470,
+            479
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        8,
+        148
+      ],
+      "note": "Состав слова и повторение морфемного состава."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        6
+      ],
+      "alignment": "direct",
+      "sourceGroupTitle": "§3. Части речи",
+      "sourceSections": [
+        3
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 3,
+          "title": "Части речи",
+          "pageStart": 14,
+          "pageEnd": 14,
+          "exerciseRange": [
+            37,
+            40
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        14,
+        14
+      ],
+      "note": "Общее понятие о частях речи."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        7
+      ],
+      "alignment": "partial",
+      "sourceGroupTitle": "Имя существительное",
+      "sourceSections": [
+        4,
+        40
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 4,
+          "title": "Имя существительное",
+          "pageStart": 15,
+          "pageEnd": 15,
+          "exerciseRange": [
+            41,
+            72
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 40,
+          "title": "Имя существительное",
+          "pageStart": 156,
+          "pageEnd": 156,
+          "exerciseRange": [
+            497,
+            507
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        15,
+        156
+      ],
+      "note": "Имя существительное; §40 — систематизация."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        8
+      ],
+      "alignment": "direct",
+      "sourceGroupTitle": "Имя прилагательное",
+      "sourceSections": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        41
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 5,
+          "title": "Понятие об имени прилагательном (повторение)",
+          "pageStart": 25,
+          "pageEnd": 25,
+          "exerciseRange": [
+            73,
+            82
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 6,
+          "title": "Изменение прилагательных по родам",
+          "pageStart": 28,
+          "pageEnd": 28,
+          "exerciseRange": [
+            83,
+            90
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 7,
+          "title": "Изменение прилагательных по числам",
+          "pageStart": 29,
+          "pageEnd": 29,
+          "exerciseRange": [
+            91,
+            98
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 8,
+          "title": "Изменение имён прилагательных по падежам",
+          "pageStart": 32,
+          "pageEnd": 32,
+          "exerciseRange": [
+            99,
+            160
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 9,
+          "title": "Склонение имён прилагательных во множественном числе",
+          "pageStart": 50,
+          "pageEnd": 50,
+          "exerciseRange": [
+            161,
+            177
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 41,
+          "title": "Имя прилагательное",
+          "pageStart": 159,
+          "pageEnd": 159,
+          "exerciseRange": [
+            508,
+            513
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        25,
+        159
+      ],
+      "note": "Изменение прилагательных по родам, числам и падежам; §41 — повторение."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        8
+      ],
+      "alignment": "review-only",
+      "sourceGroupTitle": "Повторение по прилагательному",
+      "sourceSections": [
+        10
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 10,
+          "title": "Повторение",
+          "pageStart": 54,
+          "pageEnd": 54,
+          "exerciseRange": [
+            178,
+            190
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        54,
+        54
+      ],
+      "note": "Повторение после раздела об имени прилагательном."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        9
+      ],
+      "alignment": "direct",
+      "sourceGroupTitle": "Местоимение",
+      "sourceSections": [
+        11,
+        12,
+        42
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 11,
+          "title": "Понятие о местоимении",
+          "pageStart": 59,
+          "pageEnd": 59,
+          "exerciseRange": [
+            191,
+            195
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 12,
+          "title": "Склонение местоимений",
+          "pageStart": 61,
+          "pageEnd": 61,
+          "exerciseRange": [
+            196,
+            202
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 42,
+          "title": "Местоимения",
+          "pageStart": 161,
+          "pageEnd": 161,
+          "exerciseRange": [
+            514,
+            522
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        59,
+        161
+      ],
+      "note": "Местоимение и его склонение; §42 — повторение."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        9,
+        11
+      ],
+      "alignment": "partial",
+      "sourceGroupTitle": "Предлоги перед местоимениями",
+      "sourceSections": [
+        13
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 13,
+          "title": "Предлоги перед местоимениями",
+          "pageStart": 63,
+          "pageEnd": 63,
+          "exerciseRange": [
+            203,
+            215
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        63,
+        63
+      ],
+      "note": "Предлоги перед местоимениями: использовать как контекст к различению предлога и приставки и роли местоимения."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        10
+      ],
+      "alignment": "review-only",
+      "sourceGroupTitle": "Повторение глагола",
+      "sourceSections": [
+        14,
+        27
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 14,
+          "title": "Общее понятие (повторение)",
+          "pageStart": 67,
+          "pageEnd": 67,
+          "exerciseRange": [
+            216,
+            224
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 27,
+          "title": "Повторение",
+          "pageStart": 117,
+          "pageEnd": 117,
+          "exerciseRange": [
+            373,
+            379
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        67,
+        117
+      ],
+      "note": "Общее повторение глагольного материала."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        10
+      ],
+      "alignment": "direct",
+      "sourceGroupTitle": "Глагол",
+      "sourceSections": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        43
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 15,
+          "title": "Неопределённая форма глагола",
+          "pageStart": 70,
+          "pageEnd": 70,
+          "exerciseRange": [
+            225,
+            234
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 16,
+          "title": "Времена глагола",
+          "pageStart": 74,
+          "pageEnd": 74,
+          "exerciseRange": [
+            235,
+            242
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 17,
+          "title": "Настоящее время",
+          "pageStart": 77,
+          "pageEnd": 77,
+          "exerciseRange": [
+            243,
+            254
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 18,
+          "title": "Второе лицо глагола",
+          "pageStart": 81,
+          "pageEnd": 81,
+          "exerciseRange": [
+            255,
+            263
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 19,
+          "title": "Третье лицо глагола",
+          "pageStart": 84,
+          "pageEnd": 84,
+          "exerciseRange": [
+            264,
+            273
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 20,
+          "title": "Первое и второе спряжение глаголов",
+          "pageStart": 87,
+          "pageEnd": 87,
+          "exerciseRange": [
+            274,
+            302
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 21,
+          "title": "Будущее время",
+          "pageStart": 98,
+          "pageEnd": 98,
+          "exerciseRange": [
+            303,
+            327
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 22,
+          "title": "Прошедшее время",
+          "pageStart": 103,
+          "pageEnd": 103,
+          "exerciseRange": [
+            328,
+            341
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 23,
+          "title": "Глаголы на -ся (-сь)",
+          "pageStart": 108,
+          "pageEnd": 108,
+          "exerciseRange": [
+            342,
+            347
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 24,
+          "title": "Второе лицо глаголов с частицей -ся",
+          "pageStart": 110,
+          "pageEnd": 110,
+          "exerciseRange": [
+            348,
+            355
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 25,
+          "title": "Третье лицо глаголов с частицей -ся",
+          "pageStart": 111,
+          "pageEnd": 111,
+          "exerciseRange": [
+            356,
+            359
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 26,
+          "title": "Неопределённая форма глаголов с -ся",
+          "pageStart": 113,
+          "pageEnd": 113,
+          "exerciseRange": [
+            360,
+            372
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 43,
+          "title": "Глагол",
+          "pageStart": 163,
+          "pageEnd": 163,
+          "exerciseRange": [
+            523,
+            539
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        70,
+        163
+      ],
+      "note": "Неопределённая форма, времена, лица и числа, спряжение, возвратность глагола; §43 — повторение."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        11
+      ],
+      "alignment": "partial",
+      "sourceGroupTitle": "Наречие",
+      "sourceSections": [
+        28,
+        44
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 28,
+          "title": "Общее понятие (наречие)",
+          "pageStart": 120,
+          "pageEnd": 120,
+          "exerciseRange": [
+            380,
+            394
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 44,
+          "title": "Наречие",
+          "pageStart": 168,
+          "pageEnd": 168,
+          "exerciseRange": [
+            540,
+            543
+          ],
+          "exerciseConfidence": "checked-by-OCR-section-boundary"
+        }
+      ],
+      "sourcePages": [
+        120,
+        168
+      ],
+      "note": "Общее понятие о наречии и повторение."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        12
+      ],
+      "alignment": "direct",
+      "sourceGroupTitle": "Предложение и члены предложения",
+      "sourceSections": [
+        29,
+        30,
+        31,
+        39,
+        45
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 29,
+          "title": "Понятие о предложении (повторение)",
+          "pageStart": 125,
+          "pageEnd": 125,
+          "exerciseRange": [
+            395,
+            401
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 30,
+          "title": "Главные и второстепенные члены предложения",
+          "pageStart": 128,
+          "pageEnd": 128,
+          "exerciseRange": [
+            402,
+            426
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 31,
+          "title": "Однородные члены предложения",
+          "pageStart": 135,
+          "pageEnd": 135,
+          "exerciseRange": [
+            427,
+            444
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 39,
+          "title": "Члены предложения и части речи",
+          "pageStart": 155,
+          "pageEnd": 155,
+          "exerciseRange": [
+            494,
+            496
+          ],
+          "exerciseConfidence": "checked-by-OCR-section-boundary"
+        },
+        {
+          "section": 45,
+          "title": "Предложение",
+          "pageStart": 170,
+          "pageEnd": 170,
+          "exerciseRange": [
+            544,
+            549
+          ],
+          "exerciseConfidence": "checked-by-OCR-section-boundary"
+        }
+      ],
+      "sourcePages": [
+        125,
+        170
+      ],
+      "note": "Предложение, главные и второстепенные члены, однородные члены и повторение синтаксиса."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        13,
+        14
+      ],
+      "alignment": "partial",
+      "sourceGroupTitle": "Сложное предложение",
+      "sourceSections": [
+        32
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 32,
+          "title": "Сложное предложение",
+          "pageStart": 140,
+          "pageEnd": 140,
+          "exerciseRange": [
+            445,
+            462
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        140,
+        140
+      ],
+      "note": "Первое знакомство со сложным предложением; пунктуацию использовать только в объёме программы 4 класса."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        14,
+        15
+      ],
+      "alignment": "partial",
+      "sourceGroupTitle": "Прямая речь",
+      "sourceSections": [
+        33
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 33,
+          "title": "Прямая речь",
+          "pageStart": 145,
+          "pageEnd": 145,
+          "exerciseRange": [
+            463,
+            466
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        145,
+        145
+      ],
+      "note": "Прямая речь и её пунктуационное оформление; связь с письменной речью."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        2,
+        3,
+        5,
+        14
+      ],
+      "alignment": "partial",
+      "sourceGroupTitle": "Фонетика, морфемика и орфография",
+      "sourceSections": [
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 34,
+          "title": "Алфавит. Гласные и согласные. Слоги, перенос слова",
+          "pageStart": 147,
+          "pageEnd": 147,
+          "exerciseRange": [
+            467,
+            469
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 35,
+          "title": "Состав слова",
+          "pageStart": 148,
+          "pageEnd": 148,
+          "exerciseRange": [
+            470,
+            479
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 36,
+          "title": "Правописание глухих и звонких согласных и непроизносимых согласных",
+          "pageStart": 150,
+          "pageEnd": 150,
+          "exerciseRange": [
+            480,
+            483
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 37,
+          "title": "Правописание безударных гласных",
+          "pageStart": 153,
+          "pageEnd": 153,
+          "exerciseRange": [
+            484,
+            491
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 38,
+          "title": "Приставки и предлоги",
+          "pageStart": 154,
+          "pageEnd": 154,
+          "exerciseRange": [
+            492,
+            493
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        }
+      ],
+      "sourcePages": [
+        147,
+        154
+      ],
+      "note": "Алфавит, звуки и слоги; состав слова; правописание согласных/безударных гласных, приставки и предлоги."
+    },
+    {
+      "targetGrade": 4,
+      "targetTopicNumbers": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14
+      ],
+      "alignment": "review-only",
+      "sourceGroupTitle": "Повторение изученного в I–IV классах",
+      "sourceSections": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "sourceSectionLocators": [
+        {
+          "section": 39,
+          "title": "Члены предложения и части речи",
+          "pageStart": 155,
+          "pageEnd": 155,
+          "exerciseRange": [
+            494,
+            496
+          ],
+          "exerciseConfidence": "checked-by-OCR-section-boundary"
+        },
+        {
+          "section": 40,
+          "title": "Имя существительное",
+          "pageStart": 156,
+          "pageEnd": 156,
+          "exerciseRange": [
+            497,
+            507
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 41,
+          "title": "Имя прилагательное",
+          "pageStart": 159,
+          "pageEnd": 159,
+          "exerciseRange": [
+            508,
+            513
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 42,
+          "title": "Местоимения",
+          "pageStart": 161,
+          "pageEnd": 161,
+          "exerciseRange": [
+            514,
+            522
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 43,
+          "title": "Глагол",
+          "pageStart": 163,
+          "pageEnd": 163,
+          "exerciseRange": [
+            523,
+            539
+          ],
+          "exerciseConfidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+        },
+        {
+          "section": 44,
+          "title": "Наречие",
+          "pageStart": 168,
+          "pageEnd": 168,
+          "exerciseRange": [
+            540,
+            543
+          ],
+          "exerciseConfidence": "checked-by-OCR-section-boundary"
+        },
+        {
+          "section": 45,
+          "title": "Предложение",
+          "pageStart": 170,
+          "pageEnd": 170,
+          "exerciseRange": [
+            544,
+            549
+          ],
+          "exerciseConfidence": "checked-by-OCR-section-boundary"
+        }
+      ],
+      "sourcePages": [
+        155,
+        170
+      ],
+      "note": "Итоговое повторение частей речи и предложения в конце учебника."
+    }
+  ],
+  "exerciseAudit": {
+    "status": "all-45-paragraph-ranges-indexed",
+    "overallRange": [
+      1,
+      549
+    ],
+    "note": "Все 45 параграфов имеют навигационные диапазоны упражнений №1–549. Границы получены по последовательности и переходам между параграфами; §39, §§44–45 дополнительно проверены по OCR. Ошибка OCR §21: «379» исправлено на №319.",
+    "ocrExceptions": []
+  },
+  "gaps": [
+    {
+      "targetTopicNumbers": [
+        1
+      ],
+      "status": "not-covered",
+      "note": "Роль языка и методы его изучения не выделены отдельным блоком."
+    },
+    {
+      "targetTopicNumbers": [
+        3
+      ],
+      "status": "not-covered-as-independent-topic",
+      "note": "Орфоэпические нормы и орфоэпический словарь не выделены отдельно."
+    },
+    {
+      "targetTopicNumbers": [
+        4
+      ],
+      "status": "not-covered",
+      "note": "Самостоятельная лексикология и фразеология отсутствует."
+    },
+    {
+      "targetTopicNumbers": [
+        15
+      ],
+      "status": "partial-or-not-covered",
+      "note": "Системная работа с текстом и речевыми жанрами не представлена в объёме современной программы."
+    }
+  ],
+  "mappingPolicy": [
+    "Современный план SLOVO определяет целевую тему.",
+    "Диапазоны упражнений — навигационные локаторы, не тексты заданий.",
+    "Повторительные блоки не смешиваются с новым материалом."
+  ]
+}
