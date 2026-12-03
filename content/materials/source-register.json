@@ -163,22 +163,23 @@
       "gradeMin": 5,
       "gradeMax": 6,
       "subject": "russian",
-      "sourceFile": null,
+      "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/05 класс/1974_Баранов и др_Русский язык_5–6 классы.djvu",
       "sourceIndexPath": "content/materials/source-1974-baranov-grade-05-06.json",
       "sourceMapPath": "content/curriculum/source-maps/source-1974-baranov.json",
       "mappingCount": 58,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-lexis-word-formation-and-noun-subsections-indexed-grade-06-ranges-indexed",
+      "transferStatus": "grade-05-adjective-subsections-indexed-grade-06-ranges-indexed",
       "exerciseAudit": {
         "status": "per-grade",
         "grades": [
           {
             "grade": 5,
-            "status": "noun-subsections-indexed-with-numbering-gap",
+            "status": "adjective-subsections-indexed-with-numbering-gaps",
             "groups": 9,
             "unresolved": [
               76,
-              226
+              226,
+              305
             ]
           },
           {
@@ -194,10 +195,15 @@
         "unresolvedNumbers": [
           76,
           226,
+          305,
           820,
           821
         ]
-      }
+      },
+      "sourceFiles": [
+        "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/05 класс/1974_Баранов и др_Русский язык_5–6 классы.djvu",
+        "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/05 класс/1974_Баранов и др_Русский язык_5–6 классы_OCR.pdf"
+      ]
     },
     {
       "id": "baranov-grigoryan-kulibaba-ladyzhenskaya-trostentsova-russian-grade-5-6-1980-7th-edition",
