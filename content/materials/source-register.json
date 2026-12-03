@@ -262,9 +262,9 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1980-baranov.json",
       "mappingCount": 22,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-complete-grade-06-opening-review-separated-major-ranges-indexed",
+      "transferStatus": "grade-05-complete-grade-06-opening-review-participle-page-anchors-indexed",
       "exerciseAudit": {
-        "status": "grade-05-complete-grade-06-paragraph-indexing-in-progress",
+        "status": "grade-05-complete-grade-06-paragraph-detail-in-progress",
         "grades": [
           {
             "grade": 5,
@@ -284,17 +284,17 @@
           },
           {
             "grade": 6,
-            "status": "opening-material-and-grade-4-5-review-separated-paragraph-detail-in-progress",
+            "status": "opening-review-separated-participle-topic-anchors-indexed-exercise-boundaries-pending",
             "groups": 11,
             "range": [
               548,
               888
             ],
-            "note": "В начале части VI класса отдельно выделены вводный блок №548–550 и повторение §§89–96, №551–573. Остальные крупные диапазоны прежнего индекса сохранены; детализация причастия и последующих глав выполняется по отдельным параграфам."
+            "note": "Начало части VI класса разделено на вводный блок №548–550 и повторение §§89–96, №551–573. Для причастия §§97–114 внесены тематические/страничные якоря и общий диапазон №574–661; внутреннее распределение упражнений по параграфам ожидает постраничной OCR-сверки."
           }
         ],
         "remaining": "Early grade-5 ranges mapped by sections, not yet by every individual unit/skill.",
-        "note": "Историческая часть 5 класса детализирована полностью по параграфам; в части 6 класса начальные блоки №548–550 и №551–573 отделены друг от друга, далее продолжается параграфовая детализация.",
+        "note": "Историческая часть 5 класса детализирована полностью. В части 6 класса разделены вводный и повторительный блоки, причастие внесено с тематическими страничными якорями; внутренние границы упражнений по параграфам требуют дополнительной верификации.",
         "unresolved": [
           538,
           539,
