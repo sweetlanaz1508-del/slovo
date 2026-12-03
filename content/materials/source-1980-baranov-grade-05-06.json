@@ -28,7 +28,7 @@
     "editionNote": "На титульных данных указано: 7-е переработанное издание. На обороте титульного листа стоят © издательства «Просвещение», 1974, и © 1980, с изменениями. Это самостоятельное издание; пагинация, параграфы и номера упражнений не совпадают с книгой 1974 года."
   },
   "transfer": {
-    "status": "full-contents-indexed-exercise-inventory-partial",
+    "status": "grade-05-and-grade-06-major-exercise-ranges-indexed-final-review-open",
     "scope": "Перенесена структура оглавления двух классов с печатными страницами, разделами и проверенными номерами параграфов в опорных точках. Зафиксированы отдельные локаторы упражнений 5-го класса и переход к 6-му классу. Дословные тексты правил, условий упражнений, диктантов и ответы не перепечатывались.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -36,7 +36,280 @@
     "note": "Публичный GitHub не используется для массовой перепечатки учебника без подтверждённого разрешения правообладателя. В индексе размещены библиографические сведения, названия разделов, страницы, номера параграфов и навигационные номера упражнений.",
     "generatedExercises": false,
     "inventedRules": false,
-    "completionNote": "Структура 5-го и 6-го классов и приложения проиндексирована. Для 5-го класса подтверждена общая последовательность упражнений №1–547, а итоговое повторение выделено как №525–547. Для 6-го класса подтверждены начало с №548, конец междометий №862–868 и начало итогового повторения №869. Детальная разбивка упражнений 6-го класса по всем тематическим блокам ещё не выполнена."
+    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений с общей нумерацией 1–547; подробная разбивка ранних разделов требует отдельного прохода. Для исторической части 6 класса внесены диапазоны основных тем №548–868 и начало итогового повторения с №869. №761 выделено как самостоятельный переходный материал по служебным частям речи. Конечный номер итогового повторения пока не подтверждён. Дословные задания и правила не перепечатывались; новые задания не создавались.",
+    "exerciseInventory": {
+      "status": "grade-05-and-grade-06-partial-grouped-index",
+      "grade5": {
+        "status": "partially-indexed-by-major-section",
+        "observedOverallRange": [
+          1,
+          547
+        ],
+        "openingRange": [
+          1,
+          3
+        ],
+        "verbClosingRange": [
+          519,
+          524
+        ],
+        "finalReviewRange": [
+          525,
+          547
+        ],
+        "note": "Непрерывная нумерация в пределах 5 класса до №547 подтверждена; подробная разбивка упражнений по ранним крупным разделам ещё не составлена. Отдельные диапазоны не выводить только по арифметическому предположению."
+      },
+      "grade6": {
+        "status": "major-topic-exercise-ranges-indexed-final-review-open",
+        "openingExercise": 548,
+        "interjectionRange": [
+          862,
+          868
+        ],
+        "finalReviewStartsAt": 869,
+        "note": "Групповые диапазоны проверены по заголовкам и последним номерам перед следующим разделом. №761 является общим вводным упражнением по служебным частям речи и выделено отдельно. Итоговое повторение начинается с №869; конечный номер пока не подтверждён.",
+        "groups": [
+          {
+            "key": "opening",
+            "title": "О русском языке",
+            "pageStart": 207,
+            "pageEnd": 207,
+            "exerciseRefs": {
+              "first": 548,
+              "last": 550,
+              "confidence": "first and second numbers directly observed at the beginning of VI class; third by continuous sequence"
+            }
+          },
+          {
+            "key": "review",
+            "title": "Повторение изученного в IV—V классах",
+            "pageStart": 208,
+            "pageEnd": 216,
+            "paragraphRange": [
+              89,
+              96
+            ],
+            "exerciseRefs": {
+              "first": 551,
+              "last": 573,
+              "confidence": "first #551 and last #573 observed; §97 begins immediately after"
+            }
+          },
+          {
+            "key": "participle",
+            "title": "Причастие",
+            "pageStart": 217,
+            "pageEnd": 255,
+            "paragraphRange": [
+              97,
+              114
+            ],
+            "exerciseRefs": {
+              "first": 574,
+              "last": 661,
+              "confidence": "first #574 observed at §97; last #661 observed immediately before §115"
+            }
+          },
+          {
+            "key": "gerund",
+            "title": "Деепричастие",
+            "pageStart": 256,
+            "pageEnd": 268,
+            "paragraphRange": [
+              115,
+              120
+            ],
+            "exerciseRefs": {
+              "first": 662,
+              "last": 688,
+              "confidence": "first #662 observed at §115; last #688 observed immediately before §121"
+            }
+          },
+          {
+            "key": "adverb",
+            "title": "Наречие",
+            "pageStart": 269,
+            "pageEnd": 296,
+            "paragraphRange": [
+              121,
+              133
+            ],
+            "exerciseRefs": {
+              "first": 689,
+              "last": 760,
+              "confidence": "first #689 observed after §121; last #760 observed before #761 service-parts bridge"
+            }
+          },
+          {
+            "key": "service-parts-bridge",
+            "title": "Служебные части речи — общий вводный материал",
+            "pageStart": 297,
+            "pageEnd": 297,
+            "paragraphRange": [
+              134,
+              134
+            ],
+            "exerciseRefs": {
+              "first": 761,
+              "last": 761,
+              "confidence": "directly-observed-between-adverb-and-preposition"
+            }
+          },
+          {
+            "key": "preposition",
+            "title": "Предлог",
+            "pageStart": 297,
+            "pageEnd": 306,
+            "paragraphRange": [
+              134,
+              138
+            ],
+            "exerciseRefs": {
+              "first": 762,
+              "last": 782,
+              "confidence": "first #762 observed at §134; last #782 inferred before §139 and #783"
+            }
+          },
+          {
+            "key": "conjunction",
+            "title": "Союз",
+            "pageStart": 307,
+            "pageEnd": 322,
+            "paragraphRange": [
+              139,
+              145
+            ],
+            "exerciseRefs": {
+              "first": 783,
+              "last": 814,
+              "confidence": "first #783 observed at §139; last #814 observed immediately before §146"
+            }
+          },
+          {
+            "key": "particle",
+            "title": "Частица",
+            "pageStart": 323,
+            "pageEnd": 339,
+            "paragraphRange": [
+              146,
+              153
+            ],
+            "exerciseRefs": {
+              "first": 815,
+              "last": 861,
+              "confidence": "first #815 restored by sequence after #814; last #861 observed before §154"
+            }
+          },
+          {
+            "key": "interjection",
+            "title": "Междометие",
+            "pageStart": 340,
+            "pageEnd": 342,
+            "paragraphRange": [
+              154,
+              155
+            ],
+            "exerciseRefs": {
+              "first": 862,
+              "last": 868,
+              "confidence": "numbers 862–868 observed in §§154–155"
+            }
+          },
+          {
+            "key": "final-review",
+            "title": "Повторение и обобщение изученного в IV—V классах",
+            "pageStart": 343,
+            "pageEnd": 351,
+            "paragraphStart": 156,
+            "exerciseRefs": {
+              "first": 869,
+              "last": null,
+              "confidence": "exercise #869 observed at start of §156; terminal number remains unchecked"
+            }
+          }
+        ],
+        "exactExerciseRanges": [
+          {
+            "key": "opening",
+            "range": [
+              548,
+              550
+            ],
+            "confidence": "first and second numbers directly observed at the beginning of VI class; third by continuous sequence"
+          },
+          {
+            "key": "review",
+            "range": [
+              551,
+              573
+            ],
+            "confidence": "first #551 and last #573 observed; §97 begins immediately after"
+          },
+          {
+            "key": "participle",
+            "range": [
+              574,
+              661
+            ],
+            "confidence": "first #574 observed at §97; last #661 observed immediately before §115"
+          },
+          {
+            "key": "gerund",
+            "range": [
+              662,
+              688
+            ],
+            "confidence": "first #662 observed at §115; last #688 observed immediately before §121"
+          },
+          {
+            "key": "adverb",
+            "range": [
+              689,
+              760
+            ],
+            "confidence": "first #689 observed after §121; last #760 observed before #761 service-parts bridge"
+          },
+          {
+            "key": "preposition",
+            "range": [
+              762,
+              782
+            ],
+            "confidence": "first #762 observed at §134; last #782 inferred before §139 and #783"
+          },
+          {
+            "key": "conjunction",
+            "range": [
+              783,
+              814
+            ],
+            "confidence": "first #783 observed at §139; last #814 observed immediately before §146"
+          },
+          {
+            "key": "particle",
+            "range": [
+              815,
+              861
+            ],
+            "confidence": "first #815 restored by sequence after #814; last #861 observed before §154"
+          },
+          {
+            "key": "interjection",
+            "range": [
+              862,
+              868
+            ],
+            "confidence": "numbers 862–868 observed in §§154–155"
+          },
+          {
+            "key": "final-review",
+            "first": 869,
+            "last": null,
+            "confidence": "exercise #869 observed at start of §156; terminal number remains unchecked"
+          }
+        ]
+      }
+    }
   },
   "structure": {
     "contentsSource": "Оглавление цифровой копии, печатные страницы и фактические заголовки параграфов; алфавитный указатель использован для уточнения тематических страниц.",
@@ -522,7 +795,7 @@
             "pageEnd": 255,
             "paragraphRange": [
               97,
-              112
+              114
             ],
             "paragraphRangeConfidence": "§97 и общий диапазон до начала деепричастия на с. 256 нормализованы по последовательности.",
             "topics": [
@@ -570,6 +843,10 @@
                 "title": "Н и НН в прилагательных, образованных от причастий",
                 "pageStart": 254
               }
+            ],
+            "exerciseRange": [
+              574,
+              661
             ]
           },
           {
@@ -578,7 +855,7 @@
             "pageStart": 256,
             "pageEnd": 268,
             "paragraphRange": [
-              113,
+              115,
               120
             ],
             "paragraphRangeConfidence": "диапазон расположен между разделом причастия (§97–112) и наречием (§121); требуется постраничная проверка крайних номеров.",
@@ -603,6 +880,10 @@
                 "title": "Морфологический разбор деепричастия",
                 "pageStart": 267
               }
+            ],
+            "exerciseRange": [
+              662,
+              688
             ]
           },
           {
@@ -808,15 +1089,294 @@
           }
         ],
         "exerciseInventory": {
-          "status": "partial-index",
+          "status": "major-topic-exercise-ranges-indexed-final-review-open",
           "openingExercise": 548,
           "interjectionRange": [
             862,
             868
           ],
           "finalReviewStartsAt": 869,
-          "note": "Полная разбивка упражнений 6 класса по разделам ещё не выполнена. Нумерация идёт после 5 класса, но диапазоны по темам не следует выводить по догадке."
-        }
+          "note": "Групповые диапазоны проверены по заголовкам и последним номерам перед следующим разделом. №761 является общим вводным упражнением по служебным частям речи и выделено отдельно. Итоговое повторение начинается с №869; конечный номер пока не подтверждён.",
+          "groups": [
+            {
+              "key": "opening",
+              "title": "О русском языке",
+              "pageStart": 207,
+              "pageEnd": 207,
+              "exerciseRefs": {
+                "first": 548,
+                "last": 550,
+                "confidence": "first and second numbers directly observed at the beginning of VI class; third by continuous sequence"
+              }
+            },
+            {
+              "key": "review",
+              "title": "Повторение изученного в IV—V классах",
+              "pageStart": 208,
+              "pageEnd": 216,
+              "paragraphRange": [
+                89,
+                96
+              ],
+              "exerciseRefs": {
+                "first": 551,
+                "last": 573,
+                "confidence": "first #551 and last #573 observed; §97 begins immediately after"
+              }
+            },
+            {
+              "key": "participle",
+              "title": "Причастие",
+              "pageStart": 217,
+              "pageEnd": 255,
+              "paragraphRange": [
+                97,
+                114
+              ],
+              "exerciseRefs": {
+                "first": 574,
+                "last": 661,
+                "confidence": "first #574 observed at §97; last #661 observed immediately before §115"
+              }
+            },
+            {
+              "key": "gerund",
+              "title": "Деепричастие",
+              "pageStart": 256,
+              "pageEnd": 268,
+              "paragraphRange": [
+                115,
+                120
+              ],
+              "exerciseRefs": {
+                "first": 662,
+                "last": 688,
+                "confidence": "first #662 observed at §115; last #688 observed immediately before §121"
+              }
+            },
+            {
+              "key": "adverb",
+              "title": "Наречие",
+              "pageStart": 269,
+              "pageEnd": 296,
+              "paragraphRange": [
+                121,
+                133
+              ],
+              "exerciseRefs": {
+                "first": 689,
+                "last": 760,
+                "confidence": "first #689 observed after §121; last #760 observed before #761 service-parts bridge"
+              }
+            },
+            {
+              "key": "service-parts-bridge",
+              "title": "Служебные части речи — общий вводный материал",
+              "pageStart": 297,
+              "pageEnd": 297,
+              "paragraphRange": [
+                134,
+                134
+              ],
+              "exerciseRefs": {
+                "first": 761,
+                "last": 761,
+                "confidence": "directly-observed-between-adverb-and-preposition"
+              }
+            },
+            {
+              "key": "preposition",
+              "title": "Предлог",
+              "pageStart": 297,
+              "pageEnd": 306,
+              "paragraphRange": [
+                134,
+                138
+              ],
+              "exerciseRefs": {
+                "first": 762,
+                "last": 782,
+                "confidence": "first #762 observed at §134; last #782 inferred before §139 and #783"
+              }
+            },
+            {
+              "key": "conjunction",
+              "title": "Союз",
+              "pageStart": 307,
+              "pageEnd": 322,
+              "paragraphRange": [
+                139,
+                145
+              ],
+              "exerciseRefs": {
+                "first": 783,
+                "last": 814,
+                "confidence": "first #783 observed at §139; last #814 observed immediately before §146"
+              }
+            },
+            {
+              "key": "particle",
+              "title": "Частица",
+              "pageStart": 323,
+              "pageEnd": 339,
+              "paragraphRange": [
+                146,
+                153
+              ],
+              "exerciseRefs": {
+                "first": 815,
+                "last": 861,
+                "confidence": "first #815 restored by sequence after #814; last #861 observed before §154"
+              }
+            },
+            {
+              "key": "interjection",
+              "title": "Междометие",
+              "pageStart": 340,
+              "pageEnd": 342,
+              "paragraphRange": [
+                154,
+                155
+              ],
+              "exerciseRefs": {
+                "first": 862,
+                "last": 868,
+                "confidence": "numbers 862–868 observed in §§154–155"
+              }
+            },
+            {
+              "key": "final-review",
+              "title": "Повторение и обобщение изученного в IV—V классах",
+              "pageStart": 343,
+              "pageEnd": 351,
+              "paragraphStart": 156,
+              "exerciseRefs": {
+                "first": 869,
+                "last": null,
+                "confidence": "exercise #869 observed at start of §156; terminal number remains unchecked"
+              }
+            }
+          ],
+          "exactExerciseRanges": [
+            {
+              "key": "opening",
+              "range": [
+                548,
+                550
+              ],
+              "confidence": "first and second numbers directly observed at the beginning of VI class; third by continuous sequence"
+            },
+            {
+              "key": "review",
+              "range": [
+                551,
+                573
+              ],
+              "confidence": "first #551 and last #573 observed; §97 begins immediately after"
+            },
+            {
+              "key": "participle",
+              "range": [
+                574,
+                661
+              ],
+              "confidence": "first #574 observed at §97; last #661 observed immediately before §115"
+            },
+            {
+              "key": "gerund",
+              "range": [
+                662,
+                688
+              ],
+              "confidence": "first #662 observed at §115; last #688 observed immediately before §121"
+            },
+            {
+              "key": "adverb",
+              "range": [
+                689,
+                760
+              ],
+              "confidence": "first #689 observed after §121; last #760 observed before #761 service-parts bridge"
+            },
+            {
+              "key": "preposition",
+              "range": [
+                762,
+                782
+              ],
+              "confidence": "first #762 observed at §134; last #782 inferred before §139 and #783"
+            },
+            {
+              "key": "conjunction",
+              "range": [
+                783,
+                814
+              ],
+              "confidence": "first #783 observed at §139; last #814 observed immediately before §146"
+            },
+            {
+              "key": "particle",
+              "range": [
+                815,
+                861
+              ],
+              "confidence": "first #815 restored by sequence after #814; last #861 observed before §154"
+            },
+            {
+              "key": "interjection",
+              "range": [
+                862,
+                868
+              ],
+              "confidence": "numbers 862–868 observed in §§154–155"
+            },
+            {
+              "key": "final-review",
+              "first": 869,
+              "last": null,
+              "confidence": "exercise #869 observed at start of §156; terminal number remains unchecked"
+            }
+          ]
+        },
+        "paragraphRanges": {
+          "openingReview": [
+            89,
+            96
+          ],
+          "participle": [
+            97,
+            114
+          ],
+          "gerund": [
+            115,
+            120
+          ],
+          "adverb": [
+            121,
+            133
+          ],
+          "preposition": [
+            134,
+            138
+          ],
+          "conjunction": [
+            139,
+            145
+          ],
+          "particle": [
+            146,
+            153
+          ],
+          "interjection": [
+            154,
+            155
+          ],
+          "finalReview": [
+            156,
+            null
+          ]
+        },
+        "paragraphRangesStatus": "all-major-section-boundaries-checked-to-content-headings; final-review-end-open"
       }
     ],
     "appendices": [
@@ -891,7 +1451,8 @@
       "В разделе 5 класса параграфы §27, §40, §52, §61 и §72 подтверждены текстом; интервалы между ними распределены по последовательности.",
       "В разделе 6 класса §89, §97, §121, §134, §139, §146, §154 и §156 подтверждены текстом; промежуточные концы диапазонов нормализованы по началу следующего раздела.",
       "В оглавлении строка «Пиши правильно» имеет повреждённый номер страницы; номер оставлен неустановленным.",
-      "Упражнения из источника не перепечатывались. Локаторы и номера упражнений не являются полной загрузкой заданий в платформу."
+      "Упражнения из источника не перепечатывались. Локаторы и номера упражнений не являются полной загрузкой заданий в платформу.",
+      "Уточнение по заголовкам 7-го издания 1980 года: причастие занимает §§97–114, деепричастие — §§115–120. Переход подтверждён заголовком §115 после последнего упражнения причастий №661; упражнение №662 относится к деепричастию."
     ]
   },
   "curriculumAlignment": {
