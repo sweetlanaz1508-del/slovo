@@ -26,13 +26,13 @@
     "bibliographicVerification": "title-page-and-catalogue-entry"
   },
   "transfer": {
-    "status": "structure-indexed-only",
-    "scope": "Полная структура книги по оглавлению; тексты параграфов и задания не перепечатывались.",
+    "status": "structure-and-partial-exercise-index",
+    "scope": "Полный индекс параграфов и страниц; подтверждённые диапазоны номеров упражнений для §§1–6; оглавление и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
     "publishableVerbatimText": false,
     "note": "Публичный GitHub-репозиторий не является местом для полной перепечатки книги или массового переноса её упражнений без подтверждённого разрешения правообладателя. Для содержательного наполнения нужны подтверждённые права/лицензия либо отдельный законно распространяемый источник.",
-    "exerciseInventory": "В учебнике присутствуют упражнения и задания; их количество и полный состав пока не инвентаризированы. Тексты упражнений не перенесены.",
+    "exerciseInventory": "В §§1–6 подтверждены диапазоны упражнений 13–54. Для §§7–116 номера упражнений ещё не инвентаризированы.",
     "generatedExercises": false,
     "inventedRules": false
   },
@@ -44,733 +44,1067 @@
         "number": 1,
         "title": "Состав слова",
         "page": 13,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 14,
+        "exerciseRefs": {
+          "first": 13,
+          "last": 20,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 2,
         "title": "Правописание безударных гласных в корне слова",
         "page": 15,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 17,
+        "exerciseRefs": {
+          "first": 21,
+          "last": 31,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 3,
         "title": "Правописание согласных в корне слова",
         "page": 18,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 301,
+        "exerciseRefs": {
+          "first": 32,
+          "last": 41,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 4,
         "title": "Буквы и, у, а после шипящих",
         "page": null,
-        "domain": "orthography"
+        "domain": "orthography",
+        "exerciseRefs": {
+          "first": 42,
+          "last": 45,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 5,
         "title": "Разделительные ъ и ь",
         "page": 23,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 23,
+        "exerciseRefs": {
+          "first": 46,
+          "last": 49,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 6,
         "title": "Раздельное написание предлогов",
         "page": 24,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 25,
+        "exerciseRefs": {
+          "first": 50,
+          "last": 54,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 7,
         "title": "Текст",
         "page": 26,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 27,
+        "exerciseRefs": null
       },
       {
         "number": 8,
         "title": "Части речи",
         "page": 28,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 30,
+        "exerciseRefs": null
       },
       {
         "number": 9,
         "title": "Глагол",
         "page": 31,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 31,
+        "exerciseRefs": null
       },
       {
         "number": 10,
         "title": "-тся и -ться в глаголах",
         "page": 32,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 33,
+        "exerciseRefs": null
       },
       {
         "number": 11,
         "title": "Личные окончания глаголов",
         "page": 34,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 35,
+        "exerciseRefs": null
       },
       {
         "number": 12,
         "title": "Имя существительное",
         "page": 36,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 38,
+        "exerciseRefs": null
       },
       {
         "number": 13,
         "title": "Тема текста",
         "page": 39,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 39,
+        "exerciseRefs": null
       },
       {
         "number": 14,
         "title": "Имя прилагательное",
         "page": 40,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 42,
+        "exerciseRefs": null
       },
       {
         "number": 15,
         "title": "Местоимения",
         "page": 43,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 43,
+        "exerciseRefs": null
       },
       {
         "number": 16,
         "title": "Стили речи",
         "page": 44,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 46,
+        "exerciseRefs": null
       },
       {
         "number": 17,
         "title": "Словосочетание",
         "page": 47,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 51,
+        "exerciseRefs": null
       },
       {
         "number": 18,
         "title": "Основная мысль текста",
         "page": 52,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 52,
+        "exerciseRefs": null
       },
       {
         "number": 19,
         "title": "Разбор словосочетания",
         "page": 53,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 53,
+        "exerciseRefs": null
       },
       {
         "number": 20,
         "title": "Предложение",
         "page": 54,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 57,
+        "exerciseRefs": null
       },
       {
         "number": 21,
         "title": "Виды предложений по цели высказывания",
         "page": 58,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 61,
+        "exerciseRefs": null
       },
       {
         "number": 22,
         "title": "Восклицательные предложения",
         "page": 62,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 63,
+        "exerciseRefs": null
       },
       {
         "number": 23,
         "title": "Члены предложения",
         "page": 64,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 64,
+        "exerciseRefs": null
       },
       {
         "number": 24,
         "title": "Главные члены предложения. Подлежащее",
         "page": 65,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 65,
+        "exerciseRefs": null
       },
       {
         "number": 25,
         "title": "Сказуемое",
         "page": 66,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 67,
+        "exerciseRefs": null
       },
       {
         "number": 26,
         "title": "Нераспространённые и распространённые предложения",
         "page": 68,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 69,
+        "exerciseRefs": null
       },
       {
         "number": 27,
         "title": "Второстепенные члены предложения",
         "page": 70,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 70,
+        "exerciseRefs": null
       },
       {
         "number": 28,
         "title": "Дополнение",
         "page": 71,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 72,
+        "exerciseRefs": null
       },
       {
         "number": 29,
         "title": "Определение",
         "page": 73,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 74,
+        "exerciseRefs": null
       },
       {
         "number": 30,
         "title": "Обстоятельство",
         "page": 75,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 77,
+        "exerciseRefs": null
       },
       {
         "number": 31,
         "title": "Предложения с однородными членами",
         "page": 78,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 79,
+        "exerciseRefs": null
       },
       {
         "number": 32,
         "title": "Знаки препинания в предложениях с однородными членами",
         "page": 80,
-        "domain": "punctuation"
+        "domain": "punctuation",
+        "pageEnd": 83,
+        "exerciseRefs": null
       },
       {
         "number": 33,
         "title": "Предложения с обращениями",
         "page": 84,
-        "domain": "punctuation"
+        "domain": "punctuation",
+        "pageEnd": 86,
+        "exerciseRefs": null
       },
       {
         "number": 34,
         "title": "Письмо",
         "page": 87,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 87,
+        "exerciseRefs": null
       },
       {
         "number": 35,
         "title": "Разбор простого предложения",
         "page": 88,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 89,
+        "exerciseRefs": null
       },
       {
         "number": 36,
         "title": "Простые и сложные предложения",
         "page": 90,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 90,
+        "exerciseRefs": null
       },
       {
         "number": 37,
         "title": "Разбор сложного предложения",
         "page": 91,
-        "domain": "syntax"
+        "domain": "syntax",
+        "pageEnd": 95,
+        "exerciseRefs": null
       },
       {
         "number": 38,
         "title": "Прямая речь",
         "page": 96,
-        "domain": "punctuation"
+        "domain": "punctuation",
+        "pageEnd": 99,
+        "exerciseRefs": null
       },
       {
         "number": 39,
         "title": "Диалог",
         "page": 100,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 106,
+        "exerciseRefs": null
       },
       {
         "number": 40,
         "title": "Гласные звуки",
         "page": 107,
-        "domain": "phonetics"
+        "domain": "phonetics",
+        "pageEnd": 108,
+        "exerciseRefs": null
       },
       {
         "number": 41,
         "title": "Согласные звуки",
         "page": 109,
-        "domain": "phonetics"
+        "domain": "phonetics",
+        "pageEnd": 110,
+        "exerciseRefs": null
       },
       {
         "number": 42,
         "title": "Согласные твёрдые и мягкие",
         "page": 111,
-        "domain": "phonetics"
+        "domain": "phonetics",
+        "pageEnd": 111,
+        "exerciseRefs": null
       },
       {
         "number": 43,
         "title": "Повествование",
         "page": 112,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 113,
+        "exerciseRefs": null
       },
       {
         "number": 44,
         "title": "Согласные звонкие и глухие",
         "page": 114,
-        "domain": "phonetics"
+        "domain": "phonetics",
+        "pageEnd": 114,
+        "exerciseRefs": null
       },
       {
         "number": 45,
         "title": "Алфавит",
         "page": 115,
-        "domain": "graphics"
+        "domain": "graphics",
+        "pageEnd": 118,
+        "exerciseRefs": null
       },
       {
         "number": 46,
         "title": "Обозначение звонких и глухих согласных на письме",
         "page": 119,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 119,
+        "exerciseRefs": null
       },
       {
         "number": 47,
         "title": "Описание предмета",
         "page": 120,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 121,
+        "exerciseRefs": null
       },
       {
         "number": 48,
         "title": "Обозначение мягкости согласных с помощью ь",
         "page": 122,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 124,
+        "exerciseRefs": null
       },
       {
         "number": 49,
         "title": "Двойная роль букв е, ё, ю, я",
         "page": 125,
-        "domain": "graphics"
+        "domain": "graphics",
+        "pageEnd": 126,
+        "exerciseRefs": null
       },
       {
         "number": 50,
         "title": "Слог. Ударные и безударные гласные",
         "page": 127,
-        "domain": "phonetics"
+        "domain": "phonetics",
+        "pageEnd": 127,
+        "exerciseRefs": null
       },
       {
         "number": 51,
         "title": "Фонетический разбор слова",
         "page": 128,
-        "domain": "phonetics"
+        "domain": "phonetics",
+        "pageEnd": 131,
+        "exerciseRefs": null
       },
       {
         "number": 52,
         "title": "Слово и его лексическое значение",
         "page": 132,
-        "domain": "vocabulary"
+        "domain": "vocabulary",
+        "pageEnd": 134,
+        "exerciseRefs": null
       },
       {
         "number": 53,
         "title": "Однозначные и многозначные слова",
         "page": 135,
-        "domain": "vocabulary"
+        "domain": "vocabulary",
+        "pageEnd": 138,
+        "exerciseRefs": null
       },
       {
         "number": 54,
         "title": "Прямое и переносное значения слов",
         "page": 139,
-        "domain": "vocabulary"
+        "domain": "vocabulary",
+        "pageEnd": 140,
+        "exerciseRefs": null
       },
       {
         "number": 55,
         "title": "Омонимы",
         "page": 141,
-        "domain": "vocabulary"
+        "domain": "vocabulary",
+        "pageEnd": 142,
+        "exerciseRefs": null
       },
       {
         "number": 56,
         "title": "Синонимы",
         "page": 143,
-        "domain": "vocabulary"
+        "domain": "vocabulary",
+        "pageEnd": 146,
+        "exerciseRefs": null
       },
       {
         "number": 57,
         "title": "Антонимы",
         "page": 147,
-        "domain": "vocabulary"
+        "domain": "vocabulary",
+        "pageEnd": 150,
+        "exerciseRefs": null
       },
       {
         "number": 58,
         "title": "Однокоренные слова и формы одного и того же слова",
         "page": 151,
-        "domain": "word_formation"
+        "domain": "word_formation",
+        "pageEnd": 152,
+        "exerciseRefs": null
       },
       {
         "number": 59,
         "title": "Окончание",
         "page": 153,
-        "domain": "word_formation"
+        "domain": "word_formation",
+        "pageEnd": 154,
+        "exerciseRefs": null
       },
       {
         "number": 60,
         "title": "Основа слова",
         "page": 155,
-        "domain": "word_formation"
+        "domain": "word_formation",
+        "pageEnd": 155,
+        "exerciseRefs": null
       },
       {
         "number": 61,
         "title": "Корень слова",
         "page": 156,
-        "domain": "word_formation"
+        "domain": "word_formation",
+        "pageEnd": 157,
+        "exerciseRefs": null
       },
       {
         "number": 62,
         "title": "Рассуждение в повествовании",
         "page": 158,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 158,
+        "exerciseRefs": null
       },
       {
         "number": 63,
         "title": "Суффикс",
         "page": 159,
-        "domain": "word_formation"
+        "domain": "word_formation",
+        "pageEnd": 162,
+        "exerciseRefs": null
       },
       {
         "number": 64,
         "title": "Приставка",
         "page": 163,
-        "domain": "word_formation"
+        "domain": "word_formation",
+        "pageEnd": 165,
+        "exerciseRefs": null
       },
       {
         "number": 65,
         "title": "Чередование звуков",
         "page": 166,
-        "domain": "word_formation"
+        "domain": "word_formation",
+        "pageEnd": 166,
+        "exerciseRefs": null
       },
       {
         "number": 66,
         "title": "Беглые гласные",
         "page": 167,
-        "domain": "word_formation"
+        "domain": "word_formation",
+        "pageEnd": 168,
+        "exerciseRefs": null
       },
       {
         "number": 67,
         "title": "Разбор слова по составу",
         "page": 169,
-        "domain": "word_formation"
+        "domain": "word_formation",
+        "pageEnd": 169,
+        "exerciseRefs": null
       },
       {
         "number": 68,
         "title": "Правописание гласных и согласных в приставках",
         "page": 170,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 170,
+        "exerciseRefs": null
       },
       {
         "number": 69,
         "title": "Буквы з и с на конце приставок",
         "page": 171,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 173,
+        "exerciseRefs": null
       },
       {
         "number": 70,
         "title": "Рассуждение",
         "page": 174,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 174,
+        "exerciseRefs": null
       },
       {
         "number": 71,
         "title": "Буквы о — а в корне -лаг- / -лож-",
         "page": 175,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 175,
+        "exerciseRefs": null
       },
       {
         "number": 72,
         "title": "Буквы о — а в корне -раст- / -рос-",
         "page": 176,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 177,
+        "exerciseRefs": null
       },
       {
         "number": 73,
         "title": "Буквы ё — о после шипящих в корне",
         "page": 178,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 179,
+        "exerciseRefs": null
       },
       {
         "number": 74,
         "title": "Буквы ы — и после ц",
         "page": 180,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 184,
+        "exerciseRefs": null
       },
       {
         "number": 75,
         "title": "Самостоятельные и служебные части речи",
         "page": 185,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 187,
+        "exerciseRefs": null
       },
       {
         "number": 76,
         "title": "Имя существительное как часть речи",
         "page": 188,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 191,
+        "exerciseRefs": null
       },
       {
         "number": 77,
         "title": "Доказательства в рассуждении",
         "page": 192,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 193,
+        "exerciseRefs": null
       },
       {
         "number": 78,
         "title": "Имена существительные одушевлённые и неодушевлённые",
         "page": 194,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 194,
+        "exerciseRefs": null
       },
       {
         "number": 79,
         "title": "Имена существительные собственные и нарицательные",
         "page": 195,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 200,
+        "exerciseRefs": null
       },
       {
         "number": 80,
         "title": "Морфологический разбор имени существительного",
         "page": 201,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 201,
+        "exerciseRefs": null
       },
       {
         "number": 81,
         "title": "Род имён существительных",
         "page": 202,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 203,
+        "exerciseRefs": null
       },
       {
         "number": 82,
         "title": "Имена существительные, которые имеют форму только множественного числа",
         "page": 204,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 205,
+        "exerciseRefs": null
       },
       {
         "number": 83,
         "title": "Имена существительные, которые имеют форму только единственного числа",
         "page": 206,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 207,
+        "exerciseRefs": null
       },
       {
         "number": 84,
         "title": "Три склонения имён существительных",
         "page": 208,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 208,
+        "exerciseRefs": null
       },
       {
         "number": 85,
         "title": "Падеж имён существительных",
         "page": 208,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 211,
+        "exerciseRefs": null
       },
       {
         "number": 86,
         "title": "Правописание гласных в падежных окончаниях существительных в единственном числе",
         "page": 212,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 217,
+        "exerciseRefs": null
       },
       {
         "number": 87,
         "title": "Множественное число имён существительных",
         "page": 218,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 221,
+        "exerciseRefs": null
       },
       {
         "number": 88,
         "title": "Правописание о / е после шипящих и ц в окончаниях существительных",
         "page": 222,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 225,
+        "exerciseRefs": null
       },
       {
         "number": 89,
         "title": "Имя прилагательное как часть речи",
         "page": 226,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 230,
+        "exerciseRefs": null
       },
       {
         "number": 90,
         "title": "Правописание гласных в падежных окончаниях прилагательных",
         "page": 231,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 235,
+        "exerciseRefs": null
       },
       {
         "number": 91,
         "title": "Описание животного",
         "page": 236,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 236,
+        "exerciseRefs": null
       },
       {
         "number": 92,
         "title": "Прилагательные полные и краткие",
         "page": 237,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 239,
+        "exerciseRefs": null
       },
       {
         "number": 93,
         "title": "Морфологический разбор имени прилагательного",
         "page": 240,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 243,
+        "exerciseRefs": null
       },
       {
         "number": 94,
         "title": "Глагол как часть речи",
         "page": 244,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 245,
+        "exerciseRefs": null
       },
       {
         "number": 95,
         "title": "Не с глаголами",
         "page": 246,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 247,
+        "exerciseRefs": null
       },
       {
         "number": 96,
         "title": "Рассказ",
         "page": 248,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 249,
+        "exerciseRefs": null
       },
       {
         "number": 97,
         "title": "Неопределённая форма глагола",
         "page": 250,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 253,
+        "exerciseRefs": null
       },
       {
         "number": 98,
         "title": "Правописание -тся и -ться в глаголах",
         "page": 254,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 256,
+        "exerciseRefs": null
       },
       {
         "number": 99,
         "title": "Виды глагола",
         "page": 257,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 258,
+        "exerciseRefs": null
       },
       {
         "number": 100,
         "title": "Видовые пары",
         "page": 259,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 260,
+        "exerciseRefs": null
       },
       {
         "number": 101,
         "title": "Буквы е — и в корнях с чередованием",
         "page": 261,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 263,
+        "exerciseRefs": null
       },
       {
         "number": 102,
         "title": "Невыдуманный рассказ",
         "page": 264,
-        "domain": "speech_development"
+        "domain": "speech_development",
+        "pageEnd": 264,
+        "exerciseRefs": null
       },
       {
         "number": 103,
         "title": "Время глагола",
         "page": 265,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 265,
+        "exerciseRefs": null
       },
       {
         "number": 104,
         "title": "Прошедшее время",
         "page": 266,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 267,
+        "exerciseRefs": null
       },
       {
         "number": 105,
         "title": "Настоящее время",
         "page": 268,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 268,
+        "exerciseRefs": null
       },
       {
         "number": 106,
         "title": "Будущее время",
         "page": 269,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 271,
+        "exerciseRefs": null
       },
       {
         "number": 107,
         "title": "Спряжение глаголов",
         "page": 272,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 272,
+        "exerciseRefs": null
       },
       {
         "number": 108,
         "title": "Как определить спряжение глагола с безударным личным окончанием",
         "page": 272,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 278,
+        "exerciseRefs": null
       },
       {
         "number": 109,
         "title": "Морфологический разбор глагола",
         "page": 279,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 280,
+        "exerciseRefs": null
       },
       {
         "number": 110,
         "title": "Правописание мягкого знака в глаголах во 2-м лице единственного числа",
         "page": 281,
-        "domain": "orthography"
+        "domain": "orthography",
+        "pageEnd": 282,
+        "exerciseRefs": null
       },
       {
         "number": 111,
         "title": "Употребление времён",
         "page": 283,
-        "domain": "morphology"
+        "domain": "morphology",
+        "pageEnd": 289,
+        "exerciseRefs": null
       },
       {
         "number": 112,
         "title": "Разделы науки о языке",
         "page": 290,
-        "domain": "revision"
+        "domain": "revision",
+        "pageEnd": 293,
+        "exerciseRefs": null
       },
       {
         "number": 113,
         "title": "Орфограммы в приставках и в корнях слов",
         "page": 294,
-        "domain": "revision"
+        "domain": "revision",
+        "pageEnd": 295,
+        "exerciseRefs": null
       },
       {
         "number": 114,
         "title": "Орфограммы в окончаниях слов",
         "page": 296,
-        "domain": "revision"
+        "domain": "revision",
+        "pageEnd": 297,
+        "exerciseRefs": null
       },
       {
         "number": 115,
         "title": "Употребление букв ъ и ь. Раздельные написания",
         "page": 298,
-        "domain": "revision"
+        "domain": "revision",
+        "pageEnd": 298,
+        "exerciseRefs": null
       },
       {
         "number": 116,
         "title": "Знаки препинания в простом и сложном предложении",
         "page": 299,
-        "domain": "revision"
+        "domain": "revision",
+        "pageEnd": 301,
+        "exerciseRefs": null
       }
     ],
     "endMatter": [
       {
         "title": "О русском языке",
-        "page": 302
+        "pageStart": 302,
+        "pageEnd": 304
       },
       {
         "title": "Приложения",
-        "page": 305
+        "pageStart": 305,
+        "pageEnd": 316
       },
       {
         "title": "Толковый словарь",
-        "page": 305
+        "pageStart": 305,
+        "pageEnd": 311
       },
       {
         "title": "Пиши правильно",
-        "page": 312
+        "pageStart": 312,
+        "pageEnd": 312
       },
       {
         "title": "Произноси правильно",
-        "page": 313
+        "pageStart": 313,
+        "pageEnd": 314
       },
       {
         "title": "Памятки",
-        "page": 315
+        "pageStart": 315,
+        "pageEnd": 316
       },
       {
         "title": "Алфавитный указатель",
-        "page": 317
+        "pageStart": 317,
+        "pageEnd": 318
       }
     ],
     "editorialNotes": [
-      "В OCR оглавления имеются ошибки распознавания номеров и отдельных слов. Нумерация §46, §94 и §96 восстановлена по последовательности и расположению; проверить по сканам соответствующих страниц при детальном переносе.",
-      "Для §4 страница в доступном OCR-оглавлении не читается; номер страницы оставлен null, не восстановлен догадкой.",
-      "Разделы о развитии связной речи отмечены в оглавлении специальной меткой «Р»; отдельные упражнения и их номера пока не извлекались."
+      "§4 начинается на печатной странице 22; это подтверждено по тексту параграфа, страница исправлена в структурном индексе.",
+      "В таблице содержания OCR искажает номера §§46, 94 и 96; правильные номера сохранены по последовательности текста и заголовкам соответствующих разделов.",
+      "Печатные страницы §§84 и 85 совпадают (с. 208); поэтому индексы страниц параграфов могут пересекаться, когда два параграфа начинаются на одной странице.",
+      "Страницы 8–12 добавлены как вводные материалы до первого параграфа.",
+      "Для §§1–6 добавлены только номера упражнений; сами формулировки, тексты, списки слов и ответы не копируются."
+    ],
+    "units": [
+      {
+        "id": "review-initial",
+        "title": "Повторение изученного в начальных классах",
+        "sectionFrom": 1,
+        "sectionTo": 16,
+        "pageStart": 13,
+        "pageEnd": 46
+      },
+      {
+        "id": "syntax-punctuation-speech",
+        "title": "Синтаксис. Пунктуация. Культура речи",
+        "sectionFrom": 17,
+        "sectionTo": 39,
+        "pageStart": 47,
+        "pageEnd": 104
+      },
+      {
+        "id": "phonetics-graphics",
+        "title": "Фонетика. Графика. Орфография. Культура речи",
+        "sectionFrom": 40,
+        "sectionTo": 51,
+        "pageStart": 107,
+        "pageEnd": 129
+      },
+      {
+        "id": "vocabulary",
+        "title": "Лексика. Культура речи",
+        "sectionFrom": 52,
+        "sectionTo": 57,
+        "pageStart": 132,
+        "pageEnd": 149
+      },
+      {
+        "id": "word-formation",
+        "title": "Словообразование. Орфография. Культура речи",
+        "sectionFrom": 58,
+        "sectionTo": 74,
+        "pageStart": 151,
+        "pageEnd": 182
+      },
+      {
+        "id": "morphology",
+        "title": "Морфология. Орфография. Культура речи",
+        "sectionFrom": 75,
+        "sectionTo": 111,
+        "pageStart": 185,
+        "pageEnd": 286
+      },
+      {
+        "id": "consolidation",
+        "title": "Повторение и обобщение изученного в IV классе",
+        "sectionFrom": 112,
+        "sectionTo": 116,
+        "pageStart": 290,
+        "pageEnd": 301
+      }
+    ],
+    "frontMatter": [
+      {
+        "title": "Твой учебник",
+        "pageStart": 8,
+        "pageEnd": 10
+      },
+      {
+        "title": "Берегите наш язык, наш прекрасный русский язык",
+        "pageStart": 11,
+        "pageEnd": 12
+      }
     ]
   },
   "textbookMarkers": [
@@ -808,6 +1142,23 @@
     "checkedOn": "2026-12-03",
     "outlinePages": "printed pages 3–6",
     "textExtraction": "The accessible web copy provides OCR text for the contents pages. The Dropbox source file is 25,923,837 bytes, above the connected text-extraction limit of 5 MiB.",
-    "contentStatus": "TOC indexed; chapter text and exercise pages not transferred."
+    "contentStatus": "TOC indexed; chapter text and exercise pages not transferred.",
+    "onlineText": "https://ru.djvu.online/file/K7xOKC7u8ep7B",
+    "checkedParts": [
+      "title page and ISBN",
+      "full table of contents, printed pages 3–6",
+      "introductory pages 8–12",
+      "sections 1–6: printed pages 13–25 and exercise-number boundaries 13–54"
+    ],
+    "extractionMethod": "Searchable OCR text of a digital scan; original page text is not reproduced in this repository.",
+    "citations": [
+      "turn879304view0",
+      "turn531388view0",
+      "turn561029view0",
+      "turn606160view0",
+      "turn452609view0",
+      "turn811258view1",
+      "turn811258view2"
+    ]
   }
 }
