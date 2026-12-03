@@ -206,9 +206,11 @@
         13
       ],
       "note": "Сложные предложения с сочетанием союзной и бессоюзной связи.",
-      "exerciseRangeStart": 159,
-      "exerciseRangeEnd": null,
-      "exerciseRangeConfidence": "chapter begins at #159; end not checked"
+      "exerciseRangeConfidence": "section starts at #159; section 14 starts at #171",
+      "exerciseRange": [
+        159,
+        170
+      ]
     },
     {
       "targetGrade": 9,
@@ -226,7 +228,11 @@
         14,
         14
       ],
-      "note": "Язык как общественное и исторически развивающееся явление."
+      "note": "Язык как общественное и исторически развивающееся явление.",
+      "exerciseRange": [
+        171,
+        176
+      ]
     },
     {
       "targetGrade": 9,
@@ -244,7 +250,11 @@
         15,
         15
       ],
-      "note": "Русский язык как межнациональный язык и его место среди языков мира; историческая формулировка источника отмечается."
+      "note": "Русский язык как межнациональный язык и его место среди языков мира; историческая формулировка источника отмечается.",
+      "exerciseRange": [
+        177,
+        179
+      ]
     },
     {
       "targetGrade": 9,
@@ -262,7 +272,11 @@
         16,
         16
       ],
-      "note": "Литературный язык и функциональные стили."
+      "note": "Литературный язык и функциональные стили.",
+      "exerciseRange": [
+        180,
+        180
+      ]
     },
     {
       "targetGrade": 9,
@@ -276,7 +290,11 @@
         83,
         123
       ],
-      "note": "Широкое повторение и перенос ранее изученных знаний; использовать как основу для комплексного анализа, не как новый курс по всем перечисленным разделам."
+      "note": "Повторительный блок по основным разделам курса; диапазон №181–293 подтверждён началом и последним упражнением перед приложением.",
+      "exerciseRange": [
+        181,
+        293
+      ]
     },
     {
       "targetGrade": 9,
@@ -348,6 +366,14 @@
         "confidence": "directly observed"
       },
       {
+        "section": 2,
+        "range": [
+          2,
+          6
+        ],
+        "confidence": "initial review sequence before section 3; still a sequence-based locator"
+      },
+      {
         "section": 3,
         "range": [
           7,
@@ -377,7 +403,7 @@
           45,
           48
         ],
-        "confidence": "section 6 contains #45; section 7 starts at #49"
+        "confidence": "section 6 includes #45; section 7 starts at #49"
       },
       {
         "section": 7,
@@ -429,15 +455,49 @@
       },
       {
         "section": 13,
-        "first": 159,
-        "last": null,
-        "confidence": "section start directly observed; end unverified"
+        "range": [
+          159,
+          170
+        ],
+        "confidence": "section 13 starts at #159; section 14 starts at #171"
+      },
+      {
+        "section": 14,
+        "range": [
+          171,
+          176
+        ],
+        "confidence": "section 14 starts at #171; section 15 starts at #177"
+      },
+      {
+        "section": 15,
+        "range": [
+          177,
+          179
+        ],
+        "confidence": "section 15 starts at #177; section 16 starts at #180"
+      },
+      {
+        "section": 16,
+        "range": [
+          180,
+          180
+        ],
+        "confidence": "№180 is the last exercise before the review section"
+      },
+      {
+        "section": "review",
+        "range": [
+          181,
+          293
+        ],
+        "confidence": "first and last numbers directly observed; appendix starts after №293"
       }
     ],
-    "remaining": "Упражнения по параграфам §§14–16, блокам повторения и приложениям ещё не распределены; конечный номер раздела §13 также не проверен."
+    "remaining": "Все основные главы §§1–16 и повторительный блок №181–293 теперь имеют групповые навигационные диапазоны. Нужно лишь визуально перепроверить несколько ранних OCR-цифр в §§2–8; подробную привязку каждого отдельного упражнения к подтеме можно выполнять на последующем проходе."
   },
   "nextAudit": {
-    "focus": "grade-9-sections-13-16-and-review-exercise-locators",
-    "description": "Проверить конец упражнениям §13, границы упражнений §§14–16, а затем отдельно распределить номера упражнений повторения и справочных разделов."
+    "focus": "topic-level-exercise-locators-and-rights-review",
+    "description": "Уточнить отдельные ранние OCR-цифры в §§2–8 и, если потребуется, распределить упражнения внутри больших групп по подтемам современного плана. Затем перейти к следующему оригинальному источнику."
   }
 }
