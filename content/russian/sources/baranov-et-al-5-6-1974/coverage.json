@@ -123,6 +123,65 @@
         "chapter": "Повторение и обобщение",
         "pages": "202–212",
         "status": "MAPPED_FROM_TOC"
+      },
+      {
+        "section": "§ 14",
+        "chapter": "Повторение состава слова: окончание, основа, корень, приставка, суффикс; формы слова и однокоренные слова",
+        "pages": "36–37",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARDS",
+        "cards": [
+          "Состав слова",
+          "Однокоренные слова и формы слова",
+          "Морфема и окончание",
+          "Корень слова",
+          "Приставка и суффикс"
+        ]
+      },
+      {
+        "section": "§ 15",
+        "chapter": "Чередование о/а в корнях -кос-/-кас- и -гор-/-гар-",
+        "pages": "38–40",
+        "status": "PARTIALLY_TRANSFERRED_AS_SOURCE_REFERENCE",
+        "cards": [
+          "Чередование а—о в корне гар—гор"
+        ],
+        "note": "Источник добавлен к карточке гар—гор; кас—кос раскрывается в составе более широкой карточки, отдельная атрибуция к ней пока не добавлялась."
+      },
+      {
+        "section": "§ 16",
+        "chapter": "Производящая основа",
+        "pages": "42–44",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Производные и непроизводные основы"
+        ]
+      },
+      {
+        "section": "§ 17",
+        "chapter": "Морфологический способ образования слов: приставочный, суффиксальный, приставочно-суффиксальный, бессуффиксный и сложение",
+        "pages": "45–47",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Словообразование"
+        ]
+      },
+      {
+        "section": "§ 20",
+        "chapter": "Сложение как разновидность морфологического способа словообразования",
+        "pages": "55–56",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Сложные слова и соединительные гласные"
+        ]
+      },
+      {
+        "section": "§ 21",
+        "chapter": "Сложносокращённые слова",
+        "pages": "57–59",
+        "status": "TRANSFERRED_AS_SOURCE_REFERENCE_TO_EXISTING_CARD",
+        "cards": [
+          "Сложносокращённые слова"
+        ]
       }
     ],
     "6": [
@@ -189,13 +248,19 @@
       "§ 10",
       "§ 11",
       "§ 12",
-      "§ 13"
+      "§ 13",
+      "§ 14",
+      "§ 15",
+      "§ 16",
+      "§ 17",
+      "§ 20",
+      "§ 21"
     ],
     "grade6": []
   },
   "transferSummary": {
-    "verifiedSourceSections": 5,
-    "existingCardsWithAddedSource": 9,
+    "verifiedSourceSections": 11,
+    "existingCardsWithAddedSource": 19,
     "newCardsCreated": 0,
     "exercisesImported": 0,
     "assistantCreatedExercises": 0
