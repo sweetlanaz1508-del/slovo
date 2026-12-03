@@ -90,7 +90,12 @@
         4,
         4
       ],
-      "note": "Смысловые группы ССП, союзы и пунктуация."
+      "note": "Смысловые группы ССП, союзы и пунктуация.",
+      "exerciseRange": [
+        9,
+        21
+      ],
+      "exerciseRangeConfidence": "range from exercise 9 to the next section start at 22"
     },
     {
       "targetGrade": 9,
@@ -108,7 +113,12 @@
         5,
         5
       ],
-      "note": "Главная и придаточная части, средства связи и основы пунктуации СПП."
+      "note": "Главная и придаточная части, средства связи и основы пунктуации СПП.",
+      "exerciseRange": [
+        22,
+        44
+      ],
+      "exerciseRangeConfidence": "range from exercise 22 to the next section start at 45"
     },
     {
       "targetGrade": 9,
@@ -126,7 +136,12 @@
         6,
         8
       ],
-      "note": "Определительные, изъяснительные и обстоятельственные придаточные с перечислением основных видов."
+      "note": "Определительные, изъяснительные и обстоятельственные придаточные с перечислением основных видов.",
+      "exerciseRange": [
+        45,
+        129
+      ],
+      "exerciseRangeConfidence": "grouped §§6–8 from start #45 to §9 start #130"
     },
     {
       "targetGrade": 9,
@@ -148,7 +163,8 @@
         130,
         135
       ],
-      "note": "Однородное, параллельное и последовательное подчинение; упражнения №130–135 — подтверждённый локатор."
+      "note": "Однородное, параллельное и последовательное подчинение; упражнения №130–135 — подтверждённый локатор.",
+      "exerciseRangeConfidence": "directly verified"
     },
     {
       "targetGrade": 9,
@@ -166,7 +182,12 @@
         10,
         12
       ],
-      "note": "Запятая, точка с запятой, двоеточие и тире в БСП; смысловые отношения между частями."
+      "note": "Запятая, точка с запятой, двоеточие и тире в БСП; смысловые отношения между частями.",
+      "exerciseRange": [
+        138,
+        158
+      ],
+      "exerciseRangeConfidence": "sections §§10–12: #138 through next section start #159"
     },
     {
       "targetGrade": 9,
@@ -184,7 +205,10 @@
         13,
         13
       ],
-      "note": "Сложные предложения с сочетанием союзной и бессоюзной связи."
+      "note": "Сложные предложения с сочетанием союзной и бессоюзной связи.",
+      "exerciseRangeStart": 159,
+      "exerciseRangeEnd": null,
+      "exerciseRangeConfidence": "chapter begins at #159; end not checked"
     },
     {
       "targetGrade": 9,
@@ -320,20 +344,100 @@
         "range": [
           1,
           1
-        ]
+        ],
+        "confidence": "directly observed"
+      },
+      {
+        "section": 3,
+        "range": [
+          7,
+          8
+        ],
+        "confidence": "section starts at #7; section 4 starts at #9"
+      },
+      {
+        "section": 4,
+        "range": [
+          9,
+          21
+        ],
+        "confidence": "section starts at #9; section 5 starts at #22"
+      },
+      {
+        "section": 5,
+        "range": [
+          22,
+          44
+        ],
+        "confidence": "section starts at #22; section 6 begins with #45"
+      },
+      {
+        "section": 6,
+        "range": [
+          45,
+          48
+        ],
+        "confidence": "section 6 contains #45; section 7 starts at #49"
+      },
+      {
+        "section": 7,
+        "range": [
+          49,
+          64
+        ],
+        "confidence": "section starts at #49; section 8 starts at #65"
+      },
+      {
+        "section": 8,
+        "range": [
+          65,
+          129
+        ],
+        "confidence": "section starts at #65; section 9 starts at #130"
       },
       {
         "section": 9,
         "range": [
           130,
           135
-        ]
+        ],
+        "confidence": "directly verified"
+      },
+      {
+        "section": 10,
+        "range": [
+          138,
+          141
+        ],
+        "confidence": "section 10 starts at #138; section 11 starts at #142"
+      },
+      {
+        "section": 11,
+        "range": [
+          142,
+          149
+        ],
+        "confidence": "section 11 starts at #142; section 12 starts at #150"
+      },
+      {
+        "section": 12,
+        "range": [
+          150,
+          158
+        ],
+        "confidence": "section 12 starts at #150; section 13 starts at #159"
+      },
+      {
+        "section": 13,
+        "first": 159,
+        "last": null,
+        "confidence": "section start directly observed; end unverified"
       }
     ],
-    "remaining": "Номера упражнений по §§2–8 и §§10–16, повторению и приложениям ещё не распределены по разделам."
+    "remaining": "Упражнения по параграфам §§14–16, блокам повторения и приложениям ещё не распределены; конечный номер раздела §13 также не проверен."
   },
   "nextAudit": {
-    "focus": "grade-9-exercise-inventory",
-    "description": "Детализировать упражнения по §§2–8 и §§10–16, затем отдельно индексировать упражнения повторения и сопоставить их с современными результатами обучения 9 класса."
+    "focus": "grade-9-sections-13-16-and-review-exercise-locators",
+    "description": "Проверить конец упражнениям §13, границы упражнений §§14–16, а затем отдельно распределить номера упражнений повторения и справочных разделов."
   }
 }
