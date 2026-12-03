@@ -27,12 +27,12 @@
   },
   "transfer": {
     "status": "structure-and-partial-exercise-index",
-    "scope": "Полный индекс параграфов и страниц; подтверждённые диапазоны номеров упражнений §§1–22; оглавление и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
+    "scope": "Полный индекс параграфов и страниц; навигационные диапазоны номеров упражнений §§1–33; оглавление, вводные страницы, тематические части и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
     "publishableVerbatimText": false,
     "note": "Публичный GitHub-репозиторий не является местом для полной перепечатки книги или массового переноса её упражнений без подтверждённого разрешения правообладателя. Для содержательного наполнения нужны подтверждённые права/лицензия либо отдельный законно распространяемый источник.",
-    "exerciseInventory": "В §§1–22 подтверждены диапазоны упражнений №13–87 и №89–149. Упражнение №88 по доступному OCR не локализовано; §§23–116 ещё не проиндексированы по номерам заданий.",
+    "exerciseInventory": "В §§1–33 подтверждены диапазоны упражнений №13–87 и №89–205. №88 по доступному OCR не локализовано. Начальный номер задания в §33 (№197) восстановлен по последовательной нумерации: OCR его не распознал; №198–205 читаются непосредственно. §§34–116 ещё не проиндексированы по номерам заданий.",
     "generatedExercises": false,
     "inventedRules": false
   },
@@ -310,7 +310,11 @@
         "page": 64,
         "domain": "syntax",
         "pageEnd": 64,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 150,
+          "last": 150,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 24,
@@ -318,7 +322,11 @@
         "page": 65,
         "domain": "syntax",
         "pageEnd": 65,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 151,
+          "last": 152,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 25,
@@ -326,7 +334,11 @@
         "page": 66,
         "domain": "syntax",
         "pageEnd": 67,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 153,
+          "last": 161,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 26,
@@ -334,7 +346,11 @@
         "page": 68,
         "domain": "syntax",
         "pageEnd": 69,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 162,
+          "last": 166,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 27,
@@ -342,7 +358,11 @@
         "page": 70,
         "domain": "syntax",
         "pageEnd": 70,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 167,
+          "last": 167,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 28,
@@ -350,7 +370,11 @@
         "page": 71,
         "domain": "syntax",
         "pageEnd": 72,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 168,
+          "last": 171,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 29,
@@ -358,7 +382,11 @@
         "page": 73,
         "domain": "syntax",
         "pageEnd": 74,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 172,
+          "last": 175,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 30,
@@ -366,7 +394,11 @@
         "page": 75,
         "domain": "syntax",
         "pageEnd": 77,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 176,
+          "last": 183,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 31,
@@ -374,7 +406,11 @@
         "page": 78,
         "domain": "syntax",
         "pageEnd": 79,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 184,
+          "last": 186,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 32,
@@ -382,7 +418,11 @@
         "page": 80,
         "domain": "punctuation",
         "pageEnd": 83,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 187,
+          "last": 196,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 33,
@@ -390,7 +430,11 @@
         "page": 84,
         "domain": "punctuation",
         "pageEnd": 86,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 197,
+          "last": 205,
+          "confidence": "first-exercise-number-sequence-inferred"
+        }
       },
       {
         "number": 34,
@@ -1103,7 +1147,9 @@
       "В проверенных страницах после упражнения №87 на с. 38 следует начало §13; далее нумерация возобновляется с №89. Упражнение №88 по OCR не локализовано и не отнесено к разделу предположительно.",
       "Для §§7–15 внесены диапазоны номеров упражнений как навигационные ссылки без текста заданий.",
       "§15 «Местоимения» содержит упражнения №100–105; §16 «Стили речи» — №106–109. Диапазоны скорректированы по заголовку §16 и предшествующим упражнениям.",
-      "Для §§17–22 подтверждены диапазоны №112–149: §17 — 112–122; §18 — 123–124; §19 — 125; §20 — 126–132; §21 — 133–142; §22 — 143–149."
+      "Для §§17–22 подтверждены диапазоны №112–149: §17 — 112–122; §18 — 123–124; §19 — 125; §20 — 126–132; §21 — 133–142; §22 — 143–149.",
+      "Для §§23–33 внесены диапазоны: §23 — №150; §24 — №151–152; §25 — №153–161; §26 — №162–166; §27 — №167; §28 — №168–171; §29 — №172–175; §30 — №176–183; §31 — №184–186; §32 — №187–196; §33 — №197–205.",
+      "№197 в начале §33 не распознан OCR; начальный номер восстановлен по последовательности между №196 и видимым №198. В отличие от остальных упражнений §33 это не прямое OCR-подтверждение."
     ],
     "units": [
       {
@@ -1220,7 +1266,8 @@
       "sections 1–15: printed pages 13–44; exercise-number boundaries 13–87 and 89–108",
       "sections 16: printed pages 44–46; exercise-number boundaries 106–109",
       "§4 page-start confirmed as printed page 22",
-      "sections 17–22: printed pages 47–63; exercise-number boundaries 112–149"
+      "sections 17–22: printed pages 47–63; exercise-number boundaries 112–149",
+      "sections 23–33: printed pages 64–86; exercise-number boundaries 150–205"
     ],
     "extractionMethod": "Searchable OCR text of a digital scan; original page text is not reproduced in this repository.",
     "citations": [
