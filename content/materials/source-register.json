@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "recordType": "methodic-source-register",
+  "generatedAt": "2026-12-03",
+  "policy": [
+    "Современное тематическое планирование SLOVO определяет целевой класс и структуру размещения материала.",
+    "Индексы и карты соответствий фиксируют происхождение, страницы, параграфы и номера упражнений; они не равны дословно загруженным условиям заданий или правилам.",
+    "Новые упражнения не создаются при переносе первоисточника.",
+    "Дословные тексты изданий не публикуются массово при неподтверждённом статусе прав."
+  ],
+  "sources": [
+    {
+      "id": "zakhozhurnikova-rozhdestvensky-russian-grade-4-1957",
+      "title": "Русский язык: учебник для 4 класса начальной школы",
+      "authors": [
+        "Мария Леонидовна Закожурникова",
+        "Николай Сергеевич Рождественский"
+      ],
+      "year": 1957,
+      "edition": "3-е издание",
+      "gradeMin": 4,
+      "gradeMax": 4,
+      "subject": "russian",
+      "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/04 класс/1957_Закожурникова_Рождественский_Русский язык_4 класс_3-е издание.pdf",
+      "sourceIndexPath": "content/materials/source-1957-zakhozhurnikova-rozhdestvensky-grade-04.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1957-zakhozhurnikova-rozhdestvensky-grade-04.json",
+      "mappingCount": 11,
+      "rightsStatus": "unknown",
+      "transferStatus": "structure-indexed-late-exercise-locators-partially-verified",
+      "exerciseAudit": {
+        "status": "partial-late-sections-verified",
+        "overallRange": null,
+        "confirmedLateRanges": [
+          {
+            "section": 44,
+            "title": "Наречие",
+            "page": 155,
+            "exercises": [
+              522,
+              523
+            ],
+            "confidence": "both exercises directly observed under §44 in the accessible full-text HTML"
+          },
+          {
+            "section": 45,
+            "title": "Предложение",
+            "page": 156,
+            "exercises": [
+              524,
+              524
+            ],
+            "confidence": "exercise 524 directly observed under §45 in the accessible full-text HTML"
+          }
+        ],
+        "unresolvedNumbers": [],
+        "groupCount": null
+      }
+    },
+    {
+      "id": "zakhozhurnikova-rozhdestvensky-russian-grade-4-1967",
+      "title": "Русский язык: учебник для четвёртого класса начальной школы",
+      "authors": [
+        "Мария Леонидовна Закожурникова",
+        "Николай Сергеевич Рождественский"
+      ],
+      "year": 1967,
+      "edition": "13-е издание; печатается по тексту переработанного 7-го издания",
+      "gradeMin": 4,
+      "gradeMax": 4,
+      "subject": "russian",
+      "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/04 класс/1967_Закожурникова_Рождественский_Русский язык_4 класс_13-е издание.djvu",
+      "sourceIndexPath": "content/materials/source-1967-zakhozhurnikova-rozhdestvensky-grade-04.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1967-zakhozhurnikova-rozhdestvensky-grade-04.json",
+      "mappingCount": 16,
+      "rightsStatus": "unknown",
+      "transferStatus": "section-and-exercise-number-indexed-ocr-review-needed",
+      "exerciseAudit": {
+        "status": "ranges-indexed-for-all-sections",
+        "overallRange": null,
+        "confirmedLateRanges": [],
+        "unresolvedNumbers": [],
+        "groupCount": null
+      }
+    },
+    {
+      "id": "ladyzhenskaya-baranov-grigoryan-russian-grade-4-1988",
+      "title": "Русский язык: учебник для 4 класса средней школы",
+      "authors": [
+        "Т. А. Ладыженская",
+        "М. Т. Баранов",
+        "Л. Т. Григорян",
+        "И. И. Кулибаба",
+        "Л. Я. Тростенцова"
+      ],
+      "year": 1988,
+      "edition": "18-е издание, переработанное",
+      "gradeMin": 4,
+      "gradeMax": 4,
+      "subject": "russian",
+      "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/04 класс/1988_Ладыженская и др_Русский язык_4 класс_18-е издание.djvu",
+      "sourceIndexPath": "content/materials/source-1988-ladyzhenskaya-grade-04.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1988-ladyzhenskaya-grade-04.json",
+      "mappingCount": 16,
+      "rightsStatus": "unknown",
+      "transferStatus": "structure-and-exercise-index-complete",
+      "exerciseAudit": {
+        "overallRange": null,
+        "confirmedLateRanges": [],
+        "unresolvedNumbers": [],
+        "groupCount": null
+      }
+    },
+    {
+      "id": "barkhudarov-kryuchkov-russian-grade-5-6-1962-part-1",
+      "title": "Учебник русского языка. Часть первая: Фонетика и морфология",
+      "authors": [
+        "С. Г. Бархударов",
+        "С. Е. Крючков"
+      ],
+      "year": 1962,
+      "edition": "9-е издание",
+      "gradeMin": 5,
+      "gradeMax": 6,
+      "subject": "russian",
+      "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/05 класс/1962_Бархударов_Крючков_Русский язык_5–6 классы_9-е издание.djvu",
+      "sourceIndexPath": "content/materials/source-1962-barkhudarov-kryuchkov-grade-05-06-part-1.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1962-barkhudarov-kryuchkov.json",
+      "mappingCount": 18,
+      "rightsStatus": "unknown",
+      "transferStatus": "all-major-topic-exercise-ranges-indexed",
+      "exerciseAudit": {
+        "status": "all-main-topic-exercise-ranges-indexed",
+        "overallRange": [
+          1,
+          810
+        ],
+        "confirmedLateRanges": [],
+        "unresolvedNumbers": [],
+        "groupCount": 17
+      }
+    },
+    {
+      "id": "baranov-grigoryan-kulibaba-ladyzhenskaya-trostentsova-russian-grade-5-6-1974",
+      "title": "Русский язык: учебник для 5—6 классов",
+      "authors": [
+        "М. Т. Баранов",
+        "Л. Т. Григорян",
+        "И. И. Кулибаба",
+        "Т. А. Ладыженская",
+        "Л. А. Тростенцова"
+      ],
+      "year": 1974,
+      "edition": "Издание 1974 года; номер издания в доступных титульных данных не указан",
+      "gradeMin": 5,
+      "gradeMax": 6,
+      "subject": "russian",
+      "sourceFile": null,
+      "sourceIndexPath": "content/materials/source-1974-baranov-grade-05-06.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1974-baranov.json",
+      "mappingCount": 58,
+      "rightsStatus": "unknown",
+      "transferStatus": "grade-05-lexis-word-formation-and-noun-subsections-indexed-grade-06-ranges-indexed",
+      "exerciseAudit": {
+        "status": "per-grade",
+        "grades": [
+          {
+            "grade": 5,
+            "status": "noun-subsections-indexed-with-numbering-gap",
+            "groups": 9,
+            "unresolved": [
+              76,
+              226
+            ]
+          },
+          {
+            "grade": 6,
+            "status": "grouped-ranges-indexed-with-two-unlocated-number-identifiers",
+            "groups": 9,
+            "unresolved": [
+              820,
+              821
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "baranov-grigoryan-kulibaba-ladyzhenskaya-trostentsova-russian-grade-5-6-1980-7th-edition",
+      "title": "Русский язык: учебник для 5—6 классов",
+      "authors": [
+        "М. Т. Баранов",
+        "Л. Т. Григорян",
+        "И. И. Кулибаба",
+        "Т. А. Ладыженская",
+        "Л. А. Тростенцова"
+      ],
+      "year": 1980,
+      "edition": "7-е издание, переработанное",
+      "gradeMin": 5,
+      "gradeMax": 6,
+      "subject": "russian",
+      "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/05 класс/1980_Баранов и др_Русский язык_5–6 классы_7-е издание.djvu",
+      "sourceIndexPath": "content/materials/source-1980-baranov-grade-05-06.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1980-baranov.json",
+      "mappingCount": 21,
+      "rightsStatus": "unknown",
+      "transferStatus": "grade-05-and-grade-06-major-ranges-indexed",
+      "exerciseAudit": {
+        "status": "per-grade",
+        "grades": [
+          {
+            "grade": 5,
+            "status": "all-major-topic-groups-indexed",
+            "groups": 9,
+            "unresolved": []
+          },
+          {
+            "grade": 6,
+            "status": "all-major-topic-and-final-review-ranges-indexed",
+            "groups": 11,
+            "unresolved": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "barkhudarov-kryuchkov-maksimov-cheshko-russian-grade-9-1990-15th-edition",
+      "title": "Русский язык: учебник для 9 класса средней школы",
+      "authors": [
+        "С. Г. Бархударов",
+        "С. Е. Крючков",
+        "Л. Ю. Максимов",
+        "Л. А. Чешко"
+      ],
+      "year": 1990,
+      "edition": "15-е издание, переработанное",
+      "gradeMin": 9,
+      "gradeMax": 9,
+      "subject": "russian",
+      "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/07–11 классы/1990_Бархударов и др_Русский язык_9 класс_15-е издание.djvu",
+      "sourceIndexPath": "content/materials/source-1990-baranov-grade-09.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1990-baranov-grade-09.json",
+      "mappingCount": 15,
+      "rightsStatus": "unknown",
+      "transferStatus": "full-table-of-contents-indexed-exercise-locators-partial",
+      "exerciseAudit": {
+        "status": "main-and-review-exercise-ranges-indexed",
+        "overallRange": null,
+        "confirmedLateRanges": [],
+        "unresolvedNumbers": [
+          136,
+          137
+        ],
+        "groupCount": null
+      }
+    }
+  ],
+  "duplicates": [
+    {
+      "file": "1974_Баранов и др_Русский язык_5–6 классы_OCR.pdf",
+      "path": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/05 класс/1974_Баранов и др_Русский язык_5–6 классы_OCR.pdf",
+      "sizeBytes": 30677285,
+      "duplicateOf": "baranov-grigoryan-kulibaba-ladyzhenskaya-trostentsova-russian-grade-5-6-1974",
+      "reason": "OCR-PDF является второй цифровой копией того же тома 1974 года; отдельную карточку учебника не создавать."
+    }
+  ],
+  "unidentifiedSourceRegisterPath": "content/materials/unidentified-sources.json",
+  "openSourceGaps": [
+    {
+      "id": "1957",
+      "note": "Упражнения №522–524 в §§44–45 подтверждены; ранние §§1–43 ещё не распределены."
+    },
+    {
+      "id": "1962",
+      "note": "Проверить остаточные OCR-оговорки и точные границы упражнений, особенно раздел №621–687, сейчас разбит на причастие №621–671 и деепричастие №672–687."
+    },
+    {
+      "id": "1967",
+      "note": "45 параграфов имеют диапазоны №1–549; нужна визуальная сверка OCR-цифр и ошибок."
+    },
+    {
+      "id": "1988",
+      "note": "116 параграфов имеют диапазоны упражнений; отдельные OCR-оговорки/контрольные блоки вынесены в индекс."
+    },
+    {
+      "id": "1974",
+      "note": "№76 и №226 и номера №820–821 остаются нераспределёнными; остальные диапазоны привязаны к группам/параграфам."
+    },
+    {
+      "id": "1980",
+      "note": "Итоговое повторение части 6 класса заканчивается №888; ранние разделы 5 класса требуют более мелкой привязки на уровне тем/упражнений."
+    },
+    {
+      "id": "1990",
+      "note": "№136–137 не локализованы между §9 и §10; остальные блоки и повторение проиндексированы."
+    }
+  ],
+  "missingPackageCandidates": [
+    "SLOVO_GPT3_RU10_orthography_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_syntax_norms_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_punctuation_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_functional_stylistics_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_language_ecology_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_revision_module_v0.1.0.zip",
+    "SLOVO_GPT3_RU11_final_control_module_v0.1.1.zip"
+  ],
+  "note": "Кандидаты GPT-3 упомянуты внутри crosswalk v0.1.0, но не найдены отдельными файлами в рекурсивном поиске общей методической папки; не считаются импортированными."
+}
