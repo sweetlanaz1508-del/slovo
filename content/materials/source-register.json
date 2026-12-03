@@ -262,19 +262,19 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1980-baranov.json",
       "mappingCount": 22,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-opening-review-lexis-and-word-formation-subsections-indexed",
+      "transferStatus": "grade-05-opening-review-lexis-word-formation-and-noun-subsections-indexed",
       "exerciseAudit": {
-        "status": "grade-05-opening-review-lexis-and-word-formation-subsections-indexed",
+        "status": "grade-05-opening-review-lexis-word-formation-and-noun-subsections-indexed",
         "grades": [
           {
             "grade": 5,
-            "status": "opening-review-lexis-and-word-formation-subsections-indexed",
+            "status": "opening-review-lexis-word-formation-and-noun-subsections-indexed",
             "groups": 9,
             "range": [
               1,
               547
             ],
-            "remaining": "§§27–88 major ranges indexed; paragraph-level exercise localization in progress."
+            "remaining": "§§40–88 major ranges indexed; paragraph-level exercise localization in progress."
           },
           {
             "grade": 6,
