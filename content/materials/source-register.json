@@ -168,14 +168,14 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1974-baranov.json",
       "mappingCount": 58,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-adjective-subsections-indexed-grade-06-ranges-indexed",
+      "transferStatus": "grade-05-numeral-subsections-indexed-grade-06-ranges-indexed-with-ocr-review",
       "exerciseAudit": {
         "status": "per-grade",
         "grades": [
           {
             "grade": 5,
-            "status": "adjective-subsections-indexed-with-numbering-gaps",
-            "groups": 9,
+            "status": "numeral-subsections-indexed-with-ocr-review",
+            "groups": 10,
             "unresolved": [
               76,
               226,
