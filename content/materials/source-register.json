@@ -168,18 +168,21 @@
       "sourceMapPath": "content/curriculum/source-maps/source-1974-baranov.json",
       "mappingCount": 58,
       "rightsStatus": "unknown",
-      "transferStatus": "grade-05-pronoun-subsections-indexed-grade-06-ranges-indexed-with-ocr-review",
+      "transferStatus": "historical-grade-5-all-major-groups-subsection-indexed-with-ocr-gaps",
       "exerciseAudit": {
         "status": "per-grade",
         "grades": [
           {
             "grade": 5,
-            "status": "pronoun-subsections-indexed-with-ocr-review",
-            "groups": 11,
+            "status": "all-major-groups-subsection-indexed-with-ocr-gaps",
+            "groups": 12,
             "unresolved": [
               76,
               226,
-              305
+              305,
+              435,
+              437,
+              445
             ]
           },
           {
@@ -196,6 +199,9 @@
           76,
           226,
           305,
+          435,
+          437,
+          445,
           820,
           821
         ]
