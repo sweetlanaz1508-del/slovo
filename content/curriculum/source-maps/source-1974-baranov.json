@@ -497,7 +497,12 @@
       "targetTopicNumbers": [
         9
       ],
-      "routeReason": "current-curriculum-grade-7"
+      "routeReason": "current-curriculum-grade-7",
+      "exerciseRange": [
+        541,
+        619
+      ],
+      "exerciseRangeConfidence": "opening 541 directly observed at §91; ending range follows last visible sequence before §106"
     },
     {
       "targetGrade": 7,
@@ -519,7 +524,12 @@
       "targetTopicNumbers": [
         10
       ],
-      "routeReason": "current-curriculum-grade-7"
+      "routeReason": "current-curriculum-grade-7",
+      "exerciseRange": [
+        620,
+        643
+      ],
+      "exerciseRangeConfidence": "opening 620 directly observed; terminal 643 follows the next chapter number 644"
     },
     {
       "targetGrade": 7,
@@ -541,7 +551,12 @@
       "targetTopicNumbers": [
         11
       ],
-      "routeReason": "current-curriculum-grade-7"
+      "routeReason": "current-curriculum-grade-7",
+      "exerciseRange": [
+        644,
+        715
+      ],
+      "exerciseRangeConfidence": "opening 644 and final dictation 715 directly observed"
     },
     {
       "targetGrade": 7,
@@ -552,7 +567,7 @@
       "sourceGroupTitle": "Служебные части речи. Предлог",
       "sourcePages": [
         301,
-        308
+        309
       ],
       "sourceParagraphRange": [
         124,
@@ -563,7 +578,12 @@
       "targetTopicNumbers": [
         13
       ],
-      "routeReason": "current-curriculum-grade-7"
+      "routeReason": "current-curriculum-grade-7",
+      "exerciseRange": [
+        716,
+        738
+      ],
+      "exerciseRangeConfidence": "opening 716 and final dictation 738 directly observed before §129"
     },
     {
       "targetGrade": 7,
@@ -585,7 +605,12 @@
       "targetTopicNumbers": [
         14
       ],
-      "routeReason": "current-curriculum-grade-7"
+      "routeReason": "current-curriculum-grade-7",
+      "exerciseRange": [
+        739,
+        768
+      ],
+      "exerciseRangeConfidence": "opening 739 after §129 and final dictation 768 directly observed"
     },
     {
       "targetGrade": 7,
@@ -600,14 +625,19 @@
       ],
       "sourceParagraphRange": [
         136,
-        141
+        142
       ],
       "note": "Частица: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
       "historicalGrade": 6,
       "targetTopicNumbers": [
         15
       ],
-      "routeReason": "current-curriculum-grade-7"
+      "routeReason": "current-curriculum-grade-7",
+      "exerciseRange": [
+        769,
+        814
+      ],
+      "exerciseRangeConfidence": "opening 769 and final dictation 814 directly observed"
     },
     {
       "targetGrade": 7,
@@ -621,14 +651,19 @@
         343
       ],
       "sourceParagraphRange": [
-        142
+        143
       ],
       "note": "Междометие: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
       "historicalGrade": 6,
       "targetTopicNumbers": [
         16
       ],
-      "routeReason": "current-curriculum-grade-7"
+      "routeReason": "current-curriculum-grade-7",
+      "exerciseRange": [
+        815,
+        819
+      ],
+      "exerciseRangeConfidence": "§143 and exercises 818–819 observed; range 815–817 follows sequence"
     },
     {
       "targetGrade": 7,
@@ -642,7 +677,7 @@
         352
       ],
       "sourceParagraphRange": [
-        146,
+        144,
         150
       ],
       "note": "Итоговое повторение IV–VI классов из старого учебника; использовать как набор источников для систематизации, не как замену тематических разработок.",
@@ -650,7 +685,45 @@
       "targetTopicNumbers": [
         18
       ],
-      "routeReason": "current-curriculum-grade-7"
+      "routeReason": "current-curriculum-grade-7",
+      "exerciseRange": [
+        822,
+        834
+      ],
+      "exerciseRangeConfidence": "§144 starts p345; §§148–150 are explicitly numbered; №822 and №834 are first/last directly observed",
+      "unresolvedExerciseNumbers": [
+        820,
+        821
+      ]
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [],
+      "targetTopicNumbers": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "alignment": "review-only",
+      "sourcePart": 6,
+      "sourceGroupKey": "initialReview",
+      "sourceGroupTitle": "Повторение изученного в IV–V классах",
+      "sourcePages": [
+        213,
+        218
+      ],
+      "sourceParagraphRange": [
+        86,
+        90
+      ],
+      "exerciseRange": [
+        519,
+        540
+      ],
+      "note": "Повторение фонетики, лексики, словообразования, морфологии, синтаксиса, пунктуации и орфографии. Использовать для повторения в индивидуальном маршруте 6 класса, а не как новый материал."
     }
   ],
   "historicalToModernRouting": [
@@ -792,7 +865,161 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-06",
-    "description": "После привязки 5-го раздела по современным кодам выполнить отдельную постраничную инвентаризацию упражнений в части учебника для 6 класса, начиная с №518, и сопоставить её с разделами 6–7 классов современного тематического плана."
+    "focus": "topic-level-source-routing-and-rights-review",
+    "description": "Проверить покрытие каждой единицы современного тематического плана 5–7 классов, дополнить пробелы другими источниками и отдельно решить вопрос о разрешённом использовании дословных текстов; для упражнений уже есть только групповые номерные локаторы, не текстовый импорт."
+  },
+  "exerciseInventoryAudit": {
+    "historicalGrade6": {
+      "groups": [
+        {
+          "group": "Повторение изученного в IV–V классах",
+          "pages": [
+            213,
+            218
+          ],
+          "paragraphs": [
+            86,
+            90
+          ],
+          "exercises": [
+            519,
+            540
+          ],
+          "confidence": "first number normalized by sequence after 518; last number 540 directly observed at page 218"
+        },
+        {
+          "group": "Морфология. Причастие",
+          "pages": [
+            221,
+            259
+          ],
+          "paragraphs": [
+            91,
+            105
+          ],
+          "exercises": [
+            541,
+            619
+          ],
+          "confidence": "opening 541 directly observed at §91; ending range follows last visible sequence before §106"
+        },
+        {
+          "group": "Деепричастие",
+          "pages": [
+            260,
+            270
+          ],
+          "paragraphs": [
+            106,
+            111
+          ],
+          "exercises": [
+            620,
+            643
+          ],
+          "confidence": "opening 620 directly observed; terminal 643 follows the next chapter number 644"
+        },
+        {
+          "group": "Наречие",
+          "pages": [
+            271,
+            299
+          ],
+          "paragraphs": [
+            112,
+            123
+          ],
+          "exercises": [
+            644,
+            715
+          ],
+          "confidence": "opening 644 and final dictation 715 directly observed"
+        },
+        {
+          "group": "Служебные части речи. Предлог",
+          "pages": [
+            301,
+            309
+          ],
+          "paragraphs": [
+            124,
+            128
+          ],
+          "exercises": [
+            716,
+            738
+          ],
+          "confidence": "opening 716 and final dictation 738 directly observed before §129"
+        },
+        {
+          "group": "Союз",
+          "pages": [
+            310,
+            323
+          ],
+          "paragraphs": [
+            129,
+            135
+          ],
+          "exercises": [
+            739,
+            768
+          ],
+          "confidence": "opening 739 after §129 and final dictation 768 directly observed"
+        },
+        {
+          "group": "Частица",
+          "pages": [
+            324,
+            340
+          ],
+          "paragraphs": [
+            136,
+            142
+          ],
+          "exercises": [
+            769,
+            814
+          ],
+          "confidence": "opening 769 and final dictation 814 directly observed"
+        },
+        {
+          "group": "Междометие",
+          "pages": [
+            342,
+            343
+          ],
+          "paragraphs": [
+            143
+          ],
+          "exercises": [
+            815,
+            819
+          ],
+          "confidence": "§143 and exercises 818–819 observed; range 815–817 follows sequence"
+        },
+        {
+          "group": "Повторение и обобщение пройденного в IV–VI классах",
+          "pages": [
+            345,
+            352
+          ],
+          "paragraphs": [
+            144,
+            150
+          ],
+          "exercises": [
+            822,
+            834
+          ],
+          "confidence": "§144 starts p345; §§148–150 are explicitly numbered; №822 and №834 are first/last directly observed"
+        }
+      ],
+      "unresolvedNumbers": [
+        820,
+        821
+      ],
+      "note": "Групповые указатели для части 6 класса внесены; номера 820–821 не распределяются без OCR/скан-подтверждения."
+    }
   }
 }
