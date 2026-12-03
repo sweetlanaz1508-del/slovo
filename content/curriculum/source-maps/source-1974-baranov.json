@@ -22,7 +22,8 @@
     "Дословные тексты правил и упражнений не включены. Права на массовое воспроизведение в публичном GitHub не подтверждены.",
     "Для учебника 1974 года диапазоны упражнений по §§38–51 уточнены до отдельных параграфов. Современные коды RU5-ADJ сохранены на уровне общего раздела; точная привязка каждого исторического параграфа к отдельному коду требует проверки тематической единицы ФРП и не подменяется догадкой.",
     "Для числительных §§52–60 учебника 1974 года локаторы №311–357 уточнены до отдельных параграфов. Историческая часть книги для 5 класса маршрутизируется в современный 6 класс по тематическому плану; не переносить номер исторического класса как целевой автоматически.",
-    "Для главы «Глагол» §§71–81 учебника 1974 года упражнения №421–491 распределены по параграфам, а итоговое повторение №492–495 выделено отдельно. Не подтверждённые OCR номера №435, №437 и №445 оставлены как открытые вопросы, не назначаются по догадке."
+    "Для главы «Глагол» §§71–81 учебника 1974 года упражнения №421–491 распределены по параграфам, а итоговое повторение №492–495 выделено отдельно. Не подтверждённые OCR номера №435, №437 и №445 оставлены как открытые вопросы, не назначаются по догадке.",
+    "Во второй части тома вводные упражнения №518–520 («О русском языке») отделены от повторения §§86–90, которое начинается с №521. Разбивка причастия §§91–105 ведётся отдельно от повторения №616–619."
   ],
   "mappings": [
     {
@@ -1395,13 +1396,13 @@
       "sourceGroupTitle": "Морфология. Причастие",
       "sourcePages": [
         221,
-        259
+        258
       ],
       "sourceParagraphRange": [
         91,
         105
       ],
-      "note": "Причастие: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "note": "Причастие маршрутизируется в современный 7 класс. Упражнения §§91–105 №541–615 распределены по 15 параграфам; отдельное повторение на с.259 — №616–619. OCR-повреждения и неясные маркеры сохранены отдельно, без перепечатки условий.",
       "historicalGrade": 6,
       "targetTopicNumbers": [
         9
@@ -1409,9 +1410,345 @@
       "routeReason": "current-curriculum-grade-7",
       "exerciseRange": [
         541,
-        619
+        615
       ],
-      "exerciseRangeConfidence": "opening 541 directly observed at §91; ending range follows last visible sequence before §106"
+      "exerciseRangeConfidence": "opening 541 directly observed at §91; ending range follows last visible sequence before §106",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 91,
+          "title": "Повторение изученного о глаголе в IV–V классах",
+          "pages": [
+            221,
+            222
+          ],
+          "exercises": [
+            541,
+            544
+          ],
+          "alignment": "review-only",
+          "confidence": "№541 and #543–544 visible; #542 heading OCR-rendered as «Б42»"
+        },
+        {
+          "paragraph": 92,
+          "title": "Понятие о причастии",
+          "pages": [
+            222,
+            224
+          ],
+          "exercises": [
+            545,
+            546
+          ],
+          "alignment": "direct",
+          "confidence": "№545–546 directly observed"
+        },
+        {
+          "paragraph": 93,
+          "title": "Склонение причастий",
+          "pages": [
+            225,
+            227
+          ],
+          "exercises": [
+            547,
+            551
+          ],
+          "alignment": "direct",
+          "confidence": "№547–551 located between §§93 and 94"
+        },
+        {
+          "paragraph": 94,
+          "title": "Понятие о причастном обороте",
+          "pages": [
+            228,
+            230
+          ],
+          "exercises": [
+            552,
+            557
+          ],
+          "alignment": "partial",
+          "confidence": "№552 and #554–557 visible; #553 OCR-corrupted as «p5gk»"
+        },
+        {
+          "paragraph": 95,
+          "title": "Действительные и страдательные причастия",
+          "pages": [
+            231,
+            232
+          ],
+          "exercises": [
+            558,
+            561
+          ],
+          "alignment": "partial",
+          "confidence": "№560 and #561 visible; opening tasks and #558–559 numbering require OCR/scan confirmation"
+        },
+        {
+          "paragraph": 96,
+          "title": "Действительные причастия настоящего времени",
+          "pages": [
+            233,
+            235
+          ],
+          "exercises": [
+            562,
+            566
+          ],
+          "alignment": "partial",
+          "confidence": "№562 and #564–566 visible; an intermediate task between #562 and #564 has a damaged or missing number"
+        },
+        {
+          "paragraph": 97,
+          "title": "Действительные причастия прошедшего времени",
+          "pages": [
+            236,
+            237
+          ],
+          "exercises": [
+            567,
+            570
+          ],
+          "alignment": "partial",
+          "confidence": "№567 heading OCR-damaged; #568–570 follow in sequence"
+        },
+        {
+          "paragraph": 98,
+          "title": "Страдательные причастия настоящего времени",
+          "pages": [
+            238,
+            239
+          ],
+          "exercises": [
+            571,
+            577
+          ],
+          "alignment": "partial",
+          "confidence": "№571 OCR «671», #572 OCR «W2»; #573–577 visible"
+        },
+        {
+          "paragraph": 99,
+          "title": "Страдательные причастия прошедшего времени",
+          "pages": [
+            240,
+            242
+          ],
+          "exercises": [
+            578,
+            581
+          ],
+          "alignment": "partial",
+          "confidence": "№578, #580–581 visible; #579 OCR-corrupted as «533»"
+        },
+        {
+          "paragraph": 100,
+          "title": "Краткие страдательные причастия",
+          "pages": [
+            243,
+            244
+          ],
+          "exercises": [
+            582,
+            583
+          ],
+          "alignment": "partial",
+          "confidence": "№582 visible; #583 OCR-corrupted as «5S8-?»"
+        },
+        {
+          "paragraph": 101,
+          "title": "Правописание гласных и согласных в суффиксах страдательных причастий прошедшего времени",
+          "pages": [
+            245,
+            248
+          ],
+          "exercises": [
+            584,
+            596
+          ],
+          "alignment": "partial",
+          "confidence": "№584, #589–591, #593–595 visible; several intermediate exercise labels OCR-damaged or missing"
+        },
+        {
+          "paragraph": 102,
+          "title": "Морфологический разбор причастия",
+          "pages": [
+            249,
+            251
+          ],
+          "exercises": [
+            597,
+            599
+          ],
+          "alignment": "partial",
+          "confidence": "№597 OCR «5Ф7*»; #598 and #599 visible"
+        },
+        {
+          "paragraph": 103,
+          "title": "Слитное и раздельное написание не с причастиями",
+          "pages": [
+            252,
+            254
+          ],
+          "exercises": [
+            600,
+            608
+          ],
+          "alignment": "partial",
+          "confidence": "№600–604, #606–608 observed; #605 OCR-damaged as «0^5-»"
+        },
+        {
+          "paragraph": 104,
+          "title": "Переход причастий в прилагательные и существительные",
+          "pages": [
+            255,
+            256
+          ],
+          "exercises": [
+            609,
+            610
+          ],
+          "alignment": "direct",
+          "confidence": "№610 visible under §104; #609 is the preceding exercise in the same section"
+        },
+        {
+          "paragraph": 105,
+          "title": "Одна и две буквы н в суффиксах прилагательных, образованных из причастий",
+          "pages": [
+            257,
+            258
+          ],
+          "exercises": [
+            611,
+            615
+          ],
+          "alignment": "partial",
+          "confidence": "№611–614 visible; #615 header OCR-rendered as «644k»"
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение по теме «Причастие»",
+        "pages": [
+          259,
+          259
+        ],
+        "controlQuestions": {
+          "pageStart": 259,
+          "pageEnd": 259
+        },
+        "exercises": [
+          616,
+          619
+        ],
+        "alignment": "review-only",
+        "confidence": "№616–619 directly visible on p.259; final №619 directly observed before «Деепричастие» begins"
+      },
+      "ocrExceptions": [
+        {
+          "expected": 542,
+          "ocr": "Б42",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 553,
+          "ocr": "p5gk",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 558,
+          "ocr": "no clear number marker at section start",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 559,
+          "ocr": "no clear number marker",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 563,
+          "ocr": "no clear marker after №562",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 567,
+          "ocr": "Б'6*7-",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 571,
+          "ocr": "671.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 572,
+          "ocr": "W2",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 579,
+          "ocr": "533.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 583,
+          "ocr": "5S8-?",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 585,
+          "ocr": "intermediate exercise marker not legible",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 586,
+          "ocr": "damaged or unclear marker",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 587,
+          "ocr": "damaged or unclear marker",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 588,
+          "ocr": "task marker not clearly extracted",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 592,
+          "ocr": "intermediate exercise marker not legible",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 596,
+          "ocr": "5S6-",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 597,
+          "ocr": "5Ф7*",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 598,
+          "ocr": "598»",
+          "resolution": "normalized"
+        },
+        {
+          "expected": 605,
+          "ocr": "0^5-",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 609,
+          "ocr": "no clear number marker immediately before №610",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 615,
+          "ocr": "644k",
+          "resolution": "sequence-restored"
+        }
+      ]
     },
     {
       "targetGrade": 7,
@@ -1622,17 +1959,118 @@
       "sourceGroupTitle": "Повторение изученного в IV–V классах",
       "sourcePages": [
         213,
-        218
+        220
       ],
       "sourceParagraphRange": [
         86,
         90
       ],
       "exerciseRange": [
-        519,
+        521,
         540
       ],
-      "note": "Повторение фонетики, лексики, словообразования, морфологии, синтаксиса, пунктуации и орфографии. Использовать для повторения в индивидуальном маршруте 6 класса, а не как новый материал."
+      "note": "Повторение синтаксиса и пунктуации, фонетики и лексики, словообразования, морфологии и орфографии. Вводные упражнения №518–520 предшествуют §86 и не включаются в диапазон повторения §§86–90.",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 86,
+          "title": "Синтаксис. Пунктуация",
+          "pages": [
+            213,
+            213
+          ],
+          "exercises": [
+            521,
+            523
+          ],
+          "confidence": "§86 opening on p.213; exercise markers #521–523"
+        },
+        {
+          "paragraph": 87,
+          "title": "Фонетика. Лексика",
+          "pages": [
+            214,
+            215
+          ],
+          "exercises": [
+            524,
+            526
+          ],
+          "confidence": "§87 begins on p.214; #524–526 before §88"
+        },
+        {
+          "paragraph": 88,
+          "title": "Словообразование",
+          "pages": [
+            215,
+            216
+          ],
+          "exercises": [
+            527,
+            529
+          ],
+          "confidence": "§88 begins on p.215; #527–529 before §89"
+        },
+        {
+          "paragraph": 89,
+          "title": "Морфология",
+          "pages": [
+            217,
+            217
+          ],
+          "exercises": [
+            530,
+            533
+          ],
+          "confidence": "§89 begins on p.217; #530–533 before §90"
+        },
+        {
+          "paragraph": 90,
+          "title": "Орфография",
+          "pages": [
+            218,
+            220
+          ],
+          "exercises": [
+            534,
+            540
+          ],
+          "confidence": "§90 begins on p.218; #536–540 observed through p.220, with one intermediate task marker damaged"
+        }
+      ],
+      "ocrExceptions": [
+        {
+          "expected": 521,
+          "ocr": "52L",
+          "resolution": "sequence-restored",
+          "note": "First exercise in §86."
+        },
+        {
+          "expected": 522,
+          "ocr": "NJ522",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 523,
+          "ocr": "Б23",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 528,
+          "ocr": "Уб28",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 529,
+          "ocr": "\\629",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 535,
+          "ocr": "unmarked / damaged label",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Task between #534 and #536 in §90."
+        }
+      ]
     },
     {
       "targetGrade": 5,
@@ -2632,8 +3070,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-6-review-and-participle-exercise-subsections-1974",
-    "description": "Историческая часть 5 класса завершена. Следующий участок этого же тома начинается на с.211: вводный материал №518 и повторение IV–V классов §§86–90, №519–540, затем причастие §§91–105, №541–619. Разметить отдельные параграфы и повторительные блоки, маршрутизируя причастие в современный 7 класс; не перепечатывать условия упражнений."
+    "focus": "grade-6-gerund-exercise-subsections-1974",
+    "description": "Следующий участок — «Деепричастие» §§106–111, страницы 260–270, упражнения №620–643; разнести по параграфам и отдельно показать повторение. Современный целевой класс — 7-й."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -2642,23 +3080,23 @@
           "group": "Повторение изученного в IV–V классах",
           "pages": [
             213,
-            218
+            220
           ],
           "paragraphs": [
             86,
             90
           ],
           "exercises": [
-            519,
+            521,
             540
           ],
-          "confidence": "first number normalized by sequence after 518; last number 540 directly observed at page 218"
+          "confidence": "§§86–90; the introductory items №518–520 are separate and precede this review"
         },
         {
           "group": "Морфология. Причастие",
           "pages": [
             221,
-            259
+            258
           ],
           "paragraphs": [
             91,
@@ -2666,9 +3104,9 @@
           ],
           "exercises": [
             541,
-            619
+            615
           ],
-          "confidence": "opening 541 directly observed at §91; ending range follows last visible sequence before §106"
+          "confidence": "Detailed paragraph-level ranges added for §§91–105; separate review №616–619 on p.259"
         },
         {
           "group": "Деепричастие",
@@ -2786,7 +3224,7 @@
         820,
         821
       ],
-      "note": "Групповые диапазоны всех крупных разделов учтены. №820–821 отсутствуют в проверенном цифровом тексте между §143 (до №819) и §145 (начиная с №822); §144 содержит ненумерованные вопросы для повторения.",
+      "note": "Групповые диапазоны по остальным разделам сохранены. Для повторения §§86–90 внесены точные диапазоны №521–540 после вводного материала №518–520. Для причастия §§91–105 добавлена разбивка №541–615 по 15 параграфам и отдельное повторение №616–619. №820–821 остаются не найденными.",
       "ocrExceptions": [
         {
           "printedPage": 211,
@@ -2800,7 +3238,450 @@
         "status": "not-found-in-full-digital-text-between-819-and-822",
         "context": "§143 ends with №815–819; §144 contains unnumbered review questions; §145 starts with exercise №822.",
         "note": "Do not invent or assign exercises №820–821 without a second confirming source."
-      }
+      },
+      "initialReviewSubsections": [
+        {
+          "paragraph": 86,
+          "title": "Синтаксис. Пунктуация",
+          "pages": [
+            213,
+            213
+          ],
+          "exercises": [
+            521,
+            523
+          ],
+          "confidence": "§86 opening on p.213; exercise markers #521–523"
+        },
+        {
+          "paragraph": 87,
+          "title": "Фонетика. Лексика",
+          "pages": [
+            214,
+            215
+          ],
+          "exercises": [
+            524,
+            526
+          ],
+          "confidence": "§87 begins on p.214; #524–526 before §88"
+        },
+        {
+          "paragraph": 88,
+          "title": "Словообразование",
+          "pages": [
+            215,
+            216
+          ],
+          "exercises": [
+            527,
+            529
+          ],
+          "confidence": "§88 begins on p.215; #527–529 before §89"
+        },
+        {
+          "paragraph": 89,
+          "title": "Морфология",
+          "pages": [
+            217,
+            217
+          ],
+          "exercises": [
+            530,
+            533
+          ],
+          "confidence": "§89 begins on p.217; #530–533 before §90"
+        },
+        {
+          "paragraph": 90,
+          "title": "Орфография",
+          "pages": [
+            218,
+            220
+          ],
+          "exercises": [
+            534,
+            540
+          ],
+          "confidence": "§90 begins on p.218; #536–540 observed through p.220, with one intermediate task marker damaged"
+        }
+      ],
+      "initialReviewOcrExceptions": [
+        {
+          "expected": 519,
+          "ocr": "619",
+          "resolution": "sequence-restored",
+          "note": "Introductory material after #518 on p.211; corrected by order before #520."
+        },
+        {
+          "expected": 521,
+          "ocr": "52L",
+          "resolution": "sequence-restored",
+          "note": "First exercise in §86."
+        },
+        {
+          "expected": 522,
+          "ocr": "NJ522",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 523,
+          "ocr": "Б23",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 528,
+          "ocr": "Уб28",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 529,
+          "ocr": "\\629",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 535,
+          "ocr": "unmarked / damaged label",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Task between #534 and #536 in §90."
+        }
+      ],
+      "participleSubsections": [
+        {
+          "paragraph": 91,
+          "title": "Повторение изученного о глаголе в IV–V классах",
+          "pages": [
+            221,
+            222
+          ],
+          "exercises": [
+            541,
+            544
+          ],
+          "alignment": "review-only",
+          "confidence": "№541 and #543–544 visible; #542 heading OCR-rendered as «Б42»"
+        },
+        {
+          "paragraph": 92,
+          "title": "Понятие о причастии",
+          "pages": [
+            222,
+            224
+          ],
+          "exercises": [
+            545,
+            546
+          ],
+          "alignment": "direct",
+          "confidence": "№545–546 directly observed"
+        },
+        {
+          "paragraph": 93,
+          "title": "Склонение причастий",
+          "pages": [
+            225,
+            227
+          ],
+          "exercises": [
+            547,
+            551
+          ],
+          "alignment": "direct",
+          "confidence": "№547–551 located between §§93 and 94"
+        },
+        {
+          "paragraph": 94,
+          "title": "Понятие о причастном обороте",
+          "pages": [
+            228,
+            230
+          ],
+          "exercises": [
+            552,
+            557
+          ],
+          "alignment": "partial",
+          "confidence": "№552 and #554–557 visible; #553 OCR-corrupted as «p5gk»"
+        },
+        {
+          "paragraph": 95,
+          "title": "Действительные и страдательные причастия",
+          "pages": [
+            231,
+            232
+          ],
+          "exercises": [
+            558,
+            561
+          ],
+          "alignment": "partial",
+          "confidence": "№560 and #561 visible; opening tasks and #558–559 numbering require OCR/scan confirmation"
+        },
+        {
+          "paragraph": 96,
+          "title": "Действительные причастия настоящего времени",
+          "pages": [
+            233,
+            235
+          ],
+          "exercises": [
+            562,
+            566
+          ],
+          "alignment": "partial",
+          "confidence": "№562 and #564–566 visible; an intermediate task between #562 and #564 has a damaged or missing number"
+        },
+        {
+          "paragraph": 97,
+          "title": "Действительные причастия прошедшего времени",
+          "pages": [
+            236,
+            237
+          ],
+          "exercises": [
+            567,
+            570
+          ],
+          "alignment": "partial",
+          "confidence": "№567 heading OCR-damaged; #568–570 follow in sequence"
+        },
+        {
+          "paragraph": 98,
+          "title": "Страдательные причастия настоящего времени",
+          "pages": [
+            238,
+            239
+          ],
+          "exercises": [
+            571,
+            577
+          ],
+          "alignment": "partial",
+          "confidence": "№571 OCR «671», #572 OCR «W2»; #573–577 visible"
+        },
+        {
+          "paragraph": 99,
+          "title": "Страдательные причастия прошедшего времени",
+          "pages": [
+            240,
+            242
+          ],
+          "exercises": [
+            578,
+            581
+          ],
+          "alignment": "partial",
+          "confidence": "№578, #580–581 visible; #579 OCR-corrupted as «533»"
+        },
+        {
+          "paragraph": 100,
+          "title": "Краткие страдательные причастия",
+          "pages": [
+            243,
+            244
+          ],
+          "exercises": [
+            582,
+            583
+          ],
+          "alignment": "partial",
+          "confidence": "№582 visible; #583 OCR-corrupted as «5S8-?»"
+        },
+        {
+          "paragraph": 101,
+          "title": "Правописание гласных и согласных в суффиксах страдательных причастий прошедшего времени",
+          "pages": [
+            245,
+            248
+          ],
+          "exercises": [
+            584,
+            596
+          ],
+          "alignment": "partial",
+          "confidence": "№584, #589–591, #593–595 visible; several intermediate exercise labels OCR-damaged or missing"
+        },
+        {
+          "paragraph": 102,
+          "title": "Морфологический разбор причастия",
+          "pages": [
+            249,
+            251
+          ],
+          "exercises": [
+            597,
+            599
+          ],
+          "alignment": "partial",
+          "confidence": "№597 OCR «5Ф7*»; #598 and #599 visible"
+        },
+        {
+          "paragraph": 103,
+          "title": "Слитное и раздельное написание не с причастиями",
+          "pages": [
+            252,
+            254
+          ],
+          "exercises": [
+            600,
+            608
+          ],
+          "alignment": "partial",
+          "confidence": "№600–604, #606–608 observed; #605 OCR-damaged as «0^5-»"
+        },
+        {
+          "paragraph": 104,
+          "title": "Переход причастий в прилагательные и существительные",
+          "pages": [
+            255,
+            256
+          ],
+          "exercises": [
+            609,
+            610
+          ],
+          "alignment": "direct",
+          "confidence": "№610 visible under §104; #609 is the preceding exercise in the same section"
+        },
+        {
+          "paragraph": 105,
+          "title": "Одна и две буквы н в суффиксах прилагательных, образованных из причастий",
+          "pages": [
+            257,
+            258
+          ],
+          "exercises": [
+            611,
+            615
+          ],
+          "alignment": "partial",
+          "confidence": "№611–614 visible; #615 header OCR-rendered as «644k»"
+        }
+      ],
+      "participleReview": {
+        "title": "Повторение по теме «Причастие»",
+        "pages": [
+          259,
+          259
+        ],
+        "controlQuestions": {
+          "pageStart": 259,
+          "pageEnd": 259
+        },
+        "exercises": [
+          616,
+          619
+        ],
+        "alignment": "review-only",
+        "confidence": "№616–619 directly visible on p.259; final №619 directly observed before «Деепричастие» begins"
+      },
+      "participleOcrExceptions": [
+        {
+          "expected": 542,
+          "ocr": "Б42",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 553,
+          "ocr": "p5gk",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 558,
+          "ocr": "no clear number marker at section start",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 559,
+          "ocr": "no clear number marker",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 563,
+          "ocr": "no clear marker after №562",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 567,
+          "ocr": "Б'6*7-",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 571,
+          "ocr": "671.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 572,
+          "ocr": "W2",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 579,
+          "ocr": "533.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 583,
+          "ocr": "5S8-?",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 585,
+          "ocr": "intermediate exercise marker not legible",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 586,
+          "ocr": "damaged or unclear marker",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 587,
+          "ocr": "damaged or unclear marker",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 588,
+          "ocr": "task marker not clearly extracted",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 592,
+          "ocr": "intermediate exercise marker not legible",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 596,
+          "ocr": "5S6-",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 597,
+          "ocr": "5Ф7*",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 598,
+          "ocr": "598»",
+          "resolution": "normalized"
+        },
+        {
+          "expected": 605,
+          "ocr": "0^5-",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 609,
+          "ocr": "no clear number marker immediately before №610",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 615,
+          "ocr": "644k",
+          "resolution": "sequence-restored"
+        }
+      ]
     },
     "historicalGrade5": {
       "status": "all-major-groups-subsection-indexed-with-ocr-gaps",
@@ -5385,6 +6266,456 @@
           "note": "Review exercise between №492 and №494 on p.200."
         }
       ]
+    },
+    "grade6": {
+      "initialReviewSubsections": [
+        {
+          "paragraph": 86,
+          "title": "Синтаксис. Пунктуация",
+          "pages": [
+            213,
+            213
+          ],
+          "exercises": [
+            521,
+            523
+          ],
+          "confidence": "§86 opening on p.213; exercise markers #521–523"
+        },
+        {
+          "paragraph": 87,
+          "title": "Фонетика. Лексика",
+          "pages": [
+            214,
+            215
+          ],
+          "exercises": [
+            524,
+            526
+          ],
+          "confidence": "§87 begins on p.214; #524–526 before §88"
+        },
+        {
+          "paragraph": 88,
+          "title": "Словообразование",
+          "pages": [
+            215,
+            216
+          ],
+          "exercises": [
+            527,
+            529
+          ],
+          "confidence": "§88 begins on p.215; #527–529 before §89"
+        },
+        {
+          "paragraph": 89,
+          "title": "Морфология",
+          "pages": [
+            217,
+            217
+          ],
+          "exercises": [
+            530,
+            533
+          ],
+          "confidence": "§89 begins on p.217; #530–533 before §90"
+        },
+        {
+          "paragraph": 90,
+          "title": "Орфография",
+          "pages": [
+            218,
+            220
+          ],
+          "exercises": [
+            534,
+            540
+          ],
+          "confidence": "§90 begins on p.218; #536–540 observed through p.220, with one intermediate task marker damaged"
+        }
+      ],
+      "initialReviewOcrExceptions": [
+        {
+          "expected": 519,
+          "ocr": "619",
+          "resolution": "sequence-restored",
+          "note": "Introductory material after #518 on p.211; corrected by order before #520."
+        },
+        {
+          "expected": 521,
+          "ocr": "52L",
+          "resolution": "sequence-restored",
+          "note": "First exercise in §86."
+        },
+        {
+          "expected": 522,
+          "ocr": "NJ522",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 523,
+          "ocr": "Б23",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 528,
+          "ocr": "Уб28",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 529,
+          "ocr": "\\629",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 535,
+          "ocr": "unmarked / damaged label",
+          "resolution": "intermediate-sequence-locator",
+          "note": "Task between #534 and #536 in §90."
+        }
+      ],
+      "participleSubsections": [
+        {
+          "paragraph": 91,
+          "title": "Повторение изученного о глаголе в IV–V классах",
+          "pages": [
+            221,
+            222
+          ],
+          "exercises": [
+            541,
+            544
+          ],
+          "alignment": "review-only",
+          "confidence": "№541 and #543–544 visible; #542 heading OCR-rendered as «Б42»"
+        },
+        {
+          "paragraph": 92,
+          "title": "Понятие о причастии",
+          "pages": [
+            222,
+            224
+          ],
+          "exercises": [
+            545,
+            546
+          ],
+          "alignment": "direct",
+          "confidence": "№545–546 directly observed"
+        },
+        {
+          "paragraph": 93,
+          "title": "Склонение причастий",
+          "pages": [
+            225,
+            227
+          ],
+          "exercises": [
+            547,
+            551
+          ],
+          "alignment": "direct",
+          "confidence": "№547–551 located between §§93 and 94"
+        },
+        {
+          "paragraph": 94,
+          "title": "Понятие о причастном обороте",
+          "pages": [
+            228,
+            230
+          ],
+          "exercises": [
+            552,
+            557
+          ],
+          "alignment": "partial",
+          "confidence": "№552 and #554–557 visible; #553 OCR-corrupted as «p5gk»"
+        },
+        {
+          "paragraph": 95,
+          "title": "Действительные и страдательные причастия",
+          "pages": [
+            231,
+            232
+          ],
+          "exercises": [
+            558,
+            561
+          ],
+          "alignment": "partial",
+          "confidence": "№560 and #561 visible; opening tasks and #558–559 numbering require OCR/scan confirmation"
+        },
+        {
+          "paragraph": 96,
+          "title": "Действительные причастия настоящего времени",
+          "pages": [
+            233,
+            235
+          ],
+          "exercises": [
+            562,
+            566
+          ],
+          "alignment": "partial",
+          "confidence": "№562 and #564–566 visible; an intermediate task between #562 and #564 has a damaged or missing number"
+        },
+        {
+          "paragraph": 97,
+          "title": "Действительные причастия прошедшего времени",
+          "pages": [
+            236,
+            237
+          ],
+          "exercises": [
+            567,
+            570
+          ],
+          "alignment": "partial",
+          "confidence": "№567 heading OCR-damaged; #568–570 follow in sequence"
+        },
+        {
+          "paragraph": 98,
+          "title": "Страдательные причастия настоящего времени",
+          "pages": [
+            238,
+            239
+          ],
+          "exercises": [
+            571,
+            577
+          ],
+          "alignment": "partial",
+          "confidence": "№571 OCR «671», #572 OCR «W2»; #573–577 visible"
+        },
+        {
+          "paragraph": 99,
+          "title": "Страдательные причастия прошедшего времени",
+          "pages": [
+            240,
+            242
+          ],
+          "exercises": [
+            578,
+            581
+          ],
+          "alignment": "partial",
+          "confidence": "№578, #580–581 visible; #579 OCR-corrupted as «533»"
+        },
+        {
+          "paragraph": 100,
+          "title": "Краткие страдательные причастия",
+          "pages": [
+            243,
+            244
+          ],
+          "exercises": [
+            582,
+            583
+          ],
+          "alignment": "partial",
+          "confidence": "№582 visible; #583 OCR-corrupted as «5S8-?»"
+        },
+        {
+          "paragraph": 101,
+          "title": "Правописание гласных и согласных в суффиксах страдательных причастий прошедшего времени",
+          "pages": [
+            245,
+            248
+          ],
+          "exercises": [
+            584,
+            596
+          ],
+          "alignment": "partial",
+          "confidence": "№584, #589–591, #593–595 visible; several intermediate exercise labels OCR-damaged or missing"
+        },
+        {
+          "paragraph": 102,
+          "title": "Морфологический разбор причастия",
+          "pages": [
+            249,
+            251
+          ],
+          "exercises": [
+            597,
+            599
+          ],
+          "alignment": "partial",
+          "confidence": "№597 OCR «5Ф7*»; #598 and #599 visible"
+        },
+        {
+          "paragraph": 103,
+          "title": "Слитное и раздельное написание не с причастиями",
+          "pages": [
+            252,
+            254
+          ],
+          "exercises": [
+            600,
+            608
+          ],
+          "alignment": "partial",
+          "confidence": "№600–604, #606–608 observed; #605 OCR-damaged as «0^5-»"
+        },
+        {
+          "paragraph": 104,
+          "title": "Переход причастий в прилагательные и существительные",
+          "pages": [
+            255,
+            256
+          ],
+          "exercises": [
+            609,
+            610
+          ],
+          "alignment": "direct",
+          "confidence": "№610 visible under §104; #609 is the preceding exercise in the same section"
+        },
+        {
+          "paragraph": 105,
+          "title": "Одна и две буквы н в суффиксах прилагательных, образованных из причастий",
+          "pages": [
+            257,
+            258
+          ],
+          "exercises": [
+            611,
+            615
+          ],
+          "alignment": "partial",
+          "confidence": "№611–614 visible; #615 header OCR-rendered as «644k»"
+        }
+      ],
+      "participleReview": {
+        "title": "Повторение по теме «Причастие»",
+        "pages": [
+          259,
+          259
+        ],
+        "controlQuestions": {
+          "pageStart": 259,
+          "pageEnd": 259
+        },
+        "exercises": [
+          616,
+          619
+        ],
+        "alignment": "review-only",
+        "confidence": "№616–619 directly visible on p.259; final №619 directly observed before «Деепричастие» begins"
+      },
+      "participleOcrExceptions": [
+        {
+          "expected": 542,
+          "ocr": "Б42",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 553,
+          "ocr": "p5gk",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 558,
+          "ocr": "no clear number marker at section start",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 559,
+          "ocr": "no clear number marker",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 563,
+          "ocr": "no clear marker after №562",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 567,
+          "ocr": "Б'6*7-",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 571,
+          "ocr": "671.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 572,
+          "ocr": "W2",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 579,
+          "ocr": "533.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 583,
+          "ocr": "5S8-?",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 585,
+          "ocr": "intermediate exercise marker not legible",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 586,
+          "ocr": "damaged or unclear marker",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 587,
+          "ocr": "damaged or unclear marker",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 588,
+          "ocr": "task marker not clearly extracted",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 592,
+          "ocr": "intermediate exercise marker not legible",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 596,
+          "ocr": "5S6-",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 597,
+          "ocr": "5Ф7*",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 598,
+          "ocr": "598»",
+          "resolution": "normalized"
+        },
+        {
+          "expected": 605,
+          "ocr": "0^5-",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 609,
+          "ocr": "no clear number marker immediately before №610",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 615,
+          "ocr": "644k",
+          "resolution": "sequence-restored"
+        }
+      ],
+      "unresolvedNumbers": [
+        820,
+        821
+      ],
+      "note": "Указатель исторической части 6 класса детализирован для повторения §§86–90 (№521–540) и причастия §§91–105 (№541–615) с отдельным повторением №616–619. Вводный материал №518–520 не включается в повторение. OCR-неясности документированы."
     }
   }
 }
