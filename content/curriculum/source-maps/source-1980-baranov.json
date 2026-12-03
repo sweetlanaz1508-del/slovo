@@ -1543,10 +1543,330 @@
       ],
       "exerciseRange": [
         445,
-        524
+        515
       ],
-      "note": "Вид, время, лицо, число, спряжение, орфография, суффиксы и морфологический разбор. Сложные темы требуют отдельного маршрута.",
-      "exerciseRangeConfidence": "first #445 under §72; final two exercises #523–524 precede final-review §83"
+      "note": "Базовые глагольные темы 5 класса и орфография; сложные разделы наклонений, переходности, разноспрягаемости и безличных глаголов дублируются отдельной связью с 6 классом. Основные упражнения §§72–82 №445–515; контрольный блок №519–524 отдельно.",
+      "exerciseRangeConfidence": "first #445 under §72; final two exercises #523–524 precede final-review §83",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 72,
+          "title": "Повторение изученного о глаголе",
+          "pages": [
+            170,
+            174
+          ],
+          "exercises": [
+            445,
+            453
+          ],
+          "alignment": "review-and-foundation",
+          "unitCodes": [
+            "RU5-VERB-01",
+            "RU5-VERB-02",
+            "RU5-VERB-03",
+            "RU5-VERB-04",
+            "RU5-VERB-05",
+            "RU5-VERB-06"
+          ],
+          "confidence": "§72 begins on p.170; exercises №446–450 are visible under the repeat section and §73 begins before №454. The sequence boundary places №445–453 under the opening review."
+        },
+        {
+          "paragraph": 73,
+          "title": "Разноспрягаемые глаголы",
+          "pages": [
+            174,
+            175
+          ],
+          "exercises": [
+            454,
+            458
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-02"
+          ],
+          "confidence": "§73 heading is directly visible before №454; №454–458 fall before §74 «Глаголы переходные и непереходные»."
+        },
+        {
+          "paragraph": 74,
+          "title": "Глаголы переходные и непереходные",
+          "pages": [
+            175,
+            177
+          ],
+          "exercises": [
+            459,
+            466
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-01"
+          ],
+          "confidence": "§74 heading and exercises №459–466 are visible; §75 begins immediately after the concluding dictation №466."
+        },
+        {
+          "paragraph": 75,
+          "title": "Наклонение глагола. Изъявительное наклонение",
+          "pages": [
+            178,
+            179
+          ],
+          "exercises": [
+            467,
+            470
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU6-MORPH-VERB-03"
+          ],
+          "confidence": "§75 heading precedes the treatment of the indicative mood; №467–470 occur before §76 «Условное наклонение»."
+        },
+        {
+          "paragraph": 76,
+          "title": "Условное наклонение",
+          "pages": [
+            180,
+            182
+          ],
+          "exercises": [
+            471,
+            475
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU6-MORPH-VERB-03"
+          ],
+          "confidence": "§76 begins before №471; the block ends with №475 before §77 «Повелительное наклонение»."
+        },
+        {
+          "paragraph": 77,
+          "title": "Повелительное наклонение",
+          "pages": [
+            183,
+            189
+          ],
+          "exercises": [
+            476,
+            486
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU5-VERB-11",
+            "RU6-MORPH-VERB-03",
+            "RU6-MORPH-VERB-05"
+          ],
+          "confidence": "§77 heading follows №475; exercises №476–486 practise imperative formation and spelling of ь; §78 begins after №486."
+        },
+        {
+          "paragraph": 78,
+          "title": "Употребление наклонений",
+          "pages": [
+            189,
+            190
+          ],
+          "exercises": [
+            487,
+            494
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-03",
+            "RU6-MORPH-VERB-04"
+          ],
+          "confidence": "§78 heading is directly visible after №486; exercises №487–491 cover ways of expressing a request/advice, №492–494 continue the section before §79."
+        },
+        {
+          "paragraph": 79,
+          "title": "Безличные глаголы",
+          "pages": [
+            189,
+            190
+          ],
+          "exercises": [
+            495,
+            501
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-02"
+          ],
+          "confidence": "§79 heading follows №494; exercises №495–501 are visible before §80 «Морфологический разбор глагола»."
+        },
+        {
+          "paragraph": 80,
+          "title": "Морфологический разбор глагола",
+          "pages": [
+            191,
+            191
+          ],
+          "exercises": [
+            502,
+            502
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-14",
+            "RU6-MORPH-VERB-06"
+          ],
+          "confidence": "§80 model and the single exercise №502 are directly visible before §81."
+        },
+        {
+          "paragraph": 81,
+          "title": "Способы образования глаголов",
+          "pages": [
+            192,
+            193
+          ],
+          "exercises": [
+            503,
+            509
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-VERB-12"
+          ],
+          "confidence": "§81 heading and exercises №503–509 are visible; №509 is the concluding composition before §82."
+        },
+        {
+          "paragraph": 82,
+          "title": "Правописание гласных в суффиксах глаголов",
+          "pages": [
+            194,
+            197
+          ],
+          "exercises": [
+            510,
+            515
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-12"
+          ],
+          "confidence": "§82 heading precedes №510; exercises №510–515 belong to suffix spelling. The closing review work is stored separately."
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение и контрольная работа по теме «Глагол»",
+        "exercises": [
+          519,
+          524
+        ],
+        "alignment": "review-only",
+        "unitCodes": [
+          "RU5-VERB-01",
+          "RU5-VERB-02",
+          "RU5-VERB-03",
+          "RU5-VERB-04",
+          "RU5-VERB-05",
+          "RU5-VERB-06",
+          "RU5-VERB-09",
+          "RU5-VERB-10",
+          "RU5-VERB-11",
+          "RU5-VERB-12",
+          "RU5-VERB-13",
+          "RU5-VERB-14",
+          "RU6-MORPH-VERB-01",
+          "RU6-MORPH-VERB-02",
+          "RU6-MORPH-VERB-03",
+          "RU6-MORPH-VERB-04",
+          "RU6-MORPH-VERB-05",
+          "RU6-MORPH-VERB-06"
+        ],
+        "confidence": "Visible closing tasks: №519 recalls the topic’s orthograms, №520 reviews Е/И in endings, №521 is a dictation, №523 asks to review §§72–81 and prepare a report, №524 prepares a final spelling dictation. The positions №516–518 and №522 are not reliably recovered."
+      },
+      "unresolvedExerciseNumbers": [
+        {
+          "number": 516,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 517,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 518,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 522,
+          "context": "Between visible closing dictation №521 and review task №523.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        }
+      ],
+      "ocrExceptions": [
+        {
+          "expected": 445,
+          "ocr": "not fully retained in current snippet; sequence begins with №446",
+          "resolution": "sequence-locator",
+          "note": "Opening task in §72; broad section boundary from the previous group index."
+        },
+        {
+          "expected": 451,
+          "ocr": "heading not recovered between №450 and §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 452,
+          "ocr": "heading not recovered between №450 and §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 453,
+          "ocr": "heading not recovered immediately before §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 455,
+          "ocr": "not independently legible in current excerpt",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 458,
+          "ocr": "heading marker is embedded in a damaged OCR line immediately before §74",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 484,
+          "ocr": "individual heading not recovered in current extracted text",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 485,
+          "ocr": "individual heading not recovered in current extracted text",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 516,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 517,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 518,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 522,
+          "ocr": "not recovered between №521 and №523",
+          "resolution": "unresolved"
+        }
+      ]
     },
     {
       "targetGrade": 6,
@@ -1570,12 +1890,332 @@
       ],
       "historicalGrade": 5,
       "routeReason": "modern-curriculum-grade-6",
-      "note": "Переходность, разноспрягаемые и безличные глаголы, наклонения и морфологический разбор маршрутизируются в современные темы 6 класса.",
+      "note": "В современные темы 6 класса маршрутизируются разноспрягаемые, переходные/непереходные и безличные глаголы, наклонения и морфологический анализ. Упражнения §§72–82 распределены по параграфам; заключительный обзор №519–524 является повторительным блоком.",
       "exerciseRange": [
         445,
-        524
+        515
       ],
-      "exerciseRangeConfidence": "first #445 under §72; final two exercises #523–524 precede final-review §83"
+      "exerciseRangeConfidence": "first #445 under §72; final two exercises #523–524 precede final-review §83",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 72,
+          "title": "Повторение изученного о глаголе",
+          "pages": [
+            170,
+            174
+          ],
+          "exercises": [
+            445,
+            453
+          ],
+          "alignment": "review-and-foundation",
+          "unitCodes": [
+            "RU5-VERB-01",
+            "RU5-VERB-02",
+            "RU5-VERB-03",
+            "RU5-VERB-04",
+            "RU5-VERB-05",
+            "RU5-VERB-06"
+          ],
+          "confidence": "§72 begins on p.170; exercises №446–450 are visible under the repeat section and §73 begins before №454. The sequence boundary places №445–453 under the opening review."
+        },
+        {
+          "paragraph": 73,
+          "title": "Разноспрягаемые глаголы",
+          "pages": [
+            174,
+            175
+          ],
+          "exercises": [
+            454,
+            458
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-02"
+          ],
+          "confidence": "§73 heading is directly visible before №454; №454–458 fall before §74 «Глаголы переходные и непереходные»."
+        },
+        {
+          "paragraph": 74,
+          "title": "Глаголы переходные и непереходные",
+          "pages": [
+            175,
+            177
+          ],
+          "exercises": [
+            459,
+            466
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-01"
+          ],
+          "confidence": "§74 heading and exercises №459–466 are visible; §75 begins immediately after the concluding dictation №466."
+        },
+        {
+          "paragraph": 75,
+          "title": "Наклонение глагола. Изъявительное наклонение",
+          "pages": [
+            178,
+            179
+          ],
+          "exercises": [
+            467,
+            470
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU6-MORPH-VERB-03"
+          ],
+          "confidence": "§75 heading precedes the treatment of the indicative mood; №467–470 occur before §76 «Условное наклонение»."
+        },
+        {
+          "paragraph": 76,
+          "title": "Условное наклонение",
+          "pages": [
+            180,
+            182
+          ],
+          "exercises": [
+            471,
+            475
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU6-MORPH-VERB-03"
+          ],
+          "confidence": "§76 begins before №471; the block ends with №475 before §77 «Повелительное наклонение»."
+        },
+        {
+          "paragraph": 77,
+          "title": "Повелительное наклонение",
+          "pages": [
+            183,
+            189
+          ],
+          "exercises": [
+            476,
+            486
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU5-VERB-11",
+            "RU6-MORPH-VERB-03",
+            "RU6-MORPH-VERB-05"
+          ],
+          "confidence": "§77 heading follows №475; exercises №476–486 practise imperative formation and spelling of ь; §78 begins after №486."
+        },
+        {
+          "paragraph": 78,
+          "title": "Употребление наклонений",
+          "pages": [
+            189,
+            190
+          ],
+          "exercises": [
+            487,
+            494
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-03",
+            "RU6-MORPH-VERB-04"
+          ],
+          "confidence": "§78 heading is directly visible after №486; exercises №487–491 cover ways of expressing a request/advice, №492–494 continue the section before §79."
+        },
+        {
+          "paragraph": 79,
+          "title": "Безличные глаголы",
+          "pages": [
+            189,
+            190
+          ],
+          "exercises": [
+            495,
+            501
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-02"
+          ],
+          "confidence": "§79 heading follows №494; exercises №495–501 are visible before §80 «Морфологический разбор глагола»."
+        },
+        {
+          "paragraph": 80,
+          "title": "Морфологический разбор глагола",
+          "pages": [
+            191,
+            191
+          ],
+          "exercises": [
+            502,
+            502
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-14",
+            "RU6-MORPH-VERB-06"
+          ],
+          "confidence": "§80 model and the single exercise №502 are directly visible before §81."
+        },
+        {
+          "paragraph": 81,
+          "title": "Способы образования глаголов",
+          "pages": [
+            192,
+            193
+          ],
+          "exercises": [
+            503,
+            509
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-VERB-12"
+          ],
+          "confidence": "§81 heading and exercises №503–509 are visible; №509 is the concluding composition before §82."
+        },
+        {
+          "paragraph": 82,
+          "title": "Правописание гласных в суффиксах глаголов",
+          "pages": [
+            194,
+            197
+          ],
+          "exercises": [
+            510,
+            515
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-12"
+          ],
+          "confidence": "§82 heading precedes №510; exercises №510–515 belong to suffix spelling. The closing review work is stored separately."
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение и контрольная работа по теме «Глагол»",
+        "exercises": [
+          519,
+          524
+        ],
+        "alignment": "review-only",
+        "unitCodes": [
+          "RU5-VERB-01",
+          "RU5-VERB-02",
+          "RU5-VERB-03",
+          "RU5-VERB-04",
+          "RU5-VERB-05",
+          "RU5-VERB-06",
+          "RU5-VERB-09",
+          "RU5-VERB-10",
+          "RU5-VERB-11",
+          "RU5-VERB-12",
+          "RU5-VERB-13",
+          "RU5-VERB-14",
+          "RU6-MORPH-VERB-01",
+          "RU6-MORPH-VERB-02",
+          "RU6-MORPH-VERB-03",
+          "RU6-MORPH-VERB-04",
+          "RU6-MORPH-VERB-05",
+          "RU6-MORPH-VERB-06"
+        ],
+        "confidence": "Visible closing tasks: №519 recalls the topic’s orthograms, №520 reviews Е/И in endings, №521 is a dictation, №523 asks to review §§72–81 and prepare a report, №524 prepares a final spelling dictation. The positions №516–518 and №522 are not reliably recovered."
+      },
+      "unresolvedExerciseNumbers": [
+        {
+          "number": 516,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 517,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 518,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 522,
+          "context": "Between visible closing dictation №521 and review task №523.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        }
+      ],
+      "ocrExceptions": [
+        {
+          "expected": 445,
+          "ocr": "not fully retained in current snippet; sequence begins with №446",
+          "resolution": "sequence-locator",
+          "note": "Opening task in §72; broad section boundary from the previous group index."
+        },
+        {
+          "expected": 451,
+          "ocr": "heading not recovered between №450 and §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 452,
+          "ocr": "heading not recovered between №450 and §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 453,
+          "ocr": "heading not recovered immediately before §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 455,
+          "ocr": "not independently legible in current excerpt",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 458,
+          "ocr": "heading marker is embedded in a damaged OCR line immediately before §74",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 484,
+          "ocr": "individual heading not recovered in current extracted text",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 485,
+          "ocr": "individual heading not recovered in current extracted text",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 516,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 517,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 518,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 522,
+          "ocr": "not recovered between №521 and №523",
+          "resolution": "unresolved"
+        }
+      ]
     },
     {
       "targetGrade": 5,
@@ -1888,7 +2528,8 @@
     "В издании 1980 года глава «Имя существительное» §§27–39 заканчивается упражнением №238. Отдельный блок повторения с контрольными вопросами и заданиями №239–245 предшествует началу прилагательного с №246.",
     "Для издания 1980 года упражнения по прилагательному §§40–51 разнесены по параграфам; итоговое повторение №318–324 выделено отдельно. Там, где номера промежуточных упражнений не подтверждаются OCR полностью, оставлены последовательностные локаторы с оговорками.",
     "Для издания 1980 года упражнения по числительному §§52–60 распределены по девяти параграфам; локаторы №325–376 связаны с современными единицами RU6-MORPH-NUM-01–05. OCR-неясные заголовки сохранены как оговорки, а не превращены в выдуманные задания.",
-    "В издании 1980 года местоимение §§61–71 разнесено по упражнениям №377–437; итоговый повторительный блок №438–444 отделён от тематических параграфов. При маршрутизации все разряды местоимений направляются в современный 6 класс, а OCR-неясности не заменяются выдуманным текстом."
+    "В издании 1980 года местоимение §§61–71 разнесено по упражнениям №377–437; итоговый повторительный блок №438–444 отделён от тематических параграфов. При маршрутизации все разряды местоимений направляются в современный 6 класс, а OCR-неясности не заменяются выдуманным текстом.",
+    "Глагол §§72–82 издания 1980 года распределён по параграфам с отдельными связями на 5-й и 6-й классы в зависимости от содержания. Основной блок упражнений №445–515 отделён от финального повторения №519–524; OCR-неясные №516–518 и №522 не назначаются."
   ],
   "historicalToModernRouting": [
     {
@@ -2101,7 +2742,7 @@
           "confidence": "first #525 at §83; last #547 before VI class"
         }
       ],
-      "note": "Местоимение §§61–71 детализировано до упражнений №377–437; повторение №438–444 вынесено отдельно. OCR-позиции для №387–388, 391, 401–403, 418, 426–429, 431 и 437 отмечены как требующие визуальной сверки.",
+      "note": "Глагол §§72–82 размечен по параграфам: основные упражнения №445–515. Заключительное повторение №519–524 отделено; №516–518 и №522 остаются неразрешёнными.",
       "styleSection": {
         "paragraph": 9,
         "title": "Стили речи",
@@ -3361,6 +4002,326 @@
           "ocr": "heading not recovered after №436 and before the review block",
           "resolution": "intermediate-sequence-locator"
         }
+      ],
+      "verbSubsections": [
+        {
+          "paragraph": 72,
+          "title": "Повторение изученного о глаголе",
+          "pages": [
+            170,
+            174
+          ],
+          "exercises": [
+            445,
+            453
+          ],
+          "alignment": "review-and-foundation",
+          "unitCodes": [
+            "RU5-VERB-01",
+            "RU5-VERB-02",
+            "RU5-VERB-03",
+            "RU5-VERB-04",
+            "RU5-VERB-05",
+            "RU5-VERB-06"
+          ],
+          "confidence": "§72 begins on p.170; exercises №446–450 are visible under the repeat section and §73 begins before №454. The sequence boundary places №445–453 under the opening review."
+        },
+        {
+          "paragraph": 73,
+          "title": "Разноспрягаемые глаголы",
+          "pages": [
+            174,
+            175
+          ],
+          "exercises": [
+            454,
+            458
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-02"
+          ],
+          "confidence": "§73 heading is directly visible before №454; №454–458 fall before §74 «Глаголы переходные и непереходные»."
+        },
+        {
+          "paragraph": 74,
+          "title": "Глаголы переходные и непереходные",
+          "pages": [
+            175,
+            177
+          ],
+          "exercises": [
+            459,
+            466
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-01"
+          ],
+          "confidence": "§74 heading and exercises №459–466 are visible; §75 begins immediately after the concluding dictation №466."
+        },
+        {
+          "paragraph": 75,
+          "title": "Наклонение глагола. Изъявительное наклонение",
+          "pages": [
+            178,
+            179
+          ],
+          "exercises": [
+            467,
+            470
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU6-MORPH-VERB-03"
+          ],
+          "confidence": "§75 heading precedes the treatment of the indicative mood; №467–470 occur before §76 «Условное наклонение»."
+        },
+        {
+          "paragraph": 76,
+          "title": "Условное наклонение",
+          "pages": [
+            180,
+            182
+          ],
+          "exercises": [
+            471,
+            475
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU6-MORPH-VERB-03"
+          ],
+          "confidence": "§76 begins before №471; the block ends with №475 before §77 «Повелительное наклонение»."
+        },
+        {
+          "paragraph": 77,
+          "title": "Повелительное наклонение",
+          "pages": [
+            183,
+            189
+          ],
+          "exercises": [
+            476,
+            486
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU5-VERB-11",
+            "RU6-MORPH-VERB-03",
+            "RU6-MORPH-VERB-05"
+          ],
+          "confidence": "§77 heading follows №475; exercises №476–486 practise imperative formation and spelling of ь; §78 begins after №486."
+        },
+        {
+          "paragraph": 78,
+          "title": "Употребление наклонений",
+          "pages": [
+            189,
+            190
+          ],
+          "exercises": [
+            487,
+            494
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-03",
+            "RU6-MORPH-VERB-04"
+          ],
+          "confidence": "§78 heading is directly visible after №486; exercises №487–491 cover ways of expressing a request/advice, №492–494 continue the section before §79."
+        },
+        {
+          "paragraph": 79,
+          "title": "Безличные глаголы",
+          "pages": [
+            189,
+            190
+          ],
+          "exercises": [
+            495,
+            501
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-02"
+          ],
+          "confidence": "§79 heading follows №494; exercises №495–501 are visible before §80 «Морфологический разбор глагола»."
+        },
+        {
+          "paragraph": 80,
+          "title": "Морфологический разбор глагола",
+          "pages": [
+            191,
+            191
+          ],
+          "exercises": [
+            502,
+            502
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-14",
+            "RU6-MORPH-VERB-06"
+          ],
+          "confidence": "§80 model and the single exercise №502 are directly visible before §81."
+        },
+        {
+          "paragraph": 81,
+          "title": "Способы образования глаголов",
+          "pages": [
+            192,
+            193
+          ],
+          "exercises": [
+            503,
+            509
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-VERB-12"
+          ],
+          "confidence": "§81 heading and exercises №503–509 are visible; №509 is the concluding composition before §82."
+        },
+        {
+          "paragraph": 82,
+          "title": "Правописание гласных в суффиксах глаголов",
+          "pages": [
+            194,
+            197
+          ],
+          "exercises": [
+            510,
+            515
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-12"
+          ],
+          "confidence": "§82 heading precedes №510; exercises №510–515 belong to suffix spelling. The closing review work is stored separately."
+        }
+      ],
+      "verbReview": {
+        "title": "Повторение и контрольная работа по теме «Глагол»",
+        "exercises": [
+          519,
+          524
+        ],
+        "alignment": "review-only",
+        "unitCodes": [
+          "RU5-VERB-01",
+          "RU5-VERB-02",
+          "RU5-VERB-03",
+          "RU5-VERB-04",
+          "RU5-VERB-05",
+          "RU5-VERB-06",
+          "RU5-VERB-09",
+          "RU5-VERB-10",
+          "RU5-VERB-11",
+          "RU5-VERB-12",
+          "RU5-VERB-13",
+          "RU5-VERB-14",
+          "RU6-MORPH-VERB-01",
+          "RU6-MORPH-VERB-02",
+          "RU6-MORPH-VERB-03",
+          "RU6-MORPH-VERB-04",
+          "RU6-MORPH-VERB-05",
+          "RU6-MORPH-VERB-06"
+        ],
+        "confidence": "Visible closing tasks: №519 recalls the topic’s orthograms, №520 reviews Е/И in endings, №521 is a dictation, №523 asks to review §§72–81 and prepare a report, №524 prepares a final spelling dictation. The positions №516–518 and №522 are not reliably recovered."
+      },
+      "verbUnresolvedNumbers": [
+        {
+          "number": 516,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 517,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 518,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 522,
+          "context": "Between visible closing dictation №521 and review task №523.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        }
+      ],
+      "verbOcrExceptions": [
+        {
+          "expected": 445,
+          "ocr": "not fully retained in current snippet; sequence begins with №446",
+          "resolution": "sequence-locator",
+          "note": "Opening task in §72; broad section boundary from the previous group index."
+        },
+        {
+          "expected": 451,
+          "ocr": "heading not recovered between №450 and §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 452,
+          "ocr": "heading not recovered between №450 and §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 453,
+          "ocr": "heading not recovered immediately before §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 455,
+          "ocr": "not independently legible in current excerpt",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 458,
+          "ocr": "heading marker is embedded in a damaged OCR line immediately before §74",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 484,
+          "ocr": "individual heading not recovered in current extracted text",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 485,
+          "ocr": "individual heading not recovered in current extracted text",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 516,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 517,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 518,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 522,
+          "ocr": "not recovered between №521 and №523",
+          "resolution": "unresolved"
+        }
       ]
     },
     "grade6": {
@@ -3730,7 +4691,7 @@
           "reason": "The review block starts with the explicit review instruction №318; the final bound is the start of numeral §52 and exercise №325."
         }
       ],
-      "note": "Местоимение §§61–71 размечено до параграфов; отдельный блок повторения №438–444 выделен отдельно. OCR-неясности сохранены как навигационные оговорки.",
+      "note": "Глагол §§72–82 разнесён по 11 параграфам; отдельное повторение №519–524. Номера №516–518 и №522 не восстановлены по OCR.",
       "numeralSubsections": [
         {
           "paragraph": 52,
@@ -4177,11 +5138,331 @@
           "ocr": "heading not recovered after №436 and before the review block",
           "resolution": "intermediate-sequence-locator"
         }
+      ],
+      "verbSubsections": [
+        {
+          "paragraph": 72,
+          "title": "Повторение изученного о глаголе",
+          "pages": [
+            170,
+            174
+          ],
+          "exercises": [
+            445,
+            453
+          ],
+          "alignment": "review-and-foundation",
+          "unitCodes": [
+            "RU5-VERB-01",
+            "RU5-VERB-02",
+            "RU5-VERB-03",
+            "RU5-VERB-04",
+            "RU5-VERB-05",
+            "RU5-VERB-06"
+          ],
+          "confidence": "§72 begins on p.170; exercises №446–450 are visible under the repeat section and §73 begins before №454. The sequence boundary places №445–453 under the opening review."
+        },
+        {
+          "paragraph": 73,
+          "title": "Разноспрягаемые глаголы",
+          "pages": [
+            174,
+            175
+          ],
+          "exercises": [
+            454,
+            458
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-02"
+          ],
+          "confidence": "§73 heading is directly visible before №454; №454–458 fall before §74 «Глаголы переходные и непереходные»."
+        },
+        {
+          "paragraph": 74,
+          "title": "Глаголы переходные и непереходные",
+          "pages": [
+            175,
+            177
+          ],
+          "exercises": [
+            459,
+            466
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-01"
+          ],
+          "confidence": "§74 heading and exercises №459–466 are visible; §75 begins immediately after the concluding dictation №466."
+        },
+        {
+          "paragraph": 75,
+          "title": "Наклонение глагола. Изъявительное наклонение",
+          "pages": [
+            178,
+            179
+          ],
+          "exercises": [
+            467,
+            470
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU6-MORPH-VERB-03"
+          ],
+          "confidence": "§75 heading precedes the treatment of the indicative mood; №467–470 occur before §76 «Условное наклонение»."
+        },
+        {
+          "paragraph": 76,
+          "title": "Условное наклонение",
+          "pages": [
+            180,
+            182
+          ],
+          "exercises": [
+            471,
+            475
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU6-MORPH-VERB-03"
+          ],
+          "confidence": "§76 begins before №471; the block ends with №475 before §77 «Повелительное наклонение»."
+        },
+        {
+          "paragraph": 77,
+          "title": "Повелительное наклонение",
+          "pages": [
+            183,
+            189
+          ],
+          "exercises": [
+            476,
+            486
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-07",
+            "RU5-VERB-11",
+            "RU6-MORPH-VERB-03",
+            "RU6-MORPH-VERB-05"
+          ],
+          "confidence": "§77 heading follows №475; exercises №476–486 practise imperative formation and spelling of ь; §78 begins after №486."
+        },
+        {
+          "paragraph": 78,
+          "title": "Употребление наклонений",
+          "pages": [
+            189,
+            190
+          ],
+          "exercises": [
+            487,
+            494
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-03",
+            "RU6-MORPH-VERB-04"
+          ],
+          "confidence": "§78 heading is directly visible after №486; exercises №487–491 cover ways of expressing a request/advice, №492–494 continue the section before §79."
+        },
+        {
+          "paragraph": 79,
+          "title": "Безличные глаголы",
+          "pages": [
+            189,
+            190
+          ],
+          "exercises": [
+            495,
+            501
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU6-MORPH-VERB-02"
+          ],
+          "confidence": "§79 heading follows №494; exercises №495–501 are visible before §80 «Морфологический разбор глагола»."
+        },
+        {
+          "paragraph": 80,
+          "title": "Морфологический разбор глагола",
+          "pages": [
+            191,
+            191
+          ],
+          "exercises": [
+            502,
+            502
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-14",
+            "RU6-MORPH-VERB-06"
+          ],
+          "confidence": "§80 model and the single exercise №502 are directly visible before §81."
+        },
+        {
+          "paragraph": 81,
+          "title": "Способы образования глаголов",
+          "pages": [
+            192,
+            193
+          ],
+          "exercises": [
+            503,
+            509
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-MORPH-04",
+            "RU5-VERB-12"
+          ],
+          "confidence": "§81 heading and exercises №503–509 are visible; №509 is the concluding composition before §82."
+        },
+        {
+          "paragraph": 82,
+          "title": "Правописание гласных в суффиксах глаголов",
+          "pages": [
+            194,
+            197
+          ],
+          "exercises": [
+            510,
+            515
+          ],
+          "alignment": "direct",
+          "unitCodes": [
+            "RU5-VERB-12"
+          ],
+          "confidence": "§82 heading precedes №510; exercises №510–515 belong to suffix spelling. The closing review work is stored separately."
+        }
+      ],
+      "verbReview": {
+        "title": "Повторение и контрольная работа по теме «Глагол»",
+        "exercises": [
+          519,
+          524
+        ],
+        "alignment": "review-only",
+        "unitCodes": [
+          "RU5-VERB-01",
+          "RU5-VERB-02",
+          "RU5-VERB-03",
+          "RU5-VERB-04",
+          "RU5-VERB-05",
+          "RU5-VERB-06",
+          "RU5-VERB-09",
+          "RU5-VERB-10",
+          "RU5-VERB-11",
+          "RU5-VERB-12",
+          "RU5-VERB-13",
+          "RU5-VERB-14",
+          "RU6-MORPH-VERB-01",
+          "RU6-MORPH-VERB-02",
+          "RU6-MORPH-VERB-03",
+          "RU6-MORPH-VERB-04",
+          "RU6-MORPH-VERB-05",
+          "RU6-MORPH-VERB-06"
+        ],
+        "confidence": "Visible closing tasks: №519 recalls the topic’s orthograms, №520 reviews Е/И in endings, №521 is a dictation, №523 asks to review §§72–81 and prepare a report, №524 prepares a final spelling dictation. The positions №516–518 and №522 are not reliably recovered."
+      },
+      "verbUnresolvedNumbers": [
+        {
+          "number": 516,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 517,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 518,
+          "context": "Between the last clearly visible §82 exercise №515 and the closing review work visible at №519.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        },
+        {
+          "number": 522,
+          "context": "Between visible closing dictation №521 and review task №523.",
+          "status": "not reliably recovered in the extracted text",
+          "assignment": null
+        }
+      ],
+      "verbOcrExceptions": [
+        {
+          "expected": 445,
+          "ocr": "not fully retained in current snippet; sequence begins with №446",
+          "resolution": "sequence-locator",
+          "note": "Opening task in §72; broad section boundary from the previous group index."
+        },
+        {
+          "expected": 451,
+          "ocr": "heading not recovered between №450 and §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 452,
+          "ocr": "heading not recovered between №450 and §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 453,
+          "ocr": "heading not recovered immediately before §73",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 455,
+          "ocr": "not independently legible in current excerpt",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 458,
+          "ocr": "heading marker is embedded in a damaged OCR line immediately before §74",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expected": 484,
+          "ocr": "individual heading not recovered in current extracted text",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 485,
+          "ocr": "individual heading not recovered in current extracted text",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expected": 516,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 517,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 518,
+          "ocr": "not recovered",
+          "resolution": "unresolved"
+        },
+        {
+          "expected": 522,
+          "ocr": "not recovered between №521 and №523",
+          "resolution": "unresolved"
+        }
       ]
     }
   },
   "next": {
-    "focus": "grade-5-verb-exercise-subsections-1980",
-    "description": "Следующая глава — «Глагол» §§72–82, страницы 170–198, упражнения №445–524. Разнести упражнения по параграфам, отдельно выделить повторительные блоки; маршрутизировать подтемы по современным планам 5-го и 6-го классов."
+    "focus": "grade-5-final-review-exercise-subsections-1980",
+    "description": "Остался итоговый блок 5 класса §§83–88, страницы 199–206, упражнения №525–547. Разнести итоговое повторение по параграфам и отдельным заданиям, затем закрыть детализацию исторической части 5 класса."
   }
 }
