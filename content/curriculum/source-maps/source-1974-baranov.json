@@ -20,7 +20,8 @@
     "Материал со статусом review-only используется для повторения, а не как единственный источник нового объяснения.",
     "Материал со статусом partial покрывает только указанные в примечании подтемы. Отсутствующие подтемы нужно дополнять другими источниками.",
     "Дословные тексты правил и упражнений не включены. Права на массовое воспроизведение в публичном GitHub не подтверждены.",
-    "Для учебника 1974 года диапазоны упражнений по §§38–51 уточнены до отдельных параграфов. Современные коды RU5-ADJ сохранены на уровне общего раздела; точная привязка каждого исторического параграфа к отдельному коду требует проверки тематической единицы ФРП и не подменяется догадкой."
+    "Для учебника 1974 года диапазоны упражнений по §§38–51 уточнены до отдельных параграфов. Современные коды RU5-ADJ сохранены на уровне общего раздела; точная привязка каждого исторического параграфа к отдельному коду требует проверки тематической единицы ФРП и не подменяется догадкой.",
+    "Для числительных §§52–60 учебника 1974 года локаторы №311–357 уточнены до отдельных параграфов. Историческая часть книги для 5 класса маршрутизируется в современный 6 класс по тематическому плану; не переносить номер исторического класса как целевой автоматически."
   ],
   "mappings": [
     {
@@ -638,9 +639,218 @@
         311,
         357
       ],
-      "note": "Имя числительное: разряды, склонение, правописание и морфологический разбор. В современном плане маршрутизируется в 6 класс, хотя в источнике находится в части 5 класса.",
+      "note": "Глава расположена в исторической части учебника для 5 класса, но по современному тематическому плану SLOVO маршрутизируется в 6 класс (RU6-MORPH-NUM-01–05). По §§52–60 упражнения №311–354 распределены по параграфам; отдельное повторение — №355–357. OCR-маркеры и последовательностные локаторы сохранены отдельно; точные тексты заданий не импортированы.",
       "historicalGrade": 5,
-      "routeReason": "current-curriculum-grade-6"
+      "routeReason": "current-curriculum-grade-6",
+      "subsectionExerciseRanges": [
+        {
+          "paragraph": 52,
+          "title": "Имя числительное как часть речи",
+          "pages": [
+            129,
+            130
+          ],
+          "exercises": [
+            311,
+            312
+          ],
+          "alignment": "direct",
+          "confidence": "№312 legible; №311 heading OCR-rendered as «31L» and restored from sequence"
+        },
+        {
+          "paragraph": 53,
+          "title": "Простые, сложные и составные числительные",
+          "pages": [
+            131,
+            131
+          ],
+          "exercises": [
+            313,
+            316
+          ],
+          "alignment": "direct",
+          "confidence": "№313–316 observed in the section before §54"
+        },
+        {
+          "paragraph": 54,
+          "title": "Разряды количественных числительных",
+          "pages": [
+            132,
+            132
+          ],
+          "exercises": [
+            317,
+            318
+          ],
+          "alignment": "direct",
+          "confidence": "№317 legible; №318 heading OCR-rendered as «31Ш» and restored from sequence before §55"
+        },
+        {
+          "paragraph": 55,
+          "title": "Мягкий знак на конце и в середине числительных",
+          "pages": [
+            133,
+            133
+          ],
+          "exercises": [
+            319,
+            321
+          ],
+          "alignment": "partial",
+          "confidence": "№319 and №321 headings visible; №320 marker is not legible in extracted OCR and is retained only as an intermediate locator pending scan review"
+        },
+        {
+          "paragraph": 56,
+          "title": "Числительные, обозначающие целые числа",
+          "pages": [
+            134,
+            137
+          ],
+          "exercises": [
+            322,
+            331
+          ],
+          "alignment": "partial",
+          "confidence": "№322–327 and №331 legible; №328–329 OCR-damaged and №330 marker not reliably extracted, retained as sequence locators pending scan review"
+        },
+        {
+          "paragraph": 57,
+          "title": "Дробные числительные",
+          "pages": [
+            138,
+            139
+          ],
+          "exercises": [
+            332,
+            336
+          ],
+          "alignment": "direct",
+          "confidence": "№332–335 legible; №336 heading OCR-damaged and restored from sequence before §58"
+        },
+        {
+          "paragraph": 58,
+          "title": "Собирательные числительные",
+          "pages": [
+            140,
+            142
+          ],
+          "exercises": [
+            337,
+            344
+          ],
+          "alignment": "partial",
+          "confidence": "№339–340 and №342–344 legible; №337 is spaced in OCR; markers for №338 and №341 are not reliably extracted"
+        },
+        {
+          "paragraph": 59,
+          "title": "Порядковые числительные",
+          "pages": [
+            143,
+            145
+          ],
+          "exercises": [
+            345,
+            353
+          ],
+          "alignment": "partial",
+          "confidence": "№345–346 and №348–353 visible; heading for №347 OCR-rendered as «847» and restored from sequence"
+        },
+        {
+          "paragraph": 60,
+          "title": "Морфологический разбор имени числительного",
+          "pages": [
+            146,
+            146
+          ],
+          "exercises": [
+            354,
+            354
+          ],
+          "alignment": "direct",
+          "confidence": "№354 directly observed under §60"
+        }
+      ],
+      "chapterReview": {
+        "title": "Повторение по имени числительному",
+        "pages": [
+          147,
+          147
+        ],
+        "exercises": [
+          355,
+          357
+        ],
+        "alignment": "review-only",
+        "confidence": "№355–357 directly visible in the review block on p.147"
+      },
+      "ocrExceptions": [
+        {
+          "expectedLocator": 311,
+          "ocrText": "31L",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 318,
+          "ocrText": "31Ш",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 320,
+          "ocrText": "heading not recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 321,
+          "ocrText": "^32L",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 328,
+          "ocrText": "32S*",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 329,
+          "ocrText": "32$^",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 330,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 336,
+          "ocrText": "\\з^6",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 337,
+          "ocrText": "33 7.",
+          "resolution": "normalized-spacing"
+        },
+        {
+          "expectedLocator": 338,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 341,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 347,
+          "ocrText": "847.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 351,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        }
+      ],
+      "unresolvedExerciseMarkers": []
     },
     {
       "targetGrade": 6,
@@ -1944,8 +2154,8 @@
     }
   ],
   "nextAudit": {
-    "focus": "grade-5-numeral-exercise-subsections-1974",
-    "description": "Следующий незавершённый участок индекса — §§52–60 «Имя числительное»: разнести диапазон №311–357 по отдельным параграфам, отдельно отметить повторение, сверить страницы и связать с кодами RU5-MORPH-NUM. Сами условия упражнений не перепечатывать."
+    "focus": "grade-5-pronoun-exercise-subsections-1974",
+    "description": "Следующий участок — §§61–70 «Местоимение», исторический диапазон №358–420 (современная маршрутизация — 6 класс). Уточнить упражнения по отдельным параграфам, страницы и повторительные блоки; не перепечатывать условия."
   },
   "exerciseInventoryAudit": {
     "historicalGrade6": {
@@ -2115,7 +2325,7 @@
       }
     },
     "historicalGrade5": {
-      "status": "adjective-subsections-indexed-with-numbering-gaps",
+      "status": "numeral-subsections-indexed-with-ocr-review",
       "introductoryReview": [
         4,
         26
@@ -2827,7 +3037,216 @@
           "confidence": "sequence-restored"
         }
       ],
-      "adjectiveNote": "По §§38–51 упражнения №230–304 распределены по параграфам; №306–310 выделены в отдельное повторение. №305 не назначен из-за нечитаемого OCR-заголовка."
+      "adjectiveNote": "По §§38–51 упражнения №230–304 распределены по параграфам; №306–310 выделены в отдельное повторение. №305 не назначен из-за нечитаемого OCR-заголовка.",
+      "numeralSubsections": [
+        {
+          "paragraph": 52,
+          "title": "Имя числительное как часть речи",
+          "pages": [
+            129,
+            130
+          ],
+          "exercises": [
+            311,
+            312
+          ],
+          "alignment": "direct",
+          "confidence": "№312 legible; №311 heading OCR-rendered as «31L» and restored from sequence"
+        },
+        {
+          "paragraph": 53,
+          "title": "Простые, сложные и составные числительные",
+          "pages": [
+            131,
+            131
+          ],
+          "exercises": [
+            313,
+            316
+          ],
+          "alignment": "direct",
+          "confidence": "№313–316 observed in the section before §54"
+        },
+        {
+          "paragraph": 54,
+          "title": "Разряды количественных числительных",
+          "pages": [
+            132,
+            132
+          ],
+          "exercises": [
+            317,
+            318
+          ],
+          "alignment": "direct",
+          "confidence": "№317 legible; №318 heading OCR-rendered as «31Ш» and restored from sequence before §55"
+        },
+        {
+          "paragraph": 55,
+          "title": "Мягкий знак на конце и в середине числительных",
+          "pages": [
+            133,
+            133
+          ],
+          "exercises": [
+            319,
+            321
+          ],
+          "alignment": "partial",
+          "confidence": "№319 and №321 headings visible; №320 marker is not legible in extracted OCR and is retained only as an intermediate locator pending scan review"
+        },
+        {
+          "paragraph": 56,
+          "title": "Числительные, обозначающие целые числа",
+          "pages": [
+            134,
+            137
+          ],
+          "exercises": [
+            322,
+            331
+          ],
+          "alignment": "partial",
+          "confidence": "№322–327 and №331 legible; №328–329 OCR-damaged and №330 marker not reliably extracted, retained as sequence locators pending scan review"
+        },
+        {
+          "paragraph": 57,
+          "title": "Дробные числительные",
+          "pages": [
+            138,
+            139
+          ],
+          "exercises": [
+            332,
+            336
+          ],
+          "alignment": "direct",
+          "confidence": "№332–335 legible; №336 heading OCR-damaged and restored from sequence before §58"
+        },
+        {
+          "paragraph": 58,
+          "title": "Собирательные числительные",
+          "pages": [
+            140,
+            142
+          ],
+          "exercises": [
+            337,
+            344
+          ],
+          "alignment": "partial",
+          "confidence": "№339–340 and №342–344 legible; №337 is spaced in OCR; markers for №338 and №341 are not reliably extracted"
+        },
+        {
+          "paragraph": 59,
+          "title": "Порядковые числительные",
+          "pages": [
+            143,
+            145
+          ],
+          "exercises": [
+            345,
+            353
+          ],
+          "alignment": "partial",
+          "confidence": "№345–346 and №348–353 visible; heading for №347 OCR-rendered as «847» and restored from sequence"
+        },
+        {
+          "paragraph": 60,
+          "title": "Морфологический разбор имени числительного",
+          "pages": [
+            146,
+            146
+          ],
+          "exercises": [
+            354,
+            354
+          ],
+          "alignment": "direct",
+          "confidence": "№354 directly observed under §60"
+        }
+      ],
+      "numeralReview": {
+        "title": "Повторение по имени числительному",
+        "pages": [
+          147,
+          147
+        ],
+        "exercises": [
+          355,
+          357
+        ],
+        "alignment": "review-only",
+        "confidence": "№355–357 directly visible in the review block on p.147"
+      },
+      "numeralOcrExceptions": [
+        {
+          "expectedLocator": 311,
+          "ocrText": "31L",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 318,
+          "ocrText": "31Ш",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 320,
+          "ocrText": "heading not recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 321,
+          "ocrText": "^32L",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 328,
+          "ocrText": "32S*",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 329,
+          "ocrText": "32$^",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 330,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 336,
+          "ocrText": "\\з^6",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 337,
+          "ocrText": "33 7.",
+          "resolution": "normalized-spacing"
+        },
+        {
+          "expectedLocator": 338,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 341,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 347,
+          "ocrText": "847.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 351,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        }
+      ],
+      "numeralNote": "По §§52–60 упражнения №311–357 распределены по параграфам; №355–357 выделены в повторение. OCR-маркеры и промежуточные позиции №320, 330, 338, 341 и 351 требуют визуальной проверки."
     }
   },
   "exerciseAudit": {
@@ -3063,7 +3482,7 @@
         226,
         305
       ],
-      "note": "Подробная разбивка по параграфам добавлена для лексики §§9–13, словообразования §§14–23, существительного §§24–37 и прилагательного §§38–51. №76, №226 и №305 не распределены предположительно.",
+      "note": "Подробная разбивка по параграфам зафиксирована для лексики §§9–13, словообразования §§14–23, существительного §§24–37, прилагательного §§38–51 и числительного §§52–60. №76, №226 и №305 остаются неразрешёнными в предыдущих блоках; OCR-маркеры в главе числительного не следует считать дословно подтверждёнными до просмотра сканов.",
       "adjectiveSubsectionRanges": [
         {
           "section": 38,
@@ -3326,6 +3745,214 @@
           "ocrText": "3^2",
           "correctedLocator": 302,
           "confidence": "sequence-restored"
+        }
+      ],
+      "numeralSubsectionRanges": [
+        {
+          "paragraph": 52,
+          "title": "Имя числительное как часть речи",
+          "pages": [
+            129,
+            130
+          ],
+          "exercises": [
+            311,
+            312
+          ],
+          "alignment": "direct",
+          "confidence": "№312 legible; №311 heading OCR-rendered as «31L» and restored from sequence"
+        },
+        {
+          "paragraph": 53,
+          "title": "Простые, сложные и составные числительные",
+          "pages": [
+            131,
+            131
+          ],
+          "exercises": [
+            313,
+            316
+          ],
+          "alignment": "direct",
+          "confidence": "№313–316 observed in the section before §54"
+        },
+        {
+          "paragraph": 54,
+          "title": "Разряды количественных числительных",
+          "pages": [
+            132,
+            132
+          ],
+          "exercises": [
+            317,
+            318
+          ],
+          "alignment": "direct",
+          "confidence": "№317 legible; №318 heading OCR-rendered as «31Ш» and restored from sequence before §55"
+        },
+        {
+          "paragraph": 55,
+          "title": "Мягкий знак на конце и в середине числительных",
+          "pages": [
+            133,
+            133
+          ],
+          "exercises": [
+            319,
+            321
+          ],
+          "alignment": "partial",
+          "confidence": "№319 and №321 headings visible; №320 marker is not legible in extracted OCR and is retained only as an intermediate locator pending scan review"
+        },
+        {
+          "paragraph": 56,
+          "title": "Числительные, обозначающие целые числа",
+          "pages": [
+            134,
+            137
+          ],
+          "exercises": [
+            322,
+            331
+          ],
+          "alignment": "partial",
+          "confidence": "№322–327 and №331 legible; №328–329 OCR-damaged and №330 marker not reliably extracted, retained as sequence locators pending scan review"
+        },
+        {
+          "paragraph": 57,
+          "title": "Дробные числительные",
+          "pages": [
+            138,
+            139
+          ],
+          "exercises": [
+            332,
+            336
+          ],
+          "alignment": "direct",
+          "confidence": "№332–335 legible; №336 heading OCR-damaged and restored from sequence before §58"
+        },
+        {
+          "paragraph": 58,
+          "title": "Собирательные числительные",
+          "pages": [
+            140,
+            142
+          ],
+          "exercises": [
+            337,
+            344
+          ],
+          "alignment": "partial",
+          "confidence": "№339–340 and №342–344 legible; №337 is spaced in OCR; markers for №338 and №341 are not reliably extracted"
+        },
+        {
+          "paragraph": 59,
+          "title": "Порядковые числительные",
+          "pages": [
+            143,
+            145
+          ],
+          "exercises": [
+            345,
+            353
+          ],
+          "alignment": "partial",
+          "confidence": "№345–346 and №348–353 visible; heading for №347 OCR-rendered as «847» and restored from sequence"
+        },
+        {
+          "paragraph": 60,
+          "title": "Морфологический разбор имени числительного",
+          "pages": [
+            146,
+            146
+          ],
+          "exercises": [
+            354,
+            354
+          ],
+          "alignment": "direct",
+          "confidence": "№354 directly observed under §60"
+        }
+      ],
+      "numeralReview": {
+        "title": "Повторение по имени числительному",
+        "pages": [
+          147,
+          147
+        ],
+        "exercises": [
+          355,
+          357
+        ],
+        "alignment": "review-only",
+        "confidence": "№355–357 directly visible in the review block on p.147"
+      },
+      "numeralOcrExceptions": [
+        {
+          "expectedLocator": 311,
+          "ocrText": "31L",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 318,
+          "ocrText": "31Ш",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 320,
+          "ocrText": "heading not recovered",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 321,
+          "ocrText": "^32L",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 328,
+          "ocrText": "32S*",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 329,
+          "ocrText": "32$^",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 330,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 336,
+          "ocrText": "\\з^6",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 337,
+          "ocrText": "33 7.",
+          "resolution": "normalized-spacing"
+        },
+        {
+          "expectedLocator": 338,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 341,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
+        },
+        {
+          "expectedLocator": 347,
+          "ocrText": "847.",
+          "resolution": "sequence-restored"
+        },
+        {
+          "expectedLocator": 351,
+          "ocrText": "heading not reliably extracted",
+          "resolution": "intermediate-sequence-locator"
         }
       ]
     }
