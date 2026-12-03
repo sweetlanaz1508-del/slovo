@@ -565,6 +565,7 @@
     }
   ],
   "sourceMappingFiles": [
-    "content/curriculum/source-maps/source-1974-baranov.json"
+    "content/curriculum/source-maps/source-1974-baranov.json",
+    "content/curriculum/source-maps/source-1980-baranov.json"
   ]
 }
