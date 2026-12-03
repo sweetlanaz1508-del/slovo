@@ -27,12 +27,12 @@
   },
   "transfer": {
     "status": "structure-and-partial-exercise-index",
-    "scope": "Полный индекс страниц и 116 параграфов; навигационные диапазоны упражнений §§1–51; отдельный блок повторения после §51; вводные материалы, тематические части и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
+    "scope": "Полный индекс страниц и 116 параграфов; навигационные диапазоны упражнений §§1–57; отдельный блок повторения после §51; вводные материалы, тематические части и аппарат книги. Дословный текст параграфов и условий упражнений не переносится.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
     "publishableVerbatimText": false,
     "note": "Публичный GitHub-репозиторий не является местом для полной перепечатки книги или массового переноса её упражнений без подтверждённого разрешения правообладателя. Для содержательного наполнения нужны подтверждённые права/лицензия либо отдельный законно распространяемый источник.",
-    "exerciseInventory": "В §§1–51 проиндексированы диапазоны упражнений №13–87 и №89–299; упражнение №88 в доступном OCR не локализовано. В §40 диапазон №245–249 сохранён, но №248 не распознан OCR и требует сверки по изображению страницы. №197 в §33 восстановлен по последовательной нумерации; в §38 порядок №227/228 требует сверки с изображением. После §51 отдельно зафиксирован блок повторения на с. 129–131 с заданиями №300–303. §§52–116 ещё не проиндексированы по номерам заданий.",
+    "exerciseInventory": "В §§1–57 проиндексированы диапазоны упражнений №13–87 и №89–355; №88 не локализовано в доступном OCR. В §40 №248 не распознан OCR внутри диапазона 245–249. №197 в §33 восстановлен по последовательной нумерации; в §38 порядок №227/228 требует проверки по изображению. После §51 отдельно зафиксирован блок повторения на с. 129–131 с заданиями №300–303. §§58–116 ещё не проиндексированы по номерам заданий.",
     "generatedExercises": false,
     "inventedRules": false
   },
@@ -662,7 +662,11 @@
         "page": 132,
         "domain": "vocabulary",
         "pageEnd": 134,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 309,
+          "last": 317,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 53,
@@ -670,7 +674,11 @@
         "page": 135,
         "domain": "vocabulary",
         "pageEnd": 138,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 318,
+          "last": 327,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 54,
@@ -678,7 +686,11 @@
         "page": 139,
         "domain": "vocabulary",
         "pageEnd": 140,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 328,
+          "last": 331,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 55,
@@ -686,7 +698,11 @@
         "page": 141,
         "domain": "vocabulary",
         "pageEnd": 142,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 332,
+          "last": 337,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 56,
@@ -694,7 +710,11 @@
         "page": 143,
         "domain": "vocabulary",
         "pageEnd": 146,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 338,
+          "last": 347,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 57,
@@ -702,7 +722,11 @@
         "page": 147,
         "domain": "vocabulary",
         "pageEnd": 150,
-        "exerciseRefs": null
+        "exerciseRefs": {
+          "first": 348,
+          "last": 355,
+          "confidence": "checked-by-OCR-section-boundary"
+        }
       },
       {
         "number": 58,
@@ -1232,7 +1256,8 @@
       "Для §§40–51 внесены диапазоны упражнений: §40 — №245–249 (№248 не обнаружен в OCR); §41 — №250–257; §42 — №258–261; §43 — №262; §44 — №263–266; §45 — №267–276; §46 — №277–280; §47 — №281–282; §48 — №283–290; §49 — №291–295; §50 — №296–298; §51 — №299.",
       "№257 относится к §41 и расположен перед заголовком §42 на следующей печатной странице. §42 начинается с №258.",
       "№280 — последнее упражнение §46; §47 начинается после него и содержит №281–282.",
-      "После §51 (№299) начинается отдельный блок «Повторение. Контрольные вопросы и задания» на с. 129–131 с упражнениями №300–303; эти задания вынесены в interstitialBlocks и не присвоены §51."
+      "После §51 (№299) начинается отдельный блок «Повторение. Контрольные вопросы и задания» на с. 129–131 с упражнениями №300–303; эти задания вынесены в interstitialBlocks и не присвоены §51.",
+      "Для лексического раздела внесены диапазоны: §52 — №309–317; §53 — №318–327; §54 — №328–331; §55 — №332–337; §56 — №338–347; §57 — №348–355."
     ],
     "units": [
       {
@@ -1368,7 +1393,8 @@
       "sections 23–33: printed pages 64–86; exercise-number boundaries 150–205",
       "sections 34–39: printed pages 87–103; exercise-number boundaries 206–237",
       "sections 40–51: printed pages 107–128; exercise-number boundaries 245–299",
-      "interstitial review block after §51: printed pages 129–131; exercises 300–303"
+      "interstitial review block after §51: printed pages 129–131; exercises 300–303",
+      "sections 52–57: printed pages 132–150; exercise-number boundaries 309–355"
     ],
     "extractionMethod": "Searchable OCR text of a digital scan; original page text is not reproduced in this repository.",
     "citations": [
