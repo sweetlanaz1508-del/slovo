@@ -36,7 +36,7 @@
     "note": "Публичный GitHub не используется для массовой перепечатки учебника без подтверждённого разрешения правообладателя. В индексе размещены библиографические сведения, названия разделов, страницы, номера параграфов и навигационные номера упражнений.",
     "generatedExercises": false,
     "inventedRules": false,
-    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163(?) №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход.",
+    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163, упражнения №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход.",
     "exerciseInventory": {
       "status": "grade-05-and-grade-06-major-ranges-indexed",
       "grade5": {
@@ -1394,7 +1394,7 @@
             "pageStart": 343,
             "pageEnd": 351,
             "paragraphStart": 156,
-            "paragraphEnd": null,
+            "paragraphEnd": 163,
             "paragraphRangeConfidence": "§156 и упражнения №869–870 непосредственно видны в начале итогового повторения; конечный номер параграфа и последнего упражнения ещё не проверен.",
             "topics": [
               {
@@ -1414,7 +1414,11 @@
               869,
               888
             ],
-            "exerciseRangeConfidence": "№869 directly observed at §156; №888 is the last exercise before the appendices"
+            "exerciseRangeConfidence": "№869 directly observed at §156; №888 is the last exercise before the appendices",
+            "paragraphRange": [
+              156,
+              163
+            ]
           }
         ],
         "exerciseInventory": {
@@ -1583,7 +1587,11 @@
                 "first": 869,
                 "last": 888,
                 "confidence": "№869 at §156 and №888 directly observed before appendices"
-              }
+              },
+              "paragraphRange": [
+                156,
+                163
+              ]
             }
           ],
           "exactExerciseRanges": [
@@ -1706,10 +1714,10 @@
           ],
           "finalReview": [
             156,
-            null
+            163
           ]
         },
-        "paragraphRangesStatus": "all-major-section-boundaries-checked-to-content-headings; final-review-end-open"
+        "paragraphRangesStatus": "all-major-section-boundaries-checked-through-§163"
       }
     ],
     "appendices": [
