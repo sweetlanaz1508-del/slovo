@@ -69,7 +69,7 @@
         "title": "Правописание согласных в корне слова",
         "page": 18,
         "domain": "orthography",
-        "pageEnd": 301,
+        "pageEnd": 21,
         "exerciseRefs": {
           "first": 32,
           "last": 41,
@@ -79,13 +79,14 @@
       {
         "number": 4,
         "title": "Буквы и, у, а после шипящих",
-        "page": null,
+        "page": 22,
         "domain": "orthography",
         "exerciseRefs": {
           "first": 42,
           "last": 45,
           "confidence": "checked-by-OCR-section-boundary"
-        }
+        },
+        "pageEnd": 22
       },
       {
         "number": 5,
@@ -1070,7 +1071,7 @@
       }
     ],
     "editorialNotes": [
-      "§4 начинается на печатной странице 22; это подтверждено по тексту параграфа, страница исправлена в структурном индексе.",
+      "§4 начинается на печатной странице 22; это подтверждено по заголовку и тексту параграфа, поскольку OCR оглавления не распознал номер страницы.",
       "В таблице содержания OCR искажает номера §§46, 94 и 96; правильные номера сохранены по последовательности текста и заголовкам соответствующих разделов.",
       "Печатные страницы §§84 и 85 совпадают (с. 208); поэтому индексы страниц параграфов могут пересекаться, когда два параграфа начинаются на одной странице.",
       "Страницы 8–12 добавлены как вводные материалы до первого параграфа.",
@@ -1192,7 +1193,8 @@
       "full table of contents, printed pages 3–6",
       "introductory pages 8–12",
       "sections 1–15: printed pages 13–44; exercise-number boundaries 13–87 and 89–108",
-      "sections 16: printed pages 44–46; exercise-number boundaries 106–109"
+      "sections 16: printed pages 44–46; exercise-number boundaries 106–109",
+      "§4 page-start confirmed as printed page 22"
     ],
     "extractionMethod": "Searchable OCR text of a digital scan; original page text is not reproduced in this repository.",
     "citations": [
