@@ -493,3 +493,32 @@ html[data-theme] .mg-cell.today{box-shadow:inset 0 0 0 2px rgba(255,74,28,.55);b
 html[data-theme] .mg-cell.today .mg-num>*:first-child{background:#ff4a1c;color:#fff;border-radius:999px;min-width:24px;height:24px;display:inline-grid;place-items:center;padding:0 6px}
 html[data-theme] .mg-cell:nth-child(7n),html[data-theme] .mg-cell:nth-child(7n-1){background-image:linear-gradient(rgba(120,130,160,.045),rgba(120,130,160,.045))}
 html[data-theme] .mg-chip:hover{filter:none;box-shadow:0 2px 8px rgba(30,40,80,.14)}
+/* ===== Фирменный визуальный код SLOVO: пометки школьного синтаксического разбора =====
+   одна черта — подлежащее · две черты — сказуемое · волна — определение · пунктир — дополнение · кружок — «обведи» */
+:root{--mk:#ff4a1c;--mk-2:#3a6df0}
+.mk-wave{display:block;width:64px;height:8px;margin-top:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='8' viewBox='0 0 16 8'%3E%3Cpath d='M0 4 Q4 0 8 4 T16 4' fill='none' stroke='%23ff4a1c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x}
+/* заголовки страниц подчёркнуты «волной определения» */
+html[data-theme] #view h1:not(.sg-h)::after,html[data-theme] .sg-h::after{content:"";display:block;width:64px;height:8px;margin-top:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='8' viewBox='0 0 16 8'%3E%3Cpath d='M0 4 Q4 0 8 4 T16 4' fill='none' stroke='%23ff4a1c' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x}
+html[data-theme] .sg-wrap:has(.sg-steps) .sg-h::after{margin-top:8px}
+/* типы задач: срочное — двойной чертой (сказуемое), обычное — волной */
+html[data-theme] .mn-task.hot .mn-kind{text-decoration:underline double;text-underline-offset:3px}
+html[data-theme] .mn-task.info .mn-kind{text-decoration:underline wavy rgba(58,109,240,.7);text-underline-offset:3px;text-decoration-thickness:1px}
+/* ссылки: при наведении — волнистая черта */
+html[data-theme] .main a:hover,html[data-theme] .sg a:hover,html[data-theme] .sg-ln:hover{text-decoration:underline wavy;text-underline-offset:4px;text-decoration-thickness:1.5px}
+/* сегодняшний день «обведён от руки» */
+html[data-theme] .mg-cell.today{box-shadow:none;background:rgba(255,74,28,.04)}
+html[data-theme] .mg-cell.today .mg-num>*:first-child{border-radius:58% 42% 55% 45% / 48% 56% 44% 52%;background:transparent;color:inherit;border:2px solid #ff4a1c;min-width:28px;height:28px}
+/* номера шагов — кружки */
+.sg-steps .sg-sn1{border-radius:58% 42% 55% 45% / 48% 56% 44% 52%}
+/* активный пункт меню — «подлежащее»: подпись с одной чертой */
+html[data-theme] .nav-btn.active span:last-child,html[data-theme] .nav-btn[aria-current="page"] span:last-child{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px;text-decoration-color:#ff4a1c}
+/* волна под заголовком не двигает вёрстку */
+html[data-theme] #view h1:not(.sg-h),html[data-theme] .sg-h{position:relative}
+html[data-theme] #view h1:not(.sg-h)::after,html[data-theme] .sg-h::after{position:absolute;left:0;bottom:-12px;margin:0!important}
+html[data-theme] .sg-wrap:has(.sg-steps) .sg-h{margin-bottom:18px!important}
+html[data-theme] .sg-h::after{display:none}
+html[data-theme] .sg-wrap:has(.sg-steps) .sg-h::after{display:block}
+/* итог: волна — это подчёркивание самого заголовка (не накладывается на подзаголовок) */
+html[data-theme] #view h1:not(.sg-h)::after{display:none}
+html[data-theme] #view h1:not(.sg-h){text-decoration:underline wavy rgba(255,74,28,.85);text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-skip-ink:none}
+html[data-theme] #view h1:not(.sg-h){margin-bottom:10px}
