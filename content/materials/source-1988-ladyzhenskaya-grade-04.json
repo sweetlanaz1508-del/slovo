@@ -1923,5 +1923,13 @@
       "turn811258view1",
       "turn811258view2"
     ]
+  },
+  "curriculumAlignment": {
+    "mappingFile": "content/curriculum/source-maps/source-1988-ladyzhenskaya-grade-04.json",
+    "targetGrades": [
+      4
+    ],
+    "mappingCount": 16,
+    "principle": "Современный план SLOVO для 4 класса определяет расположение материала; историческое оглавление используется как источник и навигационный локатор, а не отдельная параллельная программа."
   }
 }
