@@ -1,0 +1,813 @@
+{
+  "schemaVersion": 1,
+  "recordType": "textbook-structure-index",
+  "id": "ladyzhenskaya-baranov-grigoryan-russian-grade-4-1988",
+  "language": "ru",
+  "subject": "russian",
+  "grade": 4,
+  "source": {
+    "title": "Русский язык: учебник для 4 класса средней школы",
+    "authors": [
+      "Т. А. Ладыженская",
+      "М. Т. Баранов",
+      "Л. Т. Григорян",
+      "И. И. Кулибаба",
+      "Л. Я. Тростенцова"
+    ],
+    "scientificEditor": "Н. М. Шанский",
+    "edition": "18-е издание, переработанное",
+    "publisher": "Просвещение",
+    "publicationPlace": "Москва",
+    "publicationYear": 1988,
+    "pages": 318,
+    "isbn": "5-09-000311-4",
+    "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/04 класс/1988_Ладыженская и др_Русский язык_4 класс_18-е издание.djvu",
+    "onlineCopy": "https://ru.djvu.online/file/K7xOKC7u8ep7B",
+    "bibliographicVerification": "title-page-and-catalogue-entry"
+  },
+  "transfer": {
+    "status": "structure-indexed-only",
+    "scope": "Полная структура книги по оглавлению; тексты параграфов и задания не перепечатывались.",
+    "rightsStatus": "unknown",
+    "rightsBasis": "",
+    "publishableVerbatimText": false,
+    "note": "Публичный GitHub-репозиторий не является местом для полной перепечатки книги или массового переноса её упражнений без подтверждённого разрешения правообладателя. Для содержательного наполнения нужны подтверждённые права/лицензия либо отдельный законно распространяемый источник.",
+    "exerciseInventory": "В учебнике присутствуют упражнения и задания; их количество и полный состав пока не инвентаризированы. Тексты упражнений не перенесены.",
+    "generatedExercises": false,
+    "inventedRules": false
+  },
+  "structure": {
+    "contentsSource": "Оглавление печатных страниц 3–6 в доступной цифровой копии.",
+    "printedPageNumbering": true,
+    "sections": [
+      {
+        "number": 1,
+        "title": "Состав слова",
+        "page": 13,
+        "domain": "morphology"
+      },
+      {
+        "number": 2,
+        "title": "Правописание безударных гласных в корне слова",
+        "page": 15,
+        "domain": "orthography"
+      },
+      {
+        "number": 3,
+        "title": "Правописание согласных в корне слова",
+        "page": 18,
+        "domain": "orthography"
+      },
+      {
+        "number": 4,
+        "title": "Буквы и, у, а после шипящих",
+        "page": null,
+        "domain": "orthography"
+      },
+      {
+        "number": 5,
+        "title": "Разделительные ъ и ь",
+        "page": 23,
+        "domain": "orthography"
+      },
+      {
+        "number": 6,
+        "title": "Раздельное написание предлогов",
+        "page": 24,
+        "domain": "orthography"
+      },
+      {
+        "number": 7,
+        "title": "Текст",
+        "page": 26,
+        "domain": "speech_development"
+      },
+      {
+        "number": 8,
+        "title": "Части речи",
+        "page": 28,
+        "domain": "morphology"
+      },
+      {
+        "number": 9,
+        "title": "Глагол",
+        "page": 31,
+        "domain": "morphology"
+      },
+      {
+        "number": 10,
+        "title": "-тся и -ться в глаголах",
+        "page": 32,
+        "domain": "orthography"
+      },
+      {
+        "number": 11,
+        "title": "Личные окончания глаголов",
+        "page": 34,
+        "domain": "morphology"
+      },
+      {
+        "number": 12,
+        "title": "Имя существительное",
+        "page": 36,
+        "domain": "morphology"
+      },
+      {
+        "number": 13,
+        "title": "Тема текста",
+        "page": 39,
+        "domain": "speech_development"
+      },
+      {
+        "number": 14,
+        "title": "Имя прилагательное",
+        "page": 40,
+        "domain": "morphology"
+      },
+      {
+        "number": 15,
+        "title": "Местоимения",
+        "page": 43,
+        "domain": "morphology"
+      },
+      {
+        "number": 16,
+        "title": "Стили речи",
+        "page": 44,
+        "domain": "speech_development"
+      },
+      {
+        "number": 17,
+        "title": "Словосочетание",
+        "page": 47,
+        "domain": "syntax"
+      },
+      {
+        "number": 18,
+        "title": "Основная мысль текста",
+        "page": 52,
+        "domain": "speech_development"
+      },
+      {
+        "number": 19,
+        "title": "Разбор словосочетания",
+        "page": 53,
+        "domain": "syntax"
+      },
+      {
+        "number": 20,
+        "title": "Предложение",
+        "page": 54,
+        "domain": "syntax"
+      },
+      {
+        "number": 21,
+        "title": "Виды предложений по цели высказывания",
+        "page": 58,
+        "domain": "syntax"
+      },
+      {
+        "number": 22,
+        "title": "Восклицательные предложения",
+        "page": 62,
+        "domain": "syntax"
+      },
+      {
+        "number": 23,
+        "title": "Члены предложения",
+        "page": 64,
+        "domain": "syntax"
+      },
+      {
+        "number": 24,
+        "title": "Главные члены предложения. Подлежащее",
+        "page": 65,
+        "domain": "syntax"
+      },
+      {
+        "number": 25,
+        "title": "Сказуемое",
+        "page": 66,
+        "domain": "syntax"
+      },
+      {
+        "number": 26,
+        "title": "Нераспространённые и распространённые предложения",
+        "page": 68,
+        "domain": "syntax"
+      },
+      {
+        "number": 27,
+        "title": "Второстепенные члены предложения",
+        "page": 70,
+        "domain": "syntax"
+      },
+      {
+        "number": 28,
+        "title": "Дополнение",
+        "page": 71,
+        "domain": "syntax"
+      },
+      {
+        "number": 29,
+        "title": "Определение",
+        "page": 73,
+        "domain": "syntax"
+      },
+      {
+        "number": 30,
+        "title": "Обстоятельство",
+        "page": 75,
+        "domain": "syntax"
+      },
+      {
+        "number": 31,
+        "title": "Предложения с однородными членами",
+        "page": 78,
+        "domain": "syntax"
+      },
+      {
+        "number": 32,
+        "title": "Знаки препинания в предложениях с однородными членами",
+        "page": 80,
+        "domain": "punctuation"
+      },
+      {
+        "number": 33,
+        "title": "Предложения с обращениями",
+        "page": 84,
+        "domain": "punctuation"
+      },
+      {
+        "number": 34,
+        "title": "Письмо",
+        "page": 87,
+        "domain": "speech_development"
+      },
+      {
+        "number": 35,
+        "title": "Разбор простого предложения",
+        "page": 88,
+        "domain": "syntax"
+      },
+      {
+        "number": 36,
+        "title": "Простые и сложные предложения",
+        "page": 90,
+        "domain": "syntax"
+      },
+      {
+        "number": 37,
+        "title": "Разбор сложного предложения",
+        "page": 91,
+        "domain": "syntax"
+      },
+      {
+        "number": 38,
+        "title": "Прямая речь",
+        "page": 96,
+        "domain": "punctuation"
+      },
+      {
+        "number": 39,
+        "title": "Диалог",
+        "page": 100,
+        "domain": "speech_development"
+      },
+      {
+        "number": 40,
+        "title": "Гласные звуки",
+        "page": 107,
+        "domain": "phonetics"
+      },
+      {
+        "number": 41,
+        "title": "Согласные звуки",
+        "page": 109,
+        "domain": "phonetics"
+      },
+      {
+        "number": 42,
+        "title": "Согласные твёрдые и мягкие",
+        "page": 111,
+        "domain": "phonetics"
+      },
+      {
+        "number": 43,
+        "title": "Повествование",
+        "page": 112,
+        "domain": "speech_development"
+      },
+      {
+        "number": 44,
+        "title": "Согласные звонкие и глухие",
+        "page": 114,
+        "domain": "phonetics"
+      },
+      {
+        "number": 45,
+        "title": "Алфавит",
+        "page": 115,
+        "domain": "graphics"
+      },
+      {
+        "number": 46,
+        "title": "Обозначение звонких и глухих согласных на письме",
+        "page": 119,
+        "domain": "orthography"
+      },
+      {
+        "number": 47,
+        "title": "Описание предмета",
+        "page": 120,
+        "domain": "speech_development"
+      },
+      {
+        "number": 48,
+        "title": "Обозначение мягкости согласных с помощью ь",
+        "page": 122,
+        "domain": "orthography"
+      },
+      {
+        "number": 49,
+        "title": "Двойная роль букв е, ё, ю, я",
+        "page": 125,
+        "domain": "graphics"
+      },
+      {
+        "number": 50,
+        "title": "Слог. Ударные и безударные гласные",
+        "page": 127,
+        "domain": "phonetics"
+      },
+      {
+        "number": 51,
+        "title": "Фонетический разбор слова",
+        "page": 128,
+        "domain": "phonetics"
+      },
+      {
+        "number": 52,
+        "title": "Слово и его лексическое значение",
+        "page": 132,
+        "domain": "vocabulary"
+      },
+      {
+        "number": 53,
+        "title": "Однозначные и многозначные слова",
+        "page": 135,
+        "domain": "vocabulary"
+      },
+      {
+        "number": 54,
+        "title": "Прямое и переносное значения слов",
+        "page": 139,
+        "domain": "vocabulary"
+      },
+      {
+        "number": 55,
+        "title": "Омонимы",
+        "page": 141,
+        "domain": "vocabulary"
+      },
+      {
+        "number": 56,
+        "title": "Синонимы",
+        "page": 143,
+        "domain": "vocabulary"
+      },
+      {
+        "number": 57,
+        "title": "Антонимы",
+        "page": 147,
+        "domain": "vocabulary"
+      },
+      {
+        "number": 58,
+        "title": "Однокоренные слова и формы одного и того же слова",
+        "page": 151,
+        "domain": "word_formation"
+      },
+      {
+        "number": 59,
+        "title": "Окончание",
+        "page": 153,
+        "domain": "word_formation"
+      },
+      {
+        "number": 60,
+        "title": "Основа слова",
+        "page": 155,
+        "domain": "word_formation"
+      },
+      {
+        "number": 61,
+        "title": "Корень слова",
+        "page": 156,
+        "domain": "word_formation"
+      },
+      {
+        "number": 62,
+        "title": "Рассуждение в повествовании",
+        "page": 158,
+        "domain": "speech_development"
+      },
+      {
+        "number": 63,
+        "title": "Суффикс",
+        "page": 159,
+        "domain": "word_formation"
+      },
+      {
+        "number": 64,
+        "title": "Приставка",
+        "page": 163,
+        "domain": "word_formation"
+      },
+      {
+        "number": 65,
+        "title": "Чередование звуков",
+        "page": 166,
+        "domain": "word_formation"
+      },
+      {
+        "number": 66,
+        "title": "Беглые гласные",
+        "page": 167,
+        "domain": "word_formation"
+      },
+      {
+        "number": 67,
+        "title": "Разбор слова по составу",
+        "page": 169,
+        "domain": "word_formation"
+      },
+      {
+        "number": 68,
+        "title": "Правописание гласных и согласных в приставках",
+        "page": 170,
+        "domain": "orthography"
+      },
+      {
+        "number": 69,
+        "title": "Буквы з и с на конце приставок",
+        "page": 171,
+        "domain": "orthography"
+      },
+      {
+        "number": 70,
+        "title": "Рассуждение",
+        "page": 174,
+        "domain": "speech_development"
+      },
+      {
+        "number": 71,
+        "title": "Буквы о — а в корне -лаг- / -лож-",
+        "page": 175,
+        "domain": "orthography"
+      },
+      {
+        "number": 72,
+        "title": "Буквы о — а в корне -раст- / -рос-",
+        "page": 176,
+        "domain": "orthography"
+      },
+      {
+        "number": 73,
+        "title": "Буквы ё — о после шипящих в корне",
+        "page": 178,
+        "domain": "orthography"
+      },
+      {
+        "number": 74,
+        "title": "Буквы ы — и после ц",
+        "page": 180,
+        "domain": "orthography"
+      },
+      {
+        "number": 75,
+        "title": "Самостоятельные и служебные части речи",
+        "page": 185,
+        "domain": "morphology"
+      },
+      {
+        "number": 76,
+        "title": "Имя существительное как часть речи",
+        "page": 188,
+        "domain": "morphology"
+      },
+      {
+        "number": 77,
+        "title": "Доказательства в рассуждении",
+        "page": 192,
+        "domain": "speech_development"
+      },
+      {
+        "number": 78,
+        "title": "Имена существительные одушевлённые и неодушевлённые",
+        "page": 194,
+        "domain": "morphology"
+      },
+      {
+        "number": 79,
+        "title": "Имена существительные собственные и нарицательные",
+        "page": 195,
+        "domain": "morphology"
+      },
+      {
+        "number": 80,
+        "title": "Морфологический разбор имени существительного",
+        "page": 201,
+        "domain": "morphology"
+      },
+      {
+        "number": 81,
+        "title": "Род имён существительных",
+        "page": 202,
+        "domain": "morphology"
+      },
+      {
+        "number": 82,
+        "title": "Имена существительные, которые имеют форму только множественного числа",
+        "page": 204,
+        "domain": "morphology"
+      },
+      {
+        "number": 83,
+        "title": "Имена существительные, которые имеют форму только единственного числа",
+        "page": 206,
+        "domain": "morphology"
+      },
+      {
+        "number": 84,
+        "title": "Три склонения имён существительных",
+        "page": 208,
+        "domain": "morphology"
+      },
+      {
+        "number": 85,
+        "title": "Падеж имён существительных",
+        "page": 208,
+        "domain": "morphology"
+      },
+      {
+        "number": 86,
+        "title": "Правописание гласных в падежных окончаниях существительных в единственном числе",
+        "page": 212,
+        "domain": "orthography"
+      },
+      {
+        "number": 87,
+        "title": "Множественное число имён существительных",
+        "page": 218,
+        "domain": "morphology"
+      },
+      {
+        "number": 88,
+        "title": "Правописание о / е после шипящих и ц в окончаниях существительных",
+        "page": 222,
+        "domain": "orthography"
+      },
+      {
+        "number": 89,
+        "title": "Имя прилагательное как часть речи",
+        "page": 226,
+        "domain": "morphology"
+      },
+      {
+        "number": 90,
+        "title": "Правописание гласных в падежных окончаниях прилагательных",
+        "page": 231,
+        "domain": "orthography"
+      },
+      {
+        "number": 91,
+        "title": "Описание животного",
+        "page": 236,
+        "domain": "speech_development"
+      },
+      {
+        "number": 92,
+        "title": "Прилагательные полные и краткие",
+        "page": 237,
+        "domain": "morphology"
+      },
+      {
+        "number": 93,
+        "title": "Морфологический разбор имени прилагательного",
+        "page": 240,
+        "domain": "morphology"
+      },
+      {
+        "number": 94,
+        "title": "Глагол как часть речи",
+        "page": 244,
+        "domain": "morphology"
+      },
+      {
+        "number": 95,
+        "title": "Не с глаголами",
+        "page": 246,
+        "domain": "orthography"
+      },
+      {
+        "number": 96,
+        "title": "Рассказ",
+        "page": 248,
+        "domain": "speech_development"
+      },
+      {
+        "number": 97,
+        "title": "Неопределённая форма глагола",
+        "page": 250,
+        "domain": "morphology"
+      },
+      {
+        "number": 98,
+        "title": "Правописание -тся и -ться в глаголах",
+        "page": 254,
+        "domain": "orthography"
+      },
+      {
+        "number": 99,
+        "title": "Виды глагола",
+        "page": 257,
+        "domain": "morphology"
+      },
+      {
+        "number": 100,
+        "title": "Видовые пары",
+        "page": 259,
+        "domain": "morphology"
+      },
+      {
+        "number": 101,
+        "title": "Буквы е — и в корнях с чередованием",
+        "page": 261,
+        "domain": "orthography"
+      },
+      {
+        "number": 102,
+        "title": "Невыдуманный рассказ",
+        "page": 264,
+        "domain": "speech_development"
+      },
+      {
+        "number": 103,
+        "title": "Время глагола",
+        "page": 265,
+        "domain": "morphology"
+      },
+      {
+        "number": 104,
+        "title": "Прошедшее время",
+        "page": 266,
+        "domain": "morphology"
+      },
+      {
+        "number": 105,
+        "title": "Настоящее время",
+        "page": 268,
+        "domain": "morphology"
+      },
+      {
+        "number": 106,
+        "title": "Будущее время",
+        "page": 269,
+        "domain": "morphology"
+      },
+      {
+        "number": 107,
+        "title": "Спряжение глаголов",
+        "page": 272,
+        "domain": "morphology"
+      },
+      {
+        "number": 108,
+        "title": "Как определить спряжение глагола с безударным личным окончанием",
+        "page": 272,
+        "domain": "morphology"
+      },
+      {
+        "number": 109,
+        "title": "Морфологический разбор глагола",
+        "page": 279,
+        "domain": "morphology"
+      },
+      {
+        "number": 110,
+        "title": "Правописание мягкого знака в глаголах во 2-м лице единственного числа",
+        "page": 281,
+        "domain": "orthography"
+      },
+      {
+        "number": 111,
+        "title": "Употребление времён",
+        "page": 283,
+        "domain": "morphology"
+      },
+      {
+        "number": 112,
+        "title": "Разделы науки о языке",
+        "page": 290,
+        "domain": "revision"
+      },
+      {
+        "number": 113,
+        "title": "Орфограммы в приставках и в корнях слов",
+        "page": 294,
+        "domain": "revision"
+      },
+      {
+        "number": 114,
+        "title": "Орфограммы в окончаниях слов",
+        "page": 296,
+        "domain": "revision"
+      },
+      {
+        "number": 115,
+        "title": "Употребление букв ъ и ь. Раздельные написания",
+        "page": 298,
+        "domain": "revision"
+      },
+      {
+        "number": 116,
+        "title": "Знаки препинания в простом и сложном предложении",
+        "page": 299,
+        "domain": "revision"
+      }
+    ],
+    "endMatter": [
+      {
+        "title": "О русском языке",
+        "page": 302
+      },
+      {
+        "title": "Приложения",
+        "page": 305
+      },
+      {
+        "title": "Толковый словарь",
+        "page": 305
+      },
+      {
+        "title": "Пиши правильно",
+        "page": 312
+      },
+      {
+        "title": "Произноси правильно",
+        "page": 313
+      },
+      {
+        "title": "Памятки",
+        "page": 315
+      },
+      {
+        "title": "Алфавитный указатель",
+        "page": 317
+      }
+    ],
+    "editorialNotes": [
+      "В OCR оглавления имеются ошибки распознавания номеров и отдельных слов. Нумерация §46, §94 и §96 восстановлена по последовательности и расположению; проверить по сканам соответствующих страниц при детальном переносе.",
+      "Для §4 страница в доступном OCR-оглавлении не читается; номер страницы оставлен null, не восстановлен догадкой.",
+      "Разделы о развитии связной речи отмечены в оглавлении специальной меткой «Р»; отдельные упражнения и их номера пока не извлекались."
+    ]
+  },
+  "textbookMarkers": [
+    {
+      "marker": "Р",
+      "meaning": "Специальные упражнения по развитию связной речи"
+    },
+    {
+      "marker": "О",
+      "meaning": "Задания на повторение и дополнительные задания"
+    },
+    {
+      "marker": "*",
+      "meaning": "Задания повышенной трудности"
+    },
+    {
+      "marker": "phonetic-analysis",
+      "meaning": "Значок у слова: выполнить фонетический разбор"
+    },
+    {
+      "marker": "word-composition-analysis",
+      "meaning": "Значок у слова: разобрать слово по составу"
+    },
+    {
+      "marker": "morphological-analysis",
+      "meaning": "Значок у слова: выполнить морфологический разбор"
+    },
+    {
+      "marker": "sentence-analysis",
+      "meaning": "Значок у предложения: выполнить синтаксический разбор"
+    }
+  ],
+  "provenance": {
+    "sourceOutlineUrl": "https://ru.djvu.online/file/K7xOKC7u8ep7B",
+    "checkedOn": "2026-12-03",
+    "outlinePages": "printed pages 3–6",
+    "textExtraction": "The accessible web copy provides OCR text for the contents pages. The Dropbox source file is 25,923,837 bytes, above the connected text-extraction limit of 5 MiB.",
+    "contentStatus": "TOC indexed; chapter text and exercise pages not transferred."
+  }
+}
