@@ -121,13 +121,13 @@ export function studentTopic(studentId, key) {
 }
 
 const BADGES = [
-  { id: 'first-lesson', title: 'Первое занятие', test: (m) => m.lessons >= 1, hint: 'Проведите первое занятие' },
-  { id: 'five-lessons', title: 'Пять занятий', test: (m) => m.lessons >= 5, hint: 'Проведите пять занятий' },
-  { id: 'first-task', title: 'Первое проверенное задание', test: (m) => m.checked >= 1, hint: 'Сдайте задание и получите проверку' },
-  { id: 'five-tasks', title: 'Пять проверенных заданий', test: (m) => m.checked >= 5, hint: 'Получите проверку пяти заданий' },
-  { id: 'first-sure', title: 'Первое уверенное умение', test: (m) => m.sure >= 1, hint: 'Доведите одно умение до уверенного' },
-  { id: 'first-topic', title: 'Первая освоенная тема', test: (m) => m.topicsDone >= 1, hint: 'Освойте одну тему целиком' },
-  { id: 'five-topics', title: 'Пять освоенных тем', test: (m) => m.topicsDone >= 5, hint: 'Освойте пять тем' },
+  { id: 'first-lesson', title: 'Первое занятие', test: (m) => m.lessons >= 1, hint: 'Проведи первое занятие' },
+  { id: 'five-lessons', title: 'Пять занятий', test: (m) => m.lessons >= 5, hint: 'Проведи пять занятий' },
+  { id: 'first-task', title: 'Первое проверенное задание', test: (m) => m.checked >= 1, hint: 'Сдай задание и получите проверку' },
+  { id: 'five-tasks', title: 'Пять проверенных заданий', test: (m) => m.checked >= 5, hint: 'Получи проверку пяти заданий' },
+  { id: 'first-sure', title: 'Первое уверенное умение', test: (m) => m.sure >= 1, hint: 'Доведи одно умение до уверенного' },
+  { id: 'first-topic', title: 'Первая освоенная тема', test: (m) => m.topicsDone >= 1, hint: 'Освой одну тему целиком' },
+  { id: 'five-topics', title: 'Пять освоенных тем', test: (m) => m.topicsDone >= 5, hint: 'Освой пять тем' },
 ];
 
 export function studentProgress(studentId) {
@@ -164,7 +164,7 @@ export function studentProgress(studentId) {
     lessons, checked,
     badges,
     recent,
-    note: 'Это ваш личный путь. Здесь нет оценок и сравнения с другими учениками.',
+    note: 'Это твой личный путь. Здесь нет оценок и сравнения с другими учениками.',
   };
 }
 

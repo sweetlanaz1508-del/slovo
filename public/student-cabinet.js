@@ -1,3 +1,4 @@
+import { empty as mcEmpty } from './student-mascot.js';
 // Кабинет ученика: «Мои темы», страница темы, прогресс, оформление.
 // Без процентов, без сравнения с другими учениками, без школьных оценок.
 
@@ -16,12 +17,12 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
     const chips = [['all', 'Все', d.items.length], ['learning', 'Изучаем сейчас', d.counts.learning], ['review', 'Повторить', d.counts.review], ['todo', 'Впереди', d.counts.todo], ['done', 'Освоено', d.counts.done]];
     const list = d.items.filter((i) => filter === 'all' || i.status === filter);
     body.innerHTML = `
-      <section class="w-hello"><h1>Моя дорога</h1><p>${esc(d.subject)}, ${d.grade} класс. Каждая остановка — тема. Нажмите на любую, чтобы открыть её.</p></section>
+      <section class="w-hello"><h1>Моя дорога</h1><p>${esc(d.subject)}, ${d.grade} класс. Каждая остановка — тема. Нажми на любую, чтобы открыть её.</p></section>
       <div class="w-chips" role="group" aria-label="Показать темы">${chips.map(([k, t, n]) => `<button type="button" class="w-chip ${filter === k ? 'on' : ''}" data-f="${k}" aria-pressed="${filter === k}">${t} <b>${n}</b></button>`).join('')}</div>
       ${d.items.length ? d.sections.map((sec, si) => {
         const items = list.filter((i) => i.section === sec);
         return items.length ? `<section class="isle isle-${si % 5}"><h2>${esc(sec)}</h2><div class="road">${items.map((i) => `<button type="button" class="stop st-${i.status}" data-topic="${i.key}"><span class="stop-dot" aria-hidden="true">${STOP_ICON[i.status] || '○'}</span><span class="stop-name">${esc(i.name)}</span><span class="stop-st">${(STATUS_PILL[i.status] || STATUS_PILL.todo)[0]}</span></button>`).join('')}</div></section>` : '';
-      }).join('') || '<div class="sheet"><p class="small">В этой группе тем пока нет.</p></div>' : '<div class="sheet"><p class="small">Дорога появится, когда преподаватель откроет карту тем для вашего класса.</p></div>'}`;
+      }).join('') || `<div class="sheet">${mcEmpty('В этой группе пока пусто','Выбери другую вкладку выше.')}</div>` : `<div class="sheet">${mcEmpty('Твоя дорога скоро появится','Как только преподаватель откроет карту тем для твоего класса, здесь будут остановки.', 'sleep')}</div>`}`;
     body.querySelectorAll('[data-f]').forEach((b) => { b.onclick = () => { state.topicFilter = b.dataset.f; paintTopics(body); }; });
     body.querySelectorAll('[data-topic]').forEach((b) => { b.onclick = () => { state.topicKey = b.dataset.topic; paintTopics(body); window.scrollTo(0, 0); }; });
   }
@@ -56,7 +57,7 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
   /* ---------- Прогресс ---------- */
   const starCount = (p) => (p.lessons || 0) + (p.checked || 0);
   async function paintProgress(body) {
-    body.innerHTML = '<div class="sheet"><p class="small">Считаем ваш путь…</p></div>';
+    body.innerHTML = '<div class="sheet"><p class="small">Считаем твой путь…</p></div>';
     let p;
     try { p = await api('/api/student/progress'); } catch (e) { body.innerHTML = `<div class="sheet"><p class="small">${esc(e.message)}</p></div>`; return; }
     const groups = [['sure', 'Делаю уверенно', 'ok'], ['hint', 'Получается с подсказкой', 'warn'], ['gap', 'Пока осваиваю', 'danger']];
@@ -73,7 +74,7 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
         <div class="badges stickers">${p.badges.map((b, i) => `<div class="badge ${b.earned ? 'on' : ''}" style="--tilt:${(i % 5 - 2) * 2}deg"><span aria-hidden="true">${b.earned ? '★' : '☆'}</span><b>${esc(b.title)}</b><small>${b.earned ? 'получено' : esc(b.hint)}</small></div>`).join('')}</div>
       </div>
       <div class="sheet"><h2>Мои умения</h2>
-        ${p.skills.length ? groups.map(([k, t, c]) => { const items = p.skills.filter((s) => s.level === k); return items.length ? `<div class="ai-label" style="margin-top:10px">${t}</div><div class="bubbles">${items.map((s) => `<span class="bubble ${c}">${esc(s.name)}</span>`).join('')}</div>` : ''; }).join('') : '<p class="small" style="margin:0">Умения появятся здесь после первых заданий и занятий.</p>'}
+        ${p.skills.length ? groups.map(([k, t, c]) => { const items = p.skills.filter((s) => s.level === k); return items.length ? `<div class="ai-label" style="margin-top:10px">${t}</div><div class="bubbles">${items.map((s) => `<span class="bubble ${c}">${esc(s.name)}</span>`).join('')}</div>` : ''; }).join('') : mcEmpty('Здесь появятся твои умения','После первых занятий и заданий я покажу, что у тебя уже получается.')}
       </div>
       ${p.recent.length ? `<div class="sheet"><h2>Недавно проверено</h2><div class="list">${p.recent.map((r) => `<div class="row"><div class="row-main"><div class="row-title">${esc(r.title)}</div><div class="row-sub">${esc(fmtDate(r.at))}</div></div></div>`).join('')}</div></div>` : ''}`;
   }
@@ -87,7 +88,7 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
     try {
       const d = await api('/api/student/topics');
       const cur = d.items.find((i) => i.status === 'learning') || d.items.find((i) => i.status === 'review') || d.items.find((i) => i.status === 'todo');
-      if (!d.items.length) { box.innerHTML = '<small>Дорога появится, когда преподаватель откроет карту тем.</small>'; return; }
+      if (!d.items.length) { box.innerHTML = `<div class="tr-empty">${mcEmpty('Дорога скоро появится','Преподаватель откроет карту тем.', 'sleep')}</div>`; return; }
       box.innerHTML = `<div class="tr-dots">${d.items.slice(0, 12).map((i) => `<i class="st-${i.status}"></i>`).join('')}</div>${cur ? `<div class="tr-now"><small>${cur.status === 'review' ? 'Пора повторить' : cur.status === 'learning' ? 'Изучаем сейчас' : 'Дальше'}</small><b>${esc(cur.name)}</b></div>` : '<div class="tr-now"><b>Все темы пройдены 🎉</b></div>'}`;
     } catch { box.innerHTML = ''; }
   }
@@ -111,7 +112,7 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
     const p = state.prefs || { theme: 'auto', wallpaper: 'plain' };
     body.innerHTML = `
       <div class="sheet"><h3 style="margin-top:0">Оформление</h3>
-        <p class="small" style="margin:0 0 12px">Выберите, как выглядит ваш кабинет. Выбор сохраняется в вашем аккаунте и будет на любом устройстве.</p>
+        <p class="small" style="margin:0 0 12px">Выбери, как выглядит твой кабинет. Выбор сохраняется в твоём аккаунте и будет на любом устройстве.</p>
         <div class="ai-label">Тема</div>
         <div class="topic-chips" role="radiogroup" aria-label="Тема оформления">${Object.entries(THEMES).map(([k, t]) => `<button type="button" role="radio" aria-checked="${p.theme === k}" class="topic-chip ${p.theme === k ? 'on' : ''}" data-theme-pick="${k}">${t}</button>`).join('')}</div>
         <div class="ai-label" style="margin-top:14px">Обои</div>

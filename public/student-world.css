@@ -226,3 +226,12 @@ html[data-scheme="dark"] .sheet .row,html[data-scheme="dark"] .sheet .card,html[
 .w-hello h1::after,.ss-bar h2::after{position:absolute;left:0;bottom:-12px;margin:0}
 .ss-bar{margin-bottom:22px}
 .w-hello h1::after{display:none}
+/* ---- талисман и пустые состояния ---- */
+.mc{width:84px;height:auto;flex:none;filter:drop-shadow(0 8px 14px rgba(80,70,160,.25));animation:mcb 4.5s ease-in-out infinite}
+@keyframes mcb{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-4px) rotate(1.5deg)}}
+@media (prefers-reduced-motion:reduce){.mc{animation:none}}
+.mc-empty{display:flex;align-items:center;gap:18px;padding:8px 4px}
+.mc-empty b{display:block;font-size:1.1rem;margin-bottom:4px}.mc-empty p{margin:0;color:var(--sub);line-height:1.45}
+@media (max-width:520px){.mc{width:64px}.mc-empty{gap:12px}}
+.tr-empty .mc{width:56px}.tr-empty .mc-empty b{font-size:1rem}
+.t-lab{text-transform:none;letter-spacing:0;font-size:14px}

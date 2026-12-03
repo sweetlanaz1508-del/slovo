@@ -2,6 +2,7 @@
 
 import { lessonTimer } from './lesson-timer.js';
 import { createStudentCabinet } from './student-cabinet.js';
+import { empty as mcEmpty } from './student-mascot.js';
 
 const app = document.getElementById('app');
 
@@ -148,7 +149,7 @@ function paintSetup(invite, error = '') {
     <div class="login-body">
       <div class="login-card">
         <h1>Придумайте вход</h1>
-        <p class="small">Это ваши личные логин и пароль. Никому их не передавайте.</p>
+        <p class="small">Это твои личные логин и пароль. Никому их не передавай.</p>
         <div class="field">
           <label>Логин</label>
           <input class="input" id="su-login" autocapitalize="none" autocomplete="username" placeholder="латиница, цифры, точка" />
@@ -306,7 +307,7 @@ function paintHome(body) {
       <button class="t t-home" data-go="tasks" type="button">
         <span class="t-lab">Домашняя работа</span>
         ${open.length ? `<div class="t-num">${open.length}</div><ul class="t-list">${open.slice(0, 3).map((a) => `<li>${esc(a.title)}<small class="${deadlineClass(a.dueAt)}">${a.dueAt ? 'до ' + esc(fmtDateTime(a.dueAt)) : 'без срока'}</small></li>`).join('')}</ul>`
-          : '<div class="t-empty"><span class="t-big">🎉</span>Всё сделано. Отдыхайте!</div>'}
+          : '<div class="t-empty"><span class="t-big">🎉</span>Всё сделано. Отдыхай!</div>'}
       </button>
       <button class="t t-road" data-go="topics" type="button"><span class="t-lab">Моя дорога</span><div id="hm-road" class="t-road"><small>Загружаем…</small></div></button>
       <button class="t t-stars" data-go="progress" type="button"><span class="t-lab">Мои звёзды</span><div id="hm-stars" class="t-stars-in"><small>Считаем…</small></div></button>
@@ -360,6 +361,7 @@ function paintTasks(body) {
   const done = o.assignments.filter((a) => a.status === 'submitted' || a.status === 'checked');
 
   body.innerHTML = `
+    <section class="w-hello"><h1>Домашняя работа</h1><p>Здесь всё, что нужно сделать, и то, что ты уже сдал.</p></section>
     <div class="sheet">
       <h3>К выполнению</h3>
       <div id="tk-open"></div>
@@ -382,7 +384,7 @@ function paintTasks(body) {
           </div>`,
         )
         .join('')}</div>`
-    : '<div class="small">Новых заданий нет.</div>';
+    : mcEmpty('Заданий пока нет','Можно отдохнуть. Когда преподаватель что-то задаст, оно появится здесь.', 'sleep');
 
   const doneBox = body.querySelector('#tk-done');
   doneBox.innerHTML = done.length
@@ -397,7 +399,7 @@ function paintTasks(body) {
           </div>`,
         )
         .join('')}</div>`
-    : '<div class="small">Пока ничего не сдано.</div>';
+    : mcEmpty('Здесь будут твои работы','Сдай первое задание — и оно окажется в этом списке.');
 
   body.querySelectorAll('[data-open]').forEach((el) => {
     el.onclick = () => {
