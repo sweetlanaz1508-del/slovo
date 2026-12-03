@@ -39,9 +39,10 @@
       ],
       "exerciseRange": [
         1,
-        3
+        41
       ],
-      "note": "Вводные упражнения о богатстве русского языка, назначении языка и выразительных возможностях."
+      "note": "Вводные упражнения о богатстве русского языка, назначении языка и выразительных возможностях.",
+      "exerciseRangeConfidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42"
     },
     {
       "targetGrade": 5,
@@ -74,7 +75,12 @@
         4,
         18
       ],
-      "note": "Повторение звуков, частей слова, морфологических признаков, орфограмм, синтаксиса и пунктуации. Не считать самостоятельным новым покрытием всех единиц."
+      "note": "Повторение звуков, частей слова, морфологических признаков, орфограмм, синтаксиса и пунктуации. Не считать самостоятельным новым покрытием всех единиц.",
+      "exerciseRange": [
+        1,
+        41
+      ],
+      "exerciseRangeConfidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42"
     },
     {
       "targetGrade": 5,
@@ -94,7 +100,12 @@
         19,
         37
       ],
-      "note": "Подтверждены лексическое значение, многозначность, синонимы, антонимы, омонимы, фразеологизмы, диалектные, профессиональные, заимствованные, устаревшие и новые слова. Паронимы отдельно не подтверждены."
+      "note": "Подтверждены лексическое значение, многозначность, синонимы, антонимы, омонимы, фразеологизмы, диалектные, профессиональные, заимствованные, устаревшие и новые слова. Паронимы отдельно не подтверждены.",
+      "exerciseRange": [
+        42,
+        82
+      ],
+      "exerciseRangeConfidence": "first exercise #42 at p19; last exercise #82 before word-formation section p38"
     },
     {
       "targetGrade": 5,
@@ -121,7 +132,12 @@
         15,
         26
       ],
-      "note": "Морфемы, производящая основа, способы образования слов, сложные слова, приставки и орфограммы корней/приставок."
+      "note": "Морфемы, производящая основа, способы образования слов, сложные слова, приставки и орфограммы корней/приставок.",
+      "exerciseRange": [
+        83,
+        166
+      ],
+      "exerciseRangeConfidence": "first #83 at p38; last #166 before morphology/noun section p68"
     },
     {
       "targetGrade": 5,
@@ -150,7 +166,12 @@
         27,
         39
       ],
-      "note": "Особые группы существительных, род, несклоняемость, образование, НЕ, суффиксы, правописание и морфологический разбор."
+      "note": "Особые группы существительных, род, несклоняемость, образование, НЕ, суффиксы, правописание и морфологический разбор.",
+      "exerciseRange": [
+        167,
+        245
+      ],
+      "exerciseRangeConfidence": "first #167 at p68; last #245 before adjective section p96"
     },
     {
       "targetGrade": 5,
@@ -175,7 +196,12 @@
         40,
         51
       ],
-      "note": "Разряды, степени сравнения, образование, орфография и морфологический разбор прилагательных."
+      "note": "Разряды, степени сравнения, образование, орфография и морфологический разбор прилагательных.",
+      "exerciseRange": [
+        246,
+        324
+      ],
+      "exerciseRangeConfidence": "first #246 at p96; last #324 before numeral section p125"
     },
     {
       "targetGrade": 6,
@@ -200,7 +226,12 @@
       ],
       "historicalGrade": 5,
       "routeReason": "modern-curriculum-grade-6",
-      "note": "Числительное, разряды, склонение, правописание и морфологический разбор. В старом издании это часть 5 класса, в современном плане SLOVO — 6 класс."
+      "note": "Числительное, разряды, склонение, правописание и морфологический разбор. В старом издании это часть 5 класса, в современном плане SLOVO — 6 класс.",
+      "exerciseRange": [
+        325,
+        376
+      ],
+      "exerciseRangeConfidence": "first #325 at p125; last #376 before pronoun section p144"
     },
     {
       "targetGrade": 6,
@@ -225,7 +256,12 @@
       ],
       "historicalGrade": 5,
       "routeReason": "modern-curriculum-grade-6",
-      "note": "Разряды, склонение, правописание и морфологический разбор местоимений."
+      "note": "Разряды, склонение, правописание и морфологический разбор местоимений.",
+      "exerciseRange": [
+        377,
+        444
+      ],
+      "exerciseRangeConfidence": "first #377 at p144; next section §72 verb opens with #445; final pronoun locator #444 restored by sequence between #443 and #445"
     },
     {
       "targetGrade": 5,
@@ -256,10 +292,11 @@
         82
       ],
       "exerciseRange": [
-        519,
+        445,
         524
       ],
-      "note": "Вид, время, лицо, число, спряжение, орфография, суффиксы и морфологический разбор. Сложные темы требуют отдельного маршрута."
+      "note": "Вид, время, лицо, число, спряжение, орфография, суффиксы и морфологический разбор. Сложные темы требуют отдельного маршрута.",
+      "exerciseRangeConfidence": "first #445 under §72; final two exercises #523–524 precede final-review §83"
     },
     {
       "targetGrade": 6,
@@ -283,7 +320,12 @@
       ],
       "historicalGrade": 5,
       "routeReason": "modern-curriculum-grade-6",
-      "note": "Переходность, разноспрягаемые и безличные глаголы, наклонения и морфологический разбор маршрутизируются в современные темы 6 класса."
+      "note": "Переходность, разноспрягаемые и безличные глаголы, наклонения и морфологический разбор маршрутизируются в современные темы 6 класса.",
+      "exerciseRange": [
+        445,
+        524
+      ],
+      "exerciseRangeConfidence": "first #445 under §72; final two exercises #523–524 precede final-review §83"
     },
     {
       "targetGrade": 5,
@@ -311,7 +353,8 @@
         525,
         547
       ],
-      "note": "Итоговая систематизация 5 класса, не новый тематический материал."
+      "note": "Итоговая систематизация 5 класса, не новый тематический материал.",
+      "exerciseRangeConfidence": "verified-at-group-boundaries"
     },
     {
       "targetGrade": 6,
@@ -537,7 +580,12 @@
       "paragraphStart": 156,
       "exerciseStart": 869,
       "note": "Итоговое повторение начинается с §156 и упражнения №869; конечный номер не подтверждён.",
-      "exerciseEnd": null
+      "exerciseEnd": null,
+      "exerciseRange": [
+        525,
+        547
+      ],
+      "exerciseRangeConfidence": "verified-at-group-boundaries"
     }
   ],
   "mappingPolicy": [
@@ -619,35 +667,155 @@
   ],
   "exerciseAudit": {
     "grade5": {
-      "observedOverallRange": [
+      "status": "all-major-topic-groups-indexed",
+      "overallRange": [
         1,
         547
       ],
-      "exactRanges": [
+      "ranges": [
         {
-          "group": "О русском языке",
+          "group": "О русском языке и повторение изученного в IV классе",
           "range": [
             1,
-            3
-          ]
+            41
+          ],
+          "pages": [
+            3,
+            18
+          ],
+          "paragraphs": null,
+          "confidence": "opening exercises #1–3 and review exercises #4–41; lexis begins with #42"
         },
         {
-          "group": "Заключительные упражнения по глаголу",
+          "group": "Лексика и фразеология",
           "range": [
-            519,
-            524
-          ]
+            42,
+            82
+          ],
+          "pages": [
+            19,
+            37
+          ],
+          "paragraphs": [
+            9,
+            14
+          ],
+          "confidence": "first exercise #42 at p19; last exercise #82 before word-formation section p38"
         },
         {
-          "group": "Итоговое повторение V класса",
+          "group": "Словообразование и орфография",
+          "range": [
+            83,
+            166
+          ],
+          "pages": [
+            38,
+            67
+          ],
+          "paragraphs": [
+            15,
+            26
+          ],
+          "confidence": "first #83 at p38; last #166 before morphology/noun section p68"
+        },
+        {
+          "group": "Имя существительное",
+          "range": [
+            167,
+            245
+          ],
+          "pages": [
+            68,
+            95
+          ],
+          "paragraphs": [
+            27,
+            39
+          ],
+          "confidence": "first #167 at p68; last #245 before adjective section p96"
+        },
+        {
+          "group": "Имя прилагательное",
+          "range": [
+            246,
+            324
+          ],
+          "pages": [
+            96,
+            124
+          ],
+          "paragraphs": [
+            40,
+            51
+          ],
+          "confidence": "first #246 at p96; last #324 before numeral section p125"
+        },
+        {
+          "group": "Имя числительное",
+          "range": [
+            325,
+            376
+          ],
+          "pages": [
+            125,
+            143
+          ],
+          "paragraphs": [
+            52,
+            60
+          ],
+          "confidence": "first #325 at p125; last #376 before pronoun section p144"
+        },
+        {
+          "group": "Местоимение",
+          "range": [
+            377,
+            444
+          ],
+          "pages": [
+            144,
+            169
+          ],
+          "paragraphs": [
+            61,
+            71
+          ],
+          "confidence": "first #377 at p144; next section §72 verb opens with #445; final pronoun locator #444 restored by sequence between #443 and #445"
+        },
+        {
+          "group": "Глагол",
+          "range": [
+            445,
+            524
+          ],
+          "pages": [
+            170,
+            198
+          ],
+          "paragraphs": [
+            72,
+            82
+          ],
+          "confidence": "first #445 under §72; final two exercises #523–524 precede final-review §83"
+        },
+        {
+          "group": "Повторение и обобщение изученного в V классе",
           "range": [
             525,
             547
-          ]
+          ],
+          "pages": [
+            199,
+            206
+          ],
+          "paragraphs": [
+            83,
+            88
+          ],
+          "confidence": "№525 opens §83; №547 is last before grade-6 heading"
         }
       ],
-      "status": "partial-by-group",
-      "note": "Детальная разбивка ранних групп по номерам ещё не составлена."
+      "note": "Групповые локаторы распределены последовательно. №444 между последним видимым номером №443 и началом глагольного раздела с №445 восстановлен по последовательности. Это не индивидуальная привязка каждого упражнения к каждой тематической подтеме."
     },
     "grade6": {
       "exactRanges": [
@@ -731,10 +899,11 @@
         }
       ],
       "note": "Разбивка крупных разделов части VI класса: вводный материал №548–550, повторение IV–V классов №551–573, причастие №574–661 (§§97–114), деепричастие №662–688 (§§115–120), наречие №689–760 (§§121–133), вводный блок служебных частей речи №761, предлог №762–782 (§§134–138), союз №783–814 (§§139–145), частица №815–861 (§§146–153), междометие №862–868 (§§154–155), итоговое повторение начинается с №869 (§156). Конечный номер итогового повторения пока не подтверждён."
-    }
+    },
+    "grade5UnmappedRange": null
   },
   "nextAudit": {
-    "focus": "grade-06-final-review-end-and-grade-5-detailed-exercise-breakdown",
-    "description": "Подтвердить конечный номер итогового повторения 6 класса после №869; затем детализировать ранние диапазоны упражнений 5 класса по параграфам и отдельным заданиям."
+    "focus": "grade-06-final-review-end-and-individual-topic-links",
+    "description": "Для 5 класса крупные групповые диапазоны внесены; следующий шаг — если требуется, распределять отдельные упражнения по конкретным параграфам/подтемам. Для 6 класса пока нужно проверить конец итогового повторения после №869."
   }
 }
