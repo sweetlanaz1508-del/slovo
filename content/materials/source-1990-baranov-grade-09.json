@@ -25,7 +25,7 @@
     "bibliographicVerification": "title-page-imprint-and-contents"
   },
   "transfer": {
-    "status": "full-table-of-contents-indexed-exercise-locators-partial",
+    "status": "table-of-contents-and-major-exercise-ranges-indexed-subordinate-clause-subtopics-page-mapped",
     "scope": "Перенесены библиографические сведения, оглавление 16 параграфов, тематические разделы повторения, приложения и печатные страницы. Отдельно внесён проверенный локатор упражнений §§9. Полная разбивка упражнений по остальным параграфам не выполнена.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -189,7 +189,159 @@
         137
       ]
     },
-    "completionNote": "Оглавление, 16 параграфов, блок повторения и приложения проиндексированы. Навигационные диапазоны охватывают упражнения №1–293; часть ранних границ восстановлена по последовательности между заголовками, а №130–135 (§9), №159–180 (§§13–16) и повторение №181–293 сверены по фактическому тексту. Полные условия упражнений и тексты правил не импортированы."
+    "completionNote": "Оглавление, 16 параграфов, блок повторения и приложения проиндексированы. Навигационные диапазоны охватывают упражнения №1–293; часть ранних границ восстановлена по последовательности между заголовками, а №130–135 (§9), №159–180 (§§13–16) и повторение №181–293 сверены по фактическому тексту. Полные условия упражнений и тексты правил не импортированы. §8 дополнительно размечен девятью подтемами обстоятельственных придаточных с печатными страницами. §§6–8 связаны с современной темой №9; §9 — с темой №10. Внутренние диапазоны упражнений §8 по подтемам не созданы без подтверждения.",
+    "sectionDetail": {
+      "complexSentences": {
+        "sections": [
+          {
+            "section": 6,
+            "title": "Сложноподчинённые предложения с придаточными определительными",
+            "pages": [
+              19,
+              24
+            ],
+            "exerciseRange": [
+              45,
+              48
+            ],
+            "confidence": "Начало §6 и следующий раздел §7 дают границу №45–48."
+          },
+          {
+            "section": 7,
+            "title": "Сложноподчинённые предложения с придаточными изъяснительными",
+            "pages": [
+              24,
+              30
+            ],
+            "exerciseRange": [
+              49,
+              64
+            ],
+            "confidence": "Начало §7 и следующий раздел §8 дают границу №49–64."
+          },
+          {
+            "section": 8,
+            "title": "Сложноподчинённые предложения с придаточными обстоятельственными",
+            "pages": [
+              30,
+              53
+            ],
+            "exerciseRange": [
+              65,
+              129
+            ],
+            "subtopics": [
+              {
+                "order": 1,
+                "title": "Придаточные образа действия и степени",
+                "pageStart": 32,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 2,
+                "title": "Придаточные места",
+                "pageStart": 36,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 3,
+                "title": "Придаточные времени",
+                "pageStart": 37,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 4,
+                "title": "Придаточные условия",
+                "pageStart": 41,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 5,
+                "title": "Придаточные причины",
+                "pageStart": 42,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 6,
+                "title": "Придаточные цели",
+                "pageStart": 43,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 7,
+                "title": "Придаточные сравнительные",
+                "pageStart": 44,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 8,
+                "title": "Придаточные уступительные",
+                "pageStart": 46,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              },
+              {
+                "order": 9,
+                "title": "Придаточные следствия",
+                "pageStart": 49,
+                "targetGrade": 9,
+                "targetTopicNumber": 9,
+                "alignment": "direct",
+                "exerciseRange": null,
+                "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+              }
+            ],
+            "confidence": "Общий диапазон №65–129 ограничен прямыми якорями §§8 и 9; внутренние границы по видам придаточных не подтверждены."
+          }
+        ],
+        "nextSection": {
+          "section": 9,
+          "title": "Основные виды сложноподчинённых предложений с двумя или несколькими придаточными и пунктуация в них",
+          "pages": [
+            53,
+            57
+          ],
+          "exerciseRange": [
+            130,
+            135
+          ],
+          "targetTopicNumber": 10,
+          "status": "directly-verified"
+        },
+        "note": "Тематические подтипы §8 сопоставлены с единой современной единицей №9; внутренние упражнения по подтипам не распределены, так как доступный источник не подтверждает переходы."
+      }
+    }
   },
   "structure": {
     "contentsSource": "Полное оглавление цифровой копии, строки 6256–6335; титульный лист и выходные данные проверены отдельно.",
@@ -270,7 +422,14 @@
               "first": 45,
               "last": 48
             },
-            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering",
+            "exerciseAudit": {
+              "range": [
+                45,
+                48
+              ],
+              "status": "section-level-range-indexed"
+            }
           },
           {
             "number": 7,
@@ -280,7 +439,14 @@
               "first": 49,
               "last": 64
             },
-            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering",
+            "exerciseAudit": {
+              "range": [
+                49,
+                64
+              ],
+              "status": "section-level-range-indexed"
+            }
           },
           {
             "number": 8,
@@ -328,7 +494,107 @@
               "first": 65,
               "last": 129
             },
-            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering",
+            "exerciseAudit": {
+              "range": [
+                65,
+                129
+              ],
+              "status": "section-range-indexed-subtopic-page-anchors-added-internal-exercise-ranges-pending",
+              "subtopics": [
+                {
+                  "order": 1,
+                  "title": "Придаточные образа действия и степени",
+                  "pageStart": 32,
+                  "targetGrade": 9,
+                  "targetTopicNumber": 9,
+                  "alignment": "direct",
+                  "exerciseRange": null,
+                  "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+                },
+                {
+                  "order": 2,
+                  "title": "Придаточные места",
+                  "pageStart": 36,
+                  "targetGrade": 9,
+                  "targetTopicNumber": 9,
+                  "alignment": "direct",
+                  "exerciseRange": null,
+                  "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+                },
+                {
+                  "order": 3,
+                  "title": "Придаточные времени",
+                  "pageStart": 37,
+                  "targetGrade": 9,
+                  "targetTopicNumber": 9,
+                  "alignment": "direct",
+                  "exerciseRange": null,
+                  "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+                },
+                {
+                  "order": 4,
+                  "title": "Придаточные условия",
+                  "pageStart": 41,
+                  "targetGrade": 9,
+                  "targetTopicNumber": 9,
+                  "alignment": "direct",
+                  "exerciseRange": null,
+                  "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+                },
+                {
+                  "order": 5,
+                  "title": "Придаточные причины",
+                  "pageStart": 42,
+                  "targetGrade": 9,
+                  "targetTopicNumber": 9,
+                  "alignment": "direct",
+                  "exerciseRange": null,
+                  "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+                },
+                {
+                  "order": 6,
+                  "title": "Придаточные цели",
+                  "pageStart": 43,
+                  "targetGrade": 9,
+                  "targetTopicNumber": 9,
+                  "alignment": "direct",
+                  "exerciseRange": null,
+                  "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+                },
+                {
+                  "order": 7,
+                  "title": "Придаточные сравнительные",
+                  "pageStart": 44,
+                  "targetGrade": 9,
+                  "targetTopicNumber": 9,
+                  "alignment": "direct",
+                  "exerciseRange": null,
+                  "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+                },
+                {
+                  "order": 8,
+                  "title": "Придаточные уступительные",
+                  "pageStart": 46,
+                  "targetGrade": 9,
+                  "targetTopicNumber": 9,
+                  "alignment": "direct",
+                  "exerciseRange": null,
+                  "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+                },
+                {
+                  "order": 9,
+                  "title": "Придаточные следствия",
+                  "pageStart": 49,
+                  "targetGrade": 9,
+                  "targetTopicNumber": 9,
+                  "alignment": "direct",
+                  "exerciseRange": null,
+                  "confidence": "Подтверждено оглавлением: название и печатная страница; отдельные границы упражнений по этому подтипу не установлены."
+                }
+              ],
+              "note": "Для девяти видов придаточных сохранены печатные страницы и привязка к современной теме №9; номера упражнений по каждому виду не распределены без прямых границ."
+            }
           },
           {
             "number": 9,
@@ -339,7 +605,15 @@
               "first": 130,
               "last": 135
             },
-            "exerciseRangeConfidence": "directly-verified"
+            "exerciseRangeConfidence": "directly-verified",
+            "exerciseAudit": {
+              "range": [
+                130,
+                135
+              ],
+              "status": "directly-verified-section-range",
+              "confidence": "Прямо проверенные номера и страницы §9: с.53–57, №130–135."
+            }
           }
         ]
       },
