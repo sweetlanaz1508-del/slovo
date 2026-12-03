@@ -70,7 +70,7 @@ export function createMainView(ctx) {
             <div class="mn-t">${hhmm(st)}–${hhmm(new Date(endMs(l)))} <em>${money(l.price) || ''}</em></div>
             ${l.studentId ? `<button class="mn-name" data-student="${l.studentId}">${esc(l.studentName || 'Ученик')}</button>` : '<span class="mn-name plain">Без ученика</span>'}
             <div class="mn-tp">${esc(canc ? 'отменено' : done ? 'проведено' : (l.topic || 'тема не задана'))}</div>
-            ${future ? `<div class="mn-act">${l.studentId ? `<button class="btn sm" data-prep="${l.id}">Подготовить урок</button>` : ''}<button class="btn sm primary" data-room="${l.id}">Начать</button></div>` : ''}
+            ${future ? `<div class="mn-act">${l.studentId ? `<button class="btn sm" data-prep="${l.id}">Подготовка</button>` : ''}${sameDay(new Date(l.startsAt), new Date()) ? `<button class="btn sm primary" data-room="${l.id}">Начать</button>` : ''}</div>` : ''}
           </article>`;
         }).join('') : '<div class="mn-free">свободно</div>'}
         ${list.length ? `<div class="mn-sum">${money(sum) ? `${money(sum)}` : ''}</div>` : ''}

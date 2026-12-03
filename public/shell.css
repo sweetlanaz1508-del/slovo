@@ -458,3 +458,20 @@ html[data-theme] .modal .modal-actions{position:sticky;bottom:0;margin:16px -22p
 .mn .page-head .btn{white-space:nowrap}
 .sg-wrap:has(.sg-steps) .sg-h{margin:12px 0 6px!important}
 .sg-wrap:has(.sg-steps) .sg-mu{margin:0 0 4px!important}
+/* ---- визуальная чистка главной (03.12) ---- */
+.mn-date{text-transform:none}.mn-date::first-letter,.sg-date::first-letter{text-transform:uppercase}
+/* в списке задач залитая кнопка одна — у самой срочной; остальные «контурные» */
+html[data-theme] .mn-task:nth-child(n+2) .btn.primary{background:transparent;color:#d63a12;border:1px solid rgba(255,74,28,.5);box-shadow:none}
+html[data-theme] .mn-task:nth-child(n+2) .btn.primary:hover{background:#ff4a1c;color:#fff}
+html[data-theme="tech"] .mn-task:nth-child(n+2) .btn.primary{color:#ff8a66}
+html[data-theme] .mn-kind{justify-self:start;font-size:11.5px;padding:3px 9px;border-radius:999px;background:rgba(58,109,240,.1);color:#2d57c7;white-space:nowrap}
+html[data-theme] .mn-task.hot .mn-kind{background:rgba(214,69,61,.12);color:#b3342d}
+/* неделя: компактные кнопки в одну строку */
+html[data-theme] .mn-act{flex-wrap:nowrap;gap:6px}
+html[data-theme] .mn-act .btn{white-space:nowrap;padding:5px 12px;min-height:0;font-size:13px}
+html[data-theme] .mn-day.today,html[data-theme] .mn-day:first-child{box-shadow:0 8px 24px rgba(58,109,240,.14)}
+/* цифры показателей читаются сразу */
+.mn-stats b,.mn-stats strong,.mn-stats .mn-n{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+@media (min-width:641px){html[data-theme] .mn .sg-hero{margin-bottom:8px}}
+html[data-theme] .mn-act{flex-wrap:wrap}
+html[data-theme] .mn-act .btn{flex:1 1 auto;text-align:center;padding:5px 10px}
