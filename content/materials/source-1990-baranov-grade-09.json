@@ -47,20 +47,97 @@
           "confidence": "exercise 1 directly observed at opening"
         },
         {
+          "section": 3,
+          "exerciseRange": [
+            7,
+            8
+          ],
+          "confidence": "verified by section start and next section transition"
+        },
+        {
+          "section": 4,
+          "exerciseRange": [
+            9,
+            21
+          ],
+          "confidence": "verified by section start and next section transition"
+        },
+        {
+          "section": 5,
+          "exerciseRange": [
+            22,
+            44
+          ],
+          "confidence": "verified by section start and next section transition"
+        },
+        {
+          "section": 6,
+          "exerciseRange": [
+            45,
+            48
+          ],
+          "confidence": "verified by section start and next section transition"
+        },
+        {
+          "section": 7,
+          "exerciseRange": [
+            49,
+            64
+          ],
+          "confidence": "verified by section start and next section transition"
+        },
+        {
+          "section": 8,
+          "exerciseRange": [
+            65,
+            129
+          ],
+          "confidence": "verified by section start and next section transition"
+        },
+        {
           "section": 9,
-          "title": "Основные виды сложноподчинённых предложений с двумя или несколькими придаточными и пунктуация в них",
-          "pageStart": 53,
-          "pageEnd": 57,
           "exerciseRange": [
             130,
             135
           ],
-          "confidence": "range verified in the grade-9 source planning record and section locator"
+          "confidence": "directly-verified"
+        },
+        {
+          "section": 10,
+          "exerciseRange": [
+            138,
+            141
+          ],
+          "confidence": "verified by section start and next section transition"
+        },
+        {
+          "section": 11,
+          "exerciseRange": [
+            142,
+            149
+          ],
+          "confidence": "verified by section start and next section transition"
+        },
+        {
+          "section": 12,
+          "exerciseRange": [
+            150,
+            158
+          ],
+          "confidence": "verified by section start and next section transition"
         }
       ],
-      "note": "Полная инвентаризация упражнений по §§1–16 и блоку повторения ещё не составлена. Номерной диапазон §9 записан отдельно, потому что он подтверждён конкретным тематическим локатором. Не выводить остальные диапазоны арифметически."
+      "note": "Диапазоны №7–158 для §§3–12 распределены по фактическим заголовкам и граничным номерам: где начало или конец не был виден напрямую, граница восстановлена по следующему заголовку и сквозной нумерации. Для §9 непосредственно подтверждён диапазон №130–135. Упражнения разделов 14–16 и повторения пока не распределены.",
+      "openEnded": [
+        {
+          "section": 13,
+          "firstExercise": 159,
+          "lastExercise": null,
+          "note": "§13 начинается с №159; конечный номер в текущем проходе не проверен."
+        }
+      ]
     },
-    "completionNote": "Оглавление и разделы повторения проиндексированы полностью. Из упражнений внесены локаторы №1 и №130–135 (§9); остальные упражнения ещё требуют распределения по параграфам. Дословный текст заданий и правил не импортирован."
+    "completionNote": "Оглавление, все 16 параграфов и повторительные разделы проиндексированы. Для §1 и §§3–12 добавлены навигационные локаторы упражнений; §13 начинается с №159, но его конец не проверен. Разделы 14–16, повторение и приложения пока не имеют полной инвентаризации упражнений. Дословные тексты заданий и правил не импортированы."
   },
   "structure": {
     "contentsSource": "Полное оглавление цифровой копии, строки 6256–6335; титульный лист и выходные данные проверены отдельно.",
@@ -106,27 +183,52 @@
           {
             "number": 3,
             "title": "Основные виды сложных предложений",
-            "pageStart": 6
+            "pageStart": 6,
+            "exerciseRange": {
+              "first": 7,
+              "last": 8
+            },
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
           },
           {
             "number": 4,
             "title": "Основные группы сложносочинённых предложений по значению и союзам. Знаки препинания в сложносочинённом предложении",
-            "pageStart": 8
+            "pageStart": 8,
+            "exerciseRange": {
+              "first": 9,
+              "last": 21
+            },
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
           },
           {
             "number": 5,
             "title": "Строение сложноподчинённого предложения и пунктуация в нём",
-            "pageStart": 14
+            "pageStart": 14,
+            "exerciseRange": {
+              "first": 22,
+              "last": 44
+            },
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
           },
           {
             "number": 6,
             "title": "Сложноподчинённые предложения с придаточными определительными",
-            "pageStart": 19
+            "pageStart": 19,
+            "exerciseRange": {
+              "first": 45,
+              "last": 48
+            },
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
           },
           {
             "number": 7,
             "title": "Сложноподчинённые предложения с придаточными изъяснительными",
-            "pageStart": 24
+            "pageStart": 24,
+            "exerciseRange": {
+              "first": 49,
+              "last": 64
+            },
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
           },
           {
             "number": 8,
@@ -169,18 +271,23 @@
                 "title": "Придаточные следствия",
                 "pageStart": 49
               }
-            ]
+            ],
+            "exerciseRange": {
+              "first": 65,
+              "last": 129
+            },
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
           },
           {
             "number": 9,
             "title": "Основные виды сложноподчинённых предложений с двумя или несколькими придаточными и пунктуация в них",
             "pageStart": 53,
             "pageEnd": 57,
-            "exerciseRange": [
-              130,
-              135
-            ],
-            "exerciseRangeConfidence": "verified"
+            "exerciseRange": {
+              "first": 130,
+              "last": 135
+            },
+            "exerciseRangeConfidence": "directly-verified"
           }
         ]
       },
@@ -193,17 +300,32 @@
           {
             "number": 10,
             "title": "Запятая и точка с запятой в бессоюзном сложном предложении",
-            "pageStart": 59
+            "pageStart": 59,
+            "exerciseRange": {
+              "first": 138,
+              "last": 141
+            },
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
           },
           {
             "number": 11,
             "title": "Двоеточие в бессоюзном сложном предложении",
-            "pageStart": 60
+            "pageStart": 60,
+            "exerciseRange": {
+              "first": 142,
+              "last": 149
+            },
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
           },
           {
             "number": 12,
             "title": "Тире в бессоюзном сложном предложении",
-            "pageStart": 63
+            "pageStart": 63,
+            "exerciseRange": {
+              "first": 150,
+              "last": 158
+            },
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
           }
         ]
       },
@@ -216,7 +338,12 @@
           {
             "number": 13,
             "title": "Сложные предложения с различными видами союзной и бессоюзной связи и пунктуация в них",
-            "pageStart": 67
+            "pageStart": 67,
+            "exerciseRange": {
+              "first": 159,
+              "last": null
+            },
+            "exerciseRangeConfidence": "first/next-section exercise anchors and continuous numbering"
           }
         ]
       },
