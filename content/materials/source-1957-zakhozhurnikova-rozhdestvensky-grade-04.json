@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "recordType": "textbook-structure-index",
+  "id": "zakhozhurnikova-rozhdestvensky-russian-grade-4-1957",
+  "language": "ru",
+  "subject": "russian",
+  "grade": 4,
+  "source": {
+    "title": "Русский язык: учебник для 4 класса начальной школы",
+    "authors": [
+      "Мария Леонидовна Закожурникова",
+      "Николай Сергеевич Рождественский"
+    ],
+    "scientificEditor": "М. Л. Мельников",
+    "publisher": "Государственное учебно-педагогическое издательство Министерства просвещения РСФСР",
+    "publicationPlace": "Москва",
+    "publicationYear": 1957,
+    "edition": "3-е издание",
+    "sourceFile": "/Репетиторская платформа/05_Методика и учебные материалы/02_Общие учебные источники/01_Советские учебники/04 класс/1957_Закожурникова_Рождественский_Русский язык_4 класс_3-е издание.pdf",
+    "onlineCopy": "https://ussrvopros.ru/russkij-yazyk-uchebnik-dlya-4-klassa-zakozhurnikova-rozhdestvenskij-1957",
+    "bibliographicVerification": "title-page-metadata-and-contents"
+  },
+  "transfer": {
+    "status": "structure-indexed-only-exercise-audit-pending",
+    "scope": "Перенесены библиографические сведения и полный перечень 45 параграфов с названиями и стартовыми печатными страницами, а также указатель словаря из оглавления. Диапазоны номеров упражнений и блоки повторения требуют отдельной сверки по страницам.",
+    "rightsStatus": "unknown",
+    "rightsBasis": "",
+    "publishableVerbatimText": false,
+    "note": "В публичный GitHub не переносятся дословные правила, условия упражнений, тексты для чтения/диктантов и ответы без подтверждённого разрешения правообладателя. Запись содержит навигационные данные, не полную перепечатку учебника.",
+    "generatedExercises": false,
+    "inventedRules": false,
+    "exerciseInventory": {
+      "status": "not-indexed",
+      "note": "Оглавление не подтверждает диапазоны упражнений. Не назначать номера параграфам по догадке; требуется сверка OCR/страниц оригинальной копии."
+    },
+    "completionNote": "Структура оглавления 45 параграфов перенесена. Перенос не считается завершённым до отдельной проверки упражнений, контрольных блоков и приложений."
+  },
+  "structure": {
+    "contentsSource": "Оглавление цифровой копии; названия и номера страниц сверены с опубликованным текстом оглавления.",
+    "printedPageNumbering": true,
+    "sections": [
+      {
+        "number": 1,
+        "title": "Предложение",
+        "page": 4,
+        "domain": "syntax"
+      },
+      {
+        "number": 2,
+        "title": "Состав слова",
+        "page": 6,
+        "domain": "morphology"
+      },
+      {
+        "number": 3,
+        "title": "Части речи",
+        "page": 12,
+        "domain": "morphology"
+      },
+      {
+        "number": 4,
+        "title": "Имя существительное",
+        "page": 13,
+        "domain": "morphology"
+      },
+      {
+        "number": 5,
+        "title": "Понятие об имени прилагательном (повторение)",
+        "page": 21,
+        "domain": "morphology"
+      },
+      {
+        "number": 6,
+        "title": "Изменение прилагательных по родам",
+        "page": 22,
+        "domain": "morphology"
+      },
+      {
+        "number": 7,
+        "title": "Изменение прилагательных по числам",
+        "page": 24,
+        "domain": "morphology"
+      },
+      {
+        "number": 8,
+        "title": "Склонение прилагательных мужского и среднего рода",
+        "page": 27,
+        "domain": "morphology"
+      },
+      {
+        "number": 9,
+        "title": "Склонение прилагательных женского рода",
+        "page": 37,
+        "domain": "morphology"
+      },
+      {
+        "number": 10,
+        "title": "Повторение о склонении прилагательных в единственном числе",
+        "page": 43,
+        "domain": "review"
+      },
+      {
+        "number": 11,
+        "title": "Склонение прилагательных во множественном числе",
+        "page": 47,
+        "domain": "morphology"
+      },
+      {
+        "number": 12,
+        "title": "Повторение",
+        "page": 51,
+        "domain": "review"
+      },
+      {
+        "number": 13,
+        "title": "Понятие о личных местоимениях",
+        "page": 57,
+        "domain": "morphology"
+      },
+      {
+        "number": 14,
+        "title": "Склонение личных местоимений",
+        "page": 59,
+        "domain": "morphology"
+      },
+      {
+        "number": 15,
+        "title": "Времена глагола (повторение)",
+        "page": 63,
+        "domain": "morphology"
+      },
+      {
+        "number": 16,
+        "title": "Настоящее время. Изменение по лицам и числам",
+        "page": 65,
+        "domain": "morphology"
+      },
+      {
+        "number": 17,
+        "title": "Второе лицо глагола",
+        "page": 69,
+        "domain": "morphology"
+      },
+      {
+        "number": 18,
+        "title": "Третье лицо глагола",
+        "page": 72,
+        "domain": "morphology"
+      },
+      {
+        "number": 19,
+        "title": "Будущее время",
+        "page": 76,
+        "domain": "morphology"
+      },
+      {
+        "number": 20,
+        "title": "Первое и второе спряжения глаголов",
+        "page": 81,
+        "domain": "morphology"
+      },
+      {
+        "number": 21,
+        "title": "Прошедшее время",
+        "page": 85,
+        "domain": "morphology"
+      },
+      {
+        "number": 22,
+        "title": "Неопределённая форма глагола",
+        "page": 89,
+        "domain": "morphology"
+      },
+      {
+        "number": 23,
+        "title": "Глаголы на -ся (понятие)",
+        "page": 98,
+        "domain": "morphology"
+      },
+      {
+        "number": 24,
+        "title": "Второе лицо глаголов на -ся",
+        "page": 100,
+        "domain": "morphology"
+      },
+      {
+        "number": 25,
+        "title": "Третье лицо глаголов на -ся",
+        "page": 102,
+        "domain": "morphology"
+      },
+      {
+        "number": 26,
+        "title": "Неопределённая форма глаголов на -ся",
+        "page": 103,
+        "domain": "morphology"
+      },
+      {
+        "number": 27,
+        "title": "Повторение",
+        "page": 107,
+        "domain": "review"
+      },
+      {
+        "number": 28,
+        "title": "Раздельное написание не при глаголах",
+        "page": 109,
+        "domain": "orthography"
+      },
+      {
+        "number": 29,
+        "title": "Общее понятие (наречие)",
+        "page": 112,
+        "domain": "morphology"
+      },
+      {
+        "number": 30,
+        "title": "Понятие о предложении",
+        "page": 116,
+        "domain": "syntax"
+      },
+      {
+        "number": 31,
+        "title": "Главные и второстепенные члены предложения",
+        "page": 120,
+        "domain": "syntax"
+      },
+      {
+        "number": 32,
+        "title": "Однородные члены предложения",
+        "page": 127,
+        "domain": "syntax"
+      },
+      {
+        "number": 33,
+        "title": "Сложное предложение",
+        "page": 132,
+        "domain": "syntax"
+      },
+      {
+        "number": 34,
+        "title": "Прямая речь",
+        "page": 136,
+        "domain": "punctuation"
+      },
+      {
+        "number": 35,
+        "title": "Алфавит. Гласные и согласные. Слоги, перенос слов",
+        "page": 140,
+        "domain": "orthography"
+      },
+      {
+        "number": 36,
+        "title": "Состав слова",
+        "page": 141,
+        "domain": "morphology"
+      },
+      {
+        "number": 37,
+        "title": "Правописание глухих и звонких согласных и непроизносимых согласных",
+        "page": 142,
+        "domain": "orthography"
+      },
+      {
+        "number": 38,
+        "title": "Правописание безударных гласных",
+        "page": 144,
+        "domain": "orthography"
+      },
+      {
+        "number": 39,
+        "title": "Приставки и предлоги",
+        "page": 145,
+        "domain": "orthography"
+      },
+      {
+        "number": 40,
+        "title": "Имя существительное",
+        "page": 146,
+        "domain": "morphology"
+      },
+      {
+        "number": 41,
+        "title": "Имя прилагательное",
+        "page": 149,
+        "domain": "morphology"
+      },
+      {
+        "number": 42,
+        "title": "Личные местоимения",
+        "page": 150,
+        "domain": "morphology"
+      },
+      {
+        "number": 43,
+        "title": "Глагол",
+        "page": 155,
+        "domain": "morphology"
+      },
+      {
+        "number": 44,
+        "title": "Наречие",
+        "page": 155,
+        "domain": "morphology"
+      },
+      {
+        "number": 45,
+        "title": "Предложение",
+        "page": 156,
+        "domain": "syntax"
+      }
+    ],
+    "groups": [
+      {
+        "title": "Повторение и части речи",
+        "sections": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "title": "Имя прилагательное",
+        "sections": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "title": "Личные местоимения",
+        "sections": [
+          13,
+          14
+        ]
+      },
+      {
+        "title": "Глагол",
+        "sections": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "title": "Наречие",
+        "sections": [
+          29
+        ]
+      },
+      {
+        "title": "Предложение",
+        "sections": [
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "title": "Повторение изученного в I–IV классах",
+        "sections": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      }
+    ],
+    "dictionary": {
+      "title": "Словарь",
+      "pageStart": 153,
+      "pageEnd": null,
+      "note": "В оглавлении указан номер 153; положение относительно §§43–45 требует проверки по скану."
+    },
+    "editorialNotes": [
+      "В оглавлении §39 OCR отображает «Приставки е предлоги»; нормализовано как «Приставки и предлоги».",
+      "В оглавлении §§43 и 44 указаны на одной печатной странице 155; оба старта сохранены как напечатано.",
+      "Оглавление помещает «Словарь» на с. 153, хотя §§43–45 начинаются на с. 155–156. Это несоответствие не исправлялось предположительно и требует проверки по оригиналу.",
+      "Точное общее число печатных страниц не установлено по оглавлению; не выводить его из последнего номера страницы раздела."
+    ]
+  }
+}
