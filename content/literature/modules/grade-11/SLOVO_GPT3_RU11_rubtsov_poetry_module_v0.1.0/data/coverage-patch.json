@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "PATCH.LIT11.2.22.RUBTSOV.0.1.0",
+  "grade": 11,
+  "subject": "literature",
+  "normative": {
+    "source": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+    "planningCode": "2.22",
+    "planningPrintedPage": 88,
+    "codifierCode": "2.22",
+    "codifierPrintedPage": 125,
+    "hours": 2,
+    "minimumPoems": 3,
+    "contentFocus": [
+      "страницы жизни и творчества Н.М. Рубцова",
+      "тема Родины в лирике поэта",
+      "задушевность и музыкальность поэтического слова Рубцова"
+    ]
+  },
+  "module": {
+    "id": "PROPOSED.LIT11.RUBTSOV.HOMELAND_LYRIC",
+    "version": "0.1.0",
+    "status": "DRAFT / IN_REVIEW",
+    "package": "SLOVO_GPT3_RU11_rubtsov_poetry_module_v0.1.0.zip",
+    "integrationStatus": "NOT_INTEGRATED"
+  },
+  "coverage": {
+    "status": "REGISTERED_DRAFT_IN_REVIEW",
+    "claimedComplete": false,
+    "requires": [
+      "post-line-by-line subject-result mapping",
+      "subject-matter review of tasks, answer keys and criteria",
+      "ID reconciliation with common skill registry",
+      "edition and rights check",
+      "classroom pilot"
+    ]
+  }
+}

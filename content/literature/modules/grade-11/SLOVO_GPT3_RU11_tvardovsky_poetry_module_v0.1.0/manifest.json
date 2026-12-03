@@ -1,0 +1,67 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_tvardovsky_poetry_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.TVARDOVSKY.MINIMUM_THREE_POEMS.MEMORY_AND_LYRIC_VOICE",
+  "normativeElement": "2.12",
+  "planningElement": "2.12",
+  "durationHours": 3,
+  "status": "DRAFT / IN_REVIEW",
+  "selectionRule": "AT_LEAST_THREE_POEMS",
+  "minimumPoems": 3,
+  "poemOptions": [
+    "«Вся суть в одном-единственном завете…»",
+    "«Памяти матери» / «В краю, куда их вывезли гуртом…»",
+    "«Я знаю, никакой моей вины…»",
+    "«Дробится рваный цоколь монумента...»",
+    "другие стихотворения А.Т. Твардовского в рамках ФРП"
+  ],
+  "examplesAreClosedList": false,
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "thematicPlanPrintedPage": 77,
+    "codifierPrintedPage": 124,
+    "lessonPlanPrintedPages": [
+      111,
+      112
+    ],
+    "lessonNumbers": [
+      56,
+      57,
+      58
+    ]
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11TvardovskyPoetryModule.js",
+    "tests/grade11TvardovskyPoetryModule.test.mjs",
+    "docs/RU11-tvardovsky-poetry-module.md",
+    "data/normative-traceability.json",
+    "data/source-audit.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 23,
+    "failed": 0
+  },
+  "copyrightPolicy": "Do not embed complete copyrighted poems, long quotations or unlicensed scans. Teacher records the selected legally accessible edition and exact poem/cycle locators.",
+  "openQuestions": [
+    "Teacher/learner must select at least three poems; the federal examples are open, not a closed list.",
+    "The exact edition and bibliographic locators for each selected poem must be recorded.",
+    "If using the cycle «Памяти матери», record the specific selected parts/poems and do not count the cycle title as four independent poems without text-by-text verification.",
+    "Subject-expert review of diagnostic prompts, rubric descriptors and alternative readings is required.",
+    "Candidate skill IDs must be reconciled with the GPT-1 central registry.",
+    "Classroom piloting is required before any approval or integration status."
+  ],
+  "builtOn": "2026-11-23"
+}

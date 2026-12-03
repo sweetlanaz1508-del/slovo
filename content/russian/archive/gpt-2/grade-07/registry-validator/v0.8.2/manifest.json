@@ -1,0 +1,18 @@
+{
+  "package": "SLOVO GPT-2 RU7 registry and validator",
+  "version": "0.8.2",
+  "date": "2026-11-23",
+  "change_type": "content-audit-and-editorial-corrections",
+  "schemaVersion": "1.1",
+  "registry_records": 9,
+  "diagnostic_item_ids": 238,
+  "statuses": "all PARTIAL",
+  "globalSkillId": "null for all records",
+  "changes": [
+    "Added source-grounded content audit for RU7-DRAFT-004, 005 and 006",
+    "Clarified RU7-DRAFT-004 parallel forms: 14 scored positions each and 12-point rubric",
+    "Recorded RU7-DRAFT-006 base rubric 0-10 versus A/B rubric 0-8 as a non-equivalent blocker",
+    "Applied contextual corrections to RU7-DRAFT-006 A/B point on не спеша in Paper",
+    "No schema, registry ID, production ID, or globalSkillId changes"
+  ]
+}

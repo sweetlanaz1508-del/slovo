@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "moduleId": "PROPOSED.LIT11.MAYAKOVSKY.POETIC_INNOVATION_AND_CLOUD",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "normativeElement": {
+    "contentCode": "2.3",
+    "planningCode": "2.3",
+    "hours": 4,
+    "minimumSelectedPoems": 3,
+    "requiredLongWork": "Поэма «Облако в штанах»",
+    "examplesAreClosedList": false,
+    "printedPages": {
+      "thematicPlan": 62,
+      "contentCodifier": 124,
+      "lessonPlan": 109
+    }
+  },
+  "lessonTraceability": [
+    { "officialLesson": 24, "hours": 1, "focus": "Life/work, Futurist innovation, early lyric speaker" },
+    { "officialLesson": 25, "hours": 1, "focus": "Poet and revolution; satire" },
+    { "officialLesson": 26, "hours": 1, "focus": "Love lyric" },
+    { "officialLesson": 27, "hours": 1, "focus": "The artistic world of A Cloud in Trousers" }
+  ],
+  "crossSectionBoundary": {
+    "officialLesson": 31,
+    "focus": "Development of speech; joint home essay on Blok, Mayakovsky and Yesenin",
+    "countedInThematicHours": false
+  },
+  "recommendedSLOVOSelection": {
+    "poems": ["«А вы могли бы?»", "«Нате!»", "«Послушайте!»", "«Лиличка!»"],
+    "status": "teacher-choice example, not federal mandatory closed selection"
+  },
+  "sourceReview": [
+    {
+      "type": "editorial_research_essay",
+      "title": "Полка. Владимир Маяковский — «Облако в штанах»",
+      "url": "https://polka.academy/articles/503"
+    },
+    {
+      "type": "peer_reviewed_literary_study",
+      "author": "С.Ю. Артёмова",
+      "title": "Подтексты «трагедии»: «Облако в штанах» В. Маяковского",
+      "publication": "Вестник ТвГУ. Серия «Филология». 2016. № 1. С. 9–13.",
+      "url": "https://eprints.tversu.ru/id/eprint/5794/1/9-13_Artemova.pdf"
+    }
+  ],
+  "interpretiveBoundary": "The authorial four-part self-commentary is one interpretive point of departure, not the only valid reading. Alternative hypotheses require textual and historical support.",
+  "copyrightPolicy": "No complete poems or long quotations included. Teacher selects a legally accessible edition and records bibliographic metadata."
+}

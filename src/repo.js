@@ -601,11 +601,18 @@ export function deleteRoute(routeIdValue) {
 
 const MATERIAL_KINDS = ['note', 'lesson', 'exercise', 'test', 'link', 'book'];
 
+const normalizeMaterialSubject = (value, fallback = 'russian') => {
+  const subject = String(value ?? fallback).trim().toLowerCase();
+  if (!/^[a-z][a-z0-9_-]{0,31}$/.test(subject)) throw badRequest('Некорректный идентификатор предмета');
+  return subject;
+};
+
 function mapMaterial(row) {
   if (!row) return null;
   return {
     id: row.id,
     title: row.title,
+    subject: row.subject || 'russian',
     kind: row.kind,
     gradeMin: row.grade_min,
     gradeMax: row.grade_max,
@@ -627,7 +634,7 @@ function mapMaterial(row) {
   };
 }
 
-export function listMaterials({ kind, grade, q } = {}) {
+export function listMaterials({ kind, grade, q, subject } = {}) {
   const db = getDb();
   const where = ['teacher_id = ?'];
   const args = [teacherId()];
@@ -638,6 +645,10 @@ export function listMaterials({ kind, grade, q } = {}) {
   if (grade) {
     where.push('grade_min <= ? AND grade_max >= ?');
     args.push(Number(grade), Number(grade));
+  }
+  if (subject && subject !== 'all') {
+    where.push("(subject = ? OR subject = 'both')");
+    args.push(normalizeMaterialSubject(subject));
   }
   if (q) {
     where.push('(title LIKE ? OR body LIKE ? OR tags LIKE ?)');
@@ -658,8 +669,9 @@ export function createMaterial(body) {
     teacher_id: teacherId(),
     title: String(body.title).trim(),
     kind: MATERIAL_KINDS.includes(body.kind) ? body.kind : 'note',
-    grade_min: clampInt(body.gradeMin, 5, 11, 5),
-    grade_max: clampInt(body.gradeMax, 5, 11, 11),
+    grade_min: clampInt(body.gradeMin, 1, 11, 5),
+    grade_max: clampInt(body.gradeMax, 1, 11, 11),
+    subject: normalizeMaterialSubject(body.subject),
     tags: Array.isArray(body.tags)
       ? body.tags.map((t) => String(t).trim()).filter(Boolean).join(',')
       : String(body.tags ?? '').trim(),
@@ -669,8 +681,8 @@ export function createMaterial(body) {
   if (row.grade_max < row.grade_min) throw badRequest('Верхняя граница класса меньше нижней');
   db.prepare(
     `INSERT INTO materials (id, teacher_id, title, kind, grade_min, grade_max, tags, body, url,
-       section, topic, skill, source, status, created_at, updated_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+       section, topic, skill, source, status, subject, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
   ).run(
     row.id,
     row.teacher_id,
@@ -686,6 +698,7 @@ export function createMaterial(body) {
     String(body.skill ?? '').trim(),
     String(body.source ?? '').trim(),
     ['draft', 'ready', 'archived'].includes(body.status) ? body.status : 'draft',
+    row.subject,
     now(),
     now(),
   );
@@ -698,12 +711,12 @@ export function updateMaterial(materialId, body) {
     .prepare('SELECT * FROM materials WHERE id = ? AND teacher_id = ?')
     .get(materialId, teacherId());
   if (!existing) throw notFound('Материал не найден');
-  const gradeMin = body.gradeMin !== undefined ? clampInt(body.gradeMin, 5, 11, existing.grade_min) : existing.grade_min;
-  const gradeMax = body.gradeMax !== undefined ? clampInt(body.gradeMax, 5, 11, existing.grade_max) : existing.grade_max;
+  const gradeMin = body.gradeMin !== undefined ? clampInt(body.gradeMin, 1, 11, existing.grade_min) : existing.grade_min;
+  const gradeMax = body.gradeMax !== undefined ? clampInt(body.gradeMax, 1, 11, existing.grade_max) : existing.grade_max;
   if (gradeMax < gradeMin) throw badRequest('Верхняя граница класса меньше нижней');
   db.prepare(
     `UPDATE materials SET title = ?, kind = ?, grade_min = ?, grade_max = ?, tags = ?, body = ?, url = ?,
-       section = ?, topic = ?, skill = ?, source = ?, status = ?, verified_at = ?, updated_at = ?
+       section = ?, topic = ?, skill = ?, source = ?, status = ?, subject = ?, verified_at = ?, updated_at = ?
      WHERE id = ?`,
   ).run(
     body.title !== undefined ? String(body.title).trim() : existing.title,
@@ -722,6 +735,7 @@ export function updateMaterial(materialId, body) {
     body.skill !== undefined ? String(body.skill).trim() : existing.skill ?? '',
     body.source !== undefined ? String(body.source).trim() : existing.source ?? '',
     ['draft', 'ready', 'archived'].includes(body.status) ? body.status : existing.status ?? 'draft',
+    body.subject !== undefined ? normalizeMaterialSubject(body.subject) : (existing.subject || 'russian'),
     body.status === 'ready' ? now() : existing.verified_at ?? null,
     now(),
     materialId,

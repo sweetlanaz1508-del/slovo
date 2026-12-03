@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "Предварительный аудит источников по романам М.А. Булгакова",
+  "sources": [
+    {
+      "id": "SRC.FWP.LITERATURE.2025",
+      "type": "official_federal_working_programme",
+      "title": "Федеральная рабочая программа СОО «Литература», базовый уровень, 10–11 классы",
+      "publisher": "Минпросвещения России / Единое содержание общего образования",
+      "date": "2025",
+      "url": "https://edsoo.ru/wp-content/uploads/2025/07/frp_literatura_10_11-klassy_baza_2025.pdf",
+      "supports": ["Элемент 2.10", "Четыре тематических часа", "Один роман по выбору из двух вариантов", "Фокусы содержания и уроки 49–52; урок 53 относится к развитию речи"],
+      "limits": "Определяет федеральный минимум, но не предписывает единственное школьное издание, конкретные страницы или единственную интерпретацию."
+    },
+    {
+      "id": "SRC.BULGAKOV.MUSEUM.WHITE_GUARD.2014",
+      "type": "official_museum_research_resource",
+      "title": "Борьба за роман «Белая гвардия» и издательские интриги 1920-х годов",
+      "publisher": "Музей Михаила Булгакова",
+      "date": "2014",
+      "url": "https://bulgakovmuseum.ru/projects/words-and-things/the-white-guard/",
+      "supports": ["Замысел романа о Гражданской войне, семье и Киеве", "Частичная публикация в журнале «Россия» в 1924–1925 годах", "Незавершённая журнальная публикация и сложная история выхода полного текста"],
+      "limits": "Музейная историко-издательская справка; для подробной текстологии требуется сверка конкретного издания и научных исследований."
+    },
+    {
+      "id": "SRC.BULGAKOV.MUSEUM.MASTER.MANUSCRIPTS",
+      "type": "official_museum_exhibition_research",
+      "title": "Выставка «Рукописи не горят»: история создания романа «Мастер и Маргарита»",
+      "publisher": "Музей Михаила Булгакова",
+      "date": "2020s",
+      "url": "https://www.bulgakovmuseum.ru/exhibitions/v-nehoroshej-kvartire-otkryta-vystavka-rukopisi-ne-goryat/",
+      "supports": ["Работа над романом охватывает 1928–1940 годы", "Автор многократно переписывал текст и менял структуру и героев", "Рукописная история важна для понимания композиции и публикационной судьбы"],
+      "limits": "Материал выставки; не заменяет самостоятельное исследование всех редакций рукописи."
+    },
+    {
+      "id": "SRC.ZABIRKO.WHITE_GUARD.2019",
+      "type": "peer_reviewed_academic_article",
+      "title": "Arms against a Sea of Troubles: Text and Context of Mikhail Bulgakov’s The White Guard",
+      "author": "Oleksandr Zabirko",
+      "publisher": "Connexe: les espaces postcommunistes en question(s), University of Geneva",
+      "date": "2019",
+      "doi": "10.5077/journals/connexe.2019.e248",
+      "url": "https://oap.unige.ch/journals/connexe/en/article/view/248",
+      "supports": ["Напряжение между историческими фактами и художественным вымыслом", "Исторический контекст Киева и Гражданской войны", "Необходимость различать изображённое время и более широкий историко-идеологический контекст"],
+      "limits": "Одна исследовательская перспектива, не единственный ключ к роману; политические выводы и обобщения должны обсуждаться критически."
+    },
+    {
+      "id": "SRC.MERRILL.MASTER.2015",
+      "type": "peer_reviewed_academic_article",
+      "title": "The Stalinist Subject and Mikhail Bulgakov’s The Master and Margarita",
+      "author": "Jessica E. Merrill",
+      "publisher": "The Russian Review, 74(2), 293–310",
+      "date": "2015",
+      "doi": "10.1111/russ.10770",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/russ.10770",
+      "supports": ["Различие повествовательных и смысловых структур московской и ершалаимской линий", "Возможность анализа двух сюжетных миров через модели субъективности и исторического сознания"],
+      "limits": "Научная интерпретация автора статьи, а не нормативный ответ; учащийся может предложить иное чтение при текстовом обосновании."
+    },
+    {
+      "id": "SRC.KORABLYOV.MASTER.2021",
+      "type": "peer_reviewed_academic_article",
+      "title": "Классика и современность в творческом сознании Михаила Булгакова",
+      "author": "А.А. Кораблёв",
+      "publisher": "Семиотические исследования. Semioticheskie issledovanija, 1(1), 49–60",
+      "date": "2021",
+      "doi": "10.18287/2782-2966-2021-1-1-49-60",
+      "url": "https://journals.ssau.ru/semiotic/article/view/8619",
+      "supports": ["Архитектоника романа «Мастер и Маргарита»", "Структурно-типологические связи персонажей и сюжетных линий"],
+      "limits": "Одна научная модель структуры; не задаёт обязательную схему анализа для всех учеников."
+    }
+  ],
+  "selectionPolicy": "Sources for both novel branches are included so the teacher can choose one branch. The package does not prescribe which novel must be selected.",
+  "copyrightPolicy": "No complete novel text, long quotation or unlicensed scan is embedded."
+}

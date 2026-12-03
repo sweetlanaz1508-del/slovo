@@ -61,6 +61,10 @@ const materials = [
   {
     title: 'Список чтения на лето: 5–9 класс',
     kind: 'link',
+    subject: 'literature',
+    section: 'curriculum',
+    status: 'draft',
+    source: 'Архивная авторская подборка SLOVO; перечень и соответствие актуальной ФРП требуют проверки',
     gradeMin: 5,
     gradeMax: 9,
     tags: ['литература', 'чтение', 'программа'],
@@ -89,6 +93,10 @@ const materials = [
   {
     title: 'Диагностический срез по литературе: 7 класс',
     kind: 'test',
+    subject: 'literature',
+    section: 'exercises',
+    status: 'draft',
+    source: 'Архивный авторский диагностический прототип SLOVO; не апробирован',
     gradeMin: 7,
     gradeMax: 7,
     tags: ['диагностика', 'литература', '7 класс'],
@@ -104,6 +112,10 @@ const materials = [
   {
     title: 'Памятка: как разбирать лирическое стихотворение',
     kind: 'note',
+    subject: 'literature',
+    section: 'analysis_algorithms',
+    status: 'draft',
+    source: 'Архивная авторская памятка SLOVO; требует предметной и методической проверки',
     gradeMin: 9,
     gradeMax: 11,
     tags: ['литература', 'анализ', 'ЕГЭ'],

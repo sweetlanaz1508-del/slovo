@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.10.BULGAKOV",
+  "developer": "GPT-3",
+  "baseIndex": {
+    "package": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+    "version": "0.1.11",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGCg",
+    "dropboxContentHash": "a8a0730715664e2d2747cc34695e80f16567ae5601549ed8988ae48f4b44a456"
+  },
+  "registryPath": "data/package-registry.json",
+  "operation": "ADD_CONTENT_SPECIFIC_MODULE",
+  "contentCode": "2.10",
+  "module": {
+    "id": "PROPOSED.LIT11.BULGAKOV.ONE_NOVEL.HISTORICAL_WORLD_AND_COMPOSITION",
+    "title": "М.А. Булгаков. Один роман по выбору: «Белая гвардия» или «Мастер и Маргарита»",
+    "version": "0.1.0",
+    "hours": 4,
+    "sourcePackage": "SLOVO_GPT3_RU11_bulgakov_novel_module_v0.1.0.zip",
+    "path": "11_КЛАСС/02_КОДЫ/SLOVO_GPT3_RU11_bulgakov_novel_module_v0.1.0.zip",
+    "size": 23453,
+    "dropboxContentHash": "04d80354b89faecb333617df8165f6cc402e7b19fba9f2dc9272f5b900ad55ac",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGFA",
+    "status": "REGISTERED_DRAFT_IN_REVIEW",
+    "selectionRule": "ONE_NOVEL_ONLY",
+    "novelOptions": ["«Белая гвардия»", "«Мастер и Маргарита»"],
+    "bothNovelsRequired": false,
+    "coreLessonNumbers": [49, 50, 51, 52],
+    "relatedSpeechLesson": {
+      "lesson": 53,
+      "countedInThematicHours": false,
+      "classification": "CROSS_SECTION_DEVELOPMENT_OF_SPEECH"
+    },
+    "note": "ФРП требует один роман по выбору. Нельзя требовать оба романа или считать урок 53 пятым тематическим часом. Издание и локаторы выбранного романа фиксирует учитель."
+  },
+  "expectedTotalsAfterPatch": {
+    "contentElements": 34,
+    "plannedContentHours": 83,
+    "crossSectionHours": 19,
+    "annualHours": 102,
+    "registeredDraftContentSpecificModules": 16,
+    "completedContentSpecificModules": 0,
+    "unregisteredContentSpecificModules": 18
+  },
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "builtOn": "2026-11-23"
+}

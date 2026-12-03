@@ -1,0 +1,85 @@
+{
+  "packageName": "SLOVO_GPT3_RU10_orthography_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 10,
+  "subject": "russian_language",
+  "level": "basic",
+  "status": "DRAFT / IN_REVIEW",
+  "moduleId": "PROPOSED.RU10.ORTHOGRAPHY.ANALYSIS_AND_EDITING",
+  "normativeSource": {
+    "title": "ФРП СОО «Русский язык», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_russkij-yazyk_10_11.pdf",
+    "grade": 10,
+    "thematicPlanningPrintedPages": [
+      23,
+      48
+    ],
+    "codifierPrintedPages": [
+      73,
+      80
+    ]
+  },
+  "hours": 14,
+  "thematicPlanCodes": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7",
+    "7.8"
+  ],
+  "subjectResultCodes": [
+    "2.6.1",
+    "2.6.2",
+    "2.6.3"
+  ],
+  "contentElementCodes": [
+    "2.6.1",
+    "2.6.2",
+    "2.6.3",
+    "2.6.4",
+    "2.6.5",
+    "2.6.6",
+    "2.6.7",
+    "2.6.8",
+    "2.6.9",
+    "2.6.10",
+    "2.6.11"
+  ],
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade10OrthographyModule.js",
+    "tests/grade10OrthographyModule.test.mjs",
+    "docs/RU10-orthography-module.md",
+    "data/coverage-patch.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 14,
+    "failed": 0
+  },
+  "skillIds": [
+    "PROPOSED.RU10.ORTHOGRAPHY.PRINCIPLE_ANALYSIS",
+    "PROPOSED.RU10.ORTHOGRAPHY.MORPHEME_LOCATION",
+    "PROPOSED.RU10.ORTHOGRAPHY.RULE_SELECTION",
+    "PROPOSED.RU10.ORTHOGRAPHY.DICTIONARY_VERIFICATION",
+    "PROPOSED.RU10.ORTHOGRAPHY.TEXT_EDITING",
+    "PROPOSED.RU10.ORTHOGRAPHY.TRANSFER"
+  ],
+  "copyrightPolicy": "No complete textbook excerpts or proprietary dictionary databases embedded.",
+  "openQuestions": [
+    "line-by-line expert review of each diagnostic and accepted alternatives",
+    "comparison of candidate skill IDs with common GPT-1 skill library",
+    "classroom piloting and calibration of rubric",
+    "review of school-selected orthographic dictionary and local access policy"
+  ]
+}

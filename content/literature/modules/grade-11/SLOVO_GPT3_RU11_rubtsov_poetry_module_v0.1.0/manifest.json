@@ -1,0 +1,35 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_rubtsov_poetry_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "normativeElement": "2.22",
+  "hours": 2,
+  "minimumPoems": 3,
+  "moduleId": "PROPOSED.LIT11.RUBTSOV.HOMELAND_LYRIC",
+  "status": "DRAFT / IN_REVIEW",
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11RubtsovPoetryModule.js",
+    "tests/grade11RubtsovPoetryModule.test.mjs",
+    "docs/RU11-rubtsov-poetry-module.md",
+    "data/coverage-patch.json"
+  ],
+  "source": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+  "planningPrintedPage": 88,
+  "codifierPrintedPage": 125,
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "integrationStatus": "NOT_INTEGRATED",
+  "openChecks": [
+    "line-by-line subject-result mapping",
+    "subject-matter review of tasks and criteria",
+    "ID reconciliation with common registry",
+    "edition and rights check",
+    "classroom pilot"
+  ]
+}

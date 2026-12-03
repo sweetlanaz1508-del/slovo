@@ -1,0 +1,12 @@
+{
+  "name": "slovo-gpt3-ru10-orthography-module",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SLOVO grade 10 Russian language orthography module, basic level, FWP 2025",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check src/grade10OrthographyModule.js && node --check tests/grade10OrthographyModule.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

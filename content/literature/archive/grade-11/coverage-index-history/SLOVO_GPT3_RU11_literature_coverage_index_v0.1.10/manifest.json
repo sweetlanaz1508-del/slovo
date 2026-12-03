@@ -1,0 +1,48 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_literature_coverage_index",
+  "version": "0.1.10",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "normativeSource": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+  "contentElementCount": 34,
+  "annualHours": 102,
+  "plannedContentHours": 83,
+  "crossSectionHours": 19,
+  "registeredDraftContentSpecificModules": 14,
+  "completedContentSpecificModules": 0,
+  "unregisteredContentSpecificModules": 20,
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "status": "DRAFT / IN_REVIEW",
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "keyChanges": [
+    "Registers the four-hour A.A. Akhmatova module for content element 2.7: at least three selected poems plus the required poem Requiem; official lessons 36–39 make up the four hours, while lessons 40–41 remain cross-section control",
+    "Registers the four-hour A.A. Akhmatova module for content element 2.7: at least three selected poems plus the required poem Requiem; official lessons 36–39 make up the four hours, while lessons 40–41 remain cross-section assessment",
+    "Registers the result 13 source-research portfolio as a separate course evidence ledger; no numeric source-count threshold is invented",
+    "Keeps content-specific modules, generic skills, routes, cross-cutting support and course evidence ledgers in separate registry categories",
+    "Preserves the 2.13 official discrepancy: thematic plan requires at least three authors, codifier at least two",
+    "Registers 14 subject-specific draft modules; 20 content elements remain without a dedicated author/work-specific package; zero packages are marked complete",
+    "Keeps annual balance unchanged: 34 content elements; 83 planned content hours plus 19 cross-section hours equals 102"
+  ],
+  "builtOn": "2026-11-23",
+  "testResult": {
+    "status": "passed",
+    "passed": 29,
+    "failed": 0
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11LiteratureCoverageIndex.js",
+    "data/content-elements.json",
+    "data/package-registry.json",
+    "data/coverage-report.json",
+    "docs/coverage-audit.md",
+    "tests/grade11LiteratureCoverageIndex.test.mjs"
+  ],
+  "courseEvidenceModulesRegistered": 3,
+  "result13Status": "REGISTERED_DRAFT_COURSE_EVIDENCE_IN_REVIEW"
+}

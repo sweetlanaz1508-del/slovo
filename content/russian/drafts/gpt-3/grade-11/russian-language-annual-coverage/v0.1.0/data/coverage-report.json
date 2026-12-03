@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "grade": 11,
+  "subject": "russian_language",
+  "level": "basic",
+  "annualHours": 68,
+  "areas": [
+    { "key": "languageEcology", "hours": 2, "status": "REQUIRED_NOT_PACKAGED" },
+    { "key": "syntax", "hours": 17, "status": "REGISTERED_DRAFT_IN_REVIEW", "package": "SLOVO_GPT3_RU11_syntax_norms_module_v0.1.0.zip" },
+    { "key": "punctuation", "hours": 17, "status": "REGISTERED_DRAFT_IN_REVIEW", "package": "SLOVO_GPT3_RU11_punctuation_module_v0.1.0.zip" },
+    { "key": "functionalStylistics", "hours": 21, "status": "REGISTERED_DRAFT_IN_REVIEW", "package": "SLOVO_GPT3_RU11_functional_stylistics_module_v0.1.0.zip" },
+    { "key": "revision", "hours": 6, "status": "REQUIRED_NOT_PACKAGED" },
+    { "key": "finalControl", "hours": 5, "status": "REQUIRED_NOT_PACKAGED" }
+  ],
+  "plannedHoursCheck": "2 + 17 + 17 + 21 + 6 + 5 = 68",
+  "packagedDraftHours": 55,
+  "unpackagedHours": 13,
+  "courseMastery": "PENDING_HUMAN_REVIEW_AND_CLASSROOM_PILOT",
+  "statusBoundary": "Registered draft packages are not approved, integrated or proof of learner mastery."
+}

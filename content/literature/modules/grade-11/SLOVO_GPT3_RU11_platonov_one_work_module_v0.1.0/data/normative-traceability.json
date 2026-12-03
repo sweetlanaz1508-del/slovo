@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "grade": 11,
+  "subject": "Литература",
+  "normativeElement": {
+    "code": "2.11",
+    "printedPage": 124,
+    "exactRequirement": "А.П. Платонов. Рассказы и повести (одно произведение по выбору).",
+    "selectionRule": "ONE_WORK_ONLY",
+    "examples": ["«В прекрасном и яростном мире»", "«Котлован»", "«Возвращение»"],
+    "examplesAreClosedList": false,
+    "numericMinimum": null
+  },
+  "thematicPlan": {
+    "code": "2.11",
+    "printedPage": 75,
+    "hours": 2,
+    "exactRequirement": "А.П. Платонов. Рассказы и повести (одно произведение по выбору).",
+    "contentFocus": [
+      "картины жизни и творчества А.П. Платонова",
+      "утопические идеи произведений писателя",
+      "особый тип платоновского героя",
+      "высокий пафос и острая сатира произведений Платонова",
+      "самобытность языка и стиля писателя"
+    ]
+  },
+  "lessonPlan": {
+    "printedPages": [111, 112],
+    "coreLessons": [
+      { "number": 54, "durationMinutes": 60, "focus": "Картины жизни и творчества А.П. Платонова. Утопические идеи произведений писателя. Особый тип платоновского героя" },
+      { "number": 55, "durationMinutes": 60, "focus": "Высокий пафос и острая сатира произведений А.П. Платонова (одно произведение по выбору). Самобытность языка и стиля писателя" }
+    ],
+    "totalMinutes": 120,
+    "additionalCrossSectionLesson": null
+  },
+  "separation": "The content element, thematic-plan code and lesson numbering are kept separate from course-level result codes. The selected Platonov work is one option only; no minimum number of chapters or pages is invented."
+}

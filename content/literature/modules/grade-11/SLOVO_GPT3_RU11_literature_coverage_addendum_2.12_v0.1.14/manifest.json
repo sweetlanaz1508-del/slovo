@@ -1,0 +1,34 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_literature_coverage_index_patch_2_12",
+  "version": "0.1.14",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "baseIndex": {
+    "package": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+    "version": "0.1.11",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGCg"
+  },
+  "requiredPriorPatches": [
+    "2.10 v0.1.12",
+    "2.11 v0.1.13"
+  ],
+  "addedContentCode": "2.12",
+  "registeredDraftModulesAfterPatchSequence": 18,
+  "completedModulesAfterPatchSequence": 0,
+  "unregisteredContentElementsAfterPatchSequence": 16,
+  "annualHours": 102,
+  "patchKind": "REGISTRATION_DELTA_NOT_FULL_INDEX_REBUILD",
+  "status": "DRAFT / IN_REVIEW",
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 12,
+    "failed": 0
+  },
+  "sourceModule": "SLOVO_GPT3_RU11_tvardovsky_poetry_module_v0.1.0.zip",
+  "builtOn": "2026-11-23"
+}

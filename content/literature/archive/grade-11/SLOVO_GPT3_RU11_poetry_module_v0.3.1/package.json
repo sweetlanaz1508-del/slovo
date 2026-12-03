@@ -1,0 +1,7 @@
+{
+  "name": "slovo-gpt3-grade11-poetry-module",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/*.test.mjs", "check": "node --check src/grade11PoetryModule.js && node --check tests/grade11PoetryModule.test.mjs" }
+}

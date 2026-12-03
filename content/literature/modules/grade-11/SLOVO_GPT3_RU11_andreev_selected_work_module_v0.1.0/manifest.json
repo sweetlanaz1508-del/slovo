@@ -1,0 +1,55 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_andreev_selected_work_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.ANDREEV.SELECTED_WORK.TRAGIC_WORLDVIEW",
+  "normativeElement": "1.2",
+  "planningElement": "1.2",
+  "codifierElement": "1.2",
+  "status": "DRAFT / IN_REVIEW",
+  "integrationStatus": "NOT_INTEGRATED",
+  "builtOn": "2026-11-23",
+  "durationHours": 2,
+  "selectionRule": "ONE_WORK_BY_CHOICE",
+  "examplesAreClosedList": false,
+  "pilotRoute": {
+    "primary": "Большой шлем",
+    "alternative": "Иуда Искариот",
+    "bothRequired": false
+  },
+  "skillIds": [
+    "PROPOSED.LIT11.ANDREEV.NARRATIVE_POSITION",
+    "PROPOSED.LIT11.ANDREEV.REALISM_MODERNISM",
+    "PROPOSED.LIT11.ANDREEV.TRAGIC_WORLDVIEW",
+    "PROPOSED.LIT11.ANDREEV.CHARACTER_AND_CONFLICT",
+    "PROPOSED.LIT11.ANDREEV.COMPOSITION_AND_MOTIF",
+    "PROPOSED.LIT11.ANDREEV.INTERPRETIVE_AMBIGUITY",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN",
+    "META.SOURCE.CORROBORATE"
+  ],
+  "openQuestions": [
+    "Построчно подтвердить точную связь диагностик с формулировками предметных результатов ФРП.",
+    "Проверить выбранное школьное издание и зафиксировать точные страницы/локаторы произведения.",
+    "Сверить PROPOSED skill IDs с центральной библиотекой GPT-1.",
+    "Провести независимую предметную экспертизу и классную апробацию, откалибровать рубрику."
+  ],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "dependencies": [],
+  "files": [
+    "README_RU.md",
+    "package.json",
+    "manifest.json",
+    "data/module.json",
+    "src/grade11AndreevModule.js",
+    "tests/grade11AndreevModule.test.mjs",
+    "docs/module.md"
+  ],
+  "testResult": {
+    "status": "pending local run"
+  }
+}

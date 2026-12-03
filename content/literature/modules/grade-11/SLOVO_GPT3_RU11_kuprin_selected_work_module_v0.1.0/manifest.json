@@ -1,0 +1,54 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_kuprin_selected_work_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.KUPRIN.SELECTED_PROSE_WORK",
+  "contentCode": "1.1",
+  "planningCode": "1.1",
+  "status": "DRAFT / IN_REVIEW",
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "planningPrintedPage": 53,
+    "lessonPlanPrintedPage": 108,
+    "codifierPrintedPage": 123
+  },
+  "durationHours": 2,
+  "normativeMinimum": {
+    "selectedWorks": 1,
+    "examplesAreClosedList": false
+  },
+  "primaryPilotWork": "Олеся",
+  "alternativePilotWork": "Гранатовый браслет",
+  "methodicFields": 20,
+  "lessons": 2,
+  "lessonDurationsMinutes": [
+    60,
+    60
+  ],
+  "diagnostics": 6,
+  "skillIds": [
+    "PROPOSED.LIT11.KUPRIN.AUTHOR_CONTEXT",
+    "PROPOSED.LIT11.KUPRIN.NARRATIVE_POSITION",
+    "PROPOSED.LIT11.KUPRIN.CHARACTER_AND_CONFLICT",
+    "PROPOSED.LIT11.KUPRIN.COMPOSITION_AND_MOTIF",
+    "PROPOSED.LIT11.KUPRIN.PROSE_INTERPRETATION",
+    "PROPOSED.LIT11.KUPRIN.TEXTUAL_ARGUMENT",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN",
+    "META.SOURCE.CORROBORATE"
+  ],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "openChecks": [
+    "subject expert review",
+    "school edition/page locators",
+    "GPT-1 skill-ID check",
+    "learner pilot and rubric calibration",
+    "rights check for selected edition"
+  ]
+}

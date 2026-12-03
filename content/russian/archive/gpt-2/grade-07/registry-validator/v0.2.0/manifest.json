@@ -1,0 +1,25 @@
+{
+  "name": "SLOVO_GPT2_RU7_REGISTRY_VALIDATOR",
+  "version": "0.2.0",
+  "schemaVersion": "1.1",
+  "gpt": "GPT-2",
+  "grade": "7",
+  "subject": "Русский язык",
+  "status": "DRAFT",
+  "files": [
+    "validate_slovo_skills.py",
+    "test_validate_slovo_skills.py",
+    "registry_template.json",
+    "README_validate_slovo_skills.md",
+    "SCHEMA_CHANGELOG.md",
+    "manifest.json"
+  ],
+  "testCommand": "python -m unittest -v test_validate_slovo_skills.py",
+  "testResult": "17 tests passed",
+  "limitations": [
+    "No production registry entries included",
+    "Global skill IDs not assigned",
+    "GPT-1/backend contract not yet approved",
+    "Structural validation only; no pedagogical or psychometric certification"
+  ]
+}

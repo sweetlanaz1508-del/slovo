@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "1.0.0",
+  "grade": 6,
+  "subject": "russian_language",
+  "status": "empty_or_unavailable_stubs",
+  "note": "These Paper cards return title-only content (or cannot be extracted). They are not completed lesson modules.",
+  "count": 19,
+  "records": [
+    {
+      "code": "RU6-LEX-05",
+      "title": "Фразеологизмы",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQQg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-MORPH-NOUN-01",
+      "title": "Имя существительное: словообразование, нормы и морфологический анализ",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQYA",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-STYLE-01",
+      "title": "Функциональные разновидности языка: официально-деловой и научный стили",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAQLg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-ORTH-01",
+      "title": "Чередование в корне -кас-/-кос- и приставки пре-/-при-",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQXQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-02",
+      "title": "Лексика активного и пассивного запаса",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQNA",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-03",
+      "title": "Морфемный и словообразовательный анализ. Этимология",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAQVw",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-07",
+      "title": "Лексический анализ и лексические словари",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQSQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-TEXT-01",
+      "title": "Текст и его смысловая организация",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQJQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LANG-01",
+      "title": "Русский язык и литературный язык",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQHw",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-06",
+      "title": "Лексические средства выразительности",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAQRg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-04",
+      "title": "Стилистические пласты лексики",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQPQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-TEXT-02",
+      "title": "Информационная переработка текста",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQKA",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-04",
+      "title": "Сложные и сложносокращённые слова",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQWg",
+      "status": "unextractable_file",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-02",
+      "title": "Основные способы образования слов",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQUg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-01",
+      "title": "Морфемы и производящая основа",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQTg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-03",
+      "title": "Лексика по сфере употребления",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQOQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-01",
+      "title": "Лексика по происхождению",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQMQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-TEXT-03",
+      "title": "Описание как функционально-смысловой тип речи",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQKw",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-SPEECH-01",
+      "title": "Язык и речь. Монолог и диалог",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQIg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    }
+  ]
+}

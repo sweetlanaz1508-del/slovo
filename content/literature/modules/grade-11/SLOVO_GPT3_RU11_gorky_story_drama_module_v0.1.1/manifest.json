@@ -1,0 +1,42 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_gorky_story_drama_module",
+  "version": "0.1.1",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.GORKY.STORY_AND_DRAMA.POETIC_WORLD",
+  "normativeElement": "1.3",
+  "planningElement": "1.3",
+  "durationHours": 5,
+  "status": "DRAFT / IN_REVIEW",
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/frp_literatura_10_11-klassy_baza_2025.pdf",
+    "thematicPlanningPrintedPage": 56,
+    "contentCodifierPrintedPage": 123,
+    "teachingContentPrintedPage": 8
+  },
+  "selectionRule": "One Gorky story by choice plus the required play «На дне». The example stories in the FWP are not a closed mandatory list.",
+  "linkedLessonPlanSlots": [
+    10,
+    11
+  ],
+  "copyrightPolicy": "Do not embed complete protected stories or the full play, or long quotations. The teacher selects a legally accessible edition and records bibliographic metadata.",
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11GorkyStoryDramaModule.js",
+    "tests/grade11GorkyStoryDramaModule.test.mjs",
+    "data/normative-traceability.json",
+    "docs/RU11-gorky-story-drama-module.md"
+  ],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 13,
+    "failed": 0
+  }
+}

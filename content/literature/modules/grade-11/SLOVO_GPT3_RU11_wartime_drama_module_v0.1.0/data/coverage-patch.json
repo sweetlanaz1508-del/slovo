@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.17.WARTIME_DRAMA",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "normativeElement": {
+    "planningCode": "2.17",
+    "planningPrintedPage": 81,
+    "codifierCode": "2.17",
+    "codifierPrintedPage": 125,
+    "hours": 1,
+    "minimumPlays": 1
+  },
+  "module": {
+    "package": "SLOVO_GPT3_RU11_wartime_drama_module_v0.1.0",
+    "moduleId": "PROPOSED.LIT11.WAR_DRAMA.STAGE_ACTION",
+    "status": "DRAFT / IN_REVIEW",
+    "integrationStatus": "NOT_INTEGRATED"
+  },
+  "exampleWork": { "author": "В.С. Розов", "title": "Вечно живые", "isMandatory": false },
+  "coverageMeaning": "A draft subject module exists for normative element 2.17. It does not assert subject-expert approval, approved ID registration or platform integration.",
+  "openChecks": [
+    "Line-by-line mapping of subject-result codes to diagnostic actions",
+    "Subject expert review of prompts, evidence and criteria",
+    "Skill ID comparison against the common GPT-1 library",
+    "Edition and optional production provenance review",
+    "Classroom piloting"
+  ]
+}

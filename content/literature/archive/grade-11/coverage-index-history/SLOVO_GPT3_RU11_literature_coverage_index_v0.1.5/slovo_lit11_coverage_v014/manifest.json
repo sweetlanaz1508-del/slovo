@@ -1,0 +1,45 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_literature_coverage_index",
+  "version": "0.1.5",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "normativeSource": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+  "contentElementCount": 34,
+  "annualHours": 102,
+  "plannedContentHours": 83,
+  "crossSectionHours": 19,
+  "registeredDraftContentSpecificModules": 10,
+  "completedContentSpecificModules": 0,
+  "unregisteredContentSpecificModules": 24,
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "status": "DRAFT / IN_REVIEW",
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "keyChanges": [
+    "Registers 10 existing work-specific draft packages for content elements 2.14–2.23 except 2.13",
+    "Separates generic skills, content route modules, cross-cutting modules and course-level evidence ledgers",
+    "Links result 8 expressive-reading tracker and result 10 cumulative comparison ledger",
+    "Preserves official FWP discrepancy for content element 2.13",
+    "Adds Dropbox file IDs, file sizes and Dropbox content_hash metadata for every linked archive",
+    "Registers a separate course-level source-research portfolio for subject result 13 without inventing a numeric source-count threshold"
+  ],
+  "builtOn": "2026-11-23",
+  "testResult": {
+    "status": "pending"
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11LiteratureCoverageIndex.js",
+    "data/content-elements.json",
+    "data/package-registry.json",
+    "data/coverage-report.json",
+    "docs/coverage-audit.md",
+    "tests/grade11LiteratureCoverageIndex.test.mjs"
+  ],
+  "courseEvidenceModulesRegistered": 3,
+  "result13Status": "REGISTERED_DRAFT_COURSE_EVIDENCE_IN_REVIEW"
+}

@@ -1,0 +1,52 @@
+{
+  "normative": {
+    "source": "ФРП СОО «Литература», базовый уровень, 10–11 классы, Москва, 2025",
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "planning": {
+      "code": "1.1",
+      "printedPage": 53,
+      "hours": 2,
+      "selection": "one selected work; examples include Olesya and The Garnet Bracelet"
+    },
+    "lessonPlan": {
+      "printedPage": 108,
+      "lessons": [
+        1,
+        2
+      ],
+      "lesson2Names": "Олеся"
+    },
+    "codifier": {
+      "code": "1.1",
+      "printedPage": 123
+    },
+    "officialScope": "life and work of Kuprin; problems of his stories; artistic mastery"
+  },
+  "interpretiveSources": [
+    {
+      "author": "Шинкевич О.Н.",
+      "title": "Особенности изображения женских образов в повестях А.И. Куприна",
+      "year": 2018,
+      "doi": "10.36906/2500-1795-2018-67-71",
+      "use": "portrait and character as one scholarly lens; not a sole interpretation"
+    },
+    {
+      "author": "Грудинина Е.В.",
+      "title": "«Природный человек» и природа человека в повести А.И. Куприна «Олеся»",
+      "year": 2021,
+      "doi": "10.20310/2587-6953-2021-7-26-308-319",
+      "use": "one distinct ethical/spiritual reading to compare critically; not a normative answer key"
+    },
+    {
+      "author": "Свинцова А.Н.",
+      "title": "Пейзаж как элемент сюжета в повести А.И. Куприна «Олеся»",
+      "use": "scholarly treatment of landscape functions; bibliographic metadata must be checked in the journal issue before publication"
+    }
+  ],
+  "limitations": [
+    "Research articles are secondary interpretations and may disagree; do not convert one author's reading into a mandatory key.",
+    "Exact school edition, pagination and text rights remain to be recorded by the teacher.",
+    "Official result codes 4,5,6,7,9,11,12,13 are a proposed SLOVO mapping at module level; one module does not prove yearly mastery.",
+    "All diagnostic task volumes, rubric levels and mastery decisions are SLOVO design choices rather than official thresholds."
+  ]
+}

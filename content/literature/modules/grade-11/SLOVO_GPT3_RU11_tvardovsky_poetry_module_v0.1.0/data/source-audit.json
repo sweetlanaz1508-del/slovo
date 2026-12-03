@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "PRELIMINARY_SOURCE_DOSSIER",
+  "sources": [
+    {
+      "id": "FWP-2025-LIT-2.12",
+      "type": "official_federal_working_programme",
+      "title": "Федеральная рабочая программа СОО «Литература», базовый уровень, 10–11 классы",
+      "publisher": "Минпросвещения России / Институт содержания и методов обучения им. В.С. Леднева",
+      "year": 2025,
+      "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+      "printedPages": [77,124,111,112],
+      "supports": ["element 2.12", "minimum three poems by choice", "three hours", "lessons 56–58", "the thematic foci"],
+      "limits": "The named poems are examples, not a closed list. The programme does not prescribe one fixed set of titles or a page minimum."
+    },
+    {
+      "id": "PONOMAREVA-2013-MOTHER-CYCLE",
+      "type": "peer_reviewed_academic_article",
+      "author": "Т.А. Пономарева",
+      "title": "Поэтика цикла А.Т. Твардовского «Памяти матери»",
+      "journal": "Вестник Череповецкого государственного университета",
+      "year": 2013,
+      "issue": "№ 2, том 1",
+      "printedPages": [82,83],
+      "url": "https://cyberleninka.ru/article/n/poetika-tsikla-a-t-tvardovskogo-pamyati-materi/pdf",
+      "supports": ["cycle structure", "motifs of memory, home, road and passage", "lyrical and epic layers", "historical trauma of the 1930s"],
+      "limits": "A research reading of the four-part cycle, not the only valid classroom interpretation. Use the article for method and questions, not as a replacement for the selected poems."
+    },
+    {
+      "id": "SAPIR-2021-MOTHER-CYCLE",
+      "type": "academic_critical_article",
+      "author": "А.М. Сапир",
+      "title": "Эпическая лирика позднего Твардовского: цикл «Памяти матери»",
+      "year": 2021,
+      "url": "https://md-eksperiment.org/ru/post/20211008-epicheskaya-lirika-pozdnego-tvardovskogo",
+      "supports": ["publication context of the cycle", "the four-poem structure", "mother/memory/collectivization context"],
+      "limits": "Secondary hosting and incomplete journal metadata; do not use as the sole authority for bibliographic claims. Verify against the 1967 collection and original journal issue."
+    },
+    {
+      "id": "BARYSHEVA-2017-IM-NO-GUILT",
+      "type": "pedagogical_research_article",
+      "author": "О.А. Барышева",
+      "title": "Работа с поэтическим текстом на занятиях по русскому языку как иностранному (на примере стихотворения А.Т. Твардовского «Я знаю, никакой моей вины…»)",
+      "journal": "Педагогика. Психология. Соционика",
+      "year": 2017,
+      "issue": "№ 3",
+      "printedPages": [181],
+      "url": "https://vestnik-pip.kosgos.ru/attachments/article/360/vestnik-pip-2017-3.pdf",
+      "supports": ["oral reading and intonation work", "language observation in the poem", "classroom discussion prompts"],
+      "limits": "The article concerns Russian as a foreign language; it is a pedagogical-methodological perspective, not a specialist literary interpretation."
+    },
+    {
+      "id": "GHEERARDYN-2015-MONUMENT-POEM",
+      "type": "doctoral_dissertation",
+      "author": "Claire Gheerardyn",
+      "title": "La Statue dans la ville - Littératures européennes, russes et américaines à la rencontre des monuments",
+      "year": 2015,
+      "url": "https://publication-theses.unistra.fr/public/theses_doctorat/2015/Gheerardyn_Claire_2015_ED520.pdf",
+      "supports": ["reading of «Дробится рваный цоколь монумента...» in the context of monumentality and the reassessment of historical symbols"],
+      "limits": "Doctoral dissertation in French; use as one research perspective only, not as a mandatory key."
+    },
+    {
+      "id": "THEATRE-MUSEUM-TWARDOVSKY",
+      "type": "museum_biographical_reference",
+      "title": "Твардовский Александр Трифонович",
+      "publisher": "Театральные музеи и архивы России и Русского зарубежья",
+      "url": "https://theatre-museum.ru/srv/object/6559234",
+      "supports": ["basic biographical chronology", "literary and editorial career"],
+      "limits": "Use for basic biographical orientation; verify publication chronology and individual poem history in specialist bibliographic sources."
+    }
+  ],
+  "researchUseRule": "Research articles introduce questions and alternative readings. They are not answer keys. Primary-text editions and exact locators chosen by the teacher take precedence. Do not reproduce complete copyrighted poems or extended quotations."
+}

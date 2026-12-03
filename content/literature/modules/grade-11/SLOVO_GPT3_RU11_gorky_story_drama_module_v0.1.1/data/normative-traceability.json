@@ -1,0 +1,25 @@
+{
+  "source": "Федеральная рабочая программа СОО «Литература», базовый уровень, 10–11 классы, 2025",
+  "url": "https://edsoo.ru/wp-content/uploads/2025/07/frp_literatura_10_11-klassy_baza_2025.pdf",
+  "grade": 11,
+  "level": "basic",
+  "thematicPlan": { "code": "1.3", "printedPage": 56, "hours": 5 },
+  "contentElement": { "code": "1.3", "printedPage": 123, "selectedStoryCount": 1, "requiredPlay": "На дне" },
+  "contentOfTeaching": { "printedPage": 8 },
+  "lessonPlan": {
+    "lessons": [5, 6, 7, 8, 9, 10, 11],
+    "coreThematicLessons": [5, 6, 7, 8, 9],
+    "speechDevelopmentLesson": 10,
+    "reserveLesson": 11,
+    "note": "Lesson 10 and lesson 11 are linked cross-section blocks; they do not add hours to the five-hour thematic element."
+  },
+  "requiredTopics": [
+    "Основные этапы жизни и творчества М. Горького",
+    "Романтический пафос и суровая правда рассказов писателя",
+    "История создания и смысл названия пьесы На дне",
+    "Тематика, проблематика и система образов",
+    "Три правды и их трагическое столкновение",
+    "Новаторство Горького-драматурга",
+    "Сценическая судьба пьесы"
+  ]
+}

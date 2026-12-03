@@ -1,0 +1,63 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_wartime_prose_multi_author_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "normativeElement": "2.13",
+  "planningElement": "2.13",
+  "durationHours": 3,
+  "status": "DRAFT / IN_REVIEW",
+  "moduleId": "PROPOSED.LIT11.WARTIME_PROSE.THREE_AUTHORS.HISTORICAL_TRUTH_AND_HUMAN_CHOICE",
+  "selectionRule": "ONE_WORK_EACH_FROM_AT_LEAST_THREE_DIFFERENT_WRITERS",
+  "minimumDistinctWriters": 3,
+  "minimumWorks": 3,
+  "sourceConflict": {
+    "status": "CONFLICT_IN_OFFICIAL_FWP",
+    "thematicPlanMinimumWriters": 3,
+    "codifierMinimumWriters": 2,
+    "implementationUntilClarification": 3
+  },
+  "pilotSelection": [
+    { "author": "Ю.В. Бондарев", "work": "«Горячий снег»", "route": "frontline_battle_and_sensory_realism" },
+    { "author": "В.В. Быков", "work": "«Сотников»", "route": "partisan_moral_choice_and_tragic_conflict" },
+    { "author": "Б.Л. Васильев", "work": "«А зори здесь тихие…»", "route": "women_soldiers_memory_and_silence" }
+  ],
+  "examplesAreClosedList": false,
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/frp_literatura_10_11-klassy_baza_2025.pdf",
+    "thematicPlanPrintedPage": 79,
+    "contentFocusPrintedPage": 80,
+    "codifierPrintedPage": 125,
+    "lessonPlanPrintedPages": [111, 112],
+    "lessonNumbers": [59, 60, 61]
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11WartimeProseModule.js",
+    "tests/grade11WartimeProseModule.test.mjs",
+    "docs/RU11-wartime-prose-multi-author-module.md",
+    "data/normative-traceability.json",
+    "data/source-audit.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "copyrightPolicy": "Do not embed complete copyrighted prose works, long quotations, scans or unlicensed audio/video. The teacher records a legally accessible edition and exact locators. Classroom excerpt lengths and page counts are not federal numeric requirements.",
+  "openQuestions": [
+    "The official FWP contains a discrepancy: the thematic plan specifies at least three writers, while the codifier specifies at least two. Until clarification, the module uses the conservative three-writer requirement.",
+    "The selected three works are a pilot route, not a closed list. The teacher may substitute works from the FWP while preserving one work from each of at least three different writers.",
+    "All selected works are assigned for prior complete reading; three lesson hours are not represented as enough time to read three full books in class.",
+    "Teacher must record editions, translations if relevant, and precise page/part/chapter locators before classroom use.",
+    "Historical archival documents are contextual evidence, not automatic proof that a fictional episode occurred exactly as narrated.",
+    "Subject-expert review of prompts, rubric descriptors and historical references is required.",
+    "Candidate skill IDs must be reconciled with the GPT-1 central registry.",
+    "Classroom piloting is required before any VERIFIED, APPROVED or INTEGRATED status."
+  ],
+  "builtOn": "2026-11-23"
+}

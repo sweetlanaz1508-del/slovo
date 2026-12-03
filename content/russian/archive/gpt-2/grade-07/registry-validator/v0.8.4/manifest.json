@@ -1,0 +1,17 @@
+{
+  "package": "SLOVO GPT-2 RU7 registry and validator",
+  "version": "0.8.4",
+  "date": "2026-11-23",
+  "change_type": "backend-handoff-and-scoring-contract-draft",
+  "schemaVersion": "1.1",
+  "registry_records": 9,
+  "diagnostic_item_ids": 238,
+  "statuses": "all PARTIAL",
+  "globalSkillId": "null for all records",
+  "changes": [
+    "Updated GPT-1/backend handoff with verified score profiles for RU7-DRAFT-001–009",
+    "Added an unapproved draft shape for explicit item-to-criterion-to-score crosswalk",
+    "Corrected unit test count to 19 and recorded non-equivalent score profiles",
+    "No schema, API, production, registry ID, or globalSkillId changes"
+  ]
+}

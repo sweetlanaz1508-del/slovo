@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0.0",
+  "patchId": "GPT3.LIT11.COVERAGE.2.23.BRODSKY_POETRY",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "normativeElement": {
+    "planningCode": "2.23",
+    "planningPrintedPage": 90,
+    "codifierCode": "2.23",
+    "codifierPrintedPage": 125,
+    "lessonNumbers": [
+      82,
+      83,
+      84
+    ],
+    "hours": 3,
+    "minimumPoems": 3
+  },
+  "module": {
+    "package": "SLOVO_GPT3_RU11_brodsky_poetry_module_v0.1.3",
+    "moduleId": "PROPOSED.LIT11.BRODSKY.MEMORY_AND_POETIC_LANGUAGE",
+    "status": "DRAFT / IN_REVIEW",
+    "integrationStatus": "NOT_INTEGRATED"
+  },
+  "exampleWorks": [
+    "На смерть Жукова",
+    "Осенний крик ястреба",
+    "Пилигримы",
+    "Стансы (Ни страны, ни погоста…)",
+    "На столетие Анны Ахматовой",
+    "Рождественский романс",
+    "Я входил вместо дикого зверя в клетку…"
+  ],
+  "recommendedPilotSelection": [
+    "Пилигримы",
+    "На смерть Жукова",
+    "Я входил вместо дикого зверя в клетку…"
+  ],
+  "coverageMeaning": "A draft subject-specific module exists for normative element 2.23. It does not imply subject-expert approval, registered skill IDs, completed rights review, classroom piloting or platform integration.",
+  "openChecks": [
+    "Line-by-line mapping of exact subject-result codes to each diagnostic action",
+    "Subject expert review of prompts, answer guidance, alternative interpretations and criteria",
+    "Skill ID comparison against the common GPT-1 library",
+    "Bibliographic and rights review of the selected poem editions",
+    "Classroom piloting and threshold calibration",
+    "Integration into the grade 11 coverage index after review",
+    "Verify each chosen text against the teacher-selected licensed edition and record edition-specific page numbers / variants.",
+    "Independently review the provisional row-by-row mapping of subject results 1–13 and confirm that annual/cumulative requirements are not over-claimed."
+  ],
+  "sourceAuditVersion": "0.1.0",
+  "selectedPoemSourceAudit": "data/selected-poem-source-audit.json",
+  "subjectResultsMatrix": "data/subject-results-matrix.json"
+}

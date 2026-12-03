@@ -1,0 +1,26 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_literature_coverage_addendum_1.1",
+  "version": "0.1.16",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "baseIndex": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+  "requiredPriorPatches": [
+    "2.10-v0.1.12",
+    "2.11-v0.1.13",
+    "2.12-v0.1.14",
+    "2.13-v0.1.15"
+  ],
+  "addedContentCode": "1.1",
+  "registeredDraftModulesAfterSequence": 20,
+  "completedModulesAfterSequence": 0,
+  "unregisteredContentElementsAfterSequence": 14,
+  "contentElements": 34,
+  "annualHours": 102,
+  "status": "DRAFT / IN_REVIEW",
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "patchKind": "REGISTRATION_DELTA_NOT_FULL_INDEX_REBUILD",
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check"
+}

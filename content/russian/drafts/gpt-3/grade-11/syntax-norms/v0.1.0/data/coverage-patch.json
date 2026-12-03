@@ -1,0 +1,6 @@
+{
+  "schemaVersion":"1.0.0","patchId":"GPT3.RU11.COVERAGE.SYNTAX.2_1_TO_2_8","developer":"GPT-3","grade":11,"subject":"russian_language",
+  "module":{"package":"SLOVO_GPT3_RU11_syntax_norms_module_v0.1.0","moduleId":"PROPOSED.RU11.SYNTAX.STRUCTURE_NORMS_AND_EDITING","status":"DRAFT / IN_REVIEW","integrationStatus":"NOT_INTEGRATED"},
+  "normativeTraceability":{"thematicPlan":{"codes":["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8"],"hours":17,"printedPages":[50,54]},"subjectResults":{"codes":["2.1.1","2.1.2","2.1.3","2.1.4"],"printedPages":[81,84]},"contentElements":{"codes":["2.1.1","2.1.2","2.1.3","2.1.4","2.1.5","2.1.6","2.1.7","2.1.8","2.1.9","2.1.10"],"printedPages":[81,84]},"codeLayersAreDistinct":true},
+  "coverageMeaning":"A draft 17-hour module maps syntax structures and syntax norms to diagnostics and evidence. It does not imply student mastery or expert approval.","openChecks":["expert review of example constructions and acceptable variants","candidate skill ID comparison with common GPT-1 library","classroom piloting"]
+}

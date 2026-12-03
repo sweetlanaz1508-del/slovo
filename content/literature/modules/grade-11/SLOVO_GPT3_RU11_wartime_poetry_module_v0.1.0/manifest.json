@@ -1,0 +1,60 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_wartime_poetry_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.WAR_POETRY.HISTORICAL_MEMORY",
+  "normativeElement": "2.16",
+  "planningElement": "2.16",
+  "status": "DRAFT / IN_REVIEW",
+  "builtOn": "2026-11-22",
+  "durationHours": 2,
+  "normativeMinimum": {
+    "poets": 2,
+    "poemsPerPoet": 1,
+    "totalPoemsMinimum": 2
+  },
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "planningPrintedPage": 81,
+    "codifierPrintedPage": 125
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11WartimePoetryModule.js",
+    "tests/grade11WartimePoetryModule.test.mjs",
+    "docs/RU11-wartime-poetry-module.md",
+    "data/coverage-patch.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 13,
+    "failed": 0
+  },
+  "skillIds": [
+    "PROPOSED.LIT11.WAR_POETRY.LYRIC_SITUATION",
+    "PROPOSED.LIT11.WAR_POETRY.HISTORICAL_MEMORY",
+    "PROPOSED.LIT11.WAR_POETRY.POETIC_FORM",
+    "PROPOSED.LIT11.WAR_POETRY.COMPARE_POEMS",
+    "PROPOSED.LIT11.WAR_POETRY.EXPRESSIVE_READING",
+    "META.SOURCE.CORROBORATE",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN"
+  ],
+  "copyrightPolicy": "No complete protected poems are embedded. Teacher selects a legally accessible text and records edition metadata.",
+  "openQuestions": [
+    "Line-by-line verification of exact subject-result codes and mapping to each diagnostic action.",
+    "Subject-matter review of prompts, answer expectations and alternative interpretations.",
+    "Skill ID verification against the GPT-1 common library.",
+    "Classroom piloting and calibration of assessment descriptors."
+  ]
+}

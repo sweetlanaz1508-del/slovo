@@ -1,0 +1,80 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_mayakovsky_poetry_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.MAYAKOVSKY.POETIC_INNOVATION_AND_CLOUD",
+  "normativeElement": "2.3",
+  "planningElement": "2.3",
+  "status": "DRAFT / IN_REVIEW",
+  "builtOn": "2026-11-23",
+  "durationHours": 4,
+  "normativeMinimum": {
+    "selectedPoems": 3,
+    "requiredLongWork": "Поэма «Облако в штанах»",
+    "selectionRule": "At least three poems selected within the Federal Working Programme; examples are open, not a closed list.",
+    "examplesAreClosedList": false
+  },
+  "examplePoems": [
+    "«А вы могли бы?»",
+    "«Нате!»",
+    "«Послушайте!»",
+    "«Лиличка!»",
+    "«Юбилейное»",
+    "«Прозаседавшиеся»",
+    "«Письмо Татьяне Яковлевой»"
+  ],
+  "recommendedSLOVOSelection": {
+    "poems": [
+      "«А вы могли бы?»",
+      "«Нате!»",
+      "«Послушайте!»",
+      "«Лиличка!»"
+    ],
+    "status": "TEACHER_CHOICE_EXAMPLE_NOT_NORMATIVE_LIST"
+  },
+  "skillIds": [
+    "PROPOSED.LIT11.MAYAKOVSKY.FUTURIST_POETICS",
+    "PROPOSED.LIT11.MAYAKOVSKY.LYRIC_SPEAKER_AND_CITY",
+    "PROPOSED.LIT11.MAYAKOVSKY.SATIRE_AND_SOCIAL_CRITIQUE",
+    "PROPOSED.LIT11.MAYAKOVSKY.LOVE_LYRIC_AND_ADDRESS",
+    "PROPOSED.LIT11.MAYAKOVSKY.POETIC_FORM_AND_GRAPHICS",
+    "PROPOSED.LIT11.MAYAKOVSKY.CLOUD.FOUR_PART_COMPOSITION",
+    "PROPOSED.LIT11.MAYAKOVSKY.CLOUD.GENRE_AND_TRAGEDY",
+    "PROPOSED.LIT11.MAYAKOVSKY.TEXTUAL_EVIDENCE_AND_INTERPRETATION",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN",
+    "META.SOURCE.CORROBORATE"
+  ],
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "thematicPlanningPrintedPage": 62,
+    "codifierPrintedPage": 124,
+    "lessonPlanningPrintedPage": 109
+  },
+  "lessonPlanBoundary": "Lesson 31 is a joint development-of-speech session for Blok, Mayakovsky and Yesenin; it is not added to the four thematic hours of element 2.3.",
+  "copyrightPolicy": "Do not embed complete protected poems or long quotations. Teacher selects a legally accessible edition and records bibliographic metadata.",
+  "testResult": {
+    "status": "passed",
+    "passed": 16,
+    "failed": 0
+  },
+  "openQuestions": [
+    "Subject-expert review of interpretive prompts and alternative readings",
+    "Verification of selected edition and rights status",
+    "GPT-1 skill-ID crosswalk confirmation",
+    "Classroom piloting"
+  ],
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11MayakovskyModule.js",
+    "tests/grade11MayakovskyModule.test.mjs",
+    "data/normative-traceability.json",
+    "docs/RU11-mayakovsky-module.md"
+  ]
+}

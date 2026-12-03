@@ -1,0 +1,622 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-03",
+  "assistant": "GPT-1",
+  "scope": "Grades 4–6 Russian-language methodology; literature-specific GPT-1 materials not identified in the accessible inventory.",
+  "packages": [
+    {
+      "fileName": "SLOVO_методическая_база_исходники.zip",
+      "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAAFfw",
+      "dropboxPath": "/Репетиторская платформа/07_Разработка кода платформы/Единая база разработки платформы/03_Исходные разработки и резерв/SLOVO_методическая_база_исходники.zip",
+      "originalSizeBytes": 15304,
+      "extraction": "Dropbox text extraction; original ZIP remains in Dropbox",
+      "files": [
+        {
+          "path": "content/russian/gpt-1/technical/source-library-original/src/methodicSources.js",
+          "chars": 33830
+        },
+        {
+          "path": "content/russian/gpt-1/technical/source-library-original/tests/methodic-sources-live.mjs",
+          "chars": 9601
+        },
+        {
+          "path": "content/russian/gpt-1/technical/source-library-original/METHODIC_SOURCES_CONTRACT.md",
+          "chars": 6999
+        }
+      ]
+    },
+    {
+      "fileName": "SLOVO_модуль_импорта_методических_источников.zip",
+      "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAAFgA",
+      "dropboxPath": "/Репетиторская платформа/07_Разработка кода платформы/Единая база разработки платформы/03_Исходные разработки и резерв/SLOVO_модуль_импорта_методических_источников.zip",
+      "originalSizeBytes": 13277,
+      "extraction": "Dropbox text extraction; original ZIP remains in Dropbox",
+      "files": [
+        {
+          "path": "content/russian/gpt-1/technical/import-module-original/src/methodicImport.js",
+          "chars": 15958
+        },
+        {
+          "path": "content/russian/gpt-1/technical/import-module-original/src/methodicImportDb.js",
+          "chars": 2713
+        },
+        {
+          "path": "content/russian/gpt-1/technical/import-module-original/tests/methodic-import.test.mjs",
+          "chars": 8801
+        },
+        {
+          "path": "content/russian/gpt-1/technical/import-module-original/METHODIC_IMPORT_CONTRACT.md",
+          "chars": 4770
+        },
+        {
+          "path": "content/russian/gpt-1/technical/import-module-original/METHODIC_SOURCE_PACKAGE_SCHEMA.json",
+          "chars": 5628
+        }
+      ]
+    }
+  ],
+  "journals": [
+    {
+      "file": "content/russian/gpt-1/history/current-migration-journal.md",
+      "dropboxId": "id:Ko5P6sk8rpYAAAAAAAAAVA",
+      "title": "Журнал GPT-1 — перенос и статус — 22.11.2026",
+      "revision": "184",
+      "status": "historical worklog; newest main journal snapshot available",
+      "chars": 169436
+    },
+    {
+      "file": "content/russian/gpt-1/history/migration-journal-rev55-snapshot.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAFtQ",
+      "title": "GPT1_MIGRATION_JOURNAL_rev55_snapshot",
+      "revision": "55 snapshot in source filename",
+      "status": "historical worklog snapshot",
+      "chars": 72832
+    },
+    {
+      "file": "content/russian/gpt-1/history/old-migration-journal-copy.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAFoQ",
+      "title": "GPT1_MIGRATION_JOURNAL_OLD_COPY",
+      "revision": "not confirmed",
+      "status": "historical code/schema audit; not the current journal",
+      "chars": 14540
+    },
+    {
+      "file": "content/russian/gpt-1/history/unfinished-work-journal.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAFhA",
+      "title": "Журнал незавершённых работ — GPT №1 — SLOVO",
+      "revision": "not confirmed",
+      "status": "open work / blockers / QA history",
+      "chars": 104372
+    },
+    {
+      "file": "content/russian/gpt-1/coordination/role-and-import-specification.md",
+      "dropboxId": "id:Ko5P6sk8rpYAAAAAAAAAGA",
+      "title": "ТЗ GPT-1 — методика, источники и импорт",
+      "revision": "6",
+      "status": "role and controlling task specification",
+      "chars": 13576
+    },
+    {
+      "file": "content/russian/gpt-1/history/migration-log-template.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAFnA",
+      "title": "GPT1_MIGRATION_LOG_template_copy",
+      "revision": "not confirmed",
+      "status": "historic platform overview/template; preserved as-is",
+      "chars": 8021
+    }
+  ],
+  "grade6PaperStubs": [
+    {
+      "code": "RU6-LEX-05",
+      "title": "Фразеологизмы",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQQg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-MORPH-NOUN-01",
+      "title": "Имя существительное: словообразование, нормы и морфологический анализ",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQYA",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-STYLE-01",
+      "title": "Функциональные разновидности языка: официально-деловой и научный стили",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAQLg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-ORTH-01",
+      "title": "Чередование в корне -кас-/-кос- и приставки пре-/-при-",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQXQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-02",
+      "title": "Лексика активного и пассивного запаса",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQNA",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-03",
+      "title": "Морфемный и словообразовательный анализ. Этимология",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAQVw",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-07",
+      "title": "Лексический анализ и лексические словари",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQSQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-TEXT-01",
+      "title": "Текст и его смысловая организация",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQJQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LANG-01",
+      "title": "Русский язык и литературный язык",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQHw",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-06",
+      "title": "Лексические средства выразительности",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAQRg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-04",
+      "title": "Стилистические пласты лексики",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQPQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-TEXT-02",
+      "title": "Информационная переработка текста",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQKA",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-04",
+      "title": "Сложные и сложносокращённые слова",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQWg",
+      "status": "unextractable_file",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-02",
+      "title": "Основные способы образования слов",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQUg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-WORD-01",
+      "title": "Морфемы и производящая основа",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQTg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-03",
+      "title": "Лексика по сфере употребления",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQOQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-LEX-01",
+      "title": "Лексика по происхождению",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQMQ",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-TEXT-03",
+      "title": "Описание как функционально-смысловой тип речи",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQKw",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    },
+    {
+      "code": "RU6-SPEECH-01",
+      "title": "Язык и речь. Монолог и диалог",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAQIg",
+      "status": "title_only_empty_paper",
+      "contentAvailable": false,
+      "grade": 6,
+      "subject": "russian_language"
+    }
+  ],
+  "unavailableSources": [
+    {
+      "name": "README_GPT1_04_CLASS.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/04_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ/",
+      "reason": "source path no longer resolves in connected Dropbox; exact-title search returned no result"
+    },
+    {
+      "name": "GPT1_RU4_NORMATIVE_MAP_STATUS.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/04_КЛАСС/03_ДИАГНОСТИКА_И_РЕЕСТРЫ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "GPT1_RU5_METHODIC_CORE_v0_1.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/05_КЛАСС/01_ПРАВИЛА_И_ЗАДАНИЯ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "GPT1_RU5_MODULE_REGISTER_v0_1.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/05_КЛАСС/03_ДИАГНОСТИКА_И_РЕЕСТРЫ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "README_GPT1_05_CLASS.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/05_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "GPT1_RU6_NORMATIVE_MAP_STATUS.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/06_КЛАСС/03_ДИАГНОСТИКА_И_РЕЕСТРЫ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "README_GPT1_06_CLASS.paper",
+      "pathHint": "/САЙТ, версия Яндекса — копия/МЕТОДИКА/06_КЛАСС/04_ДОКУМЕНТАЦИЯ_И_АРХИВЫ/",
+      "reason": "source path no longer resolves; exact-title search returned no result"
+    },
+    {
+      "name": "SL04_Полный_пакет_с_исходным_кодом_v1.0.zip",
+      "pathHint": "Referenced by SL04_04_КОД_СПЕЦИФИКАЦИЯ.paper",
+      "reason": "legacy archive referenced by specification; exact-title Dropbox search and checked grade-04 code folder did not find it"
+    },
+    {
+      "name": "SL04_01_УЧЕНИК.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 4; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 4,
+      "role": "student diagnostic material"
+    },
+    {
+      "name": "SL04_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 4; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 4,
+      "role": "teacher scenario and answer keys"
+    },
+    {
+      "name": "SL04_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 4; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 4,
+      "role": "results profile"
+    },
+    {
+      "name": "SL05_01_УЧЕНИК.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 5; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 5,
+      "role": "student diagnostic material"
+    },
+    {
+      "name": "SL05_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 5; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 5,
+      "role": "teacher scenario and answer keys"
+    },
+    {
+      "name": "SL05_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 5; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 5,
+      "role": "results profile"
+    },
+    {
+      "name": "SL06_01_УЧЕНИК.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 6; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 6,
+      "role": "student diagnostic material"
+    },
+    {
+      "name": "SL06_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 6; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 6,
+      "role": "teacher scenario and answer keys"
+    },
+    {
+      "name": "SL06_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+      "pathHint": "SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО/01_МЕТОДИКА/00_ДИАГНОСТИКА/",
+      "reason": "listed in the general diagnostic registry for GPT-1 grade 6; exact-title Dropbox search returned no result and the referenced workspace folder does not resolve",
+      "grade": 6,
+      "role": "results profile"
+    }
+  ],
+  "existingGithubArchive": "content/russian/archive/gpt-1/grade-05/methodology-qa/",
+  "methodicCodeAlreadyInRepository": [
+    "src/methodicSources.js",
+    "src/methodicImport.js",
+    "src/methodicImportDb.js",
+    "tests/methodic-sources-live.mjs",
+    "tests/methodic-import.test.mjs",
+    "docs/METHODIC_SOURCE_PACKAGE_SCHEMA.json"
+  ],
+  "migrationPolicy": "Original code packages are preserved under a versioned archive; current platform source files are not overwritten. The logs and stubs do not confer VERIFIED/APPROVED status.",
+  "recoveredDocuments": [
+    {
+      "file": "content/russian/gpt-1/coordination/workspace-transfer-readme.md",
+      "dropboxId": "id:Ko5P6sk8rpYAAAAAAAAAXQ",
+      "title": "README — методическая база GPT-1 — классы 4–6",
+      "chars": 4885,
+      "status": "recovered from transfer/acceptance folder; original Dropbox Paper text preserved"
+    },
+    {
+      "file": "content/russian/gpt-1/technical/SKILL_ID_AND_METHODIC_BACKUP_CONTRACT-GPT-1.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAFgQ",
+      "title": "SKILL_ID_AND_METHODIC_BACKUP_CONTRACT-GPT-1",
+      "chars": 28181,
+      "status": "recovered; original Dropbox Paper text preserved"
+    },
+    {
+      "file": "content/russian/gpt-1/coordination/detailed-task-specification-pdf-text.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAADjw",
+      "title": "06_ТЗ_GPT1_МЕТОДИКА.pdf",
+      "chars": 8142,
+      "status": "text extracted and preserved; extraction contains replacement glyphs in numbered-list markers; original remains in Dropbox"
+    },
+    {
+      "file": "content/russian/gpt-1/grade-04/methodic-package-draft-v0.1.json",
+      "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAAR4g",
+      "title": "grade-04.json",
+      "characters": 79358,
+      "fragments": 42,
+      "status": "full text package recovered; original Paper container unavailable; DRAFT / IN_REVIEW; rights unknown"
+    },
+    {
+      "file": "content/russian/gpt-1/grade-05/methodic-package-draft-rev34.json",
+      "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAAR5A",
+      "title": "grade-05.json",
+      "characters": 147701,
+      "fragments": 116,
+      "revision": 34,
+      "status": "full text package recovered; original Paper container and separate module register unavailable; DRAFT; rights unknown"
+    },
+    {
+      "file": "content/russian/gpt-1/history/shared-methodology-core-5-11-gpt1-extract.md",
+      "dropboxFileId": "id:GeLKtLAWXVIAAAAAAAABaQ",
+      "title": "METHODOLOGY — МЕТОДИЧЕСКОЕ ЯДРО 5–11 (GPT-1 relevant excerpt)",
+      "originalCharacters": 147883,
+      "extractedOriginalLines": "1-817",
+      "extractedCharacters": 127826,
+      "boundary": "immediately before first explicit GPT-2 integration-control section (source line 818)",
+      "status": "historical source extract; contains additional/overlapping RU5 drafts and general 5–11 architecture; not canonical or approved"
+    }
+  ],
+  "legacyImporterCandidate": {
+    "sourceFolder": "/Репетиторская платформа/07_Разработка кода платформы/Единая база разработки платформы/01_Основной проект/SLOVO/platform/src/integration-candidates/methodical-importer/",
+    "status": "archived_not_integrated",
+    "fileCount": 10,
+    "destination": "content/russian/archive/gpt-1/integration-candidates/methodical-importer/",
+    "warning": "GPT-1 detailed specification explicitly says not to transfer this implementation into the application as-is; validator JSON-path defects are noted and its separate methodical_* tables conflict with the canonical methodic_sources/methodic_fragments model.",
+    "testsRun": false,
+    "files": [
+      "ARCHIVE_STATUS.md",
+      "upstream-README.md",
+      "package.json",
+      "src/validator.js",
+      "src/importer.js",
+      "src/sqlite-adapter.js",
+      "src/constants.js",
+      "src/index.js",
+      "examples/valid-package.json",
+      "test/importer.test.js",
+      "sql/schema.sql"
+    ]
+  },
+  "methodicContentPackages": [
+    {
+      "fileName": "grade-04.json",
+      "dropboxFileIds": [
+        "id:GeLKtLAWXVIAAAAAAAAR4g",
+        "id:GeLKtLAWXVIAAAAAAAAHUQ"
+      ],
+      "dropboxPaths": [
+        "/SLOVO — разработка/01 — Код платформы/content/methodic-packages/grade-04.json",
+        "/Репетиторская платформа/07_Разработка кода платформы/Единая база разработки платформы/01_Основной проект/SLOVO/platform/content/methodic-packages/grade-04.json"
+      ],
+      "characters": 79358,
+      "fragmentCount": 42,
+      "topic": "RU4-VERB-CONJ — спряжение глаголов и безударные личные окончания",
+      "rightsStatus": "unknown",
+      "workflowStatus": "DRAFT / IN_REVIEW",
+      "githubPath": "content/russian/gpt-1/grade-04/methodic-package-draft-v0.1.json",
+      "copyValidation": "two Dropbox copies are byte-identical; JSON.parse succeeded; runtime import and subject review not run"
+    },
+    {
+      "fileName": "grade-05.json",
+      "dropboxFileIds": [
+        "id:GeLKtLAWXVIAAAAAAAAR5A",
+        "id:GeLKtLAWXVIAAAAAAAAHVg"
+      ],
+      "dropboxPaths": [
+        "/SLOVO — разработка/01 — Код платформы/content/methodic-packages/grade-05.json",
+        "/Репетиторская платформа/07_Разработка кода платформы/Единая база разработки платформы/01_Основной проект/SLOVO/platform/content/methodic-packages/grade-05.json"
+      ],
+      "characters": 147701,
+      "fragmentCount": 116,
+      "edition": "GPT1_RU5_METHODIC_CORE_v0_1, ревизия 34",
+      "topicCodes": [
+        "RU5-GEN",
+        "RU5-HOM",
+        "RU5-SENT-EXT",
+        "RU5-SENT-TYPE",
+        "RU5-PHRASE",
+        "RU5-SYN",
+        "RU5-COMPLEX",
+        "RU5-APPEAL"
+      ],
+      "rightsStatus": "unknown",
+      "workflowStatus": "DRAFT",
+      "githubPath": "content/russian/gpt-1/grade-05/methodic-package-draft-rev34.json",
+      "copyValidation": "two Dropbox copies are byte-identical; JSON.parse succeeded; runtime import and subject review not run"
+    }
+  ],
+  "diagnosticSpecifications": [
+    {
+      "grade": 4,
+      "diagnosticCode": "SL-RU-04-PRI-001",
+      "file": "content/russian/gpt-1/grade-04/diagnostic-app-specification.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAGbw",
+      "title": "SL04_04_КОД_СПЕЦИФИКАЦИЯ",
+      "chars": 5583,
+      "maxScore": 130,
+      "taskDesign": "21 main tasks plus optional direct-speech probe",
+      "status": "NOT_TESTED; legacy master ZIP referenced but not found"
+    },
+    {
+      "grade": 5,
+      "diagnosticCode": "SL-RU-05-PRI-001",
+      "file": "content/russian/gpt-1/grade-05/diagnostic-technical-specification.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAGiQ",
+      "title": "Диагностика 5 класса — техническая спецификация",
+      "chars": 10747,
+      "maxScore": 150,
+      "taskDesign": "22 scored tasks; two sessions",
+      "status": "DATA_SPEC_DRAFT; executable app not created or tested"
+    },
+    {
+      "grade": 6,
+      "diagnosticCode": "SL-RU-06-PRI-001",
+      "file": "content/russian/gpt-1/grade-06/diagnostic-technical-specification.md",
+      "dropboxId": "id:GeLKtLAWXVIAAAAAAAAGlw",
+      "title": "SL06_04_КОД_СПЕЦИФИКАЦИЯ",
+      "chars": 6730,
+      "maxScore": 150,
+      "taskDesign": "18 scored tasks; two sessions",
+      "status": "DATA_SPEC_DRAFT; executable app and master ZIP not created"
+    }
+  ],
+  "diagnosticRegistryExtract": {
+    "sourceTitle": "РЕЕСТР ДИАГНОСТИКИ SLOVO — 3–11 КЛАССЫ",
+    "dropboxId": "id:GeLKtLAWXVIAAAAAAAAGeQ",
+    "dropboxPath": "/SLOVO — разработка/00_ДИАГНОСТИКА/РЕЕСТР_ДИАГНОСТИКИ_SLOVO_3-11.paper",
+    "githubPath": "content/russian/gpt-1/coordination/diagnostic-registry-grades-4-6.md",
+    "scope": "derived extract limited to GPT-1 grades 4-6; grade 3 material deliberately excluded",
+    "diagnosticSets": [
+      {
+        "grade": 4,
+        "code": "SL-RU-04-PRI-001",
+        "documentFiles": [
+          "SL04_01_УЧЕНИК.paper",
+          "SL04_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+          "SL04_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+          "SL04_04_КОД_СПЕЦИФИКАЦИЯ.paper"
+        ],
+        "availableInDropbox": 1,
+        "transferred": 1,
+        "unavailable": 3,
+        "status": "Paper content synced per registry; max 130, demo profile 91/130; legacy ZIP outdated, rebuild and browser test required"
+      },
+      {
+        "grade": 5,
+        "code": "SL-RU-05-PRI-001",
+        "documentFiles": [
+          "SL05_01_УЧЕНИК.paper",
+          "SL05_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+          "SL05_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+          "SL05_04_КОД_СПЕЦИФИКАЦИЯ.paper"
+        ],
+        "availableInDropbox": 1,
+        "transferred": 1,
+        "unavailable": 3,
+        "status": "DRAFT_FOR_TEACHER_REVIEW; max 150, demo profile 111/150; app/master package not created"
+      },
+      {
+        "grade": 6,
+        "code": "SL-RU-06-PRI-001",
+        "documentFiles": [
+          "SL06_01_УЧЕНИК.paper",
+          "SL06_02_ПРЕПОДАВАТЕЛЬ_КЛЮЧИ.paper",
+          "SL06_03_ПРОФИЛЬ_РЕЗУЛЬТАТОВ.paper",
+          "SL06_04_КОД_СПЕЦИФИКАЦИЯ.paper"
+        ],
+        "availableInDropbox": 1,
+        "transferred": 1,
+        "unavailable": 3,
+        "status": "DRAFT_FOR_TEACHER_REVIEW; max 150; app/master package not created"
+      }
+    ],
+    "note": "Only the three diagnostic specifications were retrievable in current Dropbox. The other nine filenames are recorded by the source registry but were not found through exact-name search."
+  },
+  "sharedMethodologySource": {
+    "dropboxId": "id:GeLKtLAWXVIAAAAAAAABaQ",
+    "title": "METHODOLOGY — МЕТОДИЧЕСКОЕ ЯДРО 5–11.paper",
+    "totalLines": 987,
+    "gpt1RelevantExtract": {
+      "githubPath": "content/russian/gpt-1/history/shared-methodology-core-5-11-gpt1-extract.md",
+      "originalLines": [
+        1,
+        817
+      ],
+      "characters": 127826
+    },
+    "excludedFromGpt1Migration": {
+      "originalLines": [
+        818,
+        987
+      ],
+      "reason": "begins explicit GPT-2 integration-control and class 7–9 work; keep for GPT-2 stage"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "grade": 11,
+  "subject": "literature",
+  "requirementCode": "8",
+  "learnerRef": "learner-ref-opaque-01",
+  "targetDistinctItems": 10,
+  "status": "DRAFT / IN_REVIEW",
+  "items": [
+    {
+      "itemId": "read-001",
+      "countingKey": "author.work.title",
+      "itemType": "work",
+      "title": "Название произведения",
+      "author": "Автор",
+      "readingDate": "2026-09-01",
+      "edition": { "publisher": "Издательство", "year": 2025, "page": 10 },
+      "performance": { "readAloud": true, "memorized": false, "evidenceType": "teacher_observed" },
+      "teacherVerification": { "verified": true, "verifiedAt": "2026-09-01" },
+      "rubric": { "intonation": 2, "pace": 2, "logicalStress": 2, "pauses": 2, "diction": 2, "understanding": 2 },
+      "status": "VERIFIED"
+    }
+  ]
+}

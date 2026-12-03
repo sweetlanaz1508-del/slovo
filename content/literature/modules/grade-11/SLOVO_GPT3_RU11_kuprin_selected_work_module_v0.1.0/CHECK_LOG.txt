@@ -1,0 +1,1 @@
+node --check src/grade11KuprinModule.js && node --check tests/grade11KuprinModule.test.mjs

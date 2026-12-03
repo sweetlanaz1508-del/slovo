@@ -87,8 +87,8 @@ export function createMethodicView(ctx) {
         <div class="field"><label>Предмет</label><select class="select" id="x-subj">${opts(SUBJECTS, src?.subject || 'russian')}</select></div>
       </div>
       <div class="form-row">
-        <div class="field"><label>Класс от</label><input class="input" type="number" min="4" max="11" id="x-gmin" value="${esc(src?.gradeMin ?? 4)}" /></div>
-        <div class="field"><label>Класс до</label><input class="input" type="number" min="4" max="11" id="x-gmax" value="${esc(src?.gradeMax ?? 4)}" /></div>
+        <div class="field"><label>Класс от</label><input class="input" type="number" min="1" max="11" id="x-gmin" value="${esc(src?.gradeMin ?? 4)}" /></div>
+        <div class="field"><label>Класс до</label><input class="input" type="number" min="1" max="11" id="x-gmax" value="${esc(src?.gradeMax ?? 4)}" /></div>
       </div>
       <div class="field"><label>Право использовать текст</label><select class="select" id="x-rights">${opts(RIGHTS, src?.rightsStatus || 'unknown')}</select></div>
       <div class="field"><label>Основание (обязательно, если «разрешено»)</label><input class="input" id="x-basis" value="${esc(src?.rightsBasis || '')}" placeholder="например: личный экземпляр, цитирование для занятий" />

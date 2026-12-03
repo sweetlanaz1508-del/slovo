@@ -1,0 +1,72 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_shukshin_stories_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.SHUKSHIN.MORAL_QUEST_AND_CHARACTER",
+  "normativeElement": "2.20",
+  "planningElement": "2.20",
+  "codifierElement": "2.20",
+  "status": "DRAFT / IN_REVIEW",
+  "builtOn": "2026-11-22",
+  "durationHours": 2,
+  "minimumWorkCount": 2,
+  "normativeRequirement": "В.М. Шукшин. Рассказы (не менее двух по выбору).",
+  "exampleWorks": [
+    "Срезал",
+    "Обида",
+    "Микроскоп",
+    "Мастер",
+    "Крепкий мужик",
+    "Сапожки"
+  ],
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "planningPrintedPage": 85,
+    "codifierPrintedPage": 125
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11ShukshinStoriesModule.js",
+    "tests/grade11ShukshinStoriesModule.test.mjs",
+    "docs/RU11-shukshin-stories-module.md",
+    "data/coverage-patch.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 14,
+    "failed": 0,
+    "commands": [
+      "npm test",
+      "npm run check",
+      "JSON parse manifest.json and data/coverage-patch.json",
+      "unzip -t package archive"
+    ]
+  },
+  "skillIds": [
+    "PROPOSED.LIT11.SHUKSHIN.NARRATIVE_VOICE_AND_SPEECH",
+    "PROPOSED.LIT11.SHUKSHIN.MORAL_CHOICE",
+    "PROPOSED.LIT11.SHUKSHIN.CHARACTER_AND_ECCENTRICITY",
+    "PROPOSED.LIT11.SHUKSHIN.COMIC_AND_IRONY",
+    "PROPOSED.LIT11.SHUKSHIN.STORY_COMPARISON",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN"
+  ],
+  "copyrightPolicy": "No complete protected stories or long excerpts embedded; teacher selects legally accessible editions.",
+  "openQuestions": [
+    "Line-by-line mapping of exact subject-result codes to diagnostic actions",
+    "Subject expert review of tasks and assessment descriptors",
+    "Skill ID comparison against the common GPT-1 library",
+    "Bibliographic and rights review of chosen editions and excerpts",
+    "Classroom piloting"
+  ]
+}

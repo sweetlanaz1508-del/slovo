@@ -1,0 +1,33 @@
+{
+  "name": "SLOVO_GPT2_RU7_REGISTRY_VALIDATOR",
+  "version": "0.6.1",
+  "schemaVersion": "1.1",
+  "gpt": "GPT-2",
+  "grade": "7",
+  "subject": "Русский язык",
+  "status": "DRAFT",
+  "files": [
+    "validate_slovo_skills.py",
+    "test_validate_slovo_skills.py",
+    "registry_template.json",
+    "registry_ru7_draft_001_009.json",
+    "REGISTRY_NOTES.md",
+    "README_validate_slovo_skills.md",
+    "SCHEMA_CHANGELOG.md",
+    "RU7_DRAFT_001_009_ITEM_MAP.md",
+    "manifest.json",
+    "SHA256SUMS.txt"
+  ],
+  "testCommand": "python -m unittest -v test_validate_slovo_skills.py",
+  "testResult": "18 unit tests passed; registry validation: OK: 9 skills (schema 1.1)",
+  "limitations": [
+    "All nine records remain PARTIAL",
+    "Global skill IDs not assigned",
+    "Prerequisite and transfer ID dictionaries not approved",
+    "GPT-1/backend contract not approved",
+    "Result 2.9 for module 009 remains partial pending source genre confirmation",
+    "No oral-retelling task for result 1.6 in module 009",
+    "Structural validation only; no pedagogical or psychometric certification"
+  ],
+  "registryStatus": "PARTIAL_DRAFT"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "moduleId": "PROPOSED.RU11.LANGUAGE_ECOLOGY.SPEECH_CULTURE",
+  "grade": 11,
+  "subject": "russian_language",
+  "status": "DRAFT / IN_REVIEW",
+  "integrationStatus": "NOT_INTEGRATED",
+  "hours": 2,
+  "thematicPlan": [{ "code": "1.1", "hours": 2 }],
+  "subjectResults": [
+    { "code": "1.1", "diagnostics": ["D1", "D2", "D6"] },
+    { "code": "1.2", "diagnostics": ["D2", "D3", "D4", "D5", "D6"] }
+  ],
+  "contentElements": [
+    { "code": "1.1", "diagnostics": ["D1", "D6"] },
+    { "code": "1.2", "diagnostics": ["D2", "D3", "D4", "D5", "D6"] }
+  ],
+  "limitations": [
+    "This module is one two-hour thematic block, not proof of annual mastery.",
+    "Do not treat every colloquial form or foreign borrowing as erroneous without context and source verification.",
+    "No blanket prohibited-word list is created by this module."
+  ]
+}

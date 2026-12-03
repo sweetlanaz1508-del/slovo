@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import patch from '../data/registration-patch.json' with { type: 'json' };
+import {validateAndreevRegistrationPatch as validate} from '../src/validateRegistrationPatch.js';
+test('registers grade 11 literature element 1.2',()=>{assert.equal(patch.grade,11);assert.equal(patch.subject,'literature');assert.equal(patch.contentCode,'1.2');});
+test('keeps the two-hour one-work selection',()=>{assert.equal(patch.module.hours,2);assert.equal(patch.module.minimumWorks,1);assert.equal(patch.module.selectionRule,'ONE_WORK_BY_CHOICE');});
+test('keeps the two work examples open and not jointly mandatory',()=>{assert.equal(patch.module.examplesAreClosedList,false);assert.equal(patch.module.pilotWorks.bothRequired,false);});
+test('records the primary and alternative routes',()=>{assert.equal(patch.module.pilotWorks.primary,'Большой шлем');assert.equal(patch.module.pilotWorks.alternative,'Иуда Искариот');});
+test('matches two 60-minute lesson hours',()=>{assert.deepEqual(patch.module.coreLessonNumbers,[3,4]);assert.equal(patch.module.coreDurationMinutes,120);});
+test('keeps planning and codifier as separate normative fields',()=>{assert.equal(patch.module.normativeTraceability.planningCode,'1.2');assert.equal(patch.module.normativeTraceability.codifierCode,'1.2');assert.notEqual(patch.module.normativeTraceability.planningPrintedPages,patch.module.normativeTraceability.codifierPrintedPage);});
+test('requires the previous five registration deltas in exact order',()=>{assert.deepEqual(patch.requiredPriorPatches.map(x=>x.contentCode),['2.10','2.11','2.12','2.13','1.1']);});
+test('preserves the annual normative hours',()=>{assert.equal(patch.expectedTotalsAfterPatchSequence.contentElements,34);assert.equal(patch.expectedTotalsAfterPatchSequence.annualHours,102);assert.equal(patch.expectedTotalsAfterPatchSequence.plannedContentHours+patch.expectedTotalsAfterPatchSequence.crossSectionHours,102);});
+test('reports 21 draft registrations and thirteen remaining gaps without completed modules',()=>{assert.equal(patch.expectedTotalsAfterPatchSequence.registeredDraftContentSpecificModules,21);assert.equal(patch.expectedTotalsAfterPatchSequence.unregisteredContentSpecificModules,13);assert.equal(patch.expectedTotalsAfterPatchSequence.completedContentSpecificModules,0);});
+test('contains verified provenance for module and every dependency',()=>{assert.match(patch.module.fileId,/^id:/);assert.match(patch.module.dropboxContentHash,/^[a-f0-9]{64}$/);assert.ok(patch.requiredPriorPatches.every(x=>/^id:/.test(x.fileId)&&/^[a-f0-9]{64}$/.test(x.dropboxContentHash)));});
+test('validator accepts canonical patch',()=>{assert.deepEqual(validate(),{valid:true,errors:[]});});
+test('does not claim verification approval or full index rebuild',()=>{assert.equal(patch.approvalStatus,'NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED');assert.equal(patch.patchKind,'REGISTRATION_DELTA_NOT_FULL_INDEX_REBUILD');});

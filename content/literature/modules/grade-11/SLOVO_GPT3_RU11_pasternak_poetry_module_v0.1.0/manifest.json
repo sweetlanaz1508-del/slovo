@@ -1,0 +1,62 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_pasternak_poetry_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.PASTERNAK.POETIC_WORLD",
+  "normativeElement": "2.18",
+  "planningElement": "2.18",
+  "status": "DRAFT / IN_REVIEW",
+  "builtOn": "2026-11-22",
+  "durationHours": 3,
+  "normativeMinimum": {
+    "poems": 3,
+    "selection": "at least three poems by Pasternak, selected within the Federal Working Programme"
+  },
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "planningPrintedPage": 82,
+    "codifierPrintedPage": 125
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11PasternakPoetryModule.js",
+    "tests/grade11PasternakPoetryModule.test.mjs",
+    "docs/RU11-pasternak-poetry-module.md",
+    "data/coverage-patch.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 13,
+    "failed": 0
+  },
+  "skillIds": [
+    "PROPOSED.LIT11.PASTERNAK.LYRIC_WORLD",
+    "PROPOSED.LIT11.PASTERNAK.POET_AND_POETRY",
+    "PROPOSED.LIT11.PASTERNAK.LOVE_LYRICS",
+    "PROPOSED.LIT11.PASTERNAK.HUMAN_AND_NATURE",
+    "PROPOSED.LIT11.PASTERNAK.PHILOSOPHICAL_DEPTH",
+    "PROPOSED.LIT11.PASTERNAK.POETIC_FORM",
+    "PROPOSED.LIT11.PASTERNAK.EXPRESSIVE_READING",
+    "META.SOURCE.CORROBORATE",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN"
+  ],
+  "copyrightPolicy": "No complete protected poems or long quotations embedded; teacher selects a legally accessible edition.",
+  "openQuestions": [
+    "Line-by-line mapping of exact subject-result codes to every diagnostic action",
+    "Subject expert review of prompts, alternative interpretations and criteria",
+    "Skill ID comparison against the common GPT-1 library",
+    "Edition and bibliographic verification for selected poems",
+    "Classroom piloting"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_bulgakov_novel_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.BULGAKOV.ONE_NOVEL.HISTORICAL_WORLD_AND_COMPOSITION",
+  "normativeElement": "2.10",
+  "planningElement": "2.10",
+  "durationHours": 4,
+  "status": "DRAFT / IN_REVIEW",
+  "selectionRule": "Exactly one of the two novels is selected by the teacher/learner; the module must not require both.",
+  "novelOptions": [
+    "«Белая гвардия»",
+    "«Мастер и Маргарита»"
+  ],
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/frp_literatura_10_11-klassy_baza_2025.pdf",
+    "planningPrintedPage": 74,
+    "codifierPrintedPage": 124,
+    "lessonNumbers": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "relatedSpeechLesson": 53
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11BulgakovNovelModule.js",
+    "tests/grade11BulgakovNovelModule.test.mjs",
+    "docs/RU11-bulgakov-novel-module.md",
+    "data/normative-traceability.json",
+    "data/source-audit.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "copyrightPolicy": "Do not embed the full novel, long quotations or unlicensed scans. The teacher selects a legally accessible edition and records bibliographic details and page locators.",
+  "testResult": {
+    "status": "passed",
+    "passed": 18,
+    "failed": 0
+  },
+  "openQuestions": [
+    "Teacher-selected novel and edition must be recorded before classroom use.",
+    "Subject-expert review of interpretations, tasks, keys and alternative readings.",
+    "Candidate skill IDs must be reconciled with the GPT-1 central registry.",
+    "Classroom piloting is required before any approval or integration status."
+  ],
+  "builtOn": "2026-11-23",
+  "checks": {
+    "syntax": "passed",
+    "jsonFiles": 2,
+    "zipIntegrity": "pending"
+  },
+  "sourceSha256": "6e87675db6fc38ebeaa8efb163e9d56b44814642e76f4f9bb839a5d998a9fb9b"
+}

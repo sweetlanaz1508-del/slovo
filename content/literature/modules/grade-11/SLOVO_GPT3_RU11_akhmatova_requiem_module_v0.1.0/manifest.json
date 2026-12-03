@@ -1,0 +1,58 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_akhmatova_requiem_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.AKHMATOVA.LYRIC_WORLD_AND_REQUIEM",
+  "normativeElement": "2.7",
+  "planningElement": "2.7",
+  "durationHours": 4,
+  "status": "DRAFT / IN_REVIEW",
+  "builtOn": "2026-11-23",
+  "normativeMinimum": {
+    "selectedPoems": 3,
+    "requiredLongWork": "Поэма «Реквием»",
+    "examplesAreClosedList": false
+  },
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "planningPrintedPage": 69,
+    "lessonPlanPrintedPage": 110,
+    "codifierPrintedPage": 123,
+    "officialCoreLessons": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11AkhmatovaRequiemModule.js",
+    "tests/grade11AkhmatovaRequiemModule.test.mjs",
+    "docs/RU11-akhmatova-requiem-module.md",
+    "data/normative-traceability.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 16,
+    "failed": 0
+  },
+  "copyrightPolicy": "Do not embed complete protected poems or long quotations from Requiem; use a legally accessible edition selected by the teacher.",
+  "openChecks": [
+    "Subject-expert review of tasks, answer criteria and alternative interpretations",
+    "Bibliographic review of the chosen school edition and textual variants",
+    "Review of source dossier and limits of archival/catalogue claims",
+    "Skill ID reconciliation with GPT-1 central register",
+    "Classroom piloting"
+  ]
+}

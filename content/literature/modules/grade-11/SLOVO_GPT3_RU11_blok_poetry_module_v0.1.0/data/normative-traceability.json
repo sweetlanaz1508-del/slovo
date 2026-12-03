@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "moduleId": "PROPOSED.LIT11.BLOCK.POETIC_WORLD_AND_TWELVE",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "normativeElement": {
+    "thematicPlanCode": "2.2",
+    "thematicPlanPrintedPage": 61,
+    "hours": 4,
+    "contentElementCode": "2.2",
+    "contentCodifierPrintedPage": 123,
+    "minimumSelectedPoems": 3,
+    "requiredLongWork": "Поэма «Двенадцать»"
+  },
+  "exampleWorks": [
+    "Незнакомка",
+    "Россия",
+    "Ночь, улица, фонарь, аптека...",
+    "Река раскинулась. Течет, грустит лениво... (из цикла «На поле Куликовом»)",
+    "На железной дороге",
+    "О доблестях, о подвигах, о славе...",
+    "О, весна, без конца и без краю...",
+    "О, я хочу безумно жить..."
+  ],
+  "recommendedSLOVOSelection": {
+    "poems": ["О, весна, без конца и без краю...", "Россия", "На железной дороге"],
+    "note": "Рекомендуемый учебный маршрут SLOVO для работы с разными тематическими линиями; не является обязательным федеральным списком и может быть заменён выбором учителя/ученика в рамках ФРП."
+  },
+  "officialLessonSequence": [
+    { "lesson": 18, "focus": "Поэт и символизм; мотивы лирики; образ Прекрасной Дамы; рекомендованные поэтические примеры" },
+    { "lesson": 19, "focus": "Образ «страшного мира» и тема Родины; рекомендованные поэтические примеры" },
+    { "lesson": 20, "focus": "Поэт и революция; история создания, многоплановость и сложность художественного мира поэмы «Двенадцать»" },
+    { "lesson": 21, "focus": "Герои, сюжет, композиция, многозначность финала и художественное своеобразие языка поэмы «Двенадцать»" }
+  ],
+  "subjectResultLinks": ["4", "5", "6", "7", "8", "9", "11", "12"],
+  "boundaries": {
+    "examplesAreClosedList": false,
+    "selectedPoemMinimumAppliesTo": "At least three poems chosen within the Federal Working Programme",
+    "requiredLongWorkIsSeparate": true,
+    "250WordEssayAppliesToShortDiagnostics": false,
+    "lesson31DevelopmentOfSpeech": "Cross-section development-of-speech task for Blok, Mayakovsky and Yesenin; do not add it to the four thematic hours of element 2.2."
+  },
+  "coverageMeaning": "A draft subject module exists for content element 2.2. It does not imply expert approval, registered skill IDs or student mastery."
+}

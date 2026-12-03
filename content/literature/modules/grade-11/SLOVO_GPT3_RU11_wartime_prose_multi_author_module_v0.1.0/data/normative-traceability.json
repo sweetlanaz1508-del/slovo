@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "grade": 11,
+  "subject": "Литература",
+  "normativeElement": {
+    "code": "2.13",
+    "printedPage": 125,
+    "exactRequirement": "Проза о Великой Отечественной войне (по одному произведению не менее чем двух писателей по выбору).",
+    "minimumDistinctWriters": 2,
+    "examplesAreClosedList": false,
+    "examples": [
+      "В.П. Астафьев — «Пастух и пастушка», «Звездопад»",
+      "Ю.В. Бондарев — «Горячий снег»",
+      "В.В. Быков — «Обелиск», «Сотников», «Альпийская баллада»",
+      "Б.Л. Васильев — «А зори здесь тихие», «В списках не значился», «Завтра была война»",
+      "К.Д. Воробьёв — «Убиты под Москвой», «Это мы, Господи!»",
+      "В.Л. Кондратьев — «Сашка»",
+      "В.П. Некрасов — «В окопах Сталинграда»",
+      "Е.И. Носов — «Красное вино победы», «Шопен, соната номер два»",
+      "С.С. Смирнов — «Брестская крепость»"
+    ]
+  },
+  "thematicPlan": {
+    "code": "2.13",
+    "printedPage": 79,
+    "hours": 3,
+    "exactRequirement": "Проза о Великой Отечественной войне (по одному произведению не менее чем трёх писателей по выбору).",
+    "minimumDistinctWriters": 3,
+    "selectionRule": "ONE_WORK_EACH_FROM_AT_LEAST_THREE_DIFFERENT_WRITERS",
+    "examplesAreClosedList": false
+  },
+  "contentFocus": {
+    "printedPage": 80,
+    "items": [
+      "Тема Великой Отечественной войны в прозе (обзор)",
+      "Человек на войне",
+      "Историческая правда художественных произведений о Великой Отечественной войне",
+      "Своеобразие «лейтенантской» прозы",
+      "Героизм и мужество защитников Отечества",
+      "Традиции реалистической прозы о войне в русской литературе"
+    ]
+  },
+  "lessonPlan": {
+    "printedPages": [111, 112],
+    "coreLessons": [
+      { "number": 59, "durationMinutes": 60, "focus": "Тема Великой Отечественной войны в прозе. Человек на войне." },
+      { "number": 60, "durationMinutes": 60, "focus": "Историческая правда художественных произведений о Великой Отечественной войне. Своеобразие «лейтенантской» прозы." },
+      { "number": 61, "durationMinutes": 60, "focus": "Героизм и мужество защитников Отечества. Традиции реалистической прозы о войне в русской литературе." }
+    ],
+    "totalMinutes": 180,
+    "additionalCrossSectionLesson": null
+  },
+  "officialConflict": {
+    "status": "CONFLICT_IN_OFFICIAL_FWP",
+    "thematicPlanMinimumWriters": 3,
+    "codifierMinimumWriters": 2,
+    "handling": "Keep both official formulations visible. Until an authoritative clarification, design the thematic plan conservatively around at least three distinct writers; do not silently rewrite the codifier or claim that the conflict is resolved."
+  },
+  "selectionPolicy": {
+    "pilotWorks": [
+      { "author": "Ю.В. Бондарев", "work": "«Горячий снег»" },
+      { "author": "В.В. Быков", "work": "«Сотников»" },
+      { "author": "Б.Л. Васильев", "work": "«А зори здесь тихие…»" }
+    ],
+    "substitutionsAllowed": true,
+    "minimumDistinctWriters": 3,
+    "oneWorkPerWriter": true,
+    "completePriorReadingExpected": true,
+    "numericPageOrExcerptMinimum": null,
+    "teacherEditionMapRequired": true
+  },
+  "separation": "The thematic plan, codifier and by-year lesson plan are separate normative layers. The conflict on author count is preserved. Lesson 59, 60 and 61 account for exactly three hours."
+}

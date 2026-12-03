@@ -1,0 +1,29 @@
+# SLOVO RU7 registry validator v4
+
+Implements schema 1.1 aligned with the GPT-2 integration data model: `draftCode`, `globalSkillId`, `subject`, `grade`, `normativeRef`, `topic`, `microAction`, `prerequisiteCodes`, `diagnosticItemId`, `criterion`, `errorCode`, `remediationRoute`, `retestRule`, `transferTaskId`, `status`.
+
+## Files
+- `validate_slovo_skills.py` — structural CLI validator.
+- `test_validate_slovo_skills.py` — unit tests.
+- `registry_template.json` — empty schema template.
+- `registry_ru7_draft_001_009.json` — working registry with nine `PARTIAL` records.
+- `REGISTRY_NOTES.md` — interpretation and open-field notes.
+
+## Run
+```bash
+python validate_slovo_skills.py registry_ru7_draft_001_009.json
+python -m unittest -v test_validate_slovo_skills.py
+```
+
+## Limits
+- `RU7-DRAFT-NNN` are local draft codes, not global `skills.id`.
+- `globalSkillId` remains null until coordinated with GPT-1/backend.
+- `diagnosticItemId` values are temporary form-level identifiers, not final item-level IDs.
+- `PILOT_DRAFT` and `PARTIAL` are not `VERIFIED`.
+- Empty evidence arrays mark open work; they do not imply the requirement is irrelevant.
+- Structural validation does not prove educational validity, normative completeness, psychometric equivalence, external approval, or production integration.
+
+
+## v0.4.0 update
+
+The package now includes question/sub-item IDs for RU7-DRAFT-001–006 and exact grade-7 FPR 2025 references. See `RU7_DRAFT_001_006_ITEM_MAP.md`. Modules 007–009 still carry form-set IDs. The validator now checks the local diagnostic ID syntax. This remains a PARTIAL working registry, not a production contract.

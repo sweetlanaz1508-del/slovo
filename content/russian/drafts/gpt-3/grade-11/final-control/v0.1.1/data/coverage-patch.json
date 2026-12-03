@@ -1,0 +1,328 @@
+{
+  "schemaVersion": "1.0.0",
+  "moduleId": "PROPOSED.RU11.FINAL_CONTROL.ANNUAL_OUTCOME_EVIDENCE",
+  "grade": 11,
+  "subject": "russian_language",
+  "status": "DRAFT / IN_REVIEW",
+  "integrationStatus": "NOT_INTEGRATED",
+  "hours": 5,
+  "subjectResults": [
+    {
+      "code": "1.1",
+      "evidenceTasks": [
+        "E1"
+      ]
+    },
+    {
+      "code": "1.2",
+      "evidenceTasks": [
+        "E1"
+      ]
+    },
+    {
+      "code": "2.1.1",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.2",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.3",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.4",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.2.1",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.2",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.3",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "3.1",
+      "evidenceTasks": [
+        "E4"
+      ]
+    },
+    {
+      "code": "3.2",
+      "evidenceTasks": [
+        "E4"
+      ]
+    },
+    {
+      "code": "3.3",
+      "evidenceTasks": [
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "code": "3.4",
+      "evidenceTasks": [
+        "E4",
+        "E5"
+      ]
+    }
+  ],
+  "boundaries": [
+    "Five hours of final control remain distinct from the six-hour revision block.",
+    "The 150-word threshold applies to the FWP essay requirement, not every response.",
+    "No federal scoring scale or universal cut score is invented.",
+    "Do not import EGE-only codifier identifiers into the school result matrix.",
+    "Forms A/B contain full authored task texts and answer guidance but remain draft until subject-expert review and pilot.",
+    "E4 contains publicistic, scientific-popular, conversational, artistic and transformed official-business language samples.",
+    "All data in E5 are fictional assessment stimuli and are labelled as such."
+  ],
+  "parallelForms": {
+    "A": {
+      "formId": "RU11.RUSSIAN.FINAL.A",
+      "status": "DRAFT_TEXTS_AWAITING_EXPERT_REVIEW",
+      "evidenceTasks": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "B": {
+      "formId": "RU11.RUSSIAN.FINAL.B",
+      "status": "DRAFT_TEXTS_AWAITING_EXPERT_REVIEW",
+      "evidenceTasks": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "equivalenceStatus": "STRUCTURAL_AND_LENGTH_CHECKED; SUBJECT_EXPERT_MODERATION_PENDING"
+  },
+  "contentElements": [
+    {
+      "code": "1.1",
+      "evidenceTasks": [
+        "E1"
+      ]
+    },
+    {
+      "code": "1.2",
+      "evidenceTasks": [
+        "E1"
+      ]
+    },
+    {
+      "code": "2.1.1",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.2",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.3",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.4",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.5",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.6",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.7",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.8",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.9",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.1.10",
+      "evidenceTasks": [
+        "E2"
+      ]
+    },
+    {
+      "code": "2.2.1",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.2",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.3",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.4",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.5",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.6",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.7",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.8",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.9",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.10",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.11",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "2.2.12",
+      "evidenceTasks": [
+        "E3"
+      ]
+    },
+    {
+      "code": "3.1",
+      "evidenceTasks": [
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "code": "3.2",
+      "evidenceTasks": [
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "code": "3.3",
+      "evidenceTasks": [
+        "E4"
+      ]
+    },
+    {
+      "code": "3.4",
+      "evidenceTasks": [
+        "E4"
+      ]
+    },
+    {
+      "code": "3.5",
+      "evidenceTasks": [
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "code": "3.6",
+      "evidenceTasks": [
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "code": "3.7",
+      "evidenceTasks": [
+        "E4"
+      ]
+    }
+  ],
+  "rubric": {
+    "dimensions": 6,
+    "anchors": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "descriptors": true,
+    "status": "AUTHOR_MODEL_NOT_FEDERAL_SCALE"
+  }
+}

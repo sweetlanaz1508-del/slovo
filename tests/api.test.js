@@ -217,3 +217,70 @@ test('несуществующий метод API даёт 404', async () => {
   const res = await call('/api/nothing-here');
   assert.equal(res.status, 404);
 });
+
+
+test('учебная база разделяет русский язык и литературу по предмету', async () => {
+  const literature = await call('/api/materials', {
+    method: 'POST',
+    body: {
+      title: 'Тестовый литературный материал',
+      subject: 'literature',
+      kind: 'note',
+      gradeMin: 4,
+      gradeMax: 4,
+      section: 'analysis_algorithms',
+      tags: ['литература'],
+      body: 'Материал только для проверки предметного фильтра.',
+    },
+  });
+  assert.equal(literature.status, 200);
+  assert.equal(literature.data.subject, 'literature');
+
+  const litLibrary = await call('/api/library/materials?subject=literature');
+  assert.ok(litLibrary.data.some((m) => m.id === literature.data.id));
+  const ruLibrary = await call('/api/library/materials?subject=russian');
+  assert.ok(!ruLibrary.data.some((m) => m.id === literature.data.id));
+
+  const litCatalog = await call('/api/base/catalog?subject=literature');
+  assert.ok(litCatalog.data.some((m) => m.id === literature.data.id));
+  assert.ok(litCatalog.data.every((m) => !m.subject || m.subject === 'literature' || m.subject === 'both'));
+  const litOverview = await call('/api/base/overview?subject=literature');
+  assert.equal(litOverview.data.subject, 'literature');
+  assert.equal(litOverview.data.sections.length, 6);
+});
+
+test('карты литературы 7–11 классов открываются отдельным маршрутом и остаются черновиками', async () => {
+  const grade7 = await call('/api/base/literature/plan/7');
+  assert.equal(grade7.status, 200);
+  assert.equal(grade7.data.subject, 'literature');
+  assert.equal(grade7.data.status, 'DRAFT / FWP_CONTENT_IMPORTED');
+  const grade11 = await call('/api/base/literature/plan/11');
+  assert.equal(grade11.status, 200);
+  assert.equal(grade11.data.contentElementCount, 34);
+  assert.equal(grade11.data.registeredDraftContentSpecificModules, 15);
+  assert.equal(grade11.data.completedContentSpecificModules, 0);
+});
+
+
+test('литература и литературное чтение доступны во всех классах навигации', async () => {
+  const overview = await call('/api/base/overview?subject=literature');
+  assert.deepEqual(overview.data.plans, [1,2,3,4,5,6,7,8,9,10,11]);
+  for (let grade = 1; grade <= 11; grade += 1) {
+    const plan = await call(`/api/base/literature/plan/${grade}`);
+    assert.equal(plan.status, 200);
+    assert.equal(plan.data.grade, grade);
+    assert.equal(plan.data.subject, 'literature');
+    assert.ok(Array.isArray(plan.data.contentElements));
+    assert.ok(plan.data.contentElements.length > 0);
+    assert.ok(Array.isArray(plan.data.readerSkills));
+    assert.ok(plan.data.readerSkills.length > 0);
+    if (grade <= 4) {
+      assert.match(plan.data.currentMethodicalLetter.url, /nachalnoe-obshhee-obrazovanie\.pdf/);
+      assert.equal(plan.data.readerActivityGuidance.activityLevels.length, 3);
+      assert.ok(plan.data.officialResources.some((item) => item.category === 'Методические пособия'));
+    } else {
+      assert.match(plan.data.currentMethodicalLetter.url, /literatura2-2\.pdf/);
+      assert.equal(plan.data.readerActivityGuidance, null);
+    }
+  }
+});

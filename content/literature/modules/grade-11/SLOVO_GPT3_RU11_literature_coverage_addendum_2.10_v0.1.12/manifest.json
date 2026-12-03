@@ -1,0 +1,32 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_literature_coverage_index_patch_2_10",
+  "version": "0.1.12",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "baseIndex": {
+    "package": "SLOVO_GPT3_RU11_literature_coverage_index_v0.1.11.zip",
+    "version": "0.1.11",
+    "fileId": "id:GeLKtLAWXVIAAAAAAAAGCg",
+    "dropboxContentHash": "a8a0730715664e2d2747cc34695e80f16567ae5601549ed8988ae48f4b44a456"
+  },
+  "addedContentCode": "2.10",
+  "registeredDraftModulesAfterPatch": 16,
+  "completedModulesAfterPatch": 0,
+  "unregisteredContentElementsAfterPatch": 18,
+  "annualHours": 102,
+  "status": "DRAFT / IN_REVIEW",
+  "approvalStatus": "NOT_VERIFIED_NOT_APPROVED_NOT_INTEGRATED",
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 7,
+    "failed": 0
+  },
+  "sourceModule": "SLOVO_GPT3_RU11_bulgakov_novel_module_v0.1.0.zip",
+  "sourceModuleDropboxFileId": "id:GeLKtLAWXVIAAAAAAAAGFA",
+  "sourceModuleDropboxContentHash": "04d80354b89faecb333617df8165f6cc402e7b19fba9f2dc9272f5b900ad55ac",
+  "builtOn": "2026-11-23"
+}

@@ -1,0 +1,68 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_rasputin_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.RASPUTIN.MEMORY_VILLAGE_AND_ECO_ETHICS",
+  "normativeElement": "2.21",
+  "planningElement": "2.21",
+  "codifierElement": "2.21",
+  "status": "DRAFT / IN_REVIEW",
+  "builtOn": "2026-11-22",
+  "durationHours": 2,
+  "minimumWorkCount": 1,
+  "normativeRequirement": "В.Г. Распутин. Рассказы и повести (не менее одного произведения по выбору).",
+  "exampleWorks": [
+    "Живи и помни",
+    "Прощание с Матерой"
+  ],
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы",
+    "year": 2025,
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "planningPrintedPage": 87,
+    "codifierPrintedPage": 125
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11RasputinModule.js",
+    "tests/grade11RasputinModule.test.mjs",
+    "docs/RU11-rasputin-module.md",
+    "data/coverage-patch.json"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 14,
+    "failed": 0,
+    "commands": [
+      "npm test",
+      "npm run check",
+      "JSON parse manifest.json and data/coverage-patch.json",
+      "unzip -t package archive"
+    ]
+  },
+  "skillIds": [
+    "PROPOSED.LIT11.RASPUTIN.VILLAGE_SPACE",
+    "PROPOSED.LIT11.RASPUTIN.MEMORY_AND_GENERATIONS",
+    "PROPOSED.LIT11.RASPUTIN.MORAL_AND_ECOLOGICAL_CONFLICT",
+    "PROPOSED.LIT11.RASPUTIN.NARRATIVE_AND_CHARACTER",
+    "PROPOSED.LIT11.RASPUTIN.HISTORICAL_CULTURAL_CONTEXT",
+    "LIT.INFERENCE.JUSTIFY",
+    "LIT.EVIDENCE.EXPLAIN"
+  ],
+  "copyrightPolicy": "No complete protected works or long excerpts embedded; teacher selects legally accessible editions.",
+  "openQuestions": [
+    "Line-by-line mapping of exact subject-result codes to diagnostic actions",
+    "Subject expert review of tasks and assessment descriptors",
+    "Skill ID comparison against the common GPT-1 library",
+    "Bibliographic and rights review of chosen editions and excerpts",
+    "Classroom piloting"
+  ]
+}

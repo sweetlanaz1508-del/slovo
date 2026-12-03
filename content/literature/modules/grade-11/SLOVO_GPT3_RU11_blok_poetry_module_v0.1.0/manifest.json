@@ -1,0 +1,47 @@
+{
+  "packageName": "SLOVO_GPT3_RU11_blok_poetry_module",
+  "version": "0.1.0",
+  "developer": "GPT-3",
+  "grade": 11,
+  "subject": "literature",
+  "level": "basic",
+  "moduleId": "PROPOSED.LIT11.BLOCK.POETIC_WORLD_AND_TWELVE",
+  "normativeElement": "2.2",
+  "planningElement": "2.2",
+  "status": "DRAFT / IN_REVIEW",
+  "builtOn": "2026-11-23",
+  "durationHours": 4,
+  "normativeSelection": {
+    "minimumSelectedPoems": 3,
+    "requiredLongWork": "Поэма «Двенадцать»",
+    "examplesAreClosedList": false
+  },
+  "normativeSource": {
+    "title": "ФРП СОО «Литература», базовый уровень, 10–11 классы, 2025",
+    "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_literatura_10_11_baz.pdf",
+    "thematicPlanPrintedPage": 61,
+    "contentCodifierPrintedPage": 123,
+    "lessonPlanPrintedPages": [
+      108,
+      109
+    ]
+  },
+  "files": [
+    "README.md",
+    "package.json",
+    "manifest.json",
+    "src/grade11BlokPoetryModule.js",
+    "tests/grade11BlokPoetryModule.test.mjs",
+    "data/normative-traceability.json",
+    "docs/RU11-blok-poetry-module.md"
+  ],
+  "dependencies": [],
+  "testCommand": "npm test",
+  "syntaxCheckCommand": "npm run check",
+  "testResult": {
+    "status": "passed",
+    "passed": 15,
+    "failed": 0
+  },
+  "copyrightPolicy": "Do not embed full protected texts or long quotations. Teacher chooses a legally accessible edition; prompts refer to works by title only."
+}
