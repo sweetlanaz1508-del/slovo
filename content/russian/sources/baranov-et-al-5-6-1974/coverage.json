@@ -274,6 +274,15 @@
           "Существительные общего рода"
         ],
         "note": "В OCR цифрового текста номер выглядит как «23»; по последовательности между §§ 27 и 29 восстановлен как § 28. Требует визуальной сверки с локальным экземпляром."
+      },
+      {
+        "section": "§ 32",
+        "chapter": "Суффиксальный и приставочно-суффиксальный способы образования имён существительных",
+        "pages": "95",
+        "status": "NEW_THEORY_CARD_CREATED",
+        "cards": [
+          "Суффиксальный и приставочно-суффиксальный способы образования существительных"
+        ]
       }
     ],
     "6": [
@@ -356,14 +365,15 @@
       "§ 27",
       "§ 29",
       "§ 26",
-      "§ 28"
+      "§ 28",
+      "§ 32"
     ],
     "grade6": []
   },
   "transferSummary": {
-    "verifiedSourceSections": 21,
+    "verifiedSourceSections": 22,
     "existingCardsWithAddedSource": 26,
-    "newCardsCreated": 3,
+    "newCardsCreated": 4,
     "exercisesImported": 0,
     "assistantCreatedExercises": 0
   }
