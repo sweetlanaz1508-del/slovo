@@ -28,7 +28,7 @@
     "editionNote": "На титульных данных указано: 7-е переработанное издание. На обороте титульного листа стоят © издательства «Просвещение», 1974, и © 1980, с изменениями. Это самостоятельное издание; пагинация, параграфы и номера упражнений не совпадают с книгой 1974 года."
   },
   "transfer": {
-    "status": "grade-05-major-ranges-indexed-grade-06-final-review-open",
+    "status": "grade-05-and-grade-06-major-ranges-indexed",
     "scope": "Перенесена структура оглавления двух классов с печатными страницами, разделами и проверенными номерами параграфов в опорных точках. Зафиксированы отдельные локаторы упражнений 5-го класса и переход к 6-му классу. Дословные тексты правил, условий упражнений, диктантов и ответы не перепечатывались.",
     "rightsStatus": "unknown",
     "rightsBasis": "",
@@ -36,9 +36,9 @@
     "note": "Публичный GitHub не используется для массовой перепечатки учебника без подтверждённого разрешения правообладателя. В индексе размещены библиографические сведения, названия разделов, страницы, номера параграфов и навигационные номера упражнений.",
     "generatedExercises": false,
     "inventedRules": false,
-    "completionNote": "Для части 5 класса внесены групповые навигационные диапазоны упражнений №1–547 с привязкой к крупным тематическим разделам и повторению. №444 подтверждено непосредственно перед заголовком §72 «Глагол» и упражнением №445. Для части 6 класса сохранены диапазоны №548–868 и открытое итоговое повторение от №869. Это локаторы к оригиналу, а не текстовый импорт заданий.",
+    "completionNote": "Для исторической части 5 класса внесены групповые диапазоны упражнений №1–547. Для исторической части 6 класса внесены диапазоны основных тематических групп №548–868 и итоговое повторение §§156–163(?) №869–888; №888 — последнее упражнение перед приложениями. Диапазоны являются навигационными локаторами к источнику, а не текстовым импортом условий упражнений. Для точной привязки каждого задания к подтеме нужен отдельный контентный проход.",
     "exerciseInventory": {
-      "status": "grade-05-major-ranges-indexed-grade-06-final-review-open",
+      "status": "grade-05-and-grade-06-major-ranges-indexed",
       "grade5": {
         "status": "all-major-topic-groups-indexed",
         "observedOverallRange": [
@@ -198,14 +198,14 @@
         "note": "Это групповые навигационные диапазоны по разделам. Они не означают, что текст каждого задания загружен или что каждое задание уже назначено каждой подтеме современного тематического плана."
       },
       "grade6": {
-        "status": "major-topic-exercise-ranges-indexed-final-review-open",
+        "status": "all-major-topic-and-final-review-ranges-indexed",
         "openingExercise": 548,
         "interjectionRange": [
           862,
           868
         ],
         "finalReviewStartsAt": 869,
-        "note": "Групповые диапазоны проверены по заголовкам и последним номерам перед следующим разделом. №761 является общим вводным упражнением по служебным частям речи и выделено отдельно. Итоговое повторение начинается с №869; конечный номер пока не подтверждён.",
+        "note": "Групповые диапазоны частей 5 и 6 класса подтверждены. Итоговое повторение 6 класса охватывает №869–888: №869 начинается под §156; №888 — последний нумерованный материал перед приложениями.",
         "groups": [
           {
             "key": "opening",
@@ -361,8 +361,8 @@
             "paragraphStart": 156,
             "exerciseRefs": {
               "first": 869,
-              "last": null,
-              "confidence": "exercise #869 observed at start of §156; terminal number remains unchecked"
+              "last": 888,
+              "confidence": "№869 at §156 and №888 directly observed before appendices"
             }
           }
         ],
@@ -442,8 +442,12 @@
           {
             "key": "final-review",
             "first": 869,
-            "last": null,
-            "confidence": "exercise #869 observed at start of §156; terminal number remains unchecked"
+            "last": 888,
+            "confidence": "№869 begins §156; №888 is the final exercise before appendices",
+            "range": [
+              869,
+              888
+            ]
           }
         ]
       }
@@ -1405,18 +1409,23 @@
               }
             ],
             "exerciseStart": 869,
-            "note": "Дальнейшие упражнения итогового повторения не проиндексированы в этой записи."
+            "note": "Дальнейшие упражнения итогового повторения не проиндексированы в этой записи.",
+            "exerciseRange": [
+              869,
+              888
+            ],
+            "exerciseRangeConfidence": "№869 directly observed at §156; №888 is the last exercise before the appendices"
           }
         ],
         "exerciseInventory": {
-          "status": "major-topic-exercise-ranges-indexed-final-review-open",
+          "status": "all-major-topic-and-final-review-ranges-indexed",
           "openingExercise": 548,
           "interjectionRange": [
             862,
             868
           ],
           "finalReviewStartsAt": 869,
-          "note": "Групповые диапазоны проверены по заголовкам и последним номерам перед следующим разделом. №761 является общим вводным упражнением по служебным частям речи и выделено отдельно. Итоговое повторение начинается с №869; конечный номер пока не подтверждён.",
+          "note": "Групповые диапазоны частей 5 и 6 класса подтверждены. Итоговое повторение 6 класса охватывает №869–888: №869 начинается под §156; №888 — последний нумерованный материал перед приложениями.",
           "groups": [
             {
               "key": "opening",
@@ -1572,8 +1581,8 @@
               "paragraphStart": 156,
               "exerciseRefs": {
                 "first": 869,
-                "last": null,
-                "confidence": "exercise #869 observed at start of §156; terminal number remains unchecked"
+                "last": 888,
+                "confidence": "№869 at §156 and №888 directly observed before appendices"
               }
             }
           ],
@@ -1653,8 +1662,12 @@
             {
               "key": "final-review",
               "first": 869,
-              "last": null,
-              "confidence": "exercise #869 observed at start of §156; terminal number remains unchecked"
+              "last": 888,
+              "confidence": "№869 begins §156; №888 is the final exercise before appendices",
+              "range": [
+                869,
+                888
+              ]
             }
           ]
         },
