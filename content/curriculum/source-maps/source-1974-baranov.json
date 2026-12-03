@@ -1,0 +1,798 @@
+{
+  "schemaVersion": 1,
+  "recordType": "curriculum-source-map",
+  "id": "source-map-baranov-1974-modern-curriculum",
+  "source": {
+    "id": "baranov-grigoryan-kulibaba-ladyzhenskaya-trostentsova-russian-grade-5-6-1974",
+    "title": "Русский язык: учебник для 5—6 классов",
+    "publicationYear": 1974,
+    "sourceIndexPath": "content/materials/source-1974-baranov-grade-05-06.json"
+  },
+  "targetCurricula": {
+    "5": "content/curriculum/grade-05.json",
+    "6": "content/curriculum/grade-06.json",
+    "7": "content/curriculum/grade-07.json"
+  },
+  "mappingPolicy": [
+    "Тематический план современного класса — главный маршрут платформы; номер класса в старом учебнике не переносится автоматически в современный класс.",
+    "Параграфы и номера упражнений — навигационные ссылки к оригиналу; они не равны загруженным заданиям.",
+    "Диапазон упражнений на уровне тематической группы нельзя автоматически назначать каждой подтеме внутри неё; для точной привязки нужен отдельный проход по параграфам и конкретным номерам.",
+    "Материал со статусом review-only используется для повторения, а не как единственный источник нового объяснения.",
+    "Материал со статусом partial покрывает только указанные в примечании подтемы. Отсутствующие подтемы нужно дополнять другими источниками.",
+    "Дословные тексты правил и упражнений не включены. Права на массовое воспроизведение в публичном GitHub не подтверждены."
+  ],
+  "mappings": [
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LANG-01",
+        "RU5-LANG-02"
+      ],
+      "alignment": "direct",
+      "sourcePart": 5,
+      "sourceGroupKey": "openingMaterial",
+      "sourceGroupTitle": "О русском языке",
+      "sourcePages": [
+        3,
+        4
+      ],
+      "exerciseRange": [
+        1,
+        3
+      ],
+      "note": "Короткий вводный материал о русском языке и лингвистике. Не считать самостоятельным покрытием всей темы."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-SYN-01",
+        "RU5-SYN-02",
+        "RU5-SYN-03",
+        "RU5-SYN-04",
+        "RU5-SYN-05",
+        "RU5-SYN-06",
+        "RU5-SYN-07",
+        "RU5-SYN-08",
+        "RU5-SYN-09",
+        "RU5-SYN-10",
+        "RU5-SYN-11",
+        "RU5-SYN-12"
+      ],
+      "alignment": "review-only",
+      "sourcePart": 5,
+      "sourceGroupKey": "initialReview",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "sourcePages": [
+        4,
+        14
+      ],
+      "sourceParagraphRange": [
+        1,
+        8
+      ],
+      "exerciseRange": [
+        4,
+        34
+      ],
+      "note": "В книге это повторение материала IV класса. Локаторы упражнений относятся ко всему блоку и не распределены по каждой подтеме отдельно."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPHO-01"
+      ],
+      "alignment": "review-only",
+      "sourcePart": 5,
+      "sourceGroupKey": "initialReview",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "sourcePages": [
+        4,
+        14
+      ],
+      "sourceParagraphRange": [
+        1,
+        8
+      ],
+      "exerciseRange": [
+        4,
+        34
+      ],
+      "note": "Раздел морфологии присутствует в повторении изученного в IV классе; не использовать как единственное объяснение новой темы."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-07"
+      ],
+      "alignment": "partial",
+      "sourcePart": 5,
+      "sourceGroupKey": "lexisAndPhraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "sourcePages": [
+        15,
+        34
+      ],
+      "sourceParagraphRange": [
+        9,
+        13
+      ],
+      "exerciseRange": [
+        35,
+        70
+      ],
+      "note": "Есть общеупотребительная, диалектная, профессиональная, заимствованная, устаревшая и новая лексика, а также фразеология. Не подтверждает отдельные подтемы паронимов, омонимов, многозначности и все виды словарей."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-MORPH-01",
+        "RU5-MORPH-02",
+        "RU5-MORPH-03",
+        "RU5-MORPH-04",
+        "RU5-MORPH-08"
+      ],
+      "alignment": "direct",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceGroupTitle": "Словообразование",
+      "sourcePages": [
+        36,
+        65
+      ],
+      "sourceParagraphRange": [
+        14,
+        23
+      ],
+      "exerciseRange": [
+        71,
+        161
+      ],
+      "note": "Разделы по составу слова, производящей основе, способам словообразования, приставкам, сложению и разбору. Орфографические частные правила брать только в пределах явно названных тем."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-NOUN-01",
+        "RU5-NOUN-04",
+        "RU5-NOUN-05",
+        "RU5-NOUN-08",
+        "RU5-NOUN-09",
+        "RU5-NOUN-10",
+        "RU5-NOUN-11"
+      ],
+      "alignment": "partial",
+      "sourcePart": 5,
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "sourcePages": [
+        68,
+        96
+      ],
+      "sourceParagraphRange": [
+        24,
+        37
+      ],
+      "exerciseRange": [
+        162,
+        229
+      ],
+      "note": "Тема существительного содержит склонение, особые группы существительных, словообразование, НЕ и морфологический разбор. Для базовых собственных/нарицательных и одушевлённости использовать только как повторение, если конкретное упражнение это подтверждает."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-NOUN-02",
+        "RU5-NOUN-03"
+      ],
+      "alignment": "review-only",
+      "sourcePart": 5,
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "sourcePages": [
+        68,
+        96
+      ],
+      "sourceParagraphRange": [
+        24,
+        37
+      ],
+      "exerciseRange": [
+        162,
+        229
+      ],
+      "note": "Только повторение ранее изученных признаков существительного; в оглавлении нет отдельного нового параграфа на эти категории."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-ADJ-01",
+        "RU5-ADJ-03",
+        "RU5-ADJ-04",
+        "RU5-ADJ-05",
+        "RU5-ADJ-06",
+        "RU5-ADJ-07"
+      ],
+      "alignment": "partial",
+      "sourcePart": 5,
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "sourcePages": [
+        97,
+        127
+      ],
+      "sourceParagraphRange": [
+        38,
+        51
+      ],
+      "exerciseRange": [
+        230,
+        310
+      ],
+      "note": "Раздел включает разряды, степени сравнения, склонение, словообразование, НЕ, суффиксы, н/нн и морфологический разбор. Темы, которые современная ФРП относит к 6 классу, маршрутизируются туда отдельно."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-REVIEW-02",
+        "RU5-REVIEW-03",
+        "RU5-REVIEW-05"
+      ],
+      "alignment": "review-only",
+      "sourcePart": 5,
+      "sourceGroupKey": "finalReview",
+      "sourceGroupTitle": "Повторение и обобщение изученного в V классе",
+      "sourcePages": [
+        202,
+        210
+      ],
+      "sourceParagraphRange": [
+        82,
+        85
+      ],
+      "exerciseRange": [
+        496,
+        517
+      ],
+      "note": "Итоговое повторение V класса на с. 202–210, §§82–85, упражнения №496–517. Это контроль/систематизация, не новый тематический материал."
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-LEX-01",
+        "RU6-LEX-02",
+        "RU6-LEX-03",
+        "RU6-LEX-04",
+        "RU6-LEX-05"
+      ],
+      "alignment": "direct",
+      "sourcePart": 5,
+      "sourceGroupKey": "lexisAndPhraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "sourcePages": [
+        15,
+        34
+      ],
+      "sourceParagraphRange": [
+        9,
+        13
+      ],
+      "exerciseRange": [
+        35,
+        70
+      ],
+      "note": "В старом учебнике раздел стоит в части 5 класса, но его содержание распределяется по лексикологии 6 класса в актуальном тематическом плане.",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-6"
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-LEX-07"
+      ],
+      "alignment": "partial",
+      "sourcePart": 5,
+      "sourceGroupKey": "lexisAndPhraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "sourcePages": [
+        15,
+        34
+      ],
+      "sourceParagraphRange": [
+        9,
+        13
+      ],
+      "exerciseRange": [
+        35,
+        70
+      ],
+      "note": "Использовать отдельные лексические наблюдения и примеры только в рамках соответствующих подтем; полные виды словарей оглавлением не подтверждены.",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-6"
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-WORD-01",
+        "RU6-WORD-02",
+        "RU6-WORD-03",
+        "RU6-WORD-04",
+        "RU6-ORTH-01"
+      ],
+      "alignment": "direct",
+      "sourcePart": 5,
+      "sourceGroupKey": "wordFormation",
+      "sourceGroupTitle": "Словообразование",
+      "sourcePages": [
+        36,
+        65
+      ],
+      "sourceParagraphRange": [
+        14,
+        23
+      ],
+      "exerciseRange": [
+        71,
+        161
+      ],
+      "note": "Словообразование, производящая основа, способы образования, сложные/сложносокращённые слова и чередование -кас-/-кос-, -гор-/-гар-, -лаг-/-лож-.",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-6"
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-MORPH-NOUN-01"
+      ],
+      "alignment": "partial",
+      "sourcePart": 5,
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "sourcePages": [
+        68,
+        96
+      ],
+      "sourceParagraphRange": [
+        24,
+        37
+      ],
+      "exerciseRange": [
+        162,
+        229
+      ],
+      "note": "Поддерживает словообразование существительных, специальные группы, нормы и морфологический разбор. Сопоставлять с составом обязательной темы 6 класса.",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-6"
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-MORPH-ADJ-01",
+        "RU6-MORPH-ADJ-02",
+        "RU6-MORPH-ADJ-03",
+        "RU6-MORPH-ADJ-04"
+      ],
+      "alignment": "direct",
+      "sourcePart": 5,
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "sourcePages": [
+        97,
+        127
+      ],
+      "sourceParagraphRange": [
+        38,
+        51
+      ],
+      "exerciseRange": [
+        230,
+        310
+      ],
+      "note": "Разряды прилагательных, степени сравнения, словообразование, морфологический разбор и орфография прилагательных.",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-6"
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-MORPH-NUM-01",
+        "RU6-MORPH-NUM-02",
+        "RU6-MORPH-NUM-03",
+        "RU6-MORPH-NUM-04",
+        "RU6-MORPH-NUM-05"
+      ],
+      "alignment": "direct",
+      "sourcePart": 5,
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "sourcePages": [
+        129,
+        147
+      ],
+      "sourceParagraphRange": [
+        52,
+        60
+      ],
+      "exerciseRange": [
+        311,
+        357
+      ],
+      "note": "Имя числительное: разряды, склонение, правописание и морфологический разбор. В современном плане маршрутизируется в 6 класс, хотя в источнике находится в части 5 класса.",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-6"
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-MORPH-PRON-01",
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-03",
+        "RU6-MORPH-PRON-04"
+      ],
+      "alignment": "direct",
+      "sourcePart": 5,
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "sourcePages": [
+        148,
+        172
+      ],
+      "sourceParagraphRange": [
+        61,
+        70
+      ],
+      "exerciseRange": [
+        358,
+        420
+      ],
+      "note": "Местоимение, разряды, склонение и правописание; текстовая функция местоимений в оглавлении отдельно не выделена.",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-6"
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-MORPH-VERB-01",
+        "RU6-MORPH-VERB-02",
+        "RU6-MORPH-VERB-03",
+        "RU6-MORPH-VERB-06"
+      ],
+      "alignment": "direct",
+      "sourcePart": 5,
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "sourcePages": [
+        173,
+        200
+      ],
+      "sourceParagraphRange": [
+        71,
+        81
+      ],
+      "exerciseRange": [
+        421,
+        495
+      ],
+      "note": "Переходность/непереходность, разноспрягаемые и безличные глаголы, наклонения и морфологический разбор. Это содержание современного 6 класса; не смешивать с обязательным ядром RU5.",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-6"
+    },
+    {
+      "targetGrade": 7,
+      "unitCodes": [],
+      "alignment": "direct",
+      "sourcePart": 6,
+      "sourceGroupKey": "Морфология. Причастие",
+      "sourceGroupTitle": "Морфология. Причастие",
+      "sourcePages": [
+        221,
+        259
+      ],
+      "sourceParagraphRange": [
+        91,
+        105
+      ],
+      "note": "Причастие: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "historicalGrade": 6,
+      "targetTopicNumbers": [
+        9
+      ],
+      "routeReason": "current-curriculum-grade-7"
+    },
+    {
+      "targetGrade": 7,
+      "unitCodes": [],
+      "alignment": "direct",
+      "sourcePart": 6,
+      "sourceGroupKey": "Деепричастие",
+      "sourceGroupTitle": "Деепричастие",
+      "sourcePages": [
+        260,
+        270
+      ],
+      "sourceParagraphRange": [
+        106,
+        111
+      ],
+      "note": "Деепричастие: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "historicalGrade": 6,
+      "targetTopicNumbers": [
+        10
+      ],
+      "routeReason": "current-curriculum-grade-7"
+    },
+    {
+      "targetGrade": 7,
+      "unitCodes": [],
+      "alignment": "direct",
+      "sourcePart": 6,
+      "sourceGroupKey": "Наречие",
+      "sourceGroupTitle": "Наречие",
+      "sourcePages": [
+        271,
+        299
+      ],
+      "sourceParagraphRange": [
+        112,
+        123
+      ],
+      "note": "Наречие: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "historicalGrade": 6,
+      "targetTopicNumbers": [
+        11
+      ],
+      "routeReason": "current-curriculum-grade-7"
+    },
+    {
+      "targetGrade": 7,
+      "unitCodes": [],
+      "alignment": "direct",
+      "sourcePart": 6,
+      "sourceGroupKey": "Служебные части речи. Предлог",
+      "sourceGroupTitle": "Служебные части речи. Предлог",
+      "sourcePages": [
+        301,
+        308
+      ],
+      "sourceParagraphRange": [
+        124,
+        128
+      ],
+      "note": "Предлог: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "historicalGrade": 6,
+      "targetTopicNumbers": [
+        13
+      ],
+      "routeReason": "current-curriculum-grade-7"
+    },
+    {
+      "targetGrade": 7,
+      "unitCodes": [],
+      "alignment": "direct",
+      "sourcePart": 6,
+      "sourceGroupKey": "Союз",
+      "sourceGroupTitle": "Союз",
+      "sourcePages": [
+        310,
+        323
+      ],
+      "sourceParagraphRange": [
+        129,
+        135
+      ],
+      "note": "Союз: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "historicalGrade": 6,
+      "targetTopicNumbers": [
+        14
+      ],
+      "routeReason": "current-curriculum-grade-7"
+    },
+    {
+      "targetGrade": 7,
+      "unitCodes": [],
+      "alignment": "direct",
+      "sourcePart": 6,
+      "sourceGroupKey": "Частица",
+      "sourceGroupTitle": "Частица",
+      "sourcePages": [
+        324,
+        340
+      ],
+      "sourceParagraphRange": [
+        136,
+        141
+      ],
+      "note": "Частица: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "historicalGrade": 6,
+      "targetTopicNumbers": [
+        15
+      ],
+      "routeReason": "current-curriculum-grade-7"
+    },
+    {
+      "targetGrade": 7,
+      "unitCodes": [],
+      "alignment": "direct",
+      "sourcePart": 6,
+      "sourceGroupKey": "Междометие",
+      "sourceGroupTitle": "Междометие",
+      "sourcePages": [
+        342,
+        343
+      ],
+      "sourceParagraphRange": [
+        142
+      ],
+      "note": "Междометие: по содержанию источника относится к 7 классу современной программы, хотя книга выделяет это в части «6 класс».",
+      "historicalGrade": 6,
+      "targetTopicNumbers": [
+        16
+      ],
+      "routeReason": "current-curriculum-grade-7"
+    },
+    {
+      "targetGrade": 7,
+      "unitCodes": [],
+      "alignment": "review-only",
+      "sourcePart": 6,
+      "sourceGroupKey": "Повторение и обобщение пройденного в IV–VI классах",
+      "sourceGroupTitle": "Повторение и обобщение пройденного в IV–VI классах",
+      "sourcePages": [
+        345,
+        352
+      ],
+      "sourceParagraphRange": [
+        146,
+        150
+      ],
+      "note": "Итоговое повторение IV–VI классов из старого учебника; использовать как набор источников для систематизации, не как замену тематических разработок.",
+      "historicalGrade": 6,
+      "targetTopicNumbers": [
+        18
+      ],
+      "routeReason": "current-curriculum-grade-7"
+    }
+  ],
+  "historicalToModernRouting": [
+    {
+      "historicalGrade": 5,
+      "targetGrade": 6,
+      "sourceGroups": [
+        "Лексика и фразеология",
+        "Словообразование",
+        "Имя существительное",
+        "Имя прилагательное",
+        "Имя числительное",
+        "Местоимение",
+        "Глагол"
+      ],
+      "reason": "Часть тем старого издания стоит в части 5 класса, но их содержание распределено в текущем тематическом плане по 5 и 6 классам. Числительное, местоимение, разряды прилагательных и сложные темы глагола направляются в современный 6 класс."
+    },
+    {
+      "historicalGrade": 6,
+      "targetGrade": 7,
+      "sourceGroups": [
+        "Морфология. Причастие",
+        "Деепричастие",
+        "Наречие",
+        "Служебные части речи. Предлог",
+        "Союз",
+        "Частица",
+        "Междометие"
+      ],
+      "reason": "В современном плане эти темы относятся преимущественно к 7 классу."
+    }
+  ],
+  "gaps": [
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-SPEECH-01",
+        "RU5-SPEECH-02",
+        "RU5-SPEECH-03",
+        "RU5-SPEECH-04"
+      ],
+      "status": "no-direct-source-section",
+      "note": "Отдельные темы языковой коммуникации, речевой деятельности и этикета не имеют прямого тематического раздела в оглавлении этого учебника."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-TEXT-01",
+        "RU5-TEXT-02",
+        "RU5-TEXT-03",
+        "RU5-TEXT-04",
+        "RU5-TEXT-05",
+        "RU5-TEXT-06",
+        "RU5-TEXT-07",
+        "RU5-TEXT-08"
+      ],
+      "status": "no-direct-source-section",
+      "note": "Полноценного отдельного раздела по тексту, композиции, плану, изложению и редактированию в оглавлении 5 класса этого источника не обнаружено."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-STYLE-01",
+        "RU5-STYLE-02"
+      ],
+      "status": "no-direct-source-section",
+      "note": "Функциональные разновидности языка и стили не представлены как отдельный тематический блок."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-PHON-01",
+        "RU5-PHON-02",
+        "RU5-PHON-03",
+        "RU5-PHON-04",
+        "RU5-PHON-05",
+        "RU5-PHON-06",
+        "RU5-PHON-07"
+      ],
+      "status": "no-direct-source-section",
+      "note": "Отдельного современного блока фонетики, графики, орфоэпии и разделительных ъ/ь в оглавлении 5 класса данного издания нет; возможные повторы начальной школы не считать покрытием без проверки конкретного упражнения."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-LEX-02",
+        "RU5-LEX-03",
+        "RU5-LEX-04",
+        "RU5-LEX-05",
+        "RU5-LEX-06"
+      ],
+      "status": "partial-or-not-explicit",
+      "note": "Оглавление не подтверждает отдельные тематические параграфы по многозначности, синонимам/антонимам/омонимам, паронимам, тематическим группам и лексическим словарям."
+    },
+    {
+      "targetGrade": 5,
+      "unitCodes": [
+        "RU5-VERB-01",
+        "RU5-VERB-02",
+        "RU5-VERB-03",
+        "RU5-VERB-04",
+        "RU5-VERB-05",
+        "RU5-VERB-06",
+        "RU5-VERB-07",
+        "RU5-VERB-08",
+        "RU5-VERB-09",
+        "RU5-VERB-10",
+        "RU5-VERB-11",
+        "RU5-VERB-12",
+        "RU5-VERB-13",
+        "RU5-VERB-14"
+      ],
+      "status": "route-to-modern-grade-6-or-use-review-only",
+      "note": "Основной раздел старого учебника по глаголу содержит разноспрягаемые, переходные/непереходные и наклонения — темы современной программы 6 класса. Не использовать этот фрагмент для автоматического наполнения обязательного ядра 5 класса."
+    },
+    {
+      "targetGrade": 6,
+      "unitCodes": [
+        "RU6-MORPH-NUM-01",
+        "RU6-MORPH-NUM-02",
+        "RU6-MORPH-NUM-03",
+        "RU6-MORPH-NUM-04",
+        "RU6-MORPH-NUM-05",
+        "RU6-MORPH-PRON-01",
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-03",
+        "RU6-MORPH-PRON-04"
+      ],
+      "status": "historically-in-grade-5-section-but-routed-to-grade-6",
+      "note": "Числительное и местоимение стоят в части 5 класса старого учебника, но привязаны к темам 6 класса в текущем плане."
+    },
+    {
+      "targetGrade": 7,
+      "targetTopicNumbers": [
+        12
+      ],
+      "status": "no-direct-source-section",
+      "note": "Категория состояния как отдельный раздел в оглавлении этой части учебника не выявлена."
+    }
+  ],
+  "nextAudit": {
+    "focus": "grade-06",
+    "description": "После привязки 5-го раздела по современным кодам выполнить отдельную постраничную инвентаризацию упражнений в части учебника для 6 класса, начиная с №518, и сопоставить её с разделами 6–7 классов современного тематического плана."
+  }
+}
