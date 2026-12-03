@@ -271,7 +271,7 @@
       "note": "Историческая глава пособия для 5 класса маршрутизируется в современный 6 класс; конкретные типы местоимений в карточках ещё не проиндексированы."
     },
     {
-      "targetGrade": 6,
+      "targetGrade": 5,
       "targetUnitCodes": [
         "RU5-VERB-01",
         "RU5-VERB-02",
@@ -279,14 +279,25 @@
         "RU5-VERB-04",
         "RU5-VERB-05",
         "RU5-VERB-06",
-        "RU5-VERB-07",
-        "RU5-VERB-08",
         "RU5-VERB-09",
         "RU5-VERB-10",
         "RU5-VERB-11",
         "RU5-VERB-12",
         "RU5-VERB-13",
-        "RU5-VERB-14",
+        "RU5-VERB-14"
+      ],
+      "alignment": "partial",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "sourcePages": [
+        162,
+        187
+      ],
+      "note": "Базовые темы глагола 5 класса; конкретные карточки не классифицированы по отдельности."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
         "RU6-MORPH-VERB-01",
         "RU6-MORPH-VERB-02",
         "RU6-MORPH-VERB-03",
@@ -296,14 +307,14 @@
       ],
       "alignment": "partial",
       "historicalGrade": 5,
-      "routeReason": "review-specific-card-content-before-final-placement",
+      "routeReason": "modern-curriculum-grade-6",
       "sourceGroupKey": "verb",
       "sourceGroupTitle": "Глагол",
       "sourcePages": [
         162,
         187
       ],
-      "note": "Глава в пособии 1982 года исторически находится в 5 классе, но включает аспекты, которые современный план распределяет между 5 и 6 классами. Назначать конкретную карточку только после её чтения."
+      "note": "Сложные темы глагола направляются в 6 класс; точная карточная маршрутизация не выполнена и должна проводиться после чтения каждой карточки."
     },
     {
       "targetGrade": 5,
