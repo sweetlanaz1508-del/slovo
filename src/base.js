@@ -127,7 +127,8 @@ export function baseOverview() {
     for (const k of ['olymp', 'vpr']) if (it.block === k) blocks[k] = (blocks[k] || 0) + 1;
     if (it.exam) blocks[it.exam] = (blocks[it.exam] || 0) + 1;
   }
-  counts.curriculum = topicRows().length;
+  counts.curriculum = 0;
+  for (let g = 1; g <= 11; g += 1) { const pd = planDoc(g); counts.curriculum += pd && Array.isArray(pd.topics) ? pd.topics.length : 0; }
   // правила и упражнения из файлов content/materials (пересказ ИИ, помечены в самих материалах)
   for (let g = 1; g <= 11; g += 1) {
     const m = materialsDoc(g);
