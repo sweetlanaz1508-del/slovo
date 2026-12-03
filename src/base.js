@@ -128,6 +128,14 @@ export function baseOverview() {
     if (it.exam) blocks[it.exam] = (blocks[it.exam] || 0) + 1;
   }
   counts.curriculum = topicRows().length;
+  // правила и упражнения из файлов content/materials (пересказ ИИ, помечены в самих материалах)
+  for (let g = 1; g <= 11; g += 1) {
+    const m = materialsDoc(g);
+    for (const t of (m && Array.isArray(m.topics) ? m.topics : [])) {
+      counts.theory_rules += (t.rules || []).length;
+      counts.exercises += (t.exercises || []).length;
+    }
+  }
   return {
     sections: BASE_SECTIONS.map((s) => ({ ...s, count: counts[s.id] })),
     unassigned: items.filter((i) => !i.section).length,

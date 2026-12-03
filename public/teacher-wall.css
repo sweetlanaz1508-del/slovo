@@ -28,3 +28,4 @@ html[data-theme="tech"][data-twall]:not([data-twall="plain"]){--tw-veil:rgba(8,1
 html[data-theme="tech"][data-twall]:not([data-twall="plain"]) :is(.page-sub,.mn-date,.sg-mu,.sg-date,.sg-eye){color:rgba(255,255,255,.86)!important;text-shadow:0 1px 6px rgba(0,0,0,.45)}
 html[data-theme="minimal"][data-twall]:not([data-twall="plain"]) :is(.page-sub,.mn-date,.sg-mu,.sg-date,.sg-eye){color:#2b3342!important}
 html[data-twall="night"][data-theme="minimal"] :is(.page-sub,.mn-date,.sg-mu,.sg-date,.sg-eye,.page-title,.sg-h){color:#f2f4ff!important}
+.tw-tile[aria-checked="true"]{border-color:var(--ink,#111827);box-shadow:0 0 0 3px rgba(255,74,28,.28)}

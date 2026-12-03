@@ -430,3 +430,4 @@ html[data-theme] .mn .page-head{margin-bottom:16px}
 }
 @media (min-width:641px){html[data-theme] .mn{padding-top:82px}}
 html[data-theme] input.input,html[data-theme] select.input,html[data-theme] .main input[type=search],html[data-theme] .main select{min-height:44px;box-sizing:border-box}
+.bs-grid + h3,.bs-grid + .bs-note + h3,.bs-grid ~ h3{margin-top:28px}
