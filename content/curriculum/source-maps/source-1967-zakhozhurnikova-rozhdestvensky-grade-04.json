@@ -938,22 +938,478 @@
     }
   ],
   "exerciseAudit": {
-    "status": "all-45-paragraph-ranges-indexed",
+    "status": "all-45-section-ranges-indexed",
     "overallRange": [
       1,
       549
     ],
-    "note": "Все 45 параграфов имеют навигационные диапазоны упражнений №1–549. Границы получены по последовательности и переходам между параграфами; §39, §§44–45 дополнительно проверены по OCR. Ошибка OCR §21: «379» исправлено на №319.",
+    "paragraphCount": 45,
+    "sectionRanges": [
+      {
+        "section": 1,
+        "title": "Предложение",
+        "page": 4,
+        "range": [
+          1,
+          10
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 2,
+        "title": "Состав слова",
+        "page": 8,
+        "range": [
+          11,
+          36
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 3,
+        "title": "Части речи",
+        "page": 14,
+        "range": [
+          37,
+          40
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 4,
+        "title": "Имя существительное",
+        "page": 15,
+        "range": [
+          41,
+          72
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 5,
+        "title": "Понятие об имени прилагательном (повторение)",
+        "page": 25,
+        "range": [
+          73,
+          82
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 6,
+        "title": "Изменение прилагательных по родам",
+        "page": 28,
+        "range": [
+          83,
+          90
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 7,
+        "title": "Изменение прилагательных по числам",
+        "page": 29,
+        "range": [
+          91,
+          98
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 8,
+        "title": "Изменение имён прилагательных по падежам",
+        "page": 32,
+        "range": [
+          99,
+          160
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 9,
+        "title": "Склонение имён прилагательных во множественном числе",
+        "page": 50,
+        "range": [
+          161,
+          177
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 10,
+        "title": "Повторение",
+        "page": 54,
+        "range": [
+          178,
+          190
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 11,
+        "title": "Понятие о местоимении",
+        "page": 59,
+        "range": [
+          191,
+          195
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 12,
+        "title": "Склонение местоимений",
+        "page": 61,
+        "range": [
+          196,
+          202
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 13,
+        "title": "Предлоги перед местоимениями",
+        "page": 63,
+        "range": [
+          203,
+          215
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 14,
+        "title": "Общее понятие (повторение)",
+        "page": 67,
+        "range": [
+          216,
+          224
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 15,
+        "title": "Неопределённая форма глагола",
+        "page": 70,
+        "range": [
+          225,
+          234
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 16,
+        "title": "Времена глагола",
+        "page": 74,
+        "range": [
+          235,
+          242
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 17,
+        "title": "Настоящее время",
+        "page": 77,
+        "range": [
+          243,
+          254
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 18,
+        "title": "Второе лицо глагола",
+        "page": 81,
+        "range": [
+          255,
+          263
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 19,
+        "title": "Третье лицо глагола",
+        "page": 84,
+        "range": [
+          264,
+          273
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 20,
+        "title": "Первое и второе спряжение глаголов",
+        "page": 87,
+        "range": [
+          274,
+          302
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 21,
+        "title": "Будущее время",
+        "page": 98,
+        "range": [
+          303,
+          327
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 22,
+        "title": "Прошедшее время",
+        "page": 103,
+        "range": [
+          328,
+          341
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 23,
+        "title": "Глаголы на -ся (-сь)",
+        "page": 108,
+        "range": [
+          342,
+          347
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 24,
+        "title": "Второе лицо глаголов с частицей -ся",
+        "page": 110,
+        "range": [
+          348,
+          355
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 25,
+        "title": "Третье лицо глаголов с частицей -ся",
+        "page": 111,
+        "range": [
+          356,
+          359
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 26,
+        "title": "Неопределённая форма глаголов с -ся",
+        "page": 113,
+        "range": [
+          360,
+          372
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 27,
+        "title": "Повторение",
+        "page": 117,
+        "range": [
+          373,
+          379
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 28,
+        "title": "Общее понятие (наречие)",
+        "page": 120,
+        "range": [
+          380,
+          394
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 29,
+        "title": "Понятие о предложении (повторение)",
+        "page": 125,
+        "range": [
+          395,
+          401
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 30,
+        "title": "Главные и второстепенные члены предложения",
+        "page": 128,
+        "range": [
+          402,
+          426
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 31,
+        "title": "Однородные члены предложения",
+        "page": 135,
+        "range": [
+          427,
+          444
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 32,
+        "title": "Сложное предложение",
+        "page": 140,
+        "range": [
+          445,
+          462
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 33,
+        "title": "Прямая речь",
+        "page": 145,
+        "range": [
+          463,
+          466
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 34,
+        "title": "Алфавит. Гласные и согласные. Слоги, перенос слова",
+        "page": 147,
+        "range": [
+          467,
+          469
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 35,
+        "title": "Состав слова",
+        "page": 148,
+        "range": [
+          470,
+          479
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 36,
+        "title": "Правописание глухих и звонких согласных и непроизносимых согласных",
+        "page": 150,
+        "range": [
+          480,
+          483
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 37,
+        "title": "Правописание безударных гласных",
+        "page": 153,
+        "range": [
+          484,
+          491
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 38,
+        "title": "Приставки и предлоги",
+        "page": 154,
+        "range": [
+          492,
+          493
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 39,
+        "title": "Члены предложения и части речи",
+        "page": 155,
+        "range": [
+          494,
+          496
+        ],
+        "confidence": "checked-by-OCR-section-boundary"
+      },
+      {
+        "section": 40,
+        "title": "Имя существительное",
+        "page": 156,
+        "range": [
+          497,
+          507
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 41,
+        "title": "Имя прилагательное",
+        "page": 159,
+        "range": [
+          508,
+          513
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 42,
+        "title": "Местоимения",
+        "page": 161,
+        "range": [
+          514,
+          522
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 43,
+        "title": "Глагол",
+        "page": 163,
+        "range": [
+          523,
+          539
+        ],
+        "confidence": "indexed-by-consecutive-numbering-and-neighbouring-section-boundaries"
+      },
+      {
+        "section": 44,
+        "title": "Наречие",
+        "page": 168,
+        "range": [
+          540,
+          543
+        ],
+        "confidence": "checked-by-OCR-section-boundary"
+      },
+      {
+        "section": 45,
+        "title": "Предложение",
+        "page": 170,
+        "range": [
+          544,
+          549
+        ],
+        "confidence": "checked-by-OCR-section-boundary"
+      }
+    ],
     "ocrExceptions": [
       {
         "section": 21,
-        "location": "§21 «Будущее время»",
+        "printedPage": 95,
         "ocrText": "Упражнение 379",
-        "correctedNumber": 319,
-        "reason": "В последующей строке есть явная ссылка на упражнение №318, а следующий заголовок в последовательности — №320; «379» является ошибкой OCR.",
+        "correctedExerciseNumber": 319,
+        "evidence": [
+          "Внутренняя ссылка на упражнение №318",
+          "Следующий заголовок — №320"
+        ],
         "confidence": "high"
       }
-    ]
+    ],
+    "note": "Все 45 параграфов имеют навигационный диапазон упражнений №1–549. Единственная зарегистрированная OCR-коррекция высокого доверия: №379 → №319 в §21, подтверждена ссылкой на №318 и следующим заголовком №320."
   },
   "gaps": [
     {
@@ -988,6 +1444,11 @@
   "mappingPolicy": [
     "Современный план SLOVO определяет целевую тему.",
     "Диапазоны упражнений — навигационные локаторы, не тексты заданий.",
-    "Повторительные блоки не смешиваются с новым материалом."
-  ]
+    "Повторительные блоки не смешиваются с новым материалом.",
+    "В издании 1967 года OCR-номер в §21, прочитанный как №379, нормализован до №319; основание — внутренняя ссылка на №318 и следующий заголовок №320."
+  ],
+  "next": {
+    "focus": "source-1957-zakhozhurnikova-rozhdestvensky-audit",
+    "description": "Следующий источник — учебник Закожурниковой и Рождественского 1957 года для 4 класса. Проверить ранее неполный указатель §§1–43 и поздние упражнения №522–524; затем синхронизировать индекс, карту и реестр."
+  }
 }
