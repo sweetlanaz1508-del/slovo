@@ -1111,6 +1111,41 @@
         "status": "not-yet-audited",
         "note": "Тексты и образцы письменных работ ещё не инвентаризированы."
       }
+    },
+    {
+      "id": "ladyzhenskaya-system-compositions-grades-5-8-1967",
+      "title": "Система обучения сочинениям в V–VIII классах",
+      "editors": [
+        "Т. А. Ладыженская"
+      ],
+      "authors": [
+        "Т. А. Ладыженская",
+        "П. Ф. Ивченков",
+        "Ю. И. Равенский",
+        "С. В. Пучкова",
+        "С. А. Никольская",
+        "Н. А. Менделевич",
+        "В. В. Вирясова"
+      ],
+      "year": 1967,
+      "gradeMin": 5,
+      "gradeMax": 8,
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "pageCount": 312,
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1967_Ладыженская_Система обучения сочинениям в V–VIII классах.djvu",
+      "sourceFileSizeBytes": 9310645,
+      "onlineCopy": "https://www.files.sheba.spb.ru/shkola/sochinenie-sis58-1967.htm",
+      "sourceIndexPath": "content/materials/source-1967-ladyzhenskaya-system-of-compositions-grade-05-08.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1967-ladyzhenskaya-system-of-compositions.json",
+      "mappingCount": 4,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-toc-indexed-method-content-review-pending",
+      "exerciseAudit": {
+        "status": "not-yet-audited",
+        "note": "Внутренние методические приёмы, тексты и примеры ещё не инвентаризированы."
+      }
     }
   ],
   "duplicates": [
@@ -1171,19 +1206,19 @@
       },
       {
         "grade": 5,
-        "maps": 5
+        "maps": 6
       },
       {
         "grade": 6,
-        "maps": 6
+        "maps": 7
       },
       {
         "grade": 7,
-        "maps": 6
+        "maps": 7
       },
       {
         "grade": 8,
-        "maps": 2
+        "maps": 3
       },
       {
         "grade": 9,
