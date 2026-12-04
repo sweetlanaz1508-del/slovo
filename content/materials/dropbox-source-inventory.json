@@ -131,8 +131,35 @@
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1987_Сборник диктантов_автор и классы уточнить.djvu",
           "bytes": 1239150,
           "needsBibliographicIdentification": true,
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "sourceIndexStatus": "possible-online-match-found-but-file-identity-unverified",
+          "requiresTransfer": true,
+          "possibleOnlineMatch": {
+            "confidence": "probable-unverified",
+            "title": "Сборник диктантов для начальных классов",
+            "authors": [
+              "А. Н. Матвеева",
+              "Р. А. Васильева",
+              "А. Л. Бугаева"
+            ],
+            "publisher": "Просвещение",
+            "publicationPlace": "Москва",
+            "publicationYear": 1987,
+            "edition": "2-е, доработанное",
+            "pages": 191,
+            "audience": "учителя трёхлетней начальной школы",
+            "grades": [
+              1,
+              2,
+              3
+            ],
+            "onlineReferences": [
+              "https://ru.djvu.online/file/6AI3Ye7bKQ68D",
+              "https://files.sheba.spb.ru/shkola/sbornik-diktantov-1987.htm"
+            ],
+            "matchBasis": "Совпадают год издания и общее название «Сборник диктантов»; онлайн-каталоги содержат подходящее издание. Титульная страница и оглавление именно Dropbox-файла не подтверждены.",
+            "mismatchRisk": "В Dropbox имя файла специально помечено как неустановленное; по одному году и общему названию нельзя исключить другое издание.",
+            "transferDecision": "do-not-register-or-map-until-dropbox-title-page-is-confirmed"
+          }
         },
         {
           "year": 1967,
