@@ -16,6 +16,33 @@ test('шаблон: 62 базовых и 5 дополнительных балл
   assert.equal(t.max, 62); assert.equal(t.extraMax, 5);
 });
 
+test('комплект по умолчанию выбирается по классу ученика', () => {
+  const g4 = createStudent({ fullName: 'Автовыбор четвёртого', grade: 4 });
+  const session = d.createSession(g4.id, {});
+  assert.equal(session.template, 'ru-4-primary');
+  assert.equal(d.teacherGet(session.id).student.grade, 4);
+});
+
+test('комплект другого класса нельзя назначить ученику', () => {
+  const g3 = createStudent({ fullName: 'Несовпадение класса', grade: 3 });
+  assert.throws(
+    () => d.createSession(g3.id, { template: 'ru-4-primary' }),
+    (error) => error.status === 400 && /не совпадает/.test(error.message),
+  );
+  assert.equal(d.listSessions(g3.id).length, 0);
+});
+
+test('если комплекта для класса нет, диагностика не подменяется третьим классом', () => {
+  const g7 = createStudent({ fullName: 'Без комплекта', grade: 7 });
+  assert.throws(
+    () => d.createSession(g7.id, {}),
+    (error) => error.status === 400 && /7 класса пока нет/.test(error.message)
+      && error.details.availableGrades.includes(3)
+      && !error.details.availableGrades.includes(7),
+  );
+  assert.equal(d.listSessions(g7.id).length, 0);
+});
+
 test('ученик не получает ключей', () => {
   const s = d.createSession(st.id, {});
   const v = JSON.stringify(d.studentView(s.token));
