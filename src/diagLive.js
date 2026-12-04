@@ -236,15 +236,42 @@ const mapListItem = (r) => {
 export function createSession(studentId, { template } = {}) {
   ensureDiagSchema();
   const st = ownStudent(studentId);
-  loadTemplate(template || 'ru-3-primary');
+
+  // Комплект выбирается строго по классу ученика. Молчаливый fallback на 3 класс
+  // недопустим: он создаёт ложные результаты и неверный профиль навыков.
+  let selectedTemplate;
+  if (template) {
+    selectedTemplate = loadTemplate(template);
+    if (Number(selectedTemplate.grade) !== Number(st.grade)) {
+      throw badRequest('Класс ученика не совпадает с классом диагностического комплекта', {
+        studentGrade: st.grade,
+        template: selectedTemplate.id,
+        templateGrade: selectedTemplate.grade,
+      });
+    }
+  } else {
+    const matching = listTemplates()
+      .filter((item) => Number(item.grade) === Number(st.grade))
+      .sort((a, b) => a.id.localeCompare(b.id));
+    if (!matching.length) {
+      const availableGrades = [...new Set(listTemplates().map((item) => Number(item.grade)))].sort((a, b) => a - b);
+      throw badRequest(`Для ${st.grade} класса пока нет диагностического комплекта`, {
+        studentGrade: st.grade,
+        availableGrades,
+      });
+    }
+    selectedTemplate = loadTemplate(matching[0].id);
+  }
+
+  const selectedId = selectedTemplate.id;
   const db = getDb();
-  // Незавершённая диагностика у ученика одна: продолжаем её.
-  const open = db.prepare("SELECT * FROM diag_sessions WHERE student_id = ? AND status = 'active' AND template = ? ORDER BY created_at DESC LIMIT 1").get(studentId, template || 'ru-3-primary');
+  // Незавершённую сессию продолжаем только для того же класса и комплекта.
+  const open = db.prepare("SELECT * FROM diag_sessions WHERE student_id = ? AND status = 'active' AND template = ? ORDER BY created_at DESC LIMIT 1").get(studentId, selectedId);
   if (open) return mapListItem(parse(open));
   const sid = id('dgs');
   db.prepare('INSERT INTO diag_sessions (id, student_id, template, token, state, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)')
-    .run(sid, st.id, template || 'ru-3-primary', randomBytes(18).toString('base64url'), JSON.stringify(baseState()), now(), now());
-  audit('diag.start', 'diag_session', sid, { template: template || 'ru-3-primary', studentId: st.id });
+    .run(sid, st.id, selectedId, randomBytes(18).toString('base64url'), JSON.stringify(baseState()), now(), now());
+  audit('diag.start', 'diag_session', sid, { template: selectedId, studentId: st.id, grade: st.grade });
   return mapListItem(ownSession(sid));
 }
 
