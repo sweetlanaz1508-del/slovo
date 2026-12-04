@@ -255,5 +255,20 @@
     ],
     "firstContentPass": "Начать с 4 класса как явного пробела активных упражнений; затем 1–3 и 7–11 по реальным первоисточникам. 5–6 класс продолжать по уже открытому списку учебников и пособий.",
     "sourcePolicy": "Сначала использовать доступные учебники/пособия пользователя и проверяемые официальные публикации. Отсутствующие в источнике задания не придумывать под видом переноса."
+  },
+  "implementation": {
+    "status": "integrated-in-all-grade-material-files",
+    "gradeFilesUpdated": 11,
+    "gradeRange": [
+      1,
+      11
+    ],
+    "topicSlotsTagged": 144,
+    "mandatoryAdvancedTopicSlots": 144,
+    "advancedTopicSlotsPopulated": 0,
+    "olympiadTracksMarkedRequired": 11,
+    "existingOlympiadDraftEntriesMarkedUnverified": 48,
+    "verifiedPublishedOlympiadTasks": 0,
+    "note": "Структура уровней добавлена в grade-01.json … grade-11.json. Это подготовка системы учёта, не утверждение, что материалы всех уровней уже наполнены."
   }
 }
