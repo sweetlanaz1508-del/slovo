@@ -10,7 +10,10 @@
           "text": "Русский язык входит в группу восточнославянских языков вместе с украинским и белорусским. Есть также западнославянские (польский, чешский, словацкий) и южнославянские (болгарский, сербский, македонский и др.). Языки родственны: у них общие корни слов.",
           "example": "вода — вода (укр.), вода (болг.), woda (польск.)",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -33,27 +36,29 @@
             "западнославянский"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 1
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -65,7 +70,10 @@
           "text": "Монолог — речь одного человека, диалог — разговор двух. Устная речь отличается интонацией, паузами, жестами. Виды монолога: рассказ, описание, рассуждение.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -80,27 +88,29 @@
             "Вступление: Мой любимый предмет — литература. Основная часть: Мы читаем интересные книги и обсуждаем героев. Заключение: Литература учит думать."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 1
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -112,14 +122,20 @@
           "text": "Текст — единство темы, основной мысли, связности. Способы информационной переработки: план, тезисы, конспект, реферат, аннотация.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Тезисы и конспект",
           "text": "Тезисы — кратко сформулированные положения. Конспект — запись основного содержания, может включать цитаты. Реферат — краткое изложение источника.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -134,27 +150,29 @@
             "Чтение развивает речь, память и воображение."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -166,14 +184,20 @@
           "text": "Научный, публицистический, официально-деловой, разговорный, художественный. Жанры: научная статья, реферат, доклад, заметка, репортаж, заявление, объяснительная записка.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Жанры",
           "text": "Заметка — краткое сообщение о событии. Репортаж — оперативный рассказ с места события. Интервью — беседа.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -192,27 +216,29 @@
             "публицистический"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -224,14 +250,20 @@
           "text": "Синтаксис изучает словосочетания и предложения. Единицы синтаксиса: словосочетание, предложение, текст.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Пунктуация",
           "text": "Пунктуация — система знаков препинания. Основные функции: отделять и выделять.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -252,27 +284,29 @@
             "нет, морфология"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
+          "required": true,
           "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "taskCount": 1
         },
         "advanced": {
           "required": true,
           "status": "not-populated",
-          "availableItems": 0
+          "taskCount": 0,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -284,28 +318,40 @@
           "text": "Словосочетание — сочетание двух и более слов, связанных подчинительной связью: главное слово и зависимое. Отличается от предложения отсутствием законченной мысли.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Виды связи",
           "text": "Согласование: зависимое слово уподобляется главному (красная роза). Управление: зависимое слово — существительное в косвенном падеже (читать книгу). Примыкание: зависимое слово неизменяемое (бежать быстро).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Виды словосочетаний",
           "text": "Главное слово — существительное (именные: новая книга), глагол (глагольные: читать книгу), наречие (наречные: очень быстро).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Синтаксический разбор словосочетания",
           "text": "Выдели главное и зависимое слово, укажи вид связи и вид словосочетания.",
           "example": "читать книгу: глагольное, управление",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -330,7 +376,11 @@
             "управление"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Главное слово",
@@ -349,7 +399,11 @@
             "дом"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Подбери словосочетание",
@@ -366,27 +420,29 @@
             "бежать быстро"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 4
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 3
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 3,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -398,14 +454,20 @@
           "text": "Предложение — основная единица синтаксиса, выражает законченную мысль. Виды: по цели высказывания (повествовательные, вопросительные, побудительные), по эмоциональной окраске (восклицательные, невосклицательные).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Грамматическая основа",
           "text": "Грамматическая основа — подлежащее и сказуемое. Предложения бывают простые (одна основа) и сложные (две и более основы).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -426,7 +488,11 @@
             "повествовательное, восклицательное"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Простое или сложное",
@@ -443,27 +509,29 @@
             "простое"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -475,14 +543,20 @@
           "text": "По наличию главных членов: двусоставные (есть подлежащее и сказуемое) и односоставные. По наличию второстепенных: распространённые и нераспространённые. Осложнённые (однородными членами, обособлением, обращением) и неосложнённые. Полные и неполные (пропущен член, понятный из контекста).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Неполные предложения",
           "text": "Неполные предложения — предложения, в которых пропущен член, понятный из контекста или ситуации. В диалоге: — Куда идёшь? — В школу.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -501,7 +575,11 @@
             "двусоставное, распространённое"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Неполные предложения",
@@ -516,27 +594,29 @@
             "вторая часть — неполное предложение (пропущено «люблю»)"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -548,28 +628,40 @@
           "text": "Подлежащее — главный член, обозначает предмет, о котором говорится. Выражается существительным или местоимением в именительном падеже, инфинитивом, словосочетанием, числительным.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Сказуемое",
           "text": "Сказуемое — главный член, обозначает действие, состояние или признак. Простое глагольное: читает; составное глагольное: хочет читать; составное именное: был учителем.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Тире между подлежащим и сказуемым",
           "text": "Тире ставим, если оба главных члена — существительные в именительном падеже, и между ними нет связки: Москва — столица России. Также если сказуемое — инфинитив: Наша задача — учиться. Тире не ставим: если есть частица не или союз как, словно, будто: Москва не столица. Сердце как камень.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Согласование сказуемого с подлежащим",
           "text": "Сказуемое согласуется с подлежащим в числе и роде (в прошедшем времени). Со словами много, мало, несколько, большинство возможно и единственное, и множественное число: Пришло несколько человек.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -588,7 +680,11 @@
             "задача — подлежащее; учиться — сказуемое"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Тире",
@@ -607,7 +703,11 @@
             "Дважды два — четыре."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Вид сказуемого",
@@ -624,27 +724,29 @@
             "составное именное"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
+          "required": true,
           "status": "draft-unverified",
-          "availableItems": 4
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 3
+          "taskCount": 1
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -656,21 +758,30 @@
           "text": "Определение отвечает на вопросы какой? чей? Дополнение — на вопросы косвенных падежей. Обстоятельство — на вопросы как? где? когда? куда? почему? зачем?",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Определение",
           "text": "Согласованное определение: красивая картина. Несогласованное: картина художника, дом с садом. Приложение — определение, выраженное существительным: город Москва, девочка-невидимка.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Дополнение",
           "text": "Прямое дополнение — существительное в винительном падеже без предлога (читать книгу). Косвенное — остальные падежи (помогать маме).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -691,7 +802,11 @@
             "определение (несогласованное)"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Вид обстоятельства",
@@ -710,27 +825,29 @@
             "причины"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 3
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -742,35 +859,50 @@
           "text": "В односоставном предложении есть один главный член. Виды: определённо-личное (Иду домой.), неопределённо-личное (Стучат в дверь.), обобщённо-личное (Любишь кататься — люби и саночки возить.), безличное (Светает. Мне не спится.), назывное (Тихая ночь.).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Определённо-личные",
           "text": "Сказуемое — глагол 1 или 2 лица (я, мы, ты, вы подразумеваются): Люблю грозу в начале мая.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Неопределённо-личные",
           "text": "Сказуемое — глагол 3 лица мн. числа или прошедшего времени мн. числа, действующее лицо неизвестно: В дверь постучали.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Безличные",
           "text": "Сказуемое — безличный глагол, подлежащего нет: Вечереет. Мне нездоровится.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Назывные",
           "text": "Предложения, в которых говорится о наличии предмета: Ночь. Улица. Фонарь.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -793,7 +925,11 @@
             "обобщённо-личное"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Найди односоставные",
@@ -808,27 +944,29 @@
             "Холодает (безличное)"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 5
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -840,28 +978,40 @@
           "text": "Однородные члены отвечают на один вопрос, относятся к одному слову, соединяются сочинительной связью (союзы и, а, но, да, или) или без союза.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Запятая при однородных членах",
           "text": "Между однородными членами запятая ставится: без союза (хлеб, молоко, сыр); перед союзами а, но, да (= но), зато; при повторяющихся союзах и… и (перед вторым и далее); не ставится перед одиночным и, или, либо. Перед да (= и) запятая не ставится.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Обобщающее слово",
           "text": "Перед однородными членами после обобщающего слова ставим двоеточие; после однородных членов перед обобщающим словом — тире.",
           "example": "Всё вокруг: лес, поле, река — радовало глаз.",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Однородные и неоднородные определения",
           "text": "Однородные определения (отвечают на один вопрос, перечисляют признаки) разделяются запятыми: высокие, стройные деревья. Неоднородные (разные признаки) — запятых нет: красивые деревянные дома.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -882,7 +1032,11 @@
             "Ночь была тёмная, но тёплая."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Обобщающее слово",
@@ -897,7 +1051,11 @@
             "Мама купила фрукты: яблоки, груши, сливы."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Однородные определения",
@@ -912,27 +1070,29 @@
             "запятых нет"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 4
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 3
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "ai-draft-unverified",
+          "taskCount": 1
         }
       }
     },
@@ -944,35 +1104,50 @@
           "text": "Обособление — смысловое и интонационное выделение второстепенных членов. На письме выделяем запятыми.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Обособленные определения",
           "text": "Согласованные определения обособляются, если стоят после определяемого слова: Лес, залитый солнцем, стоял тихо; или относятся к личному местоимению: Усталые, мы вернулись. Одиночные определения перед определяемым словом не обособляются.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Обособленные приложения",
           "text": "Приложения с зависимыми словами обособляются: Москва, столица России, — большой город. Одиночные приложения после определяемого слова тоже обособляются: Моя сестра, врач, любит читать.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Обособленные обстоятельства",
           "text": "Деепричастный оборот выделяется запятыми: Читая книгу, я не заметил времени. Одиночное деепричастие тоже обычно выделяется.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Уточняющие члены",
           "text": "Уточняющие члены (обстоятельства места и времени, определения) выделяются запятыми и поясняют предыдущее слово: Далеко, на горизонте, показалась лодка. Мы приехали вчера, поздно вечером.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -993,7 +1168,11 @@
             "Усталые, мы вернулись домой."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Деепричастный оборот",
@@ -1008,7 +1187,11 @@
             "читая книгу"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Уточняющие члены",
@@ -1023,27 +1206,29 @@
             "Мы приехали вчера, поздно вечером."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 5
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 3
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "ai-draft-unverified",
+          "taskCount": 1
         }
       }
     },
@@ -1055,28 +1240,40 @@
           "text": "Обращение — слово или сочетание слов, называющее того, к кому обращена речь. Выделяется запятыми; если произносится с восклицанием — после обращения восклицательный знак.",
           "example": "Мама, дай мне яблоко. О солнце! Ты всё освещаешь.",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Вводные слова и предложения",
           "text": "Вводные слова выражают отношение говорящего к высказыванию: может быть, конечно, к счастью, наверное, по-моему, следовательно. Выделяются запятыми. Вводные слова не являются членами предложения. Не являются вводными: будто, словно, как будто, вдруг, даже, именно, действительно (иногда), вряд ли, едва ли.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Вставные конструкции",
           "text": "Вставные конструкции содержат дополнительные сведения и выделяются скобками или тире: Книга (я прочитал её вчера) очень интересная.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Междометия",
           "text": "Междометия выделяются запятыми или восклицательным знаком: Ах, как красиво! Ох! Как жарко! Слова да и нет в ответах не междометия: Нет, я не пойду.",
           "example": "Ах, как красиво! Ох! Как жарко!",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -1095,7 +1292,11 @@
             "О солнце! Ты всё освещаешь."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Вводные слова",
@@ -1114,7 +1315,11 @@
             "По-моему, это интересно."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Вводное слово или нет",
@@ -1133,27 +1338,29 @@
             "вводное"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 4
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 3
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "ai-draft-unverified",
+          "taskCount": 1
         }
       }
     },
@@ -1165,14 +1372,20 @@
           "text": "Синтаксический разбор простого предложения: 1) вид по цели и интонации; 2) по числу основ; 3) по наличию главных членов; 4) грамматическая основа; 5) второстепенные члены; 6) осложнение (однородные члены, обособление, обращение, вводные слова); 7) полнота.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Орфографический и пунктуационный анализ",
           "text": "Объясняем орфограммы (гласные, согласные, ь и ъ, не и ни, н и нн, слитно и раздельно) и знаки препинания (запятые при однородных, обособленных, вводных членах, обращении).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -1189,7 +1402,11 @@
             "повествовательное, простое, двусоставное, осложнено обособленным определением"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Найди ошибки",
@@ -1206,27 +1423,29 @@
             "Наверное, он придёт."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
           "status": "not-populated",
-          "availableItems": 0
+          "taskCount": 0,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "ai-draft-unverified",
+          "taskCount": 2
         }
       }
     }
@@ -1251,7 +1470,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Слитно или раздельно",
@@ -1271,7 +1491,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Знаки меняют смысл",
@@ -1287,7 +1508,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Тире",
@@ -1303,7 +1525,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Омонимичные формы",
@@ -1321,7 +1544,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Паронимы",
@@ -1339,7 +1563,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       }
     ],
     "sources": [
@@ -1384,101 +1609,125 @@
     "aiDraftTaskCount": 6,
     "verifiedPublishedTaskCount": 0,
     "publishableTaskCount": 0,
-    "taskPolicy": "Черновики ИИ не считаются заданиями из реальных олимпиад; проверка по источнику и предметная редактура обязательны."
+    "taskPolicy": "Существующие задания помечены как ИИ-черновики. Они не считаются заданиями из реальных олимпиад и не допускаются к публикации до проверки источника, содержания и ключей.",
+    "embeddedTopicDraftTaskCount": 5
   },
   "learningLevels": {
     "policyFile": "content/materials/learning-levels.json",
     "requiredTrackIds": [
       "basic",
-      "standard",
       "advanced",
       "olympiad"
     ],
     "labels": {
       "basic": "Базовый",
-      "standard": "Основной",
       "advanced": "Усложнённый",
       "olympiad": "Олимпиадный"
     },
     "advancedRequired": true,
     "advancedPerTopicRequired": true,
+    "basic": {
+      "status": "present-as-draft",
+      "taskCount": 2
+    },
     "advanced": {
-      "status": "not-populated",
-      "topicSlots": 15,
-      "populatedTopicSlots": 0
+      "status": "partially-populated-draft",
+      "taskCount": 23,
+      "populatedTopicSlots": 13,
+      "totalTopicSlots": 15,
+      "legacyLabel": "повышенный"
     },
     "olympiad": {
       "required": true,
-      "status": "ai-draft-unverified",
-      "aiDraftTaskCount": 6,
+      "status": "separate-ai-draft-bank-unverified",
+      "separateAiDraftTaskCount": 6,
+      "embeddedAiDraftTaskCount": 5,
       "verifiedPublishedTaskCount": 0
     }
   },
   "advanced": {
     "required": true,
     "label": "Усложнённый уровень",
-    "status": "not-populated",
+    "status": "partially-populated-draft",
     "perTopicRequired": true,
-    "tasks": [],
+    "legacyLabel": "повышенный",
+    "taskCount": 23,
+    "populatedTopicSlots": 13,
+    "totalTopicSlots": 15,
     "topicCoverage": [
       {
         "topicNumber": 1,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 2,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 3,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 4,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 5,
+        "taskCount": 0,
         "status": "not-populated"
       },
       {
         "topicNumber": 6,
-        "status": "not-populated"
+        "taskCount": 3,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 7,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 8,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 9,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 10,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 11,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 12,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 13,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 14,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 15,
+        "taskCount": 0,
         "status": "not-populated"
       }
     ]
