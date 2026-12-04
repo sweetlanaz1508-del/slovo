@@ -1233,6 +1233,33 @@
         "dictationTypesCount": 9,
         "note": "Нужно инвентаризировать отдельные диктанты и их пунктуационные темы."
       }
+    },
+    {
+      "id": "ladyzhenskaya-creative-dictations-grades-5-8-1963",
+      "title": "Творческие диктанты (для 5–8 классов)",
+      "authors": [
+        "Т. А. Ладыженская"
+      ],
+      "year": 1963,
+      "gradeMin": 5,
+      "gradeMax": 8,
+      "subject": "russian",
+      "publisher": "Учпедгиз",
+      "publicationPlace": "Москва",
+      "pageCount": 88,
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1963_Ладыженская_Творческие диктанты_5–8 классы.djvu",
+      "sourceFileSizeBytes": 2825300,
+      "onlineCopy": "https://sheba.spb.ru/shkola/tvor-diktant-1963.htm",
+      "searchableDigitalCopy": "https://djvu.online/file/JkP8Az8HTmlc2",
+      "sourceIndexPath": "content/materials/source-1963-ladyzhenskaya-creative-dictations-grade-05-08.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1963-ladyzhenskaya-creative-dictations.json",
+      "mappingCount": 4,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-topic-indexed-dictation-locator-audit-pending",
+      "exerciseAudit": {
+        "status": "topics-and-method-confirmed-individual-dictation-audit-pending",
+        "note": "Номера, страницы и виды языковых преобразований отдельных диктантов ещё не инвентаризированы."
+      }
     }
   ],
   "duplicates": [
@@ -1293,19 +1320,19 @@
       },
       {
         "grade": 5,
-        "maps": 8
+        "maps": 9
       },
       {
         "grade": 6,
-        "maps": 9
+        "maps": 10
       },
       {
         "grade": 7,
-        "maps": 9
+        "maps": 10
       },
       {
         "grade": 8,
-        "maps": 5
+        "maps": 6
       },
       {
         "grade": 9,
