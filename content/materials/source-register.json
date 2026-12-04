@@ -731,11 +731,11 @@
       "onlineCopy": "https://files.sheba.spb.ru/shkola/ru5-didaktika-1982.htm",
       "sourceIndexPath": "content/materials/source-1982-grigoryan-didactic-grade-05.json",
       "sourceMapPath": "content/curriculum/source-maps/source-1982-grigoryan-didactic-grade-05.json",
-      "mappingCount": 82,
+      "mappingCount": 89,
       "rightsStatus": "unknown",
       "transferStatus": "structure-indexed-card-level-audit-pending",
       "exerciseAudit": {
-        "status": "65-observed-card-headings-indexed-full-inventory-pending",
+        "status": "72-observed-card-headings-indexed-full-inventory-pending",
         "observedCardIdentifiers": [
           {
             "id": "§ 1.7",
@@ -774,8 +774,8 @@
           }
         ],
         "cardCount": null,
-        "note": "Дополнительно зарегистрированы карточки №137–139 и №212–272 по имени прилагательному; для №218 номер параграфа повреждён OCR, для №272 он не показан. Полная нумерация карточек не проверена.",
-        "confirmedCardCount": 67,
+        "note": "Добавлены карточки №38–44 по пунктуации, глаголам речи, главной мысли, заголовку, средствам связи, типам и стилям речи; для №38 и №44 параграф OCR не подтверждён.",
+        "confirmedCardCount": 74,
         "observedCardNumbers": [
           1,
           2,
@@ -787,6 +787,13 @@
           12,
           13,
           14,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
           45,
           46,
           47,
