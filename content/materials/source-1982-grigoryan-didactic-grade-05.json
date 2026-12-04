@@ -50,6 +50,17 @@
         12,
         13,
         14,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        66,
+        67,
+        68,
+        69,
         131,
         132,
         133,
@@ -63,10 +74,20 @@
         148,
         149,
         150,
-        151
+        151,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
       ],
       "observedCardNote": "Эти идентификаторы карточек видны в извлечённом цифровом тексте; перечень не является полным реестром карточек и не заменяет постраничную инвентаризацию.",
-      "note": "Карточки имеют два отдельных реквизита: порядковый номер карточки и номер параграфа исходного учебника (если он виден на полях). В GitHub хранятся только короткие описания назначения и навигационные координаты, не условия упражнений. Дополнительно по цифровому тексту подтверждены карточки №1, №2, №9, №10 и №14; №9–10 привязаны к §2, №14 — к §3.",
+      "note": "Карточки имеют два отдельных реквизита: порядковый номер карточки и номер параграфа исходного учебника (если он виден на полях). В GitHub хранятся только короткие описания назначения и навигационные координаты, не условия упражнений. Дополнительно по цифровому тексту подтверждены карточки №1, №2, №9, №10 и №14; №9–10 привязаны к §2, №14 — к §3. По распознанному цифровому тексту дополнительно индексированы карточки №45–51, №66–69 и №185–194. OCR-параграф для №69 повреждён; сохранён только как кандидат.",
       "observedCards": [
         {
           "cardNumber": 1,
@@ -204,6 +225,159 @@
           ],
           "confidence": "directly-observed-with-textbook-paragraph",
           "note": "В источнике указан параграф 3; задание классифицирует словосочетания по главному слову."
+        },
+        {
+          "cardNumber": 45,
+          "textbookParagraph": 9,
+          "title": "Разграничение стилей речи",
+          "sectionKey": "grade-4-review",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-STYLE-02"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка расположена непосредственно перед заголовком раздела «Лексика и фразеология»; paragraph 9 указан явно."
+        },
+        {
+          "cardNumber": 46,
+          "textbookParagraph": 10,
+          "title": "Определение лексического значения слова в контексте",
+          "sectionKey": "lexis-phraseology",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LEX-01",
+            "RU5-LEX-07"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на контекстное определение значения слова и различение значений многозначного слова."
+        },
+        {
+          "cardNumber": 47,
+          "textbookParagraph": 10,
+          "title": "Работа с толковым словарём",
+          "sectionKey": "lexis-phraseology",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LEX-01",
+            "RU5-LEX-06"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка предлагает устанавливать значения слов по толковому словарю."
+        },
+        {
+          "cardNumber": 48,
+          "textbookParagraph": 10,
+          "title": "Нахождение синонимов в тексте",
+          "sectionKey": "lexis-phraseology",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LEX-03",
+            "RU5-LEX-07"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на поиск глаголов-синонимов и различение оттенков их значения."
+        },
+        {
+          "cardNumber": 49,
+          "textbookParagraph": 10,
+          "title": "Употребление многозначного слова в разных лексических значениях",
+          "sectionKey": "lexis-phraseology",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LEX-02"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка закрепляет распознавание разных значений многозначных слов."
+        },
+        {
+          "cardNumber": 50,
+          "textbookParagraph": 10,
+          "title": "Использование синонимов в речи",
+          "sectionKey": "lexis-phraseology",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LEX-03",
+            "RU5-LEX-07"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на сравнение смысловых оттенков синонимов и их употребление."
+        },
+        {
+          "cardNumber": 51,
+          "textbookParagraph": 10,
+          "title": "Определение значений многозначных слов, поиск синонимов и антонимов, работа со словарём",
+          "sectionKey": "lexis-phraseology",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LEX-01",
+            "RU5-LEX-02",
+            "RU5-LEX-03",
+            "RU5-LEX-06"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Комплексная лексическая карточка; текст задания не копировался."
+        },
+        {
+          "cardNumber": 66,
+          "textbookParagraph": 14,
+          "title": "Подбор синонимов-фразеологизмов",
+          "sectionKey": "lexis-phraseology",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LEX-07"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка направлена на подбор фразеологизмов с близким значением."
+        },
+        {
+          "cardNumber": 67,
+          "textbookParagraph": 14,
+          "title": "Подбор антонимов-фразеологизмов",
+          "sectionKey": "lexis-phraseology",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LEX-07"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на подбор фразеологических антонимов."
+        },
+        {
+          "cardNumber": 68,
+          "textbookParagraph": 14,
+          "title": "Употребление фразеологизмов в речи",
+          "sectionKey": "lexis-phraseology",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LEX-07"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка различает устойчивое и свободное употребление сочетаний."
+        },
+        {
+          "cardNumber": 69,
+          "textbookParagraph": null,
+          "paragraphCandidate": 17,
+          "title": "Нахождение в контексте изученных лексических явлений и пользование толковым словарём",
+          "sectionKey": "lexis-phraseology",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LEX-01",
+            "RU5-LEX-06",
+            "RU5-LEX-07"
+          ],
+          "confidence": "card-number-and-heading-visible-paragraph-reference-ocr-damaged",
+          "note": "Номер карточки и назначение читаются; обозначение параграфа распознано неуверенно и сохранено как кандидат, не как подтверждённое поле."
         },
         {
           "cardNumber": 131,
@@ -374,11 +548,143 @@
           ],
           "confidence": "directly-observed-with-paragraph-reference",
           "note": "Задание на определение числа, склонения и падежа существительных; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 185,
+          "textbookParagraph": 34,
+          "title": "Анализ языка былины",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-NOUN-09"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка анализирует уменьшительно-ласкательные суффиксы существительных в тексте былины."
+        },
+        {
+          "cardNumber": 186,
+          "textbookParagraph": 34,
+          "title": "Анализ языка художественного произведения",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-NOUN-09"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка рассматривает оценочную функцию уменьшительно-ласкательных суффиксов существительных."
+        },
+        {
+          "cardNumber": 187,
+          "textbookParagraph": 34,
+          "title": "Исправление ошибок в образовании и употреблении отглагольных существительных",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-NOUN-11"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по нормативному образованию и употреблению отглагольных существительных."
+        },
+        {
+          "cardNumber": 188,
+          "textbookParagraph": 34,
+          "title": "Определение способа образования имён существительных",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-NOUN-09"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на способы образования сложных и производных существительных."
+        },
+        {
+          "cardNumber": 189,
+          "textbookParagraph": 34,
+          "title": "Произношение и запись сложносокращённых слов",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-MORPH-04"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по чтению и расшифровке сложносокращённых слов."
+        },
+        {
+          "cardNumber": 190,
+          "textbookParagraph": 34,
+          "title": "Употребление существительных с окончаниями прилагательных",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-NOUN-01",
+            "RU5-ADJ-03"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по употреблению субстантивированных форм и определению падежных окончаний."
+        },
+        {
+          "cardNumber": 191,
+          "textbookParagraph": 34,
+          "title": "Разграничение существительных и прилагательных",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-NOUN-01",
+            "RU5-ADJ-01"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по разграничению частей речи в контексте."
+        },
+        {
+          "cardNumber": 192,
+          "textbookParagraph": 35,
+          "title": "Различение не- как приставки и части корня в существительных",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-NOUN-10"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по слитному написанию НЕ с существительными и анализу состава слова."
+        },
+        {
+          "cardNumber": 193,
+          "textbookParagraph": 35,
+          "title": "Различение приставки и отрицательной частицы не",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-NOUN-10"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка использует загадки и пословицы для разграничения написаний НЕ."
+        },
+        {
+          "cardNumber": 194,
+          "textbookParagraph": 35,
+          "title": "Написание не с именами существительными",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-NOUN-10"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка закрепляет слитное и раздельное написание НЕ с существительными."
         }
       ],
       "cardLevelCoverage": {
-        "status": "24-card-headings-indexed-partially",
-        "confirmedCount": 24,
+        "status": "43-card-headings-indexed-partially",
+        "confirmedCount": 45,
         "pagesConfirmed": [
           {
             "cardNumber": 134,
@@ -465,13 +771,152 @@
           17,
           18,
           19,
-          20
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184
         ],
         "note": "Указаны только карточки, которые удалось различить в доступных фрагментах. Наличие номера в списке не означает, что полный текст задания перенесён. Номера 136–142 в текущем просмотренном фрагменте не встретились и не заполнялись предположительно."
       },
-      "confirmedCardCount": 24
+      "confirmedCardCount": 45
     },
-    "completionNote": "Структура 11 разделов индексирована; зарегистрированы 24 наблюдаемые карточки: №1, 2, 7–14, 131–135 и 143–151. Для карточек №9–10 подтверждён §2, для №14 — §3; для №134–135 подтверждены §27 и печатная страница 68. Полный список карточек не установлен."
+    "completionNote": "Структура всех 11 разделов индексирована. На текущем этапе зарегистрированы 43 наблюдаемые карточки: №1–2, 7–14, 45–51, 66–69, 131–135, 143–151 и 185–194. Полный реестр карточек и точная пагинация не завершены; отсутствующие номера не восстанавливались."
   },
   "structure": {
     "contentsSource": "Оглавление цифровой копии Sheba; библиографический объём 208 страниц подтверждён библиотечной записью.",
