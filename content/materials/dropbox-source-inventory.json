@@ -7,9 +7,9 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 21,
-      "sourceMapFiles": 21,
-      "sourceMapEntries": 445,
+      "indexedBookSources": 22,
+      "sourceMapFiles": 22,
+      "sourceMapEntries": 451,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
       "exerciseLevelBreakdown": {
@@ -283,8 +283,11 @@
           ],
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1981_Ладыженская_Обучение русскому языку в 4 классе_методические указания.djvu",
           "bytes": 6519121,
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "sourceIndexStatus": "bibliography-full-toc-and-textbook-exercise-crossrefs-indexed",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false,
+          "pageCount": 223
         },
         {
           "year": 1973,
