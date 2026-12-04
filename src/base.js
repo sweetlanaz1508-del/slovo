@@ -119,8 +119,20 @@ function skillsByTopic() {
 }
 
 
-const TOPIC_RESOURCE_SECTIONS = { references: 'dictionaries_references', analysis: 'analysis_algorithms', visuals: 'visual_materials' };
-const TOPIC_RESOURCE_PURPOSE = { references: 'справочная карточка', analysis: 'разбор и алгоритм', visuals: 'визуальная схема' };
+const TOPIC_RESOURCE_SECTIONS = {
+  rules: 'theory_rules',
+  exercises: 'exercises',
+  references: 'dictionaries_references',
+  analysis: 'analysis_algorithms',
+  visuals: 'visual_materials',
+};
+const TOPIC_RESOURCE_PURPOSE = {
+  rules: 'теория и правило',
+  exercises: 'упражнение и задание',
+  references: 'справочная карточка',
+  analysis: 'разбор и алгоритм',
+  visuals: 'визуальная схема',
+};
 function topicResourceItems({ grade, q } = {}) {
   const grades = grade ? [Number(grade)] : Array.from({ length: 11 }, (_, i) => i + 1);
   const result = [];
@@ -134,18 +146,33 @@ function topicResourceItems({ grade, q } = {}) {
         const list = t[kind] || [];
         list.forEach((r, index) => {
           const id = `g${g}-t${t.n}-${kind}-${index + 1}`;
-          const tableText = kind === 'visuals' && r.headers && r.rows
-            ? [r.headers.join(' | '), ...r.rows.map((row) => row.join(' | ')), r.note || ''].join('\\n') : '';
-          const stepsText = kind === 'analysis' && r.steps
-            ? [r.steps.map((step, i) => `${i + 1}. ${step}`).join('\\n'), r.example ? `Пример: ${r.example}` : ''].filter(Boolean).join('\\n') : '';
-          const content = r.content || stepsText || tableText || r.note || '';
+          let content = r.content || '';
+          if (kind === 'rules') content = [r.text || '', r.example ? `Пример: ${r.example}` : ''].filter(Boolean).join('\\n\\n');
+          if (kind === 'exercises') content = [
+            r.instr || '',
+            (r.items || []).map((item, i) => `${i + 1}. ${item}`).join('\\n'),
+            (r.answers || []).length ? `Ответы:\\n${r.answers.map((answer, i) => `${i + 1}. ${answer}`).join('\\n')}` : '',
+          ].filter(Boolean).join('\\n\\n');
+          if (kind === 'visuals' && r.headers && r.rows) {
+            content = [r.headers.join(' | '), ...r.rows.map((row) => row.join(' | ')), r.note || ''].filter(Boolean).join('\\n');
+          }
+          if (kind === 'analysis' && r.steps) {
+            content = [
+              r.steps.map((step, i) => `${i + 1}. ${step}`).join('\\n'),
+              r.example ? `Пример: ${r.example}` : '',
+            ].filter(Boolean).join('\\n\\n');
+          }
+          if (!content && r.note) content = r.note;
+          const approved = r.manual || r.publishable === true || r.reviewStatus === 'approved' ||
+            r.verificationStatus === 'answer-key-checked' || r.verificationStatus === 'teacher-ready-adaptation';
           result.push({
             key: `topicResource:${id}`, type: 'topicResource', id, section,
-            title: r.title, grades: String(g), gradeMin: g, gradeMax: g,
+            title: r.title || r.kind || `Материал ${index + 1}`, grades: String(g), gradeMin: g, gradeMax: g,
             topic: titles.has(t.n) ? titles.get(t.n) : `Тема ${t.n}`, purpose: TOPIC_RESOURCE_PURPOSE[kind],
             source: { title: 'Сборник диктантов по пунктуации', authors: 'Э. Ш. Бенцианова', year: 1974, location: r.src || '' },
-            status: r.reviewStatus === 'approved' ? 'approved' : 'draft', aiAllowed: false,
-            content, resourceKind: kind, steps: r.steps || [], example: r.example || '', headers: r.headers || [], rows: r.rows || [], note: r.note || '',
+            status: approved ? 'approved' : 'draft', aiAllowed: false,
+            content, resourceKind: kind, instr: r.instr || '', items: r.items || [], answers: r.answers || [],
+            steps: r.steps || [], example: r.example || '', headers: r.headers || [], rows: r.rows || [], note: r.note || '',
           });
         });
       }
@@ -184,14 +211,6 @@ export function baseOverview() {
   }
   counts.curriculum = 0;
   for (let g = 1; g <= 11; g += 1) { const pd = planDoc(g); counts.curriculum += pd && Array.isArray(pd.topics) ? pd.topics.length : 0; }
-  // правила и упражнения из файлов content/materials (пересказ ИИ, помечены в самих материалах)
-  for (let g = 1; g <= 11; g += 1) {
-    const m = materialsDoc(g);
-    for (const t of (m && Array.isArray(m.topics) ? m.topics : [])) {
-      counts.theory_rules += (t.rules || []).length;
-      counts.exercises += (t.exercises || []).length;
-    }
-  }
   return {
     sections: BASE_SECTIONS.map((s) => ({ ...s, count: counts[s.id] })),
     unassigned: items.filter((i) => !i.section).length,
