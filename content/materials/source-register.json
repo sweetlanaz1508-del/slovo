@@ -731,11 +731,11 @@
       "onlineCopy": "https://files.sheba.spb.ru/shkola/ru5-didaktika-1982.htm",
       "sourceIndexPath": "content/materials/source-1982-grigoryan-didactic-grade-05.json",
       "sourceMapPath": "content/curriculum/source-maps/source-1982-grigoryan-didactic-grade-05.json",
-      "mappingCount": 168,
+      "mappingCount": 175,
       "rightsStatus": "unknown",
       "transferStatus": "card-level-indexing-in-progress-partial",
       "exerciseAudit": {
-        "status": "153-observed-card-headings-indexed-full-inventory-pending",
+        "status": "160-observed-card-headings-indexed-full-inventory-pending",
         "observedCardIdentifiers": [
           {
             "id": "§ 1.7",
@@ -774,8 +774,8 @@
           }
         ],
         "cardCount": null,
-        "note": "Добавлены карточки №38–44 по пунктуации, глаголам речи, главной мысли, заголовку, средствам связи, типам и стилям речи; для №38 и №44 параграф OCR не подтверждён. В проходе 04.12.2026 добавлено 79 карточек: числительное (24), местоимение (18), глагол (35), итоговое повторение (2). Полная инвентаризация остаётся незавершённой.",
-        "confirmedCardCount": 153,
+        "note": "Добавлены карточки №38–44 по пунктуации, глаголам речи, главной мысли, заголовку, средствам связи, типам и стилям речи; для №38 и №44 параграф OCR не подтверждён. В проходе 04.12.2026 добавлено 79 карточек: числительное (24), местоимение (18), глагол (35), итоговое повторение (2). Полная инвентаризация остаётся незавершённой. Дополнительно внесены номера №292–295 и №315–317; полная инвентаризация остаётся незавершённой.",
+        "confirmedCardCount": 160,
         "observedCardNumbers": [
           1,
           2,
@@ -863,6 +863,10 @@
           288,
           289,
           291,
+          292,
+          293,
+          294,
+          295,
           300,
           301,
           302,
@@ -873,6 +877,9 @@
           311,
           312,
           314,
+          315,
+          316,
+          317,
           318,
           320,
           334,
