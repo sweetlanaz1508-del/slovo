@@ -1084,6 +1084,33 @@
         "status": "not-yet-audited",
         "note": "Главы и содержимое по страницам ещё не проверялись."
       }
+    },
+    {
+      "id": "astafurova-tvorcheskie-raboty-russian-grades-5-8-1962",
+      "title": "Творческие работы по русскому языку в V–VIII классах",
+      "authors": [
+        "А. П. Астафурова"
+      ],
+      "year": 1962,
+      "gradeMin": 5,
+      "gradeMax": 8,
+      "subject": "russian",
+      "publisher": "Учпедгиз",
+      "publicationPlace": "Москва",
+      "pageCount": 64,
+      "series": "Из опыта учителя",
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1962_Астафурова_Творческие работы по русскому языку в V–VIII классах.djvu",
+      "sourceFileSizeBytes": 1712570,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/ru-tvorab-1962.htm",
+      "sourceIndexPath": "content/materials/source-1962-astafurova-creative-writing-grade-05-08.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1962-astafurova-creative-writing.json",
+      "mappingCount": 4,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-toc-indexed-method-content-review-pending",
+      "exerciseAudit": {
+        "status": "not-yet-audited",
+        "note": "Тексты и образцы письменных работ ещё не инвентаризированы."
+      }
     }
   ],
   "duplicates": [
@@ -1144,15 +1171,19 @@
       },
       {
         "grade": 5,
-        "maps": 3
-      },
-      {
-        "grade": 6,
         "maps": 4
       },
       {
-        "grade": 7,
+        "grade": 6,
         "maps": 5
+      },
+      {
+        "grade": 7,
+        "maps": 6
+      },
+      {
+        "grade": 8,
+        "maps": 1
       },
       {
         "grade": 9,
