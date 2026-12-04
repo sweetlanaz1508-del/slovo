@@ -1027,6 +1027,36 @@
           }
         ]
       }
+    },
+    {
+      "id": "grigoryan-baranov-ladyzhenskaya-trostentsova-didactic-russian-grade-6-1983",
+      "title": "Дидактический материал к учебнику русского языка. 6 класс: пособие для учителя",
+      "authors": [
+        "Л. Т. Григорян",
+        "М. Т. Баранов",
+        "Т. А. Ладыженская",
+        "Л. А. Тростенцова"
+      ],
+      "year": 1983,
+      "edition": "Пособие для учителя",
+      "gradeMin": 6,
+      "gradeMax": 6,
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "pageCount": 176,
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1983_Григорян и др_Дидактический материал_6 класс.pdf",
+      "sourceFileSizeBytes": 6930368,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/ru6-didaktika-1983.htm",
+      "sourceIndexPath": "content/materials/source-1983-grigoryan-didactic-grade-06.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1983-grigoryan-didactic-grade-06.json",
+      "mappingCount": 10,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-toc-indexed-exercise-locator-audit-pending",
+      "exerciseAudit": {
+        "status": "not-yet-audited",
+        "note": "Номера карточек/упражнений, печатные страницы и параграфы ещё не проверены по полному скану."
+      }
     }
   ],
   "duplicates": [
@@ -1091,11 +1121,11 @@
       },
       {
         "grade": 6,
-        "maps": 3
+        "maps": 4
       },
       {
         "grade": 7,
-        "maps": 3
+        "maps": 4
       },
       {
         "grade": 9,
