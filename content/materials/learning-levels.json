@@ -15,7 +15,6 @@
     "requiredForEveryTopic": true,
     "levels": [
       "basic",
-      "standard",
       "advanced",
       "olympiad"
     ],
@@ -23,7 +22,7 @@
     "olympiadIsSeparateTrack": true,
     "noSyntheticSourceContent": true,
     "noUnverifiedContentInStudentReadyStatus": true,
-    "note": "Усложнённый уровень обязателен в каждом классе и по каждой теме. Олимпиадный уровень ведётся отдельной линией и не заменяет усложнённый."
+    "note": "В SLOVO используются три содержательные линии: базовый, усложнённый и отдельный олимпиадный уровень. Старая метка «повышенный» в уже имеющихся заданиях нормализуется как «усложнённый». Усложнённый уровень обязателен по каждой теме каждого класса; олимпиадный его не заменяет."
   },
   "levels": [
     {
@@ -38,19 +37,6 @@
         "выполнить по образцу"
       ],
       "completionEvidence": "Ученик выполняет типовое задание самостоятельно или после короткой опоры."
-    },
-    {
-      "id": "standard",
-      "label": "Основной",
-      "required": true,
-      "purpose": "Уверенное применение школьной темы в разных стандартных контекстах.",
-      "taskDesign": [
-        "применить правило в новом предложении",
-        "объяснить выбор",
-        "найти и исправить ошибку",
-        "выполнить комплексное упражнение"
-      ],
-      "completionEvidence": "Ученик самостоятельно применяет материал в стандартных учебных ситуациях."
     },
     {
       "id": "advanced",
@@ -140,8 +126,11 @@
         "topics": 7,
         "rules": 28,
         "exercises": 40,
+        "basicExercises": 24,
+        "advancedExercises": 11,
+        "advancedTopicsPopulated": 7,
+        "olympiadTaggedTopicExercises": 5,
         "olympiadDraftEntries": 4,
-        "advancedTopicsPopulated": 0,
         "olympiadPublishedTasks": 0
       },
       {
@@ -149,8 +138,11 @@
         "topics": 12,
         "rules": 48,
         "exercises": 55,
+        "basicExercises": 29,
+        "advancedExercises": 16,
+        "advancedTopicsPopulated": 12,
+        "olympiadTaggedTopicExercises": 10,
         "olympiadDraftEntries": 4,
-        "advancedTopicsPopulated": 0,
         "olympiadPublishedTasks": 0
       },
       {
@@ -158,8 +150,11 @@
         "topics": 13,
         "rules": 51,
         "exercises": 55,
+        "basicExercises": 33,
+        "advancedExercises": 19,
+        "advancedTopicsPopulated": 13,
+        "olympiadTaggedTopicExercises": 3,
         "olympiadDraftEntries": 4,
-        "advancedTopicsPopulated": 0,
         "olympiadPublishedTasks": 0
       },
       {
@@ -167,8 +162,11 @@
         "topics": 15,
         "rules": 54,
         "exercises": 0,
-        "olympiadDraftEntries": 0,
+        "basicExercises": 0,
+        "advancedExercises": 0,
         "advancedTopicsPopulated": 0,
+        "olympiadTaggedTopicExercises": 0,
+        "olympiadDraftEntries": 0,
         "olympiadPublishedTasks": 0
       },
       {
@@ -176,8 +174,11 @@
         "topics": 13,
         "rules": 59,
         "exercises": 59,
+        "basicExercises": 23,
+        "advancedExercises": 31,
+        "advancedTopicsPopulated": 13,
+        "olympiadTaggedTopicExercises": 5,
         "olympiadDraftEntries": 5,
-        "advancedTopicsPopulated": 0,
         "olympiadPublishedTasks": 0
       },
       {
@@ -185,8 +186,11 @@
         "topics": 10,
         "rules": 43,
         "exercises": 39,
+        "basicExercises": 3,
+        "advancedExercises": 34,
+        "advancedTopicsPopulated": 10,
+        "olympiadTaggedTopicExercises": 2,
         "olympiadDraftEntries": 5,
-        "advancedTopicsPopulated": 0,
         "olympiadPublishedTasks": 0
       },
       {
@@ -194,8 +198,11 @@
         "topics": 18,
         "rules": 55,
         "exercises": 46,
+        "basicExercises": 2,
+        "advancedExercises": 41,
+        "advancedTopicsPopulated": 16,
+        "olympiadTaggedTopicExercises": 3,
         "olympiadDraftEntries": 6,
-        "advancedTopicsPopulated": 0,
         "olympiadPublishedTasks": 0
       },
       {
@@ -203,8 +210,11 @@
         "topics": 15,
         "rules": 43,
         "exercises": 30,
+        "basicExercises": 2,
+        "advancedExercises": 23,
+        "advancedTopicsPopulated": 13,
+        "olympiadTaggedTopicExercises": 5,
         "olympiadDraftEntries": 6,
-        "advancedTopicsPopulated": 0,
         "olympiadPublishedTasks": 0
       },
       {
@@ -212,8 +222,11 @@
         "topics": 14,
         "rules": 37,
         "exercises": 24,
+        "basicExercises": 1,
+        "advancedExercises": 18,
+        "advancedTopicsPopulated": 10,
+        "olympiadTaggedTopicExercises": 5,
         "olympiadDraftEntries": 4,
-        "advancedTopicsPopulated": 0,
         "olympiadPublishedTasks": 0
       },
       {
@@ -221,8 +234,11 @@
         "topics": 12,
         "rules": 35,
         "exercises": 29,
+        "basicExercises": 2,
+        "advancedExercises": 27,
+        "advancedTopicsPopulated": 10,
+        "olympiadTaggedTopicExercises": 0,
         "olympiadDraftEntries": 5,
-        "advancedTopicsPopulated": 0,
         "olympiadPublishedTasks": 0
       },
       {
@@ -230,8 +246,11 @@
         "topics": 15,
         "rules": 34,
         "exercises": 23,
+        "basicExercises": 0,
+        "advancedExercises": 22,
+        "advancedTopicsPopulated": 14,
+        "olympiadTaggedTopicExercises": 1,
         "olympiadDraftEntries": 5,
-        "advancedTopicsPopulated": 0,
         "olympiadPublishedTasks": 0
       }
     ],
@@ -239,12 +258,20 @@
       "topics": 144,
       "rules": 487,
       "existingExercises": 400,
+      "basicExercises": 119,
+      "advancedExercises": 242,
+      "olympiadTaggedTopicExercises": 39,
       "olympiadDraftEntries": 48,
       "advancedTopicSlotsRequired": 144,
-      "advancedTopicSlotsPopulated": 0,
-      "verifiedPublishedOlympiadTasks": 0
+      "advancedTopicSlotsPopulated": 118,
+      "advancedTopicSlotsMissing": 26,
+      "verifiedPublishedOlympiadTasks": 0,
+      "indexedBookSources": 8,
+      "sourceMapFiles": 8,
+      "sourceMapEntries": 389,
+      "gradeMaterialScripts": 33
     },
-    "interpretation": "Числа характеризуют текущие JSON-материалы, а не утверждённое содержание курса. Правила и задания в классных пакетах преимущественно помечены как ИИ-черновики и не сверены с первоисточниками; 48 олимпиадных записей — это черновики ИИ, а не верифицированные задачи прошлых олимпиад. Для 4 класса активных упражнений и олимпиадных задач пока нет."
+    "interpretation": "Ветка scripts/mat и материалы grade-01…grade-11 содержат 400 упражнений-черновиков, подготовленных ИИ; 242 задания со старой меткой «повышенный» соответствуют усложнённой линии, 119 помечены как базовые, 39 — как олимпиадные внутри тематических пакетов. Отдельно существует 48 олимпиадных черновиков. Ни одна из этих ИИ-записей не считается подтверждённым дословным упражнением из учебника или опубликованной олимпиадной работы до отдельной сверки. В 4 классе активных упражнений нет. На GitHub заведено 8 книжных источников с 8 картами соответствия и 389 тематическими связями; в Dropbox найдены дополнительные, ещё не перенесённые в source-register книги и методические пособия."
   },
   "nextWork": {
     "priorityOrder": [
@@ -253,22 +280,25 @@
       "подбор и проверка олимпиадных материалов по классам 1–11",
       "проверка ответов, объяснений, дубликатов и прав"
     ],
-    "firstContentPass": "Начать с 4 класса как явного пробела активных упражнений; затем 1–3 и 7–11 по реальным первоисточникам. 5–6 класс продолжать по уже открытому списку учебников и пособий.",
-    "sourcePolicy": "Сначала использовать доступные учебники/пособия пользователя и проверяемые официальные публикации. Отсутствующие в источнике задания не придумывать под видом переноса."
+    "firstContentPass": "Не запрашивать повторную загрузку уже доступных материалов. Продолжить по имеющимся GitHub-индексам и Dropbox: закрывать 26 тем без усложнённого блока, в первую очередь 4 класс, затем 7–11. Параллельно детально индексировать уже находящиеся в Dropbox источники: 1973 Баранов (4 класс), 1983 Григорян (6 класс), 1984 Панов (7–8 классы), Астафурова (5–8), Ладыженская (сочинения/диктанты), а также остальные выявленные пособия.",
+    "sourcePolicy": "Сначала использовать доступные учебники/пособия пользователя и проверяемые официальные публикации. Отсутствующие в источнике задания не придумывать под видом переноса.",
+    "uploadRequestPolicy": "Не просить пользователя загружать книги, пока не проверены GitHub, Dropbox и существующие архивы. Запрашивать только конкретный отсутствующий первоисточник после сверки имеющихся каталогов."
   },
   "implementation": {
-    "status": "integrated-in-all-grade-material-files",
+    "status": "metadata-reconciled-in-all-grade-material-files",
     "gradeFilesUpdated": 11,
     "gradeRange": [
       1,
       11
     ],
     "topicSlotsTagged": 144,
-    "mandatoryAdvancedTopicSlots": 144,
-    "advancedTopicSlotsPopulated": 0,
+    "advancedLegacyRaisedTasks": 242,
+    "advancedTopicSlotsPopulated": 118,
+    "advancedTopicSlotsMissing": 26,
     "olympiadTracksMarkedRequired": 11,
-    "existingOlympiadDraftEntriesMarkedUnverified": 48,
+    "embeddedOlympiadDraftTasks": 39,
+    "separateOlympiadDraftEntries": 48,
     "verifiedPublishedOlympiadTasks": 0,
-    "note": "Структура уровней добавлена в grade-01.json … grade-11.json. Это подготовка системы учёта, не утверждение, что материалы всех уровней уже наполнены."
+    "note": "Во всех grade-01…grade-11 нормализована старая метка «повышенный» в levelId=advanced; реальные тексты, ответы и исходные правила не менялись. ИИ-черновики помечены unverified и publishable=false."
   }
 }
