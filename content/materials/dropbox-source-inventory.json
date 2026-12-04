@@ -7,8 +7,8 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 17,
-      "sourceMapFiles": 17,
+      "indexedBookSources": 18,
+      "sourceMapFiles": 18,
       "sourceMapEntries": 432,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
@@ -168,9 +168,11 @@
           "gradeRange": null,
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1976_Миллер_Розентретер_Сборник текстов для изложений.djvu",
           "bytes": 6432584,
-          "gradeRangeNote": "Классы уточнить по титулу/оглавлению.",
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "gradeRangeNote": "Пособие адресовано преподавателям педагогических училищ; школьный класс для корпуса текстов пока не подтверждён.",
+          "sourceIndexStatus": "bibliography-and-audience-indexed-detailed-content-review-pending",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false
         },
         {
           "year": 1952,
