@@ -1,106 +1,74 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05",
-  "programmes": [
-    {
-      "id": "ru-rf",
-      "type": "single",
-      "country": "Российская Федерация",
-      "title": "Русский язык и литература — Российская Федерация",
-      "gradeRange": [
-        1,
-        11
-      ],
-      "availability": "repository_content_present_review_required",
-      "contentPath": "content/curriculum/grade-XX.json",
-      "notes": [
-        "В репозитории есть планы 1–11 классов.",
-        "Файлы 1–9 указывают на федеральные рабочие программы РФ 2025 года; у файлов 10–11 отсутствует прямая нормативная ссылка.",
-        "Полнота соответствия всей программы не подтверждена автоматическим наличием файлов."
-      ]
+  "programme": {
+    "id": "ru-rf",
+    "country": "Российская Федерация",
+    "title": "Русский язык и литература — Российская Федерация",
+    "gradeRange": [
+      1,
+      11
+    ],
+    "status": "federal_programme_with_moscow_context",
+    "normativeBasis": {
+      "law": "Федеральный закон от 29.12.2012 № 273-ФЗ «Об образовании в Российской Федерации», статья 12",
+      "lawUrl": "https://www.consultant.ru/document/cons_doc_LAW_140174/38e6fc208f73b94f1595dbebf3aafb62c3f41281/",
+      "note": "Основные общеобразовательные программы реализуются в соответствии с ФГОС и федеральными основными общеобразовательными программами. В обязательной части предусматривается непосредственное применение федеральных рабочих программ по русскому языку."
     },
-    {
-      "id": "md-ru",
-      "type": "group",
-      "country": "Республика Молдова",
-      "title": "Русский язык — Республика Молдова",
-      "availability": "tracks_identified_partial_structure_imported_not_student_ready",
-      "notes": [
-        "Необходимо различать русский язык и литературу в учреждениях с русским языком обучения и русский язык как предмет в учреждениях с румынским языком обучения.",
-        "Эти подпрограммы имеют разный предметный статус, целевые языковые уровни и нормативные основания; их нельзя смешивать.",
-        "Для подпрограммы md-ru-national импортирован структурный индекс V класса; он не является готовым учебным материалом для ученика."
-      ],
-      "officialCurriculumDirectoryUrl": "https://www.mec.gov.md/ro/content/curriculumul-national",
-      "tracks": [
+    "cityProfile": {
+      "id": "moscow",
+      "title": "Москва",
+      "status": "regional_context_not_separate_federal_subject_programme",
+      "note": "Москва — целевой регион использования SLOVO. Федеральная программа остаётся нормативной основой; московский контекст применяется для локальных материалов, культурной среды, событий, школьных практик и региональных возможностей только при наличии проверенного источника. Не создавать отдельный набор нормативных требований без официального основания.",
+      "sources": [
         {
-          "id": "md-ru-native",
-          "title": "Русский язык и литература — учреждения с русским языком обучения",
-          "subject": "Русский язык и литература",
-          "schoolInstructionLanguage": "Russian",
-          "gradeRange": [
-            1,
-            12
-          ],
-          "contentStatus": "reference_found_not_ingested",
-          "approvalStatus": "2026_project_published_approval_not_confirmed",
-          "primarySource": {
-            "title": "Proiect Curriculum la disciplina Limba și literatura rusă — învățământ primar (I–IV), gimnazial (V–IX), liceal (X–XII)",
-            "publisher": "Министерство образования и исследований Республики Молдова",
-            "edition": "Chișinău, 2026",
-            "documentType": "curriculum_project",
-            "url": "https://mec.gov.md/sites/default/files/proiect_limba_si_literatura_rusa_scoala_cu_instruire_in_limba_rusacomponenta_invariabila_.pdf"
-          },
-          "consultationPageUrl": "https://mec.gov.md/ro/content/consultare-curriculum",
-          "predecessorReference": {
-            "title": "Русский язык и литература. Национальный куррикулум для лицейского звена, классы X–XII",
-            "edition": "Curriculum disciplinar aprobat prin Ordinul MEC nr. 906 din 17.07.2019; ediția publicată în 2020",
-            "gradeRange": [
-              10,
-              12
-            ],
-            "documentType": "previous_approved_edition",
-            "url": "https://www.mec.gov.md/sites/default/files/limba_si_litera_rusa_liceu.pdf"
-          },
-          "notes": [
-            "Проект 2026 года охватывает классы I–XII и содержит отдельные разделы для начального, гимназического и лицейского уровней.",
-            "На титульной странице PDF стоит отметка «PROIECT». В перечне 35 куррикулумов, объявленных CNC утверждёнными 4 декабря 2026 года, эта дисциплина явно не названа; окончательный статус проекта не следует считать подтверждённым.",
-            "Предыдущий утверждённый документ для X–XII классов хранится только как предыдущая редакция и не заменяет проверку проекта 2026 года."
-          ],
-          "contentPath": "content/curriculum/md-ru-native/grade-XX.json"
+          "title": "Информационно-методическое письмо об особенностях преподавания русского языка и родного (русского) языка в 2026/2027 учебном году",
+          "url": "https://edsoo.ru/wp-content/uploads/2026/08/russkij-yazyk.pdf",
+          "status": "official_methodological_guidance_2026_2027"
         },
         {
-          "id": "md-ru-national",
-          "title": "Русский язык — учреждения с румынским языком обучения",
-          "subject": "Русский язык",
-          "schoolInstructionLanguage": "Romanian",
-          "gradeRange": [
-            5,
-            9
-          ],
-          "contentStatus": "pilot_grade_05_structure_indexed_not_student_ready",
-          "approvalStatus": "cnc_approved_2026-12-04_final_signed_edition_to_be_verified",
-          "primarySource": {
-            "title": "Proiect Curriculum la disciplina Limba rusă în instituțiile de învățământ cu instruire în limba română — nivel gimnazial, clasele V–IX",
-            "publisher": "Министерство образования и исследований Республики Молдова",
-            "edition": "Chișinău, 2026",
-            "documentType": "curriculum_project_copy_linked_from_official_consultation_page",
-            "url": "https://mec.gov.md/sites/default/files/proiect_limba_rusa_scoala_nationalacomponenta_invariabila_.pdf"
-          },
-          "approvalEvidence": {
-            "title": "CNC approved 35 school curricula; Russian language at gymnasium level in institutions with instruction in Romanian is item 5",
-            "date": "2026-12-04",
-            "url": "https://edu.gov.md/ro/content/consiliul-national-pentru-curriculum-aprobat-35-de-curricula-la-disciplinele-scolare-alte-30"
-          },
-          "consultationPageUrl": "https://mec.gov.md/ro/content/consultare-curriculum",
-          "notes": [
-            "Официальная публикация MEC от 4 декабря 2026 года указывает, что CNC утвердил куррикулум по русскому языку на гимназическом уровне для учреждений с румынским языком обучения.",
-            "Связанный PDF всё ещё имеет название проекта; финальный подписанный экземпляр и номер приказа необходимо подтвердить до статуса готового к нормативному использованию.",
-            "Программа предназначена для изучения русского как отдельного предмета в V–IX классах и не взаимозаменяема с русским языком и литературой в русскоязычных школах.",
-            "Структурный индекс V класса добавлен; он содержит названия учебных единиц, часы и ссылки на страницы, но не полный текст дескрипторов и не готовые задания."
-          ],
-          "contentPath": "content/curriculum/md-ru-national/grade-XX.json"
+          "title": "Федеральный реестр образовательных программ",
+          "url": "https://fgosreestr.edsoo.ru/educational-programs",
+          "status": "official_registry"
         }
       ]
-    }
-  ]
+    },
+    "federalWorkingProgrammes": [
+      {
+        "id": "frp-noo-ru",
+        "level": "НОО",
+        "grades": [
+          1,
+          4
+        ],
+        "edition": "2025",
+        "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_noo_frp_russkij-yazyk_1-4.pdf"
+      },
+      {
+        "id": "frp-ooo-ru",
+        "level": "ООО",
+        "grades": [
+          5,
+          9
+        ],
+        "edition": "2025",
+        "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_russkij-yazyk_5-9.pdf"
+      },
+      {
+        "id": "frp-soo-ru",
+        "level": "СОО",
+        "grades": [
+          10,
+          11
+        ],
+        "edition": "2025",
+        "profile": "Базовый уровень",
+        "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_russkij-yazyk_10_11.pdf"
+      }
+    ],
+    "contentPath": "content/curriculum/grade-XX.json",
+    "notes": [
+      "В репозитории есть тематические планы 1–11 классов; каждый класс должен быть сверяем с применимой федеральной рабочей программой своего уровня.",
+      "Московская локализация не заменяет федеральные требования и не должна создавать второй нормативный контур без документального основания."
+    ]
+  }
 }
