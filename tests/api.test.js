@@ -213,42 +213,27 @@ test('статический интерфейс отдаётся', async () => {
   assert.match(html, /Слово/);
 });
 
-test('каталог учебных программ разделяет РФ и две программы Молдовы', async () => {
+test('каталог учебной программы РФ в московском профиле', async () => {
   const index = await call('/api/curriculum');
   assert.equal(index.status, 200);
-  const rf = index.data.programmes.find((item) => item.id === 'ru-rf');
-  const md = index.data.programmes.find((item) => item.id === 'md-ru');
-  assert.ok(rf.availableGrades.some((item) => item.grade === 1));
-  assert.ok(rf.availableGrades.some((item) => item.grade === 11));
-  assert.equal(md.availability, 'tracks_identified_partial_structure_imported_not_student_ready');
-  assert.deepEqual(md.tracks.map((item) => item.id), ['md-ru-native', 'md-ru-national']);
+  assert.equal(index.data.programmes.length, 1);
+  const rf = index.data.programmes[0];
+  assert.equal(rf.id, 'ru-rf');
+  assert.equal(rf.cityProfile.id, 'moscow');
+  assert.deepEqual(rf.availableGrades.map((item) => item.grade), [1,2,3,4,5,6,7,8,9,10,11]);
+  assert.deepEqual(rf.missingGrades, []);
 
-  const grade = await call('/api/curriculum/1?programme=ru-rf');
+  const grade = await call('/api/curriculum/10?programme=ru-rf');
   assert.equal(grade.status, 200);
-  assert.equal(grade.data.curriculum.grade, 1);
+  assert.equal(grade.data.curriculum.grade, 10);
   assert.equal(grade.data.programme.id, 'ru-rf');
+  assert.equal(grade.data.metadata.region, 'moscow');
+  assert.match(grade.data.curriculum.normative.url, /2025_soo_frp_russkij-yazyk_10_11\\.pdf$/);
 
-  const nativeTrack = await call('/api/curriculum?programme=md-ru-native');
-  assert.equal(nativeTrack.status, 200);
-  assert.deepEqual(nativeTrack.data.programmes[0].gradeRange, [1, 12]);
-  assert.equal(nativeTrack.data.programmes[0].availableGrades.length, 0);
-
-  const nationalTrack = await call('/api/curriculum?programme=md-ru-national');
-  assert.equal(nationalTrack.status, 200);
-  assert.deepEqual(nationalTrack.data.programmes[0].gradeRange, [5, 9]);
-  assert.equal(nationalTrack.data.programmes[0].approvalStatus, 'cnc_approved_2026-12-04_final_signed_edition_to_be_verified');
-  assert.deepEqual(nationalTrack.data.programmes[0].availableGrades.map((item) => item.grade), [5]);
-  assert.deepEqual(nationalTrack.data.programmes[0].missingGrades, [6, 7, 8, 9]);
-
-  const ambiguous = await call('/api/curriculum/1?programme=md-ru');
-  assert.equal(ambiguous.status, 400);
-  const grade5Moldova = await call('/api/curriculum/5?programme=md-ru-national');
-  assert.equal(grade5Moldova.status, 200);
-  assert.equal(grade5Moldova.data.metadata.studentReady, false);
-  assert.equal(grade5Moldova.data.metadata.annualHours, 68);
-  assert.equal(grade5Moldova.data.curriculum.units.length, 9);
-  const grade6Moldova = await call('/api/curriculum/6?programme=md-ru-national');
-  assert.equal(grade6Moldova.status, 404);
+  const unsupportedProgramme = await call('/api/curriculum?programme=md-ru');
+  assert.equal(unsupportedProgramme.status, 400);
+  const unsupportedGrade = await call('/api/curriculum/12?programme=ru-rf');
+  assert.equal(unsupportedGrade.status, 400);
 });
 
 test('несуществующий метод API даёт 404', async () => {
