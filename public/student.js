@@ -277,8 +277,8 @@ async function paintApp() {
   if (state.tab === 'schedule') import('/student-schedule.js').then((m) => m.paintSchedule(body, api, state));
   if (state.tab === 'tasks') paintTasks(body);
   if (state.tab === 'topics') cabinet.paintTopics(body);
-  if (state.tab === 'progress') cabinet.paintProgress(body);
-  if (state.tab === 'settings') paintSettings(body);
+  if (state.tab === 'progress') Promise.resolve(cabinet.paintProgress(body)).then(() => pinify(body));
+  if (state.tab === 'settings') { paintSettings(body); setTimeout(() => pinify(body), 0); }
   if (state.tab === 'live') paintLive(body);
 }
 
@@ -339,6 +339,14 @@ function paintHome(body) {
 }
 
 /* Настройки: данные аккаунта и оформление отдельно от учебных разделов */
+// Раскладывает блоки «sheet» страницы лентой карточек
+function pinify(body) {
+  const sheets = [...body.querySelectorAll(':scope > .sheet')];
+  if (sheets.length < 2 || body.querySelector(':scope > .pins')) return;
+  const wrap = document.createElement('div'); wrap.className = 'pins pins-2';
+  sheets[0].before(wrap);
+  sheets.forEach((x) => wrap.appendChild(x));
+}
 function paintSettings(body) {
   const p = state.profile;
   body.innerHTML = `
