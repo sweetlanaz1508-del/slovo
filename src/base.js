@@ -118,11 +118,48 @@ function skillsByTopic() {
   return m;
 }
 
+
+const TOPIC_RESOURCE_SECTIONS = { references: 'dictionaries_references', analysis: 'analysis_algorithms', visuals: 'visual_materials' };
+const TOPIC_RESOURCE_PURPOSE = { references: 'справочная карточка', analysis: 'разбор и алгоритм', visuals: 'визуальная схема' };
+function topicResourceItems({ grade, q } = {}) {
+  const grades = grade ? [Number(grade)] : Array.from({ length: 11 }, (_, i) => i + 1);
+  const result = [];
+  for (const g of grades) {
+    const d = planDoc(g);
+    const m = d && d.materials;
+    if (!m || !Array.isArray(m.topics)) continue;
+    const titles = new Map((d.topics || []).map((t) => [t.n, t.title]));
+    for (const t of m.topics) {
+      for (const [kind, section] of Object.entries(TOPIC_RESOURCE_SECTIONS)) {
+        const list = t[kind] || [];
+        list.forEach((r, index) => {
+          const id = `g${g}-t${t.n}-${kind}-${index + 1}`;
+          const tableText = kind === 'visuals' && r.headers && r.rows
+            ? [r.headers.join(' | '), ...r.rows.map((row) => row.join(' | ')), r.note || ''].join('\\n') : '';
+          const stepsText = kind === 'analysis' && r.steps
+            ? [r.steps.map((step, i) => `${i + 1}. ${step}`).join('\\n'), r.example ? `Пример: ${r.example}` : ''].filter(Boolean).join('\\n') : '';
+          const content = r.content || stepsText || tableText || r.note || '';
+          result.push({
+            key: `topicResource:${id}`, type: 'topicResource', id, section,
+            title: r.title, grades: String(g), gradeMin: g, gradeMax: g,
+            topic: titles.has(t.n) ? titles.get(t.n) : `Тема ${t.n}`, purpose: TOPIC_RESOURCE_PURPOSE[kind],
+            source: { title: 'Сборник диктантов по пунктуации', authors: 'Э. Ш. Бенцианова', year: 1974, location: r.src || '' },
+            status: r.reviewStatus === 'approved' ? 'approved' : 'draft', aiAllowed: false,
+            content, resourceKind: kind, steps: r.steps || [], example: r.example || '', headers: r.headers || [], rows: r.rows || [], note: r.note || '',
+          });
+        });
+      }
+    }
+  }
+  const ql = String(q || '').trim().toLowerCase();
+  return ql ? result.filter((r) => [r.title, r.topic, r.content].some((v) => String(v || '').toLowerCase().includes(ql))) : result;
+}
+
 function allItems({ grade, q } = {}) {
   const mats = listMaterialsFull({ grade, q }).filter((m) => m.status !== 'archived').map(fromMaterial);
   let frs = [];
   try { frs = listMethodicFragments({ grade, q, limit: 500 }).filter((f) => f.reviewStatus !== 'archived').map(fromFragment); } catch { frs = []; }
-  return [...mats, ...frs];
+  return [...mats, ...frs, ...topicResourceItems({ grade, q })];
 }
 
 function topicItems(grade, q) {
@@ -182,6 +219,12 @@ export function baseCatalog({ section, grade, q, source, topic, purpose, unassig
 }
 
 export function baseItem(type, itemId) {
+  if (type === 'topicResource') {
+    const resource = topicResourceItems().find((x) => x.id === itemId);
+    if (!resource) throw notFound('Материал темы не найден');
+    return resource;
+  }
+
   if (type === 'material') {
     const m = getMaterialFull(itemId); if (!m) throw notFound('Материал не найден');
     return { ...fromMaterial(m), content: m.body, url: m.url, skill: m.skill, tags: m.tags, sourceNote: m.source };
