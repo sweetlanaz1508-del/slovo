@@ -23,9 +23,9 @@ const examDemo = (d, esc) => {
 const topicMaterials = (m, n, esc) => {
   const t = m && (m.topics || []).find((x) => x.n === n);
   if (!t) return '';
-  const tag = (v, m, sourceType) => (m ? '<span class="small">· загружено вручную</span>' : v ? '<span class="small">· дословно из источника</span>' : sourceType === 'original-slovo' ? '<span class="small">· авторский материал SLOVO</span>' : '<span class="small bs-draft">· пересказ ИИ, не проверено</span>');
-  const rules = (t.rules || []).map((r) => `<div class="bs-rule"><h5>${esc(r.title)} ${tag(r.verbatim, r.manual, r.sourceType)}</h5><p>${esc(r.text)}</p>${r.example ? `<p class="small"><i>Примеры:</i> ${esc(r.example)}</p>` : ''}<p class="small">Источник: ${esc(r.src)}</p></div>`).join('');
-  const ex = (t.exercises || []).map((e, i) => `<details class="bs-unit"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small">${esc(e.level || '')}</span> ${tag(e.verbatim, e.manual, e.sourceType)}</summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details><p class="small">Источник: ${esc(e.src)}</p></details>`).join('');
+  const tag = (v, m) => (m ? '<span class="small">· загружено вручную</span>' : v ? '<span class="small">· дословно из источника</span>' : '<span class="small bs-draft">· пересказ ИИ, не проверено</span>');
+  const rules = (t.rules || []).map((r) => `<div class="bs-rule"><h5>${esc(r.title)} ${tag(r.verbatim, r.manual)}</h5><p>${esc(r.text)}</p>${r.example ? `<p class="small"><i>Примеры:</i> ${esc(r.example)}</p>` : ''}<p class="small">Источник: ${esc(r.src)}</p></div>`).join('');
+  const ex = (t.exercises || []).map((e, i) => `<details class="bs-unit"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small">${esc(e.level || '')}</span> ${tag(e.verbatim, e.manual)}</summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details><p class="small">Источник: ${esc(e.src)}</p></details>`).join('');
   return `${rules ? `<details class="bs-unit"><summary><b>Правила</b> <span class="small">${t.rules.length}</span></summary>${rules}</details>` : ''}${ex ? `<details class="bs-unit"><summary><b>Упражнения</b> <span class="small">${t.exercises.length}</span></summary>${ex}</details>` : ''}`;
 };
 const manualBlock = (m, esc) => {

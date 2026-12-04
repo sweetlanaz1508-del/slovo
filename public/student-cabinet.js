@@ -88,8 +88,8 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
     try {
       const d = await api('/api/student/topics');
       const cur = d.items.find((i) => i.status === 'learning') || d.items.find((i) => i.status === 'review') || d.items.find((i) => i.status === 'todo');
-      if (!d.items.length) { box.innerHTML = `<div class="tr-empty">${mcEmpty('Дорога скоро появится','Преподаватель откроет карту тем.', 'sleep')}</div>`; return; }
-      box.innerHTML = `<div class="tr-dots">${d.items.slice(0, 12).map((i) => `<i class="st-${i.status}"></i>`).join('')}</div>${cur ? `<div class="tr-now"><small>${cur.status === 'review' ? 'Пора повторить' : cur.status === 'learning' ? 'Изучаем сейчас' : 'Дальше'}</small><b>${esc(cur.name)}</b></div>` : '<div class="tr-now"><b>Все темы пройдены 🎉</b></div>'}`;
+      if (!d.items.length) { box.innerHTML = `<div class="tr-empty">${mcEmpty('Дорога скоро появится','Преподаватель откроет карту тем.')}</div>`; return; }
+      box.innerHTML = `<div class="tr-dots">${d.items.slice(0, 12).map((i) => `<i class="st-${i.status}"></i>`).join('')}</div>${cur ? `<div class="tr-now"><small>${cur.status === 'review' ? 'Пора повторить' : cur.status === 'learning' ? 'Изучаем сейчас' : 'Дальше'}</small><b>${esc(cur.name)}</b></div>` : '<div class="tr-now"><b>Все темы пройдены</b></div>'}`;
     } catch { box.innerHTML = ''; }
   }
 

@@ -1,4 +1,5 @@
 import { getDb } from './db.js';
+import { materialsDoc } from './base.js';
 import { HttpError, badRequest, notFound, now } from './util.js';
 import { teacherId } from './repo.js';
 import {
@@ -74,6 +75,20 @@ export function registerStudentRoutes(api) {
     const session = readStudentSession(req);
     if (!session) return { authorized: false };
     return { authorized: true, profile: studentProfile(session.studentId) };
+  });
+
+  // Правило дня: берём из учебной базы класса ученика, по одному на дату; если правил нет — null (ничего не выдумываем)
+  api.get('/api/student/rule-of-day', (req) => {
+    const studentId = requireStudent(req);
+    const g = Number(studentProfile(studentId).grade);
+    const d = materialsDoc(g);
+    const all = [];
+    for (const t of (d && d.topics) || []) for (const r of t.rules || []) if (r.title && r.text && r.text.length <= 600) all.push(r);
+    for (const r of (d && d.manual) || []) if (r.isRule && r.text && r.text.length <= 600) all.push(r);
+    if (!all.length) return null;
+    const day = Math.floor(Date.now() / 86400000);
+    const r = all[(day * 7 + g) % all.length];
+    return { title: r.title, text: r.text, example: r.example || '', verified: !!(r.verbatim || r.manual), src: r.manual ? '' : r.src || '' };
   });
 
   api.post('/api/student/logout', (req) => {

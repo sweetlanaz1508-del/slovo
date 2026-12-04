@@ -235,3 +235,35 @@ html[data-scheme="dark"] .sheet .row,html[data-scheme="dark"] .sheet .card,html[
 @media (max-width:520px){.mc{width:64px}.mc-empty{gap:12px}}
 .tr-empty .mc{width:56px}.tr-empty .mc-empty b{font-size:1rem}
 .t-lab{text-transform:none;letter-spacing:0;font-size:14px}
+
+/* ===== Главная как лента карточек (masonry) ===== */
+.ic{display:block}
+.w-ic{display:grid;place-items:center}
+.w-round .ic,.join-btn .ic{margin:auto}
+.w-round.bell{display:grid;place-items:center}
+.pins{columns:3 260px;column-gap:16px}
+.pin{display:block;width:100%;break-inside:avoid;margin:0 0 16px;border:0;text-align:left;font:inherit;color:var(--ink);background:var(--glass-b);border-radius:24px;overflow:hidden;position:relative;box-shadow:0 1px 2px rgba(20,10,60,.06),0 6px 22px rgba(20,10,60,.08);padding:0;backdrop-filter:none;transition:transform .18s,box-shadow .18s}
+button.pin{cursor:pointer}
+button.pin:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(20,10,60,.06),0 14px 34px rgba(20,10,60,.14)}
+.pin-cover{display:block;width:100%;height:auto;max-height:90px}
+.pin-in{padding:16px 20px 20px}
+.pin:not(:has(.pin-in)){padding:20px}
+.pin-lab{display:block;font-size:14px;font-weight:700;color:var(--sub);margin-bottom:10px}
+.pin-empty{font-size:15px;line-height:1.45;color:var(--sub)}
+.pin-lesson{background:linear-gradient(150deg,var(--ac),var(--ac2));color:#fff;padding:22px 22px 24px}
+.pin-lesson .pin-lab,.pin-lesson .pin-empty{color:rgba(255,255,255,.9)}
+.pl-row{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.pin-lesson .t-when{font-size:23px}
+.pin-rule{background:#fffdf7;border:1px solid rgba(0,0,0,.05)}
+.pin-rule h3{margin:0 0 8px;font-size:21px;line-height:1.2;font-weight:800}
+.pin-rule p{margin:0;line-height:1.55;font-size:15.5px}
+.pin-rule .pr-ex{margin-top:10px;font-style:italic;text-decoration:underline wavy color-mix(in srgb,var(--ac) 55%,transparent);text-underline-offset:5px;text-decoration-thickness:1.5px}
+.pin-rule .pr-note{display:block;margin-top:12px;color:var(--sub);font-size:12px}
+html[data-scheme="dark"] .pin-rule{background:#2a2750}
+.pin-home .t-num{font-size:60px}
+.pin-stars .ts-n{color:var(--ac)}
+.pin-notice,.pin-pay,.pin-road{padding:20px}
+@media (max-width:640px){.pins{columns:1}.pin-cover{max-height:70px}}
+@media (prefers-reduced-motion:reduce){.pin{transition:none}}
+.mc-empty{align-items:flex-start}
+.mc-blob{flex:none;width:44px;height:44px;border-radius:55% 45% 60% 40%/50% 55% 45% 50%;background:linear-gradient(135deg,var(--ac),var(--ac2));opacity:.85}
