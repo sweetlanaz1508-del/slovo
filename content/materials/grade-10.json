@@ -10,7 +10,10 @@
           "text": "Язык — система знаков, служащая для общения и мышления. Основные уровни: фонетика, лексика, морфемика и словообразование, морфология, синтаксис. Лингвистика — наука о языке; разделы: фонетика, лексикология, морфемика, грамматика, орфография, пунктуация, стилистика.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -33,27 +36,29 @@
             "орфография"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
+          "required": true,
           "status": "draft-unverified",
-          "availableItems": 1
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "taskCount": 1
         },
         "advanced": {
           "required": true,
           "status": "not-populated",
-          "availableItems": 0
+          "taskCount": 0,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -65,14 +70,20 @@
           "text": "Русский национальный язык существует в формах: литературный язык, диалекты (территориальные говоры), просторечие, жаргоны. Литературный язык — нормированный язык СМИ, школы, науки, художественной литературы.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Нормы литературного языка",
           "text": "Нормы: орфоэпические, акцентологические, лексические, грамматические (морфологические и синтаксические), орфографические, пунктуационные, стилистические. Нормы фиксируются в словарях.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -93,27 +104,29 @@
             "литературный"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -125,14 +138,20 @@
           "text": "Культура речи — владение нормами литературного языка и умение выбирать наиболее точные языковые средства. Качества хорошей речи: правильность, точность, логичность, чистота, выразительность, богатство, уместность.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Речевые ошибки",
           "text": "Ошибки: орфоэпические, лексические (употребление слова в несвойственном значении, плеоназм, тавтология), грамматические, стилистические. Плеоназм — лишние слова (свободная вакансия); тавтология — повтор однокоренных слов (рассказать рассказ).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -153,7 +172,11 @@
             "грамматическая: их"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Исправь",
@@ -172,27 +195,29 @@
             "верно"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -204,7 +229,10 @@
           "text": "Словари: толковый (значение слова), орфографический (написание), орфоэпический (произношение и ударение), словарь синонимов, антонимов, паронимов, фразеологизмов, иностранных слов, этимологический, словообразовательный. Справочники: грамматические, стилистические.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -227,27 +255,29 @@
             "орфографический"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 1
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -259,21 +289,30 @@
           "text": "Звуки речи; гласные и согласные; ударение; слог. Позиции звуков: гласные в ударной и безударной позиции (редукция), согласные: оглушение на конце слова и перед глухими, озвончение перед звонкими. Ассимиляция — уподобление звуков. Диссимиляция — расподобление. Фонема — единица языка.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Орфоэпия и акцентология",
           "text": "Орфоэпия изучает нормы произношения. Ударение в русском языке подвижное и разноместное. ЕГЭ (задание 4): запомнить ударения: аэропорты, договор, каталог, квартал, красивее, баловать, новорождённый, звонит, торты, средства, кухонный, щавель, свёкла, цепочка, облегчить, начать, заняла, создала, включишь, ходатайство, досуг, обеспечение, жалюзи, туфля.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Фонетический разбор",
           "text": "Разбор: слово, слоги и ударение, транскрипция, характеристика звуков, число звуков и букв.",
           "example": "ёлка — [й’о́лкъ]: 5 звуков, 4 буквы",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -316,7 +355,11 @@
             "досу́г"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Транскрипция",
@@ -335,7 +378,11 @@
             "[п’адй’э́ст]"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Оглушение",
@@ -354,27 +401,29 @@
             "[скаска]"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 3
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 3
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 3,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -386,28 +435,40 @@
           "text": "Лексическое значение — содержание слова. Слова бывают однозначные и многозначные; прямое и переносное значение; омонимы (омофоны, омографы, омоформы), синонимы, антонимы, паронимы.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Паронимы",
           "text": "Паронимы — однокоренные слова, близкие по звучанию, но разные по значению: одеть — надеть, абонент — абонемент, адресат — адресант, представить — предоставить, невежа — невежда, командировочный — командированный, эффектный — эффективный, дипломат — дипломант.",
           "example": "одеть кого, надеть что",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Лексика по происхождению и употреблению",
           "text": "Исконная и заимствованная; общеупотребительная и ограниченного употребления (диалектизмы, жаргонизмы, профессионализмы, термины); активная и пассивная (архаизмы, историзмы, неологизмы). Стилистическая окраска: книжная, разговорная, просторечная.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Фразеологизмы",
           "text": "Фразеологизм — устойчивое сочетание слов с единым значением. Виды: фразеологические сращения (бить баклуши), единства (держать язык за зубами), сочетания (сильный дождь). Синонимы и антонимы среди фразеологизмов.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -432,7 +493,11 @@
             "предоставить"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Ошибки",
@@ -449,7 +514,11 @@
             "верно"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Фразеологизмы",
@@ -470,7 +539,11 @@
             "скоро"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Тип лексики",
@@ -491,27 +564,29 @@
             "профессионализм"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 4
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 4
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 4,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -523,21 +598,30 @@
           "text": "Морфемы: корень, приставка, суффикс, окончание, постфикс (-ся, -сь), интерфикс. Основа — слово без окончания. Корень — общая часть родственных слов.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Способы словообразования",
           "text": "Приставочный, суффиксальный, приставочно-суффиксальный, бессуффиксный, сложение (с соединительной гласной, без неё), сращение, переход из одной части речи в другую (субстантивация, адъективация), аббревиация.",
           "example": "пароход (сложение), подснежник (приставочно-суффиксальный)",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Словообразовательный анализ",
           "text": "Определи производящую основу, способ образования, словообразовательную цепочку: лес — лесной — лесник.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -562,7 +646,11 @@
             "аббревиация"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Разбор по составу",
@@ -581,27 +669,29 @@
             "лес-ник"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 3
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -613,21 +703,30 @@
           "text": "Части речи: имя существительное, имя прилагательное, имя числительное, местоимение, глагол (причастие, деепричастие), наречие, слова категории состояния; служебные части речи: предлог, союз, частица; междометие.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Грамматические нормы",
           "text": "Нормы образования форм. Существительные: Р. п. мн. числа — носков, чулок, туфель, яблок, ботинок; мн. число на -а: директора, профессора, договоры, тренеры. Прилагательные: нельзя смешивать простую и составную форму (не «более красивее», а «красивее»). Числительные склоняются полностью: пятисот, с двумястами. Глаголы: поезжай (не «ехай»), победить не имеет формы 1 л. ед. ч.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Ошибки в употреблении форм слов",
           "text": "Типичные ошибки: ихний (надо: их), евойный, ехай (надо: поезжай), пара туфлей (надо: туфель), более лучше, самый наилучший, мнения о поступке — проверяй по словарям.",
           "example": "их, поезжай, туфель, лучше, наилучший",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -654,7 +753,11 @@
             "двумястами"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Найди ошибку",
@@ -673,27 +776,29 @@
             "наилучший (или самый лучший)"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 3
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -705,63 +810,90 @@
           "text": "Проверяемые: проверяем ударением (вода — воды). Непроверяемые (словарные): запоминаем (корова, мороз, пальто). Чередующиеся: -лаг-/-лож-, -кас-/-кос-, -гар-/-гор-, -зар-/-зор-, -клан-/-клон-, -твар-/-твор-, -плав-/-плов-, -рост-/-ращ-/-рос-, -бер-/-бир-, -дер-/-дир-, -мер-/-мир-, -пер-/-пир-, -тер-/-тир-, -стел-/-стил-, -блест-/-блист-, -жег-/-жиг-, -чет-/-чит-, -мок-/-мак-, -равн-/-ровн-, -скак-/-скоч-.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Чередование гласных — правила",
           "text": "-гор-/-гар-: под ударением гор, без ударения гар (загорать, загар); исключения: изгарь, пригарь. -зор-/-зар-: без ударения зар (зарница, озарить). -клан-/-клон-: кланяться, наклон. -твар-/-твор-: утварь, творить. -плав-/-плов-: плавать, пловец (исключение: пловчиха). -кас-/-кос-: касаться, но коснуться. -лаг-/-лож-: предлагать, предложить. -рост-/-ращ-/-рос-: росток, Ростов, отрасль — исключения, растение, выращенный.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Приставки на з/с",
           "text": "Приставки на з/с: перед звонкими и гласными — з (безвкусный, исказить), перед глухими — с (бесполезный, расписать). Приставка с- всегда пишется с (сделать, сбор). Приставки раз-, роз-, воз-, низ-, через-, чрез- пишутся с з: раздать, возникнуть.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Приставки пре- и при-",
           "text": "При- обозначает приближение, присоединение, неполноту действия, близость: приехать, прибавить, приоткрыть, приморский. Пре- обозначает высшую степень или значение пере-: превосходный, преобразить. Исключения: приключение, пресловутый, привилегия, презирать, преследовать, при-ступать.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Ы и И после приставок",
           "text": "После приставок на согласный (безыдейный, сыграть, предыстория) вместо и пишем ы. Исключения: приставки меж- и сверх- (межинститутский, сверхинтересный), а также иноязычные контр-, пан-, суб-, транс-, де-, дез- (контригра, панисламизм).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Гласные после шипящих и ц",
           "text": "После шипящих под ударением пишем о (шёпот, чёрный, ожог), без ударения — е (шептать, чернила). Ё пишем после шипящих в корнях под ударением. В окончаниях существительных и прилагательных: под ударением о (ножом, большой), без ударения е (душе, свежего). После ц: ы в окончаниях и корнях (цыган, цыплёнок, огурцы), и в корнях (цирк, цифра, циркуль); о под ударением, е без ударения (месяцем, но кольцо).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Н и НН",
           "text": "НН пишем в прилагательных, образованных от существительных с основой на н (картинный), с суффиксами -онн-, -енн- (революционный, соломенный). Одно Н: -ан-, -ян-, -ин- (кожаный, серебряный, голубиный); исключения: стеклянный, оловянный, деревянный. В причастиях: НН в полных страдательных причастиях прошедшего времени (прочитанный), Н в кратких (прочитан). В отглагольных прилагательных с приставкой или зависимыми словами — НН (жаренный на масле), без приставки — Н (жареный). В наречиях столько н, сколько в прилагательном (искренне, отчаянно).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Слитное, раздельное, дефисное написание",
           "text": "НЕ с существительными, прилагательными, наречиями: слитно, если слово без не не употребляется или заменяется синонимом (неправда — ложь, небольшой — маленький); раздельно при противопоставлении с а или наличии слов вовсе не, далеко не, отнюдь не. НЕ с глаголами и деепричастиями — раздельно (не читал, не думая), кроме слов без не (ненавидеть, негодовать). НЕ с причастиями: раздельно при наличии зависимых слов или противопоставлении. НИ: слитно в местоимениях и наречиях (никто, нигде), раздельно с предлогами (ни с кем), в усилении (ни один, ни за что).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Производные предлоги и союзы",
           "text": "Слитно: вследствие, наподобие, насчёт, ввиду, вроде, навстречу, вместо, вокруг; также, тоже, чтобы, зато, поэтому, оттого. Раздельно: в течение, в продолжение, в отличие от, в связи с, по мере, так же, то же, что бы, за то. Пример: в течение дня, но в течении реки.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -784,7 +916,11 @@
             "пловец"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Приставки пре-/при-",
@@ -807,7 +943,11 @@
             "приоткрыть"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Приставки на з/с",
@@ -828,7 +968,11 @@
             "бесполезный"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Ы или И",
@@ -849,7 +993,11 @@
             "сверхинтересный"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Н или НН",
@@ -870,7 +1018,11 @@
             "соломенный"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "НЕ слитно или раздельно",
@@ -893,7 +1045,11 @@
             "ненавидеть"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Слитно, раздельно или через дефис",
@@ -914,7 +1070,11 @@
             "из-за леса"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "О/Ё после шипящих",
@@ -935,27 +1095,29 @@
             "шёлк"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 9
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 8
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 8,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -967,14 +1129,20 @@
           "text": "Речевое общение — взаимодействие людей с помощью языка. Условия: цель, адресат, ситуация, средства общения. Виды речевой деятельности: говорение, слушание, чтение, письмо.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Речевой этикет",
           "text": "Формулы речевого этикета: обращение, приветствие, прощание, благодарность, просьба, извинение. Выбор формы «ты» или «вы» зависит от ситуации.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -995,27 +1163,29 @@
             "Прошу прощения"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
+          "required": true,
           "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "taskCount": 1
         },
         "advanced": {
           "required": true,
           "status": "not-populated",
-          "availableItems": 0
+          "taskCount": 0,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -1027,14 +1197,20 @@
           "text": "Публичная речь рассчитана на аудиторию. Структура: вступление (привлечь внимание), основная часть (тезис, аргументы, примеры), заключение (вывод). Виды: информационная, убеждающая, торжественная. Приёмы: риторический вопрос, обращение, цитата, пример.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Подготовка выступления",
           "text": "Тема, цель, адресат, план, тезисы, аргументы, репетиция. Учитывай время выступления, речь, интонацию.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -1049,27 +1225,29 @@
             "1. Вступление: вопрос к аудитории. 2. Тезис: чтение развивает речь и мышление. 3. Аргументы и пример. 4. Вывод."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -1081,21 +1259,30 @@
           "text": "Признаки: тема, основная мысль, связность, цельность, членимость. Проблема, комментарий, авторская позиция. Типы речи: описание, повествование, рассуждение.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Средства связи",
           "text": "Лексические (повтор, синонимы, антонимы), морфологические (местоимения, союзы, частицы, наречия), синтаксические (порядок слов, параллелизм). Виды связи: цепная, параллельная.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Информационно-смысловая переработка",
           "text": "Конспект, тезисы, план, аннотация, реферат. Приёмы: исключение, обобщение, упрощение. Ключевые слова.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -1114,7 +1301,11 @@
             "рассуждение"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Средства связи",
@@ -1131,7 +1322,11 @@
             "повтор/частица"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Тема и проблема",
@@ -1144,27 +1339,29 @@
             "проблема: роль леса; позиция: лес надо беречь"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 3
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 3
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 3,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     }
@@ -1195,7 +1392,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Латинское выражение",
@@ -1211,7 +1409,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Ударения",
@@ -1261,7 +1460,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Паронимы",
@@ -1281,7 +1481,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Этимология",
@@ -1301,7 +1502,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       }
     ],
     "sources": [
@@ -1346,90 +1548,111 @@
     "aiDraftTaskCount": 5,
     "verifiedPublishedTaskCount": 0,
     "publishableTaskCount": 0,
-    "taskPolicy": "Черновики ИИ не считаются заданиями из реальных олимпиад; проверка по источнику и предметная редактура обязательны."
+    "taskPolicy": "Существующие задания помечены как ИИ-черновики. Они не считаются заданиями из реальных олимпиад и не допускаются к публикации до проверки источника, содержания и ключей.",
+    "embeddedTopicDraftTaskCount": 0
   },
   "learningLevels": {
     "policyFile": "content/materials/learning-levels.json",
     "requiredTrackIds": [
       "basic",
-      "standard",
       "advanced",
       "olympiad"
     ],
     "labels": {
       "basic": "Базовый",
-      "standard": "Основной",
       "advanced": "Усложнённый",
       "olympiad": "Олимпиадный"
     },
     "advancedRequired": true,
     "advancedPerTopicRequired": true,
+    "basic": {
+      "status": "present-as-draft",
+      "taskCount": 2
+    },
     "advanced": {
-      "status": "not-populated",
-      "topicSlots": 12,
-      "populatedTopicSlots": 0
+      "status": "partially-populated-draft",
+      "taskCount": 27,
+      "populatedTopicSlots": 10,
+      "totalTopicSlots": 12,
+      "legacyLabel": "повышенный"
     },
     "olympiad": {
       "required": true,
-      "status": "ai-draft-unverified",
-      "aiDraftTaskCount": 5,
+      "status": "separate-ai-draft-bank-unverified",
+      "separateAiDraftTaskCount": 5,
+      "embeddedAiDraftTaskCount": 0,
       "verifiedPublishedTaskCount": 0
     }
   },
   "advanced": {
     "required": true,
     "label": "Усложнённый уровень",
-    "status": "not-populated",
+    "status": "partially-populated-draft",
     "perTopicRequired": true,
-    "tasks": [],
+    "legacyLabel": "повышенный",
+    "taskCount": 27,
+    "populatedTopicSlots": 10,
+    "totalTopicSlots": 12,
     "topicCoverage": [
       {
         "topicNumber": 1,
+        "taskCount": 0,
         "status": "not-populated"
       },
       {
         "topicNumber": 2,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 3,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 4,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 5,
-        "status": "not-populated"
+        "taskCount": 3,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 6,
-        "status": "not-populated"
+        "taskCount": 4,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 7,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 8,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 9,
-        "status": "not-populated"
+        "taskCount": 8,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 10,
+        "taskCount": 0,
         "status": "not-populated"
       },
       {
         "topicNumber": 11,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 12,
-        "status": "not-populated"
+        "taskCount": 3,
+        "status": "legacy-raised-draft-unverified"
       }
     ]
   }
