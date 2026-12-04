@@ -1,9 +1,10 @@
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { isAbsolute, relative, resolve, sep } from 'node:path';
 import { badRequest, notFound } from './util.js';
 
+const PROJECT_ROOT = resolve(process.cwd());
 const CURRICULUM_DIR = resolve(
-  process.env.SLOVO_CURRICULUM_DIR || resolve(process.cwd(), 'content', 'curriculum'),
+  process.env.SLOVO_CURRICULUM_DIR || resolve(PROJECT_ROOT, 'content', 'curriculum'),
 );
 const GRADES = Array.from({ length: 11 }, (_, index) => index + 1);
 
@@ -120,18 +121,46 @@ function topicRepresentation(frame) {
   return 'text_fields';
 }
 
+function sourceMappingInfo(frame) {
+  const refs = Array.isArray(frame.sourceMappingFiles) ? frame.sourceMappingFiles : [];
+  const missing = [];
+  for (const ref of refs) {
+    if (typeof ref !== 'string' || !ref.trim()) {
+      missing.push(String(ref));
+      continue;
+    }
+    const target = resolve(PROJECT_ROOT, ref);
+    const rel = relative(PROJECT_ROOT, target);
+    const outsideRoot = !rel || rel === '..' || rel.startsWith('..' + sep) || isAbsolute(rel);
+    if (outsideRoot || !existsSync(target)) missing.push(ref);
+  }
+  return {
+    declaredCount: refs.length,
+    availableCount: refs.length - missing.length,
+    missing,
+  };
+}
+
 function qualityWarnings(frame) {
   const warnings = [];
+  const sourceMappings = sourceMappingInfo(frame);
   if (!frame.normative?.url) {
     warnings.push({
       code: 'NORMATIVE_URL_MISSING',
       message: 'В файле указано название нормативного документа, но нет прямой ссылки на него.',
     });
   }
-  if (!Array.isArray(frame.sourceMappingFiles) || frame.sourceMappingFiles.length === 0) {
+  if (sourceMappings.declaredCount === 0) {
     warnings.push({
       code: 'SOURCE_MAPS_MISSING',
       message: 'Для класса не перечислены отдельные карты соответствия источникам.',
+    });
+  }
+  if (sourceMappings.missing.length > 0) {
+    warnings.push({
+      code: 'SOURCE_MAP_FILE_NOT_FOUND',
+      missing: sourceMappings.missing,
+      message: 'Часть перечисленных карт соответствия не найдена в репозитории.',
     });
   }
   for (const topic of frame.topics) {
@@ -157,7 +186,8 @@ function gradeSummary(frame) {
     normativeTitle: frame.normative.title,
     normativeUrl: frame.normative.url || null,
     topicRepresentation: topicRepresentation(frame),
-    sourceMappingsCount: Array.isArray(frame.sourceMappingFiles) ? frame.sourceMappingFiles.length : 0,
+    sourceMappingsCount: sourceMappings.declaredCount,
+    sourceMappingsAvailableCount: sourceMappings.availableCount,
     qualityWarnings: warnings,
   };
 }
@@ -213,7 +243,7 @@ export function getCurriculumGrade(gradeValue, { programme: requestedProgramme =
       topicRepresentation: topicRepresentation(frame),
       topicsCount: frame.topics.length,
       unitsCount: Array.isArray(frame.units) ? frame.units.length : 0,
-      sourceMappingsCount: Array.isArray(frame.sourceMappingFiles) ? frame.sourceMappingFiles.length : 0,
+      sourceMappings: sourceMappingInfo(frame),
       qualityWarnings: qualityWarnings(frame),
     },
     curriculum: frame,
