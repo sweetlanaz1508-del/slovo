@@ -66,6 +66,9 @@
         133,
         134,
         135,
+        137,
+        138,
+        139,
         143,
         144,
         145,
@@ -92,10 +95,21 @@
         192,
         193,
         194,
-        201
+        201,
+        212,
+        213,
+        214,
+        216,
+        218,
+        225,
+        226,
+        234,
+        237,
+        245,
+        272
       ],
       "observedCardNote": "Эти идентификаторы карточек видны в извлечённом цифровом тексте; перечень не является полным реестром карточек и не заменяет постраничную инвентаризацию.",
-      "note": "Карточки имеют два отдельных реквизита: порядковый номер карточки и номер параграфа исходного учебника (если он виден на полях). В GitHub хранятся только короткие описания назначения и навигационные координаты, не условия упражнений. Дополнительно по цифровому тексту подтверждены карточки №1, №2, №9, №10 и №14; №9–10 привязаны к §2, №14 — к §3. По распознанному цифровому тексту дополнительно индексированы карточки №45–51, №66–69 и №185–194. OCR-параграф для №69 повреждён; сохранён только как кандидат. Дополнительно подтверждены карточки №155–156, №161–163, №165, №167 и №201. Исторические темы 5 класса по разносклоняемым/несклоняемым существительным и роду сокращённых слов направлены в современный 6 класс.",
+      "note": "Карточки имеют два отдельных реквизита: порядковый номер карточки и номер параграфа исходного учебника (если он виден на полях). В GitHub хранятся только короткие описания назначения и навигационные координаты, не условия упражнений. Дополнительно по цифровому тексту подтверждены карточки №1, №2, №9, №10 и №14; №9–10 привязаны к §2, №14 — к §3. По распознанному цифровому тексту дополнительно индексированы карточки №45–51, №66–69 и №185–194. OCR-параграф для №69 повреждён; сохранён только как кандидат. Дополнительно подтверждены карточки №155–156, №161–163, №165, №167 и №201. Исторические темы 5 класса по разносклоняемым/несклоняемым существительным и роду сокращённых слов направлены в современный 6 класс. Дополнительно внесены карточки №137–139 по морфологии/синтаксису и №212–272 по темам имени прилагательного; параграф для №218 и №272 не подтверждён.",
       "observedCards": [
         {
           "cardNumber": 1,
@@ -450,6 +464,47 @@
           "note": "Продолжение карточек по разграничению частей речи; в извлечённом тексте указано §27, страница 68."
         },
         {
+          "cardNumber": 137,
+          "textbookParagraph": 27,
+          "title": "Сопоставление словоизменения существительного, прилагательного и глагола",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-MORPHO-01"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Интегративная карточка на сравнение склонения имён и спряжения глаголов."
+        },
+        {
+          "cardNumber": 138,
+          "textbookParagraph": 27,
+          "title": "Определение синтаксической роли самостоятельных частей речи",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-MORPHO-01",
+            "RU5-SYN-05",
+            "RU5-SYN-06"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка просит составить предложения и определить синтаксические функции существительных, прилагательных и глаголов."
+        },
+        {
+          "cardNumber": 139,
+          "textbookParagraph": 27,
+          "title": "Выделение общего признака имён",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-NOUN-01"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка затрагивает род несклоняемых имён и сопоставление грамматических признаков."
+        },
+        {
           "cardNumber": 143,
           "textbookParagraph": 27,
           "title": "Определение особенностей изменения различных частей речи",
@@ -792,11 +847,156 @@
           ],
           "confidence": "directly-observed-in-searchable-digital-text",
           "note": "Карточка на орфографию падежных окончаний существительных; номер параграфа и печатная страница не видны в доступном фрагменте."
+        },
+        {
+          "cardNumber": 212,
+          "textbookParagraph": 40,
+          "title": "Написание безударных гласных в окончаниях имён прилагательных",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-ADJ-04"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на согласование прилагательных с существительными и выбор окончаний."
+        },
+        {
+          "cardNumber": 213,
+          "textbookParagraph": 40,
+          "title": "Выбор о и е после шипящих и ц в окончаниях прилагательных",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-ADJ-05"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по выбору гласных после шипящих и ц в окончаниях прилагательных."
+        },
+        {
+          "cardNumber": 214,
+          "textbookParagraph": 40,
+          "title": "Написание кратких прилагательных с основой на шипящую",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-ADJ-01",
+            "RU5-ADJ-04"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по орфографическим особенностям кратких прилагательных."
+        },
+        {
+          "cardNumber": 216,
+          "textbookParagraph": 41,
+          "title": "Нормативное образование сравнительной степени прилагательных",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-ADJ-02"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка повышенного уровня по литературной норме сравнительной степени."
+        },
+        {
+          "cardNumber": 218,
+          "textbookParagraph": null,
+          "paragraphCandidate": 41,
+          "title": "Соблюдение норм при образовании сравнительной степени прилагательных",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-ADJ-02"
+          ],
+          "confidence": "directly-observed-card-title-paragraph-ocr-uncertain",
+          "note": "OCR-помета параграфа повреждена; вероятная связь с §41 сохранена как кандидат."
+        },
+        {
+          "cardNumber": 225,
+          "textbookParagraph": 42,
+          "title": "Распознавание качественных прилагательных",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-ADJ-01"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на распознавание качественных прилагательных и способов выражения степени признака."
+        },
+        {
+          "cardNumber": 226,
+          "textbookParagraph": 42,
+          "title": "Обозначение разной степени проявления признака",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-ADJ-02"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на средства выражения интенсивности признака."
+        },
+        {
+          "cardNumber": 234,
+          "textbookParagraph": 44,
+          "title": "Разграничение притяжательных прилагательных",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-ADJ-01"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на распознавание притяжательных прилагательных в тексте."
+        },
+        {
+          "cardNumber": 237,
+          "textbookParagraph": 45,
+          "title": "Соблюдение последовательности морфологического разбора прилагательных",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-ADJ-03"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на полный морфологический разбор прилагательных по алгоритму."
+        },
+        {
+          "cardNumber": 245,
+          "textbookParagraph": 47,
+          "title": "Применение правила написания не с прилагательными",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-ADJ-06"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка закрепляет слитное и раздельное написание НЕ с прилагательными."
+        },
+        {
+          "cardNumber": 272,
+          "textbookParagraph": null,
+          "title": "Выяснение роли прилагательных в художественной литературе",
+          "sectionKey": "adjective",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-ADJ-01"
+          ],
+          "confidence": "directly-observed-in-searchable-digital-text",
+          "note": "Карточка направляет внимание на смысловую и изобразительную роль прилагательных в художественном тексте."
         }
       ],
       "cardLevelCoverage": {
-        "status": "51-card-headings-indexed-partially",
-        "confirmedCount": 53,
+        "status": "65-card-headings-indexed-partially",
+        "confirmedCount": 67,
         "pagesConfirmed": [
           {
             "cardNumber": 134,
@@ -875,9 +1075,9 @@
         ],
         "note": "Наблюдаемые номера карточек отражают только фрагменты цифрового текста, найденные и сверенные в текущем проходе. Ненаблюдаемые номера не объявляются отсутствующими: полная последовательность карточек ещё не проверена."
       },
-      "confirmedCardCount": 53
+      "confirmedCardCount": 67
     },
-    "completionNote": "На текущем этапе зарегистрированы 51 наблюдаемая карточка из пособия: №1–2, 7–14, 45–51, 66–69, 131–135, 143–151, 155–156, 161–163, 165, 167, 185–194 и 201. Это частичная инвентаризация карточек, не полный перечень пособия."
+    "completionNote": "На текущем этапе зарегистрированы 65 наблюдаемых карточек: №1–2, 7–14, 45–51, 66–69, 131–139, 143–151, 155–156, 161–163, 165, 167, 185–194, 201, 212–214, 216, 218, 225, 226, 234, 237, 245 и 272. Полный реестр карточек и точная пагинация остаются незавершёнными."
   },
   "structure": {
     "contentsSource": "Оглавление цифровой копии Sheba; библиографический объём 208 страниц подтверждён библиотечной записью.",
