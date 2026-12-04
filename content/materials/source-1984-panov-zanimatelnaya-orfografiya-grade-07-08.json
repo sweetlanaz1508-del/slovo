@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "recordType": "didactic-material-index",
+  "id": "panov-zanimatelnaya-orfografiya-1984-grades-7-8",
+  "language": "ru",
+  "subject": "russian",
+  "historicalGrade": 7,
+  "historicalGradeRange": [
+    7,
+    8
+  ],
+  "targetModernGrades": [
+    7,
+    8
+  ],
+  "source": {
+    "title": "Занимательная орфография: книга для внеклассного чтения учащихся 7–8 классов",
+    "authors": [
+      "М. В. Панов"
+    ],
+    "publisher": "Просвещение",
+    "publicationPlace": "Москва",
+    "publicationYear": 1984,
+    "pages": 159,
+    "paginationNote": "158, [1] с.",
+    "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1984_Панов_Занимательная орфография_7–8 классы.djvu",
+    "sourceFileSizeBytes": 2483133,
+    "onlineCopy": "https://files.sheba.spb.ru/shkola/zanim-orfo-1984.htm",
+    "bibliographicVerification": "Omsk State University library catalogue and searchable digital copy",
+    "note": "Книга для внеклассного чтения, а не основной школьный учебник."
+  },
+  "transfer": {
+    "status": "bibliography-and-toc-indexed-content-review-pending",
+    "scope": "В GitHub перенесены библиографический паспорт и подтверждённое оглавление с печатными страницами. Книга рассматривается как дополнительный объяснительный источник по связи орфографии с фонетикой и морфемикой и по принципам русского правописания. Постраничный разбор содержания и выделение конкретных правил/примеров ещё не проводились.",
+    "rightsStatus": "unknown",
+    "rightsBasis": "",
+    "publishableVerbatimText": false,
+    "note": "Полный DJVU остаётся в Dropbox. Публичный GitHub содержит только библиографические и навигационные метаданные; права на массовое размещение полного текста, иллюстраций или фрагментов не подтверждены.",
+    "generatedExercises": false,
+    "inventedRules": false,
+    "exerciseInventory": {
+      "status": "not-yet-audited",
+      "cardCount": null,
+      "observedCardIdentifiers": [],
+      "observedCardNote": "Каталожное оглавление не перечисляет задания или упражнения; полный текст ещё не проверен на их наличие.",
+      "note": "Не считать отсутствие заданий в оглавлении доказательством отсутствия упражнений внутри книги. Не создавать задания на основе главы и не перепечатывать авторский текст."
+    }
+  },
+  "structure": {
+    "contentsSource": "Оглавление каталога библиотеки ОмГУ; сверено с доступной цифровой копией.",
+    "pageCount": 159,
+    "groups": [
+      {
+        "key": "preface",
+        "title": "Предисловие",
+        "pageStart": 3,
+        "nextSectionPage": 6,
+        "scope": "Авторское введение к книге."
+      },
+      {
+        "key": "picture-and-letter",
+        "title": "Картинка и буква",
+        "pageStart": 6,
+        "nextSectionPage": 21,
+        "scope": "Вводный раздел о письменной форме и букве."
+      },
+      {
+        "key": "letter-and-sound",
+        "title": "Буква — слуга звука?",
+        "pageStart": 21,
+        "nextSectionPage": 28,
+        "scope": "Связь звучания и буквенной записи."
+      },
+      {
+        "key": "letter-and-morpheme",
+        "title": "Буква — слуга морфемы?",
+        "pageStart": 28,
+        "nextSectionPage": 43,
+        "scope": "Связь орфографии и морфемного принципа."
+      },
+      {
+        "key": "ruler-of-letters",
+        "title": "Повелительница букв",
+        "pageStart": 43,
+        "nextSectionPage": 78,
+        "scope": "Раздел о закономерностях русской орфографии; точное тематическое разбиение требует чтения полного текста."
+      },
+      {
+        "key": "weak-but-cunning",
+        "title": "Слабая, но коварная",
+        "pageStart": 78,
+        "nextSectionPage": 94,
+        "scope": "Раздел о частном орфографическом явлении; содержание следует детализировать по полному тексту."
+      },
+      {
+        "key": "where-to-doubt",
+        "title": "Где надо сомневаться?",
+        "pageStart": 94,
+        "nextSectionPage": 121,
+        "scope": "Раздел о выборе написания и местах орфографического сомнения."
+      },
+      {
+        "key": "stubborn-minority",
+        "title": "Строптивое меньшинство",
+        "pageStart": 121,
+        "nextSectionPage": 135,
+        "scope": "Раздел об орфографических исключениях/особых случаях; точное содержание требует чтения."
+      },
+      {
+        "key": "working-part-time",
+        "title": "Работа по совместительству",
+        "pageStart": 135,
+        "nextSectionPage": 154,
+        "scope": "Заключительный тематический раздел книги."
+      },
+      {
+        "key": "farewell",
+        "title": "Прощание с читателем",
+        "pageStart": 154,
+        "nextSectionPage": null,
+        "scope": "Заключительный текст."
+      }
+    ],
+    "editorialNotes": [
+      "Стартовые страницы глав и их печатные диапазоны внесены по библиотечной записи: 6, 21, 28, 43, 78, 94, 121, 135, 154.",
+      "Оглавление подтверждает общий предмет книги: связь русского правописания с фонетикой и основные принципы орфографии.",
+      "Главы не приравниваются к исчерпывающим темам школьного курса и не засчитываются как полное покрытие конкретных орфограмм.",
+      "Постраничная тематическая детализация содержания, примеров и возможных упражнений остаётся открытым этапом."
+    ]
+  }
+}
