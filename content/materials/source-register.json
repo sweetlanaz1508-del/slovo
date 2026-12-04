@@ -1415,6 +1415,57 @@
         "status": "grade-and-topic-sections-confirmed-individual-dictation-list-pending",
         "note": "Нужен поимённый каталог диктантов по классам."
       }
+    },
+    {
+      "id": "ladyzhenskaya-teaching-russian-grade-4-method-guide-1981",
+      "title": "Обучение русскому языку в 4 классе: методические указания к учебнику",
+      "authors": [
+        "Т. А. Ладыженская",
+        "М. Т. Баранов",
+        "Л. Т. Григорян",
+        "Л. А. Тростенцова"
+      ],
+      "year": 1981,
+      "gradeMin": 4,
+      "gradeMax": 4,
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "pageCount": 223,
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1981_Ладыженская_Обучение русскому языку в 4 классе_методические указания.djvu",
+      "sourceFileSizeBytes": 6519121,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/obuch-rus4-1981.htm",
+      "searchableDigitalCopy": "https://djvu.online/file/Wjz7ZOOfJsTch",
+      "sourceIndexPath": "content/materials/source-1981-ladyzhenskaya-teaching-guide-grade-04.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1981-ladyzhenskaya-teaching-guide-grade-04.json",
+      "mappingCount": 6,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-full-toc-indexed-textbook-exercise-crossrefs-captured",
+      "exerciseAudit": {
+        "status": "textbook-exercise-cross-references-captured-full-task-audit-pending",
+        "textbookExerciseNumbers": [
+          1,
+          3,
+          99,
+          282,
+          504,
+          77,
+          135,
+          185,
+          264,
+          280,
+          319,
+          286,
+          291,
+          293,
+          295,
+          299,
+          306,
+          356,
+          368,
+          369
+        ]
+      }
     }
   ],
   "duplicates": [
@@ -1483,7 +1534,7 @@
       },
       {
         "grade": 4,
-        "maps": 7
+        "maps": 8
       },
       {
         "grade": 5,
