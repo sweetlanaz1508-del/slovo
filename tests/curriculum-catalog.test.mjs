@@ -34,6 +34,9 @@ test('учебный план 1 класса сохраняет исходное
   assert.ok(result.curriculum.topics[0].know.length > 0);
   assert.match(result.curriculum.normative.url, /^https:\/\/edsoo\.ru\//);
   assert.equal(result.metadata.topicRepresentation, 'text_fields');
+  assert.equal(result.metadata.sourceMappings.declaredCount, 1);
+  assert.equal(result.metadata.sourceMappings.availableCount, 1);
+  assert.deepEqual(result.metadata.sourceMappings.missing, []);
 });
 
 test('детализированные units 5 и 6 классов не теряются', () => {
