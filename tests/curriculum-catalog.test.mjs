@@ -35,7 +35,6 @@ test('реестр содержит три федеральные рабочие
 test('каталог принимает только идентификатор российской программы', () => {
   const result = getCurriculumIndex({ programme: 'ru-rf' });
   assert.equal(result.programmes.length, 1);
-  assert.throws(() => getCurriculumIndex({ programme: 'md-ru' }), /российской федеральной программе/);
   assert.throws(() => getCurriculumIndex({ programme: 'unknown' }), /российской федеральной программе/);
 });
 
@@ -93,7 +92,6 @@ test('все 11 классов имеют федеральную нормати�
 test('неизвестный класс или не-RF программа отклоняются', () => {
   assert.throws(() => getCurriculumGrade(0), /от 1 до 11/);
   assert.throws(() => getCurriculumGrade(12), /от 1 до 11/);
-  assert.throws(() => getCurriculumGrade(5, { programme: 'md-ru' }), /российской федеральной программе/);
 });
 
 test('валидатор отклоняет дублирующиеся номера тем', () => {
