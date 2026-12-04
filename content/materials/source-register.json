@@ -1206,6 +1206,33 @@
         "textCount": 158,
         "note": "Нужна постраничная инвентаризация названий и локаторов всех 158 текстов."
       }
+    },
+    {
+      "id": "bentsianova-punctuation-dictations-grades-7-8-1974",
+      "title": "Сборник диктантов по пунктуации: пособие для учителей",
+      "authors": [
+        "Э. Ш. Бенцианова"
+      ],
+      "year": 1974,
+      "gradeMin": 7,
+      "gradeMax": 8,
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "pageCount": 224,
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1974_Бенцианова_Сборник диктантов по пунктуации_7–8 классы.pdf",
+      "sourceFileSizeBytes": 6951923,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/sb.diktantov-punktua-1974.htm",
+      "sourceIndexPath": "content/materials/source-1974-bentsianova-punctuation-dictations-grade-07-08.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1974-bentsianova-punctuation-dictations.json",
+      "mappingCount": 2,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-dictation-type-indexed-punctuation-topic-audit-pending",
+      "exerciseAudit": {
+        "status": "dictation-types-confirmed-individual-text-audit-pending",
+        "dictationTypesCount": 9,
+        "note": "Нужно инвентаризировать отдельные диктанты и их пунктуационные темы."
+      }
     }
   ],
   "duplicates": [
@@ -1274,11 +1301,11 @@
       },
       {
         "grade": 7,
-        "maps": 8
+        "maps": 9
       },
       {
         "grade": 8,
-        "maps": 4
+        "maps": 5
       },
       {
         "grade": 9,
