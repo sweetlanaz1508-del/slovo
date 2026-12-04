@@ -731,11 +731,11 @@
       "onlineCopy": "https://files.sheba.spb.ru/shkola/ru5-didaktika-1982.htm",
       "sourceIndexPath": "content/materials/source-1982-grigoryan-didactic-grade-05.json",
       "sourceMapPath": "content/curriculum/source-maps/source-1982-grigoryan-didactic-grade-05.json",
-      "mappingCount": 68,
+      "mappingCount": 82,
       "rightsStatus": "unknown",
       "transferStatus": "structure-indexed-card-level-audit-pending",
       "exerciseAudit": {
-        "status": "51-observed-card-headings-indexed-full-inventory-pending",
+        "status": "65-observed-card-headings-indexed-full-inventory-pending",
         "observedCardIdentifiers": [
           {
             "id": "§ 1.7",
@@ -774,8 +774,8 @@
           }
         ],
         "cardCount": null,
-        "note": "В дополнение к ранее индексированным карточкам подтверждены №155–156, №161–163, №165, №167 и №201. Карточки о разносклоняемых/несклоняемых существительных и роде сложносокращённых слов направлены в современный 6 класс. Полная последовательность карточек не проверена.",
-        "confirmedCardCount": 53,
+        "note": "Дополнительно зарегистрированы карточки №137–139 и №212–272 по имени прилагательному; для №218 номер параграфа повреждён OCR, для №272 он не показан. Полная нумерация карточек не проверена.",
+        "confirmedCardCount": 67,
         "observedCardNumbers": [
           1,
           2,
@@ -803,6 +803,9 @@
           133,
           134,
           135,
+          137,
+          138,
+          139,
           143,
           144,
           145,
@@ -829,7 +832,18 @@
           192,
           193,
           194,
-          201
+          201,
+          212,
+          213,
+          214,
+          216,
+          218,
+          225,
+          226,
+          234,
+          237,
+          245,
+          272
         ],
         "confirmedPrintedPages": [
           {
