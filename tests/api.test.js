@@ -213,6 +213,25 @@ test('статический интерфейс отдаётся', async () => {
   assert.match(html, /Слово/);
 });
 
+test('каталог учебных программ не смешивает РФ и Молдову', async () => {
+  const index = await call('/api/curriculum');
+  assert.equal(index.status, 200);
+  const rf = index.data.programmes.find((item) => item.id === 'ru-rf');
+  const md = index.data.programmes.find((item) => item.id === 'md-ru');
+  assert.ok(rf.availableGrades.some((item) => item.grade === 1));
+  assert.ok(rf.availableGrades.some((item) => item.grade === 11));
+  assert.equal(md.availability, 'not_loaded');
+  assert.deepEqual(md.availableGrades, []);
+
+  const grade = await call('/api/curriculum/1?programme=ru-rf');
+  assert.equal(grade.status, 200);
+  assert.equal(grade.data.curriculum.grade, 1);
+  assert.equal(grade.data.programme.id, 'ru-rf');
+
+  const unavailable = await call('/api/curriculum/1?programme=md-ru');
+  assert.equal(unavailable.status, 404);
+});
+
 test('несуществующий метод API даёт 404', async () => {
   const res = await call('/api/nothing-here');
   assert.equal(res.status, 404);
