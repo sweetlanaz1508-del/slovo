@@ -213,23 +213,35 @@ test('статический интерфейс отдаётся', async () => {
   assert.match(html, /Слово/);
 });
 
-test('каталог учебных программ не смешивает РФ и Молдову', async () => {
+test('каталог учебных программ разделяет РФ и две программы Молдовы', async () => {
   const index = await call('/api/curriculum');
   assert.equal(index.status, 200);
   const rf = index.data.programmes.find((item) => item.id === 'ru-rf');
   const md = index.data.programmes.find((item) => item.id === 'md-ru');
   assert.ok(rf.availableGrades.some((item) => item.grade === 1));
   assert.ok(rf.availableGrades.some((item) => item.grade === 11));
-  assert.equal(md.availability, 'not_loaded');
-  assert.deepEqual(md.availableGrades, []);
+  assert.equal(md.availability, 'tracks_identified_content_not_ingested');
+  assert.deepEqual(md.tracks.map((item) => item.id), ['md-ru-native', 'md-ru-national']);
 
   const grade = await call('/api/curriculum/1?programme=ru-rf');
   assert.equal(grade.status, 200);
   assert.equal(grade.data.curriculum.grade, 1);
   assert.equal(grade.data.programme.id, 'ru-rf');
 
-  const unavailable = await call('/api/curriculum/1?programme=md-ru');
-  assert.equal(unavailable.status, 404);
+  const nativeTrack = await call('/api/curriculum?programme=md-ru-native');
+  assert.equal(nativeTrack.status, 200);
+  assert.deepEqual(nativeTrack.data.programmes[0].gradeRange, [1, 12]);
+  assert.equal(nativeTrack.data.programmes[0].availableGrades.length, 0);
+
+  const nationalTrack = await call('/api/curriculum?programme=md-ru-national');
+  assert.equal(nationalTrack.status, 200);
+  assert.deepEqual(nationalTrack.data.programmes[0].gradeRange, [5, 9]);
+  assert.equal(nationalTrack.data.programmes[0].approvalStatus, 'cnc_approved_2026-12-04_final_signed_edition_to_be_verified');
+
+  const ambiguous = await call('/api/curriculum/1?programme=md-ru');
+  assert.equal(ambiguous.status, 400);
+  const notYetImported = await call('/api/curriculum/5?programme=md-ru-national');
+  assert.equal(notYetImported.status, 404);
 });
 
 test('несуществующий метод API даёт 404', async () => {
