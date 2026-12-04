@@ -120,6 +120,8 @@
         280,
         281,
         282,
+        283,
+        284,
         285,
         286,
         287,
@@ -175,16 +177,30 @@
         395,
         396,
         398,
+        399,
+        400,
+        401,
         402,
         403,
         404,
+        405,
+        406,
         407,
         408,
         409,
+        410,
+        411,
         412,
         413,
         419,
         420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
         429,
         430,
         431,
@@ -202,7 +218,7 @@
         451
       ],
       "observedCardNote": "Каталог содержит только карточки, чьи номера и заголовки/назначения удалось непосредственно увидеть в цифровом тексте. Список частичный; пробелы между номерами требуют проверки по полному скану и не означают отсутствия карточек.",
-      "note": "Карточки имеют два отдельных реквизита: порядковый номер карточки и номер параграфа исходного учебника (если он виден на полях). В GitHub хранятся только короткие описания назначения и навигационные координаты, не условия упражнений. Дополнительно по цифровому тексту подтверждены карточки №1, №2, №9, №10 и №14; №9–10 привязаны к §2, №14 — к §3. По распознанному цифровому тексту дополнительно индексированы карточки №45–51, №66–69 и №185–194. OCR-параграф для №69 повреждён; сохранён только как кандидат. Дополнительно подтверждены карточки №155–156, №161–163, №165, №167 и №201. Исторические темы 5 класса по разносклоняемым/несклоняемым существительным и роду сокращённых слов направлены в современный 6 класс. Дополнительно внесены карточки №137–139 по морфологии/синтаксису и №212–272 по темам имени прилагательного; параграф для №218 и №272 не подтверждён. Включены карточки №38–44 по пунктуации, диалогу, тексту и стилям речи; для №38 и №44 ссылка на параграф не подтверждена. В текущем проходе добавлены карточки разделов «Имя числительное» №277–320 (только непосредственно найденные номера), «Местоимение» №334–376 (только непосредственно найденные номера), «Глагол» №378–449 (выборочные подтверждённые номера) и «Повторение в конце года» №450–451. Часть OCR-ссылок на параграфы повреждена; такие номера оставлены пустыми или обозначены только как кандидаты. Дополнительно внесены карточки №292–295 и №315–317 по цифровым OCR-фрагментам; карточки №295 и №317 имеют оговорки по номеру параграфа.",
+      "note": "Карточки имеют два отдельных реквизита: порядковый номер карточки и номер параграфа исходного учебника (если он виден на полях). В GitHub хранятся только короткие описания назначения и навигационные координаты, не условия упражнений. Дополнительно по цифровому тексту подтверждены карточки №1, №2, №9, №10 и №14; №9–10 привязаны к §2, №14 — к §3. По распознанному цифровому тексту дополнительно индексированы карточки №45–51, №66–69 и №185–194. OCR-параграф для №69 повреждён; сохранён только как кандидат. Дополнительно подтверждены карточки №155–156, №161–163, №165, №167 и №201. Исторические темы 5 класса по разносклоняемым/несклоняемым существительным и роду сокращённых слов направлены в современный 6 класс. Дополнительно внесены карточки №137–139 по морфологии/синтаксису и №212–272 по темам имени прилагательного; параграф для №218 и №272 не подтверждён. Включены карточки №38–44 по пунктуации, диалогу, тексту и стилям речи; для №38 и №44 ссылка на параграф не подтверждена. В текущем проходе добавлены карточки разделов «Имя числительное» №277–320 (только непосредственно найденные номера), «Местоимение» №334–376 (только непосредственно найденные номера), «Глагол» №378–449 (выборочные подтверждённые номера) и «Повторение в конце года» №450–451. Часть OCR-ссылок на параграфы повреждена; такие номера оставлены пустыми или обозначены только как кандидаты. Дополнительно внесены карточки №292–295 и №315–317 по цифровым OCR-фрагментам; карточки №295 и №317 имеют оговорки по номеру параграфа. В дополнительном OCR-проходе внесены №283–284 (числительное), №399–401, №405–406, №410–411 и №421–427 (глагол). Для №401 заголовок повреждён; для №426 OCR-номер искажён как «42в*», поэтому обе записи помечены как требующие сверки.",
       "observedCards": [
         {
           "cardNumber": 1,
@@ -1260,6 +1276,33 @@
           "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
         },
         {
+          "cardNumber": 283,
+          "textbookParagraph": 53,
+          "title": "Замена чисел словами",
+          "sectionKey": "numeral",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-NUM-04"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по записи числительных словами; номер и §53 подтверждены OCR."
+        },
+        {
+          "cardNumber": 284,
+          "textbookParagraph": 53,
+          "title": "Употребление числительных",
+          "sectionKey": "numeral",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-NUM-01",
+            "RU6-MORPH-NUM-03"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по употреблению числительных; номер и §53 подтверждены OCR."
+        },
+        {
           "cardNumber": 285,
           "textbookParagraph": null,
           "title": "Использование числительных в разговорном стиле речи",
@@ -1999,6 +2042,47 @@
           "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
         },
         {
+          "cardNumber": 399,
+          "textbookParagraph": 77,
+          "title": "Закрепление написания ь в глаголах в повелительном наклонении",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-07",
+            "RU5-VERB-11"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка посвящена написанию ь в формах повелительного наклонения."
+        },
+        {
+          "cardNumber": 400,
+          "textbookParagraph": 77,
+          "title": "Применение правил написания окончаний глаголов I и II спряжения и суффикса -и- в повелительном наклонении",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-06",
+            "RU5-VERB-07"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "В OCR читаются номер, §77 и назначение карточки; орфографическая привязка сохранена по заголовку."
+        },
+        {
+          "cardNumber": 401,
+          "textbookParagraph": 77,
+          "title": "Выбор написания глагольных форм в изъявительном и повелительном наклонениях",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-07"
+          ],
+          "confidence": "directly-observed-card-heading-paragraph-ocr-uncertain",
+          "note": "Номер и §77 читаются; заголовок OCR повреждён. Назначение нормализовано по доступной строке заголовка и следующей инструкции, поэтому точная формулировка требует сверки со сканом."
+        },
+        {
           "cardNumber": 402,
           "textbookParagraph": 77,
           "title": "Распознавание способов побуждения к действию",
@@ -2038,6 +2122,32 @@
           "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
         },
         {
+          "cardNumber": 405,
+          "textbookParagraph": 78,
+          "title": "Употребление наклонений",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-VERB-03"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка повышенного уровня по употреблению разных наклонений в письменном высказывании."
+        },
+        {
+          "cardNumber": 406,
+          "textbookParagraph": 79,
+          "title": "Определение значения и морфологических признаков безличных глаголов",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-VERB-02"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по значению и грамматическим признакам безличных глаголов."
+        },
+        {
           "cardNumber": 407,
           "textbookParagraph": 79,
           "title": "Распознавание безличных глаголов",
@@ -2075,6 +2185,33 @@
           ],
           "confidence": "directly-observed-in-searchable-digital-text",
           "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+        },
+        {
+          "cardNumber": 410,
+          "textbookParagraph": 79,
+          "title": "Осознание значения личных и безличных глаголов",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 6,
+          "targetUnitCodes": [
+            "RU6-MORPH-VERB-02"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка сопоставляет личные и безличные глаголы в контексте."
+        },
+        {
+          "cardNumber": 411,
+          "textbookParagraph": 80,
+          "title": "Определение морфологических признаков глагола",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-01",
+            "RU5-VERB-14"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по выделению постоянных морфологических признаков глагола."
         },
         {
           "cardNumber": 412,
@@ -2127,6 +2264,100 @@
           ],
           "confidence": "directly-observed-in-searchable-digital-text",
           "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+        },
+        {
+          "cardNumber": 421,
+          "textbookParagraph": 81,
+          "title": "Закрепление умения подбирать однокоренные слова",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-12"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на образование однокоренных глаголов от данных слов и использование суффикса -ирова-."
+        },
+        {
+          "cardNumber": 422,
+          "textbookParagraph": 82,
+          "title": "Закрепление умения правильно образовывать формы глагола",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-02",
+            "RU5-VERB-09",
+            "RU5-VERB-12"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на образование форм глагола с сохранением вида и наблюдение чередования гласных в корне."
+        },
+        {
+          "cardNumber": 423,
+          "textbookParagraph": 82,
+          "title": "Закрепление умения правильно образовывать некоторые формы глагола",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-12"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по образованию форм глагола с суффиксом -ова-."
+        },
+        {
+          "cardNumber": 424,
+          "textbookParagraph": 82,
+          "title": "Образование и правописание форм глагола с суффиксами -ова-/-ева-, -ыва-/-ива-, -ва-",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-12"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по образованию и написанию форм глагола с указанными суффиксами."
+        },
+        {
+          "cardNumber": 425,
+          "textbookParagraph": 82,
+          "title": "Образование и правописание форм глагола с суффиксом -ировать",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-12"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по образованию глаголов на -ировать."
+        },
+        {
+          "cardNumber": 426,
+          "textbookParagraph": 82,
+          "title": "Закрепление правописания гласных в суффиксах глаголов -ова-/-ева- и -ыва-/-ива-",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-12"
+          ],
+          "confidence": "card-number-and-heading-visible-number-ocr-damaged",
+          "note": "В OCR номер распознан искажённо как «42в*»; последовательность между №425 и №427 указывает на №426, сохранил это как OCR-оговорку."
+        },
+        {
+          "cardNumber": 427,
+          "textbookParagraph": 82,
+          "title": "Выделение суффикса -ва- и правописание безударной гласной в корне",
+          "sectionKey": "verb",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-VERB-09",
+            "RU5-VERB-12"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка на выделение суффикса -ва- и проверку безударной гласной корня."
         },
         {
           "cardNumber": 429,
@@ -2329,8 +2560,8 @@
         }
       ],
       "cardLevelCoverage": {
-        "status": "160-card-headings-indexed-partially",
-        "confirmedCount": 160,
+        "status": "176-card-headings-indexed-partially",
+        "confirmedCount": 176,
         "pagesConfirmed": [
           {
             "cardNumber": 134,
@@ -2339,6 +2570,18 @@
           {
             "cardNumber": 135,
             "page": 68
+          },
+          {
+            "cardNumber": 294,
+            "page": 129
+          },
+          {
+            "cardNumber": 295,
+            "page": 129
+          },
+          {
+            "cardNumber": 317,
+            "page": 138
           }
         ],
         "textbookParagraphsConfirmed": [
@@ -2349,6 +2592,14 @@
           {
             "cardNumber": 8,
             "paragraph": 1
+          },
+          {
+            "cardNumber": 9,
+            "paragraph": 2
+          },
+          {
+            "cardNumber": 10,
+            "paragraph": 2
           },
           {
             "cardNumber": 11,
@@ -2363,11 +2614,83 @@
             "paragraph": 2
           },
           {
+            "cardNumber": 14,
+            "paragraph": 3
+          },
+          {
+            "cardNumber": 39,
+            "paragraph": 7
+          },
+          {
+            "cardNumber": 40,
+            "paragraph": 8
+          },
+          {
+            "cardNumber": 41,
+            "paragraph": 8
+          },
+          {
+            "cardNumber": 42,
+            "paragraph": 8
+          },
+          {
+            "cardNumber": 45,
+            "paragraph": 9
+          },
+          {
+            "cardNumber": 46,
+            "paragraph": 10
+          },
+          {
+            "cardNumber": 47,
+            "paragraph": 10
+          },
+          {
+            "cardNumber": 48,
+            "paragraph": 10
+          },
+          {
+            "cardNumber": 49,
+            "paragraph": 10
+          },
+          {
+            "cardNumber": 50,
+            "paragraph": 10
+          },
+          {
+            "cardNumber": 51,
+            "paragraph": 10
+          },
+          {
+            "cardNumber": 66,
+            "paragraph": 14
+          },
+          {
+            "cardNumber": 67,
+            "paragraph": 14
+          },
+          {
+            "cardNumber": 68,
+            "paragraph": 14
+          },
+          {
             "cardNumber": 134,
             "paragraph": 27
           },
           {
             "cardNumber": 135,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 137,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 138,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 139,
             "paragraph": 27
           },
           {
@@ -2405,13 +2728,442 @@
           {
             "cardNumber": 151,
             "paragraph": 27
+          },
+          {
+            "cardNumber": 155,
+            "paragraph": 28
+          },
+          {
+            "cardNumber": 156,
+            "paragraph": 28
+          },
+          {
+            "cardNumber": 161,
+            "paragraph": 30
+          },
+          {
+            "cardNumber": 162,
+            "paragraph": 30
+          },
+          {
+            "cardNumber": 163,
+            "paragraph": 30
+          },
+          {
+            "cardNumber": 165,
+            "paragraph": 31
+          },
+          {
+            "cardNumber": 167,
+            "paragraph": 31
+          },
+          {
+            "cardNumber": 185,
+            "paragraph": 34
+          },
+          {
+            "cardNumber": 186,
+            "paragraph": 34
+          },
+          {
+            "cardNumber": 187,
+            "paragraph": 34
+          },
+          {
+            "cardNumber": 188,
+            "paragraph": 34
+          },
+          {
+            "cardNumber": 189,
+            "paragraph": 34
+          },
+          {
+            "cardNumber": 190,
+            "paragraph": 34
+          },
+          {
+            "cardNumber": 191,
+            "paragraph": 34
+          },
+          {
+            "cardNumber": 192,
+            "paragraph": 35
+          },
+          {
+            "cardNumber": 193,
+            "paragraph": 35
+          },
+          {
+            "cardNumber": 194,
+            "paragraph": 35
+          },
+          {
+            "cardNumber": 212,
+            "paragraph": 40
+          },
+          {
+            "cardNumber": 213,
+            "paragraph": 40
+          },
+          {
+            "cardNumber": 214,
+            "paragraph": 40
+          },
+          {
+            "cardNumber": 216,
+            "paragraph": 41
+          },
+          {
+            "cardNumber": 225,
+            "paragraph": 42
+          },
+          {
+            "cardNumber": 226,
+            "paragraph": 42
+          },
+          {
+            "cardNumber": 234,
+            "paragraph": 44
+          },
+          {
+            "cardNumber": 237,
+            "paragraph": 45
+          },
+          {
+            "cardNumber": 245,
+            "paragraph": 47
+          },
+          {
+            "cardNumber": 277,
+            "paragraph": 52
+          },
+          {
+            "cardNumber": 278,
+            "paragraph": 52
+          },
+          {
+            "cardNumber": 279,
+            "paragraph": 52
+          },
+          {
+            "cardNumber": 280,
+            "paragraph": 53
+          },
+          {
+            "cardNumber": 281,
+            "paragraph": 53
+          },
+          {
+            "cardNumber": 282,
+            "paragraph": 53
+          },
+          {
+            "cardNumber": 283,
+            "paragraph": 53
+          },
+          {
+            "cardNumber": 284,
+            "paragraph": 53
+          },
+          {
+            "cardNumber": 286,
+            "paragraph": 53
+          },
+          {
+            "cardNumber": 287,
+            "paragraph": 53
+          },
+          {
+            "cardNumber": 288,
+            "paragraph": 54
+          },
+          {
+            "cardNumber": 289,
+            "paragraph": 54
+          },
+          {
+            "cardNumber": 291,
+            "paragraph": 54
+          },
+          {
+            "cardNumber": 292,
+            "paragraph": 55
+          },
+          {
+            "cardNumber": 293,
+            "paragraph": 55
+          },
+          {
+            "cardNumber": 294,
+            "paragraph": 55
+          },
+          {
+            "cardNumber": 301,
+            "paragraph": 56
+          },
+          {
+            "cardNumber": 305,
+            "paragraph": 58
+          },
+          {
+            "cardNumber": 306,
+            "paragraph": 58
+          },
+          {
+            "cardNumber": 307,
+            "paragraph": 58
+          },
+          {
+            "cardNumber": 308,
+            "paragraph": 58
+          },
+          {
+            "cardNumber": 311,
+            "paragraph": 59
+          },
+          {
+            "cardNumber": 312,
+            "paragraph": 59
+          },
+          {
+            "cardNumber": 314,
+            "paragraph": 59
+          },
+          {
+            "cardNumber": 315,
+            "paragraph": 59
+          },
+          {
+            "cardNumber": 316,
+            "paragraph": 59
+          },
+          {
+            "cardNumber": 318,
+            "paragraph": 60
+          },
+          {
+            "cardNumber": 320,
+            "paragraph": 60
+          },
+          {
+            "cardNumber": 334,
+            "paragraph": 66
+          },
+          {
+            "cardNumber": 335,
+            "paragraph": 66
+          },
+          {
+            "cardNumber": 337,
+            "paragraph": 66
+          },
+          {
+            "cardNumber": 338,
+            "paragraph": 66
+          },
+          {
+            "cardNumber": 350,
+            "paragraph": 68
+          },
+          {
+            "cardNumber": 351,
+            "paragraph": 68
+          },
+          {
+            "cardNumber": 352,
+            "paragraph": 68
+          },
+          {
+            "cardNumber": 353,
+            "paragraph": 68
+          },
+          {
+            "cardNumber": 354,
+            "paragraph": 68
+          },
+          {
+            "cardNumber": 355,
+            "paragraph": 69
+          },
+          {
+            "cardNumber": 357,
+            "paragraph": 69
+          },
+          {
+            "cardNumber": 358,
+            "paragraph": 70
+          },
+          {
+            "cardNumber": 359,
+            "paragraph": 70
+          },
+          {
+            "cardNumber": 360,
+            "paragraph": 70
+          },
+          {
+            "cardNumber": 361,
+            "paragraph": 70
+          },
+          {
+            "cardNumber": 378,
+            "paragraph": 72
+          },
+          {
+            "cardNumber": 379,
+            "paragraph": 72
+          },
+          {
+            "cardNumber": 380,
+            "paragraph": 72
+          },
+          {
+            "cardNumber": 384,
+            "paragraph": 72
+          },
+          {
+            "cardNumber": 385,
+            "paragraph": 72
+          },
+          {
+            "cardNumber": 388,
+            "paragraph": 73
+          },
+          {
+            "cardNumber": 389,
+            "paragraph": 74
+          },
+          {
+            "cardNumber": 392,
+            "paragraph": 74
+          },
+          {
+            "cardNumber": 394,
+            "paragraph": 75
+          },
+          {
+            "cardNumber": 395,
+            "paragraph": 76
+          },
+          {
+            "cardNumber": 396,
+            "paragraph": 76
+          },
+          {
+            "cardNumber": 398,
+            "paragraph": 77
+          },
+          {
+            "cardNumber": 399,
+            "paragraph": 77
+          },
+          {
+            "cardNumber": 400,
+            "paragraph": 77
+          },
+          {
+            "cardNumber": 401,
+            "paragraph": 77
+          },
+          {
+            "cardNumber": 402,
+            "paragraph": 77
+          },
+          {
+            "cardNumber": 403,
+            "paragraph": 78
+          },
+          {
+            "cardNumber": 404,
+            "paragraph": 78
+          },
+          {
+            "cardNumber": 405,
+            "paragraph": 78
+          },
+          {
+            "cardNumber": 406,
+            "paragraph": 79
+          },
+          {
+            "cardNumber": 407,
+            "paragraph": 79
+          },
+          {
+            "cardNumber": 408,
+            "paragraph": 79
+          },
+          {
+            "cardNumber": 409,
+            "paragraph": 79
+          },
+          {
+            "cardNumber": 410,
+            "paragraph": 79
+          },
+          {
+            "cardNumber": 411,
+            "paragraph": 80
+          },
+          {
+            "cardNumber": 412,
+            "paragraph": 80
+          },
+          {
+            "cardNumber": 413,
+            "paragraph": 80
+          },
+          {
+            "cardNumber": 419,
+            "paragraph": 81
+          },
+          {
+            "cardNumber": 420,
+            "paragraph": 81
+          },
+          {
+            "cardNumber": 421,
+            "paragraph": 81
+          },
+          {
+            "cardNumber": 422,
+            "paragraph": 82
+          },
+          {
+            "cardNumber": 423,
+            "paragraph": 82
+          },
+          {
+            "cardNumber": 424,
+            "paragraph": 82
+          },
+          {
+            "cardNumber": 425,
+            "paragraph": 82
+          },
+          {
+            "cardNumber": 426,
+            "paragraph": 82
+          },
+          {
+            "cardNumber": 427,
+            "paragraph": 82
+          },
+          {
+            "cardNumber": 450,
+            "paragraph": 83
+          },
+          {
+            "cardNumber": 451,
+            "paragraph": 83
           }
         ],
-        "note": "Зафиксированы только видимые в цифровом OCR номера карточек и их короткие назначения. Инвентарь остаётся частичным; последовательность карточек не объявляется полной."
+        "note": "Наблюдаемые карточки представляют только найденные OCR-фрагменты; полный перечень ещё не установлен. Подтверждённые страницы и параграфы приведены только там, где их номер читается.",
+        "confirmedCardCount": 176
       },
-      "confirmedCardCount": 160
+      "confirmedCardCount": 176
     },
-    "completionNote": "В каталоге зарегистрированы 160 наблюдаемые карточки. Полная инвентаризация пособия, проверка ненаблюдаемых промежутков и точная постраничная пагинация остаются незавершёнными."
+    "completionNote": "В индексе зарегистрированы 176 наблюдаемые карточки. Полная инвентаризация пособия и проверка всех промежутков нумерации/страниц остаются незавершёнными."
   },
   "structure": {
     "contentsSource": "Оглавление цифровой копии Sheba; библиографический объём 208 страниц подтверждён библиотечной записью.",
