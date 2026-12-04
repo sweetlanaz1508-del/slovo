@@ -14,7 +14,7 @@ test('каталог содержит одну федеральную прогр
   assert.equal(programme.id, 'ru-rf');
   assert.deepEqual(programme.gradeRange, [1, 11]);
   assert.equal(programme.cityProfile.id, 'moscow');
-  assert.equal(programme.cityProfile.status, 'regional_context_not_separate_federal_subject_programme');
+  assert.equal(programme.cityProfile.status, 'regional_context_not_separate_normative_programme');
   assert.deepEqual(programme.availableGrades.map((item) => item.grade), [1,2,3,4,5,6,7,8,9,10,11]);
   assert.deepEqual(programme.missingGrades, []);
 });
