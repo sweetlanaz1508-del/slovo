@@ -3596,8 +3596,7 @@
       "targetGrade": 6,
       "targetUnitCodes": [
         "RU6-MORPH-PRON-05",
-        "RU6-TEXT-01",
-        "RU6-TEXT-08"
+        "RU6-TEXT-01"
       ],
       "alignment": "card-heading-indexed",
       "sourceGroupKey": "pronoun",
