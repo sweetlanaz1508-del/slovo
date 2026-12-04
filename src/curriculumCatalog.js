@@ -6,36 +6,86 @@ const PROJECT_ROOT = resolve(process.cwd());
 const CURRICULUM_DIR = resolve(
   process.env.SLOVO_CURRICULUM_DIR || resolve(PROJECT_ROOT, 'content', 'curriculum'),
 );
-const GRADES = Array.from({ length: 11 }, (_, index) => index + 1);
+const PROGRAMME_REGISTRY_FILE = resolve(CURRICULUM_DIR, 'programmes.json');
 
-const PROGRAMMES = Object.freeze([
-  {
-    id: 'ru-rf',
-    title: 'Российская Федерация',
-    availability: 'content_available_review_required',
-    note: 'В каталоге есть тематические файлы 1–11 классов с нормативными ссылками на ФРП РФ. Это не означает, что полнота и актуальность каждого требования уже экспертно подтверждены.',
-  },
-  {
-    id: 'md-ru',
-    title: 'Республика Молдова',
-    availability: 'not_loaded',
-    note: 'Отдельный проверенный учебный план Республики Молдова в каталоге пока не обнаружен. Материалы РФ не подставляются вместо него.',
-  },
-]);
+function readProgrammeRegistry() {
+  let registry;
+  try {
+    registry = JSON.parse(readFileSync(PROGRAMME_REGISTRY_FILE, 'utf8'));
+  } catch (error) {
+    throw new Error('Не удалось прочитать реестр учебных программ: ' + error.message);
+  }
+  if (registry?.schemaVersion !== 1 || !Array.isArray(registry.programmes)) {
+    throw new Error('Реестр учебных программ имеет неподдерживаемую структуру.');
+  }
+
+  const ids = new Set();
+  for (const programme of registry.programmes) {
+    if (!programme || typeof programme.id !== 'string' || !programme.id.trim()) {
+      throw new Error('У каждой программы должен быть стабильный идентификатор.');
+    }
+    if (ids.has(programme.id)) throw new Error('Идентификаторы программ не должны повторяться.');
+    ids.add(programme.id);
+    if (programme.type === 'group') {
+      if (!Array.isArray(programme.tracks) || programme.tracks.length === 0) {
+        throw new Error('Группа программ должна содержать отдельные подпрограммы.');
+      }
+      for (const track of programme.tracks) {
+        if (!track || typeof track.id !== 'string' || !track.id.trim() || ids.has(track.id)) {
+          throw new Error('Идентификаторы подпрограмм должны быть уникальными.');
+        }
+        ids.add(track.id);
+        validateGradeRange(track.gradeRange, track.id);
+        if (track.primarySource?.url && !/^https:\\/\\//i.test(track.primarySource.url)) {
+          throw new Error('Ссылка на первичный документ должна использовать HTTPS.');
+        }
+      }
+    } else if (programme.type === 'single') {
+      validateGradeRange(programme.gradeRange, programme.id);
+    } else {
+      throw new Error('Неизвестный тип учебной программы: ' + programme.id);
+    }
+  }
+  return registry;
+}
+
+function validateGradeRange(range, id) {
+  if (!Array.isArray(range) || range.length !== 2 ||
+      !Number.isInteger(range[0]) || !Number.isInteger(range[1]) ||
+      range[0] < 1 || range[1] > 12 || range[1] < range[0]) {
+    throw new Error('Некорректный диапазон классов у программы ' + id + '.');
+  }
+}
+
+const PROGRAMME_REGISTRY = readProgrammeRegistry();
+const PROGRAMMES = PROGRAMME_REGISTRY.programmes;
+const ALL_GRADE_MAX = 12;
+
+function gradeList(range) {
+  return Array.from({ length: range[1] - range[0] + 1 }, (_, index) => range[0] + index);
+}
 
 function programmeById(value) {
   const id = String(value ?? 'ru-rf').trim();
   const programme = PROGRAMMES.find((item) => item.id === id);
-  if (!programme) {
-    throw badRequest('Неизвестная учебная программа. Допустимые значения: ru-rf, md-ru.');
+  if (programme) return programme;
+
+  for (const group of PROGRAMMES.filter((item) => item.type === 'group')) {
+    const track = group.tracks.find((item) => item.id === id);
+    if (track) return { ...track, type: 'track', parentProgrammeId: group.id, parentProgrammeTitle: group.title };
   }
-  return programme;
+
+  const known = PROGRAMMES.flatMap((item) => [
+    item.id,
+    ...(item.tracks ?? []).map((track) => track.id),
+  ]).join(', ');
+  throw badRequest('Неизвестная учебная программа. Допустимые значения: ' + known + '.');
 }
 
-function normalizeGrade(value) {
+function normalizeGrade(value, range = [1, 11]) {
   const grade = Number(value);
-  if (!Number.isInteger(grade) || grade < 1 || grade > 11) {
-    throw badRequest('Класс должен быть целым числом от 1 до 11.');
+  if (!Number.isInteger(grade) || grade < range[0] || grade > range[1]) {
+    throw badRequest('Для выбранной программы допустимы классы ' + range[0] + '–' + range[1] + '.');
   }
   return grade;
 }
@@ -194,38 +244,64 @@ function gradeSummary(frame) {
 }
 
 function availableGrades(programmeId = 'ru-rf') {
-  return GRADES.flatMap((grade) => {
+  if (programmeId !== 'ru-rf') return [];
+  return Array.from({ length: 11 }, (_, index) => index + 1).flatMap((grade) => {
     const frame = readGradeFrame(grade);
     if (!frame) return [];
-    const isRussianFederalProgramme = /ФРП/i.test(frame.normative?.title || '');
-    if (programmeId === 'ru-rf' && !isRussianFederalProgramme) return [];
+    if (!/ФРП/i.test(frame.normative?.title || '')) return [];
     return [gradeSummary(frame)];
   });
 }
 
-export function getCurriculumIndex({ programme: requestedProgramme } = {}) {
-  const selected = requestedProgramme ? [programmeById(requestedProgramme)] : PROGRAMMES;
+function programmeIndexEntry(programme) {
+  if (programme.type === 'group') {
+    return {
+      ...programme,
+      availableGrades: [],
+      missingGrades: [],
+      tracks: programme.tracks.map((track) => ({
+        ...track,
+        availableGrades: [],
+        missingGrades: gradeList(track.gradeRange),
+      })),
+    };
+  }
+
+  if (programme.type === 'track') {
+    return {
+      ...programme,
+      availableGrades: [],
+      missingGrades: gradeList(programme.gradeRange),
+    };
+  }
+
+  const grades = availableGrades(programme.id);
+  const available = new Set(grades.map((item) => item.grade));
   return {
-    programmes: selected.map((programme) => {
-      if (programme.id === 'md-ru') {
-        return { ...programme, availableGrades: [], missingGrades: GRADES };
-      }
-      const grades = availableGrades();
-      const available = new Set(grades.map((item) => item.grade));
-      return {
-        ...programme,
-        availableGrades: grades,
-        missingGrades: GRADES.filter((grade) => !available.has(grade)),
-      };
-    }),
+    ...programme,
+    availableGrades: grades,
+    missingGrades: gradeList(programme.gradeRange).filter((grade) => !available.has(grade)),
   };
 }
 
+export function getCurriculumIndex({ programme: requestedProgramme } = {}) {
+  const selected = requestedProgramme ? [programmeById(requestedProgramme)] : PROGRAMMES;
+  return { programmes: selected.map(programmeIndexEntry) };
+}
+
 export function getCurriculumGrade(gradeValue, { programme: requestedProgramme = 'ru-rf' } = {}) {
-  const grade = normalizeGrade(gradeValue);
   const programme = programmeById(requestedProgramme);
+  if (programme.type === 'group') {
+    throw badRequest('Для Республики Молдова выберите конкретную подпрограмму: md-ru-native или md-ru-national.');
+  }
+  const range = programme.gradeRange ?? [1, 11];
+  const grade = normalizeGrade(gradeValue, range);
+
   if (programme.id !== 'ru-rf') {
-    throw notFound('Для выбранной программы отдельный учебный план ещё не загружен.');
+    throw notFound(
+      'Подпрограмма найдена в реестре, но её учебные единицы ещё не импортированы. Статус: ' +
+      (programme.approvalStatus || programme.availability || 'требуется проверка') + '.',
+    );
   }
 
   const frame = readGradeFrame(grade);
