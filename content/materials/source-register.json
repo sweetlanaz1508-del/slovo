@@ -1173,6 +1173,39 @@
         "status": "not-yet-audited",
         "note": "Номера тренировочных упражнений и контрольных работ ещё не инвентаризированы."
       }
+    },
+    {
+      "id": "kulibaba-berezovsky-bobrovskaya-strakevich-izlozheniya-grades-5-8-1964",
+      "title": "Изложения в V–VIII классах",
+      "authors": [
+        "И. И. Кулибаба",
+        "Н. С. Березовский",
+        "Л. А. Бобровская",
+        "М. М. Стракевич"
+      ],
+      "editor": "Г. Н. Лебедева",
+      "year": 1964,
+      "gradeMin": 5,
+      "gradeMax": 8,
+      "subject": "russian",
+      "publisher": "Учпедгиз",
+      "publicationPlace": "Москва",
+      "pageCount": 280,
+      "paginationNote": "Объём 280 страниц указан во вторичном библиографическом описании; цифровая копия обозначена 1964 годом, выходные сведения в скане указывают подписано к печати 20.11.1963.",
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1964_Кулибаба и др_Изложения в 5–8 классах.djvu",
+      "sourceFileSizeBytes": 6828226,
+      "onlineCopy": "https://www.files.sheba.spb.ru/shkola/izlozhenia58-1964.htm",
+      "searchableDigitalCopy": "https://djvu.online/file/JVfVROuUG22Gb",
+      "sourceIndexPath": "content/materials/source-1964-kulibaba-expositions-grade-05-08.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1964-kulibaba-expositions-grade-05-08.json",
+      "mappingCount": 5,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-method-classification-indexed-text-inventory-pending",
+      "exerciseAudit": {
+        "status": "158-texts-declared-title-page-inventory-pending",
+        "textCount": 158,
+        "note": "Нужна постраничная инвентаризация названий и локаторов всех 158 текстов."
+      }
     }
   ],
   "duplicates": [
@@ -1233,19 +1266,19 @@
       },
       {
         "grade": 5,
-        "maps": 7
-      },
-      {
-        "grade": 6,
         "maps": 8
       },
       {
+        "grade": 6,
+        "maps": 9
+      },
+      {
         "grade": 7,
-        "maps": 7
+        "maps": 8
       },
       {
         "grade": 8,
-        "maps": 3
+        "maps": 4
       },
       {
         "grade": 9,
