@@ -2975,6 +2975,285 @@
       "cardTitle": "Употребление порядковых числительных с названиями месяцев",
       "sourcePages": null,
       "note": "Карточка расположена на с. 138; OCR обозначение §59 искажено и сохранено только как кандидат."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-04"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 283,
+      "textbookParagraph": 53,
+      "paragraphCandidate": null,
+      "cardTitle": "Замена чисел словами",
+      "sourcePages": null,
+      "note": "Карточка по записи числительных словами; номер и §53 подтверждены OCR."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01",
+        "RU6-MORPH-NUM-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 284,
+      "textbookParagraph": 53,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление числительных",
+      "sourcePages": null,
+      "note": "Карточка по употреблению числительных; номер и §53 подтверждены OCR."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-07",
+        "RU5-VERB-11"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 399,
+      "textbookParagraph": 77,
+      "paragraphCandidate": null,
+      "cardTitle": "Закрепление написания ь в глаголах в повелительном наклонении",
+      "sourcePages": null,
+      "note": "Карточка посвящена написанию ь в формах повелительного наклонения."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-06",
+        "RU5-VERB-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 400,
+      "textbookParagraph": 77,
+      "paragraphCandidate": null,
+      "cardTitle": "Применение правил написания окончаний глаголов I и II спряжения и суффикса -и- в повелительном наклонении",
+      "sourcePages": null,
+      "note": "В OCR читаются номер, §77 и назначение карточки; орфографическая привязка сохранена по заголовку."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-07"
+      ],
+      "alignment": "card-heading-indexed-paragraph-provisional",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 401,
+      "textbookParagraph": 77,
+      "paragraphCandidate": null,
+      "cardTitle": "Выбор написания глагольных форм в изъявительном и повелительном наклонениях",
+      "sourcePages": null,
+      "note": "Номер и §77 читаются; заголовок OCR повреждён. Назначение нормализовано по доступной строке заголовка и следующей инструкции, поэтому точная формулировка требует сверки со сканом."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 405,
+      "textbookParagraph": 78,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление наклонений",
+      "sourcePages": null,
+      "note": "Карточка повышенного уровня по употреблению разных наклонений в письменном высказывании."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 406,
+      "textbookParagraph": 79,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение значения и морфологических признаков безличных глаголов",
+      "sourcePages": null,
+      "note": "Карточка по значению и грамматическим признакам безличных глаголов."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 410,
+      "textbookParagraph": 79,
+      "paragraphCandidate": null,
+      "cardTitle": "Осознание значения личных и безличных глаголов",
+      "sourcePages": null,
+      "note": "Карточка сопоставляет личные и безличные глаголы в контексте."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-01",
+        "RU5-VERB-14"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 411,
+      "textbookParagraph": 80,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение морфологических признаков глагола",
+      "sourcePages": null,
+      "note": "Карточка по выделению постоянных морфологических признаков глагола."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 421,
+      "textbookParagraph": 81,
+      "paragraphCandidate": null,
+      "cardTitle": "Закрепление умения подбирать однокоренные слова",
+      "sourcePages": null,
+      "note": "Карточка на образование однокоренных глаголов от данных слов и использование суффикса -ирова-."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-02",
+        "RU5-VERB-09",
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 422,
+      "textbookParagraph": 82,
+      "paragraphCandidate": null,
+      "cardTitle": "Закрепление умения правильно образовывать формы глагола",
+      "sourcePages": null,
+      "note": "Карточка на образование форм глагола с сохранением вида и наблюдение чередования гласных в корне."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 423,
+      "textbookParagraph": 82,
+      "paragraphCandidate": null,
+      "cardTitle": "Закрепление умения правильно образовывать некоторые формы глагола",
+      "sourcePages": null,
+      "note": "Карточка по образованию форм глагола с суффиксом -ова-."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 424,
+      "textbookParagraph": 82,
+      "paragraphCandidate": null,
+      "cardTitle": "Образование и правописание форм глагола с суффиксами -ова-/-ева-, -ыва-/-ива-, -ва-",
+      "sourcePages": null,
+      "note": "Карточка по образованию и написанию форм глагола с указанными суффиксами."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 425,
+      "textbookParagraph": 82,
+      "paragraphCandidate": null,
+      "cardTitle": "Образование и правописание форм глагола с суффиксом -ировать",
+      "sourcePages": null,
+      "note": "Карточка по образованию глаголов на -ировать."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed-paragraph-provisional",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 426,
+      "textbookParagraph": 82,
+      "paragraphCandidate": null,
+      "cardTitle": "Закрепление правописания гласных в суффиксах глаголов -ова-/-ева- и -ыва-/-ива-",
+      "sourcePages": null,
+      "note": "В OCR номер распознан искажённо как «42в*»; последовательность между №425 и №427 указывает на №426, сохранил это как OCR-оговорку."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-09",
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 427,
+      "textbookParagraph": 82,
+      "paragraphCandidate": null,
+      "cardTitle": "Выделение суффикса -ва- и правописание безударной гласной в корне",
+      "sourcePages": null,
+      "note": "Карточка на выделение суффикса -ва- и проверку безударной гласной корня."
     }
   ],
   "historicalToModernRouting": [
@@ -3010,7 +3289,7 @@
     "Раздел «Повторение в конце года» начат карточками №450–451; остальные карточки раздела ещё не инвентаризированы."
   ],
   "exerciseAudit": {
-    "status": "160-observed-card-headings-indexed-full-inventory-pending",
+    "status": "176-observed-card-headings-indexed-full-inventory-pending",
     "observedCardNumbers": [
       1,
       2,
@@ -3092,6 +3371,8 @@
       280,
       281,
       282,
+      283,
+      284,
       285,
       286,
       287,
@@ -3147,16 +3428,30 @@
       395,
       396,
       398,
+      399,
+      400,
+      401,
       402,
       403,
       404,
+      405,
+      406,
       407,
       408,
       409,
+      410,
+      411,
       412,
       413,
       419,
       420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
       429,
       430,
       431,
@@ -3181,18 +3476,27 @@
       {
         "cardNumber": 135,
         "printedPage": 68
+      },
+      {
+        "cardNumber": 294,
+        "printedPage": 129
+      },
+      {
+        "cardNumber": 295,
+        "printedPage": 129
+      },
+      {
+        "cardNumber": 317,
+        "printedPage": 138
       }
     ],
     "unobservedBetweenObservedRanges": [
       136,
-      137,
-      138,
-      139,
       140,
       141,
       142
     ],
-    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194. Дополнительно индексированы карточки №155–156, №161–163, №165, №167 и №201. Карточки по продвинутой морфологии существительного направлены в 6 класс. Дополнительно подтверждены карточки №137–139, №212–214, №216, №218 (OCR-параграф неуверен), №225–226, №234, №237, №245 и №272. Добавлены карточки №38–44; ссылки на параграфы для №38 и №44 не подтверждены. В проходе от 04.12.2026 дополнительно подтверждены заголовки/назначения: числительное — 277, 278, 279, 280, 281, 282, 285, 286, 287, 288, 289, 291, 300, 301, 302, 305, 306, 307, 308, 311, 312, 314, 318, 320; местоимение — 334, 335, 337, 338, 350, 351, 352, 353, 354, 355, 357, 358, 359, 360, 361, 364, 375, 376; глагол — 378, 379, 380, 384, 385, 388, 389, 392, 394, 395, 396, 398, 402, 403, 404, 407, 408, 409, 412, 413, 419, 420, 429, 430, 431, 432, 433, 434, 435, 436, 445, 446, 447, 448, 449; итоговое повторение — 450, 451. Необнаруженные номера не считаются отсутствующими. Номер карточки хранится отдельно от номера параграфа; OCR-неопределённость для №285, №300 и №302 сохранена. Дополнительно внесены карточки №292–295 (правописание и морфологический разбор числительных) и №315–317 (речевые задания и употребление порядковых числительных). OCR-оговорки для №295 и №317 сохранены."
+    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194. Дополнительно индексированы карточки №155–156, №161–163, №165, №167 и №201. Карточки по продвинутой морфологии существительного направлены в 6 класс. Дополнительно подтверждены карточки №137–139, №212–214, №216, №218 (OCR-параграф неуверен), №225–226, №234, №237, №245 и №272. Добавлены карточки №38–44; ссылки на параграфы для №38 и №44 не подтверждены. В проходе от 04.12.2026 дополнительно подтверждены заголовки/назначения: числительное — 277, 278, 279, 280, 281, 282, 285, 286, 287, 288, 289, 291, 300, 301, 302, 305, 306, 307, 308, 311, 312, 314, 318, 320; местоимение — 334, 335, 337, 338, 350, 351, 352, 353, 354, 355, 357, 358, 359, 360, 361, 364, 375, 376; глагол — 378, 379, 380, 384, 385, 388, 389, 392, 394, 395, 396, 398, 402, 403, 404, 407, 408, 409, 412, 413, 419, 420, 429, 430, 431, 432, 433, 434, 435, 436, 445, 446, 447, 448, 449; итоговое повторение — 450, 451. Необнаруженные номера не считаются отсутствующими. Номер карточки хранится отдельно от номера параграфа; OCR-неопределённость для №285, №300 и №302 сохранена. Дополнительно внесены карточки №292–295 (правописание и морфологический разбор числительных) и №315–317 (речевые задания и употребление порядковых числительных). OCR-оговорки для №295 и №317 сохранены. В дополнительном OCR-проходе подтверждены №283–284, №399–401, №405–406, №410–411 и №421–427. Заголовок №401 повреждён, №426 распознан OCR как «42в*»; оба статуса сохранены как оговорки. Контрольный массив ненаблюдаемых номеров между №134 и №143 обновлён с учётом уже внесённых №137–139."
   },
-  "nextAudit": "Продолжить постраничную инвентаризацию этого же пособия: проверить карточки между уже наблюдаемыми номерами, уточнить страницы и OCR-параграфы по скану, затем завершить раздел «Повторение в конце года». Не создавать новые упражнения и не считать номера, не найденные в OCR, отсутствующими."
+  "nextAudit": "Продолжить сверку этого же пособия по OCR и доступным изображениям: проверить пропущенные карточки в разделах числительного, местоимения и глагола, уточнить заголовки №401 и номер №426, затем закончить итоговое повторение. Не создавать новые упражнения; ненайденные номера не считать отсутствующими."
 }
