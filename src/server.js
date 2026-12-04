@@ -147,6 +147,7 @@ import { registerStudentCabinetRoutes } from './studentCabinet.js';
 import { registerBaseRoutes } from './base.js';
 import { registerStudentConnectRoutes } from './studentConnect.js';
 import { registerExtraRoutes, setupExtras } from './extras.js';
+import { getCurriculumGrade, getCurriculumIndex } from './curriculumCatalog.js';
 
 // Хостинг: первый код доступа можно задать переменной SLOVO_ACCESS_CODE (только если кода ещё нет).
 if (process.env.SLOVO_ACCESS_CODE && !hasCode()) {
@@ -239,6 +240,12 @@ api.get('/api/materials', (req, { query }) => listMaterials(query));
 api.post('/api/materials', (req, { body }) => createMaterial(body));
 api.patch('/api/materials/:id', (req, { params, body }) => updateMaterial(params.id, body));
 api.delete('/api/materials/:id', (req, { params }) => deleteMaterial(params.id));
+
+/* --- Учебные программы: read-only каталог исходных планов --- */
+api.get('/api/curriculum', (req, { query }) => getCurriculumIndex({ programme: query.programme }));
+api.get('/api/curriculum/:grade', (req, { params, query }) =>
+  getCurriculumGrade(params.grade, { programme: query.programme || 'ru-rf' }),
+);
 
 /* --- Интеллектуальный контур: граф методической базы --- */
 api.get('/api/intellect/overview', () => intellectOverview());
