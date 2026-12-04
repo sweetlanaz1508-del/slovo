@@ -1260,6 +1260,35 @@
         "status": "topics-and-method-confirmed-individual-dictation-audit-pending",
         "note": "Номера, страницы и виды языковых преобразований отдельных диктантов ещё не инвентаризированы."
       }
+    },
+    {
+      "id": "zhukovskaya-shapovalova-word-formation-teaching-guide-1983-grades-4-6",
+      "title": "Изучение словообразования в восьмилетней школе",
+      "subtitle": "Пособие для учителя",
+      "authors": [
+        "О. А. Жуковская",
+        "Т. А. Шаповалова"
+      ],
+      "year": 1983,
+      "gradeMin": 4,
+      "gradeMax": 6,
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "pageCount": 112,
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1983_Жуковская_Шаповалова_Изучение словообразования в восьмилетней школе.djvu",
+      "sourceFileSizeBytes": 1780097,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/iz-slovoobraz-1983.htm",
+      "searchableDigitalCopy": "https://ru.djvu.online/file/5s1k8YrR3e6mk",
+      "sourceIndexPath": "content/materials/source-1983-zhukovskaya-shapovalova-word-formation-grades-04-06.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1983-zhukovskaya-shapovalova-word-formation.json",
+      "mappingCount": 3,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-contents-indexed-practical-example-audit-pending",
+      "exerciseAudit": {
+        "status": "practical-exercises-confirmed-individual-locator-audit-pending",
+        "note": "Упражнения подтверждены, число и номера заданий ещё не каталогизированы."
+      }
     }
   ],
   "duplicates": [
@@ -1316,15 +1345,15 @@
     "curriculaLinked": [
       {
         "grade": 4,
-        "maps": 3
+        "maps": 4
       },
       {
         "grade": 5,
-        "maps": 9
+        "maps": 10
       },
       {
         "grade": 6,
-        "maps": 10
+        "maps": 11
       },
       {
         "grade": 7,
