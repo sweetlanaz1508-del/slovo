@@ -1839,8 +1839,7 @@
           "targetGrade": 6,
           "targetUnitCodes": [
             "RU6-MORPH-PRON-05",
-            "RU6-TEXT-01",
-            "RU6-TEXT-08"
+            "RU6-TEXT-01"
           ],
           "confidence": "directly-observed-with-paragraph-reference",
           "note": "Карточка предлагает отредактировать текст с неоправданными лексическими повторами; в контексте раздела о местоимениях связывается с местоименной заменой и связностью текста."
