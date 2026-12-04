@@ -735,7 +735,7 @@
       "rightsStatus": "unknown",
       "transferStatus": "structure-indexed-card-level-audit-pending",
       "exerciseAudit": {
-        "status": "72-observed-card-headings-indexed-full-inventory-pending",
+        "status": "74-observed-card-headings-indexed-full-inventory-pending",
         "observedCardIdentifiers": [
           {
             "id": "§ 1.7",
