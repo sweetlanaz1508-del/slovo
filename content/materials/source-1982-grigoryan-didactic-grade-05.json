@@ -40,86 +40,360 @@
       "status": "major-section-page-anchors-indexed-card-level-audit-pending",
       "cardCount": null,
       "observedCardIdentifiers": [
-        "§ 1.7",
-        "§ 1.8",
-        "§ 2.11",
-        "§ 2.12",
-        "§ 2.13"
+        7,
+        8,
+        11,
+        12,
+        13,
+        131,
+        132,
+        133,
+        134,
+        135,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
       ],
       "observedCardNote": "Эти идентификаторы карточек видны в извлечённом цифровом тексте; перечень не является полным реестром карточек и не заменяет постраничную инвентаризацию.",
-      "note": "По цифровому тексту подтверждены идентификаторы §1.7, §1.8, §2.11, §2.12 и §2.13 вместе с заголовками/содержанием. Для каждой карточки зафиксированы предполагаемые единицы плана по явно описанному языковому действию; страницы не установлены, полное число карточек неизвестно. Остальные карточки не считаются перенесёнными.",
+      "note": "Карточки имеют два отдельных реквизита: порядковый номер карточки и номер параграфа исходного учебника (если он виден на полях). В GitHub хранятся только короткие описания назначения и навигационные координаты, не условия упражнений.",
       "observedCards": [
         {
-          "id": "§ 1.7",
+          "cardNumber": 7,
+          "textbookParagraph": 1,
           "title": "Узнавание в тексте однокоренных слов",
           "sectionKey": "language",
-          "page": null,
-          "unitCodes": [
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
             "RU5-MORPH-01",
             "RU5-MORPH-02"
           ],
-          "targetGrade": 5,
-          "confidence": "heading-and-task-visible-in-digital-text",
+          "confidence": "previously-indexed-card-heading; paragraph-and-card-number-parsed-from-original-label",
           "note": "Карточка предлагает выделить однокоренные слова и формы одного слова; печатная страница не установлена."
         },
         {
-          "id": "§ 1.8",
+          "cardNumber": 8,
+          "textbookParagraph": 1,
           "title": "Разграничение самостоятельных и служебных частей речи",
           "sectionKey": "language",
-          "page": null,
-          "unitCodes": [
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
             "RU5-MORPHO-01"
           ],
-          "targetGrade": 5,
-          "confidence": "heading-and-task-visible-in-digital-text",
+          "confidence": "previously-indexed-card-heading; paragraph-and-card-number-parsed-from-original-label",
           "note": "Карточка предлагает различить слова, называющие предмет/явление, и слова для связи; печатная страница не установлена."
         },
         {
-          "id": "§ 2.11",
+          "cardNumber": 11,
+          "textbookParagraph": 2,
           "title": "Определение орфограмм в корнях слов",
           "sectionKey": "grade-4-review",
-          "page": null,
-          "unitCodes": [
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
             "RU5-MORPH-05",
             "RU5-MORPH-06"
           ],
-          "targetGrade": 5,
-          "confidence": "heading-and-task-visible-in-digital-text",
+          "confidence": "previously-indexed-card-heading; paragraph-and-card-number-parsed-from-original-label",
           "note": "Карточка содержит текст с пропусками и работу с корневыми орфограммами; печатная страница не установлена."
         },
         {
-          "id": "§ 2.12",
+          "cardNumber": 12,
+          "textbookParagraph": 2,
           "title": "Выбор ё, о, е после шипящих и ц",
           "sectionKey": "grade-4-review",
-          "page": null,
-          "unitCodes": [
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
             "RU5-MORPH-07"
           ],
-          "targetGrade": 5,
-          "confidence": "heading-and-task-visible-in-digital-text",
+          "confidence": "previously-indexed-card-heading; paragraph-and-card-number-parsed-from-original-label",
           "note": "Карточка посвящена выбору гласных после шипящих и ц; печатная страница не установлена."
         },
         {
-          "id": "§ 2.13",
+          "cardNumber": 13,
+          "textbookParagraph": 2,
           "title": "Выбор и — ы после ц в корне",
           "sectionKey": "grade-4-review",
-          "page": null,
-          "unitCodes": [
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
             "RU5-MORPH-07"
           ],
-          "targetGrade": 5,
-          "confidence": "heading-and-task-visible-in-digital-text",
+          "confidence": "previously-indexed-card-heading; paragraph-and-card-number-parsed-from-original-label",
           "note": "Карточка посвящена выбору и/ы после ц в корне; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 131,
+          "textbookParagraph": null,
+          "title": "Определение видов орфограмм",
+          "sectionKey": "word-formation-orthography",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-PHON-06",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "directly-observed-in-searchable-digital-text",
+          "note": "Порядковый номер и назначение карточки видны; параграф учебника и печатная страница в извлечённом фрагменте не подтверждены."
+        },
+        {
+          "cardNumber": 132,
+          "textbookParagraph": null,
+          "title": "Нахождение элементов описания помещения в тексте",
+          "sectionKey": "word-formation-orthography",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-TEXT-01",
+            "RU5-TEXT-05"
+          ],
+          "confidence": "directly-observed-in-searchable-digital-text",
+          "note": "Карточка связана с анализом элементов описания помещения; точный параграф и страница не установлены."
+        },
+        {
+          "cardNumber": 133,
+          "textbookParagraph": null,
+          "title": "Составление сложного плана",
+          "sectionKey": "word-formation-orthography",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-TEXT-03"
+          ],
+          "confidence": "directly-observed-in-searchable-digital-text",
+          "note": "Карточка по планированию текста; точный параграф и страница не установлены."
+        },
+        {
+          "cardNumber": 134,
+          "textbookParagraph": 27,
+          "title": "Разграничение самостоятельных и служебных частей речи",
+          "sectionKey": "noun",
+          "printedPage": 68,
+          "targetUnitCodes": [
+            "RU5-MORPHO-01"
+          ],
+          "confidence": "directly-observed-with-paragraph-and-printed-page",
+          "note": "В источнике явно указан §27 и печатная страница 68."
+        },
+        {
+          "cardNumber": 135,
+          "textbookParagraph": 27,
+          "title": "Разграничение самостоятельных и служебных частей речи",
+          "sectionKey": "noun",
+          "printedPage": 68,
+          "targetUnitCodes": [
+            "RU5-MORPHO-01"
+          ],
+          "confidence": "directly-observed-with-paragraph-and-printed-page",
+          "note": "Продолжение карточек по разграничению частей речи; в извлечённом тексте указано §27, страница 68."
+        },
+        {
+          "cardNumber": 143,
+          "textbookParagraph": 27,
+          "title": "Определение особенностей изменения различных частей речи",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-MORPHO-01"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Упражнение использует таблицы изменения частей речи; точная печатная страница не выделена в доступном фрагменте."
+        },
+        {
+          "cardNumber": 144,
+          "textbookParagraph": 27,
+          "title": "Классификация самостоятельных частей речи",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-MORPHO-01"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка классифицирует самостоятельные части речи; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 145,
+          "textbookParagraph": 27,
+          "title": "Написание существительных собственных и собственных наименований",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-NOUN-02"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Задание на выделение собственных имён и наименований в тексте; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 146,
+          "textbookParagraph": 27,
+          "title": "Написание имён собственных и собственных наименований",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-NOUN-02"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Задание с ответами на вопросы с употреблением собственных имён; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 147,
+          "textbookParagraph": 27,
+          "title": "Написание имён собственных и собственных наименований",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-NOUN-02"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Письменные ответы с собственными именами и наименованиями; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 148,
+          "textbookParagraph": 27,
+          "title": "Употребление большой буквы в именах собственных и собственных наименованиях",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-NOUN-02"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Составление диалога с употреблением собственных имён и наименований; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 149,
+          "textbookParagraph": 27,
+          "title": "Выбор букв е и и в безударных падежных окончаниях имён существительных",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-NOUN-07"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Карточка по выбору е/и в безударных падежных окончаниях существительных; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 150,
+          "textbookParagraph": 27,
+          "title": "Выбор букв е и и в безударных падежных окончаниях имён существительных",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-NOUN-07"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Продолжение тренировки падежных окончаний существительных; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 151,
+          "textbookParagraph": 27,
+          "title": "Выбор букв е и и в безударных падежных окончаниях имён существительных",
+          "sectionKey": "noun",
+          "printedPage": null,
+          "targetUnitCodes": [
+            "RU5-NOUN-07"
+          ],
+          "confidence": "directly-observed-with-paragraph-reference",
+          "note": "Задание на определение числа, склонения и падежа существительных; печатная страница не установлена."
         }
       ],
       "cardLevelCoverage": {
-        "status": "five-card-identifiers-and-headings-confirmed",
-        "confirmedCount": 5,
-        "printedPagesNotEstablished": true,
-        "remainingSections": "остальные карточки не инвентаризированы"
-      }
+        "status": "19-card-headings-indexed-partially",
+        "confirmedCount": 19,
+        "pagesConfirmed": [
+          {
+            "cardNumber": 134,
+            "page": 68
+          },
+          {
+            "cardNumber": 135,
+            "page": 68
+          }
+        ],
+        "textbookParagraphsConfirmed": [
+          {
+            "cardNumber": 7,
+            "paragraph": 1
+          },
+          {
+            "cardNumber": 8,
+            "paragraph": 1
+          },
+          {
+            "cardNumber": 11,
+            "paragraph": 2
+          },
+          {
+            "cardNumber": 12,
+            "paragraph": 2
+          },
+          {
+            "cardNumber": 13,
+            "paragraph": 2
+          },
+          {
+            "cardNumber": 134,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 135,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 143,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 144,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 145,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 146,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 147,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 148,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 149,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 150,
+            "paragraph": 27
+          },
+          {
+            "cardNumber": 151,
+            "paragraph": 27
+          }
+        ],
+        "gapsInObservedSequence": [
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "note": "Указаны только карточки, которые удалось различить в доступных фрагментах. Наличие номера в списке не означает, что полный текст задания перенесён. Номера 136–142 в текущем просмотренном фрагменте не встретились и не заполнялись предположительно."
+      },
+      "confirmedCardCount": 19
     },
-    "completionNote": "Оглавление и 11 крупных разделов индексированы. Дополнительно подтверждены пять карточек (§1.7, §1.8, §2.11, §2.12, §2.13) с заголовками и тематическими связями, но без печатных страниц. Поштучная инвентаризация всего пособия не завершена."
+    "completionNote": "Оглавление и 11 крупных разделов индексированы. На текущем этапе зарегистрированы 19 наблюдаемых карточек: №7, 8, 11–13, 131–135 и 143–151. Для №134–135 подтверждены §27 и печатная страница 68; для остальных часть страниц/параграфов остаётся открытой. Полный реестр карточек не завершён, тексты условий не копировались."
   },
   "structure": {
     "contentsSource": "Оглавление цифровой копии Sheba; библиографический объём 208 страниц подтверждён библиотечной записью.",
