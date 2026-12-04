@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-05",
+  "programmes": [
+    {
+      "id": "ru-rf",
+      "type": "single",
+      "country": "Российская Федерация",
+      "title": "Русский язык и литература — Российская Федерация",
+      "gradeRange": [
+        1,
+        11
+      ],
+      "availability": "repository_content_present_review_required",
+      "contentPath": "content/curriculum/grade-XX.json",
+      "notes": [
+        "В репозитории есть планы 1–11 классов.",
+        "Файлы 1–9 указывают на федеральные рабочие программы РФ 2025 года; у файлов 10–11 отсутствует прямая нормативная ссылка.",
+        "Полнота соответствия всей программы не подтверждена автоматическим наличием файлов."
+      ]
+    },
+    {
+      "id": "md-ru",
+      "type": "group",
+      "country": "Республика Молдова",
+      "title": "Русский язык — Республика Молдова",
+      "availability": "tracks_identified_content_not_ingested",
+      "notes": [
+        "Необходимо различать русский язык и литературу в учреждениях с русским языком обучения и русский язык как предмет в учреждениях с румынским языком обучения.",
+        "Эти подпрограммы имеют разный предметный статус, целевые языковые уровни и нормативные основания; их нельзя смешивать."
+      ],
+      "officialCurriculumDirectoryUrl": "https://www.mec.gov.md/ro/content/curriculumul-national",
+      "tracks": [
+        {
+          "id": "md-ru-native",
+          "title": "Русский язык и литература — учреждения с русским языком обучения",
+          "subject": "Русский язык и литература",
+          "schoolInstructionLanguage": "Russian",
+          "gradeRange": [
+            1,
+            12
+          ],
+          "contentStatus": "reference_found_not_ingested",
+          "approvalStatus": "2026_project_published_approval_not_confirmed",
+          "primarySource": {
+            "title": "Proiect Curriculum la disciplina Limba și literatura rusă — învățământ primar (I–IV), gimnazial (V–IX), liceal (X–XII)",
+            "publisher": "Министерство образования и исследований Республики Молдова",
+            "edition": "Chișinău, 2026",
+            "documentType": "curriculum_project",
+            "url": "https://mec.gov.md/sites/default/files/proiect_limba_si_literatura_rusa_scoala_cu_instruire_in_limba_rusacomponenta_invariabila_.pdf"
+          },
+          "consultationPageUrl": "https://mec.gov.md/ro/content/consultare-curriculum",
+          "predecessorReference": {
+            "title": "Русский язык и литература. Национальный куррикулум для лицейского звена, классы X–XII",
+            "edition": "Curriculum disciplinar aprobat prin Ordinul MEC nr. 906 din 17.07.2019; ediția publicată în 2020",
+            "gradeRange": [
+              10,
+              12
+            ],
+            "documentType": "previous_approved_edition",
+            "url": "https://www.mec.gov.md/sites/default/files/limba_si_litera_rusa_liceu.pdf"
+          },
+          "notes": [
+            "Проект 2026 года охватывает классы I–XII и содержит отдельные разделы для начального, гимназического и лицейского уровней.",
+            "На титульной странице PDF стоит отметка «PROIECT». В перечне 35 куррикулумов, объявленных CNC утверждёнными 4 декабря 2026 года, эта дисциплина явно не названа; окончательный статус проекта не следует считать подтверждённым.",
+            "Предыдущий утверждённый документ для X–XII классов хранится только как предыдущая редакция и не заменяет проверку проекта 2026 года."
+          ]
+        },
+        {
+          "id": "md-ru-national",
+          "title": "Русский язык — учреждения с румынским языком обучения",
+          "subject": "Русский язык",
+          "schoolInstructionLanguage": "Romanian",
+          "gradeRange": [
+            5,
+            9
+          ],
+          "contentStatus": "reference_found_not_ingested",
+          "approvalStatus": "cnc_approved_2026-12-04_final_signed_edition_to_be_verified",
+          "primarySource": {
+            "title": "Proiect Curriculum la disciplina Limba rusă în instituțiile de învățământ cu instruire în limba română — nivel gimnazial, clasele V–IX",
+            "publisher": "Министерство образования и исследований Республики Молдова",
+            "edition": "Chișinău, 2026",
+            "documentType": "curriculum_project_copy_linked_from_official_consultation_page",
+            "url": "https://mec.gov.md/sites/default/files/proiect_limba_rusa_scoala_nationalacomponenta_invariabila_.pdf"
+          },
+          "approvalEvidence": {
+            "title": "CNC approved 35 school curricula; Russian language at gymnasium level in institutions with instruction in Romanian is item 5",
+            "date": "2026-12-04",
+            "url": "https://edu.gov.md/ro/content/consiliul-national-pentru-curriculum-aprobat-35-de-curricula-la-disciplinele-scolare-alte-30"
+          },
+          "consultationPageUrl": "https://mec.gov.md/ro/content/consultare-curriculum",
+          "notes": [
+            "Официальная публикация MEC от 4 декабря 2026 года указывает, что CNC утвердил куррикулум по русскому языку на гимназическом уровне для учреждений с румынским языком обучения.",
+            "Связанный PDF всё ещё имеет название проекта; финальный подписанный экземпляр и номер приказа необходимо подтвердить до статуса готового к нормативному использованию.",
+            "Программа предназначена для изучения русского как отдельного предмета в V–IX классах и не взаимозаменяема с русским языком и литературой в русскоязычных школах."
+          ]
+        }
+      ]
+    }
+  ]
+}
