@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "recordType": "curriculum-source-map",
+  "id": "source-map-1991-ladyzhenskaya-speech-development-shared-methodology",
+  "source": {
+    "id": "boguslavskaya-kapinos-kupalova-kupina-ladyzhenskaya-et-al-speech-development-method-1991",
+    "title": "Методика развития речи на уроках русского языка",
+    "authors": [
+      "Н. Е. Богуславская",
+      "В. И. Капинос",
+      "А. Ю. Купалова",
+      "Н. А. Купина",
+      "Т. А. Ладыженская",
+      "М. Ф. Скорнякова",
+      "Т. И. Тамбовкина"
+    ],
+    "editor": "Т. А. Ладыженская",
+    "publicationYear": 1991,
+    "sourceIndexPath": "content/materials/source-1991-methodika-razvitiya-rechi-teacher-guide.json"
+  },
+  "targetCurricula": [
+    "content/curriculum/sources.json"
+  ],
+  "targetModernGrades": [],
+  "mappingPolicy": [
+    "Книга классифицируется как общая методическая литература для учителя русского языка, а не как готовый банк ученических упражнений.",
+    "Внутренние разделы связаны с единицами школьного курса (фонетика, словообразование, лексика, морфология, синтаксис, текст), но точная адресация отдельных приёмов по классам не установлена.",
+    "Использовать её как источник педагогических принципов и типологий упражнений; любое самостоятельное упражнение SLOVO создавать и маркировать отдельно от авторского примера.",
+    "До проверки конкретного тематического плана не включать книгу как непосредственный источник карточек в ученические кабинеты."
+  ],
+  "mappings": [],
+  "routingStatus": "shared-cross-grade-teacher-methodology-no-student-grade-assignment",
+  "methodologyDirections": [
+    {
+      "key": "phonetics",
+      "section": "Работа над звуковой стороной речи",
+      "author": "Н. Е. Богуславская",
+      "pageStart": 63,
+      "gradeRouting": "cross-grade; exact grade allocation not established"
+    },
+    {
+      "key": "word-formation",
+      "section": "Работа над значащими частями слова",
+      "author": "М. Ф. Скорнякова",
+      "pageStart": null,
+      "gradeRouting": "cross-grade; use with grade-specific morphemic curriculum"
+    },
+    {
+      "key": "vocabulary",
+      "section": "Работа над словом",
+      "author": "Н. А. Купина",
+      "pageStart": 110,
+      "gradeRouting": "especially useful for lexical work introduced in grades 5–6 and continued later; teacher reference only"
+    },
+    {
+      "key": "morphology",
+      "section": "Работа над грамматической формой слова",
+      "author": "М. Ф. Скорнякова",
+      "pageStart": 141,
+      "gradeRouting": "cross-grade; adapt to grade-specific morphology"
+    },
+    {
+      "key": "syntax",
+      "section": "Работа над синтаксическими средствами языка",
+      "author": "А. Ю. Купалова",
+      "pageStart": 157,
+      "gradeRouting": "cross-grade; adapt to grade-specific syntax"
+    },
+    {
+      "key": "culture-style",
+      "section": "Культура речи и стилистика",
+      "author": "В. И. Капинос",
+      "pageStart": 38,
+      "gradeRouting": "cross-grade teacher methodology"
+    },
+    {
+      "key": "connected-speech",
+      "section": "Связная речь",
+      "author": "Т. А. Ладыженская",
+      "pageStart": 192,
+      "gradeRouting": "cross-grade teacher methodology"
+    }
+  ],
+  "gaps": [
+    "Не установлены точные границы всех глав и страницы раздела Тамбовкиной и раздела о значащих частях слова.",
+    "Не выполнено отдельное сопоставление каждого методического приёма с темами учебных планов 1–11 классов.",
+    "Не составлен каталог всех типов и примеров упражнений; книга не содержит единого списка карточек с общим количеством.",
+    "Права на массовое воспроизведение полного текста, упражнений и примеров не подтверждены."
+  ],
+  "nextAudit": "При следующем методическом проходе сопоставить по одному разделу с учебными планами SLOVO: фонетика/орфоэпия; словообразование; лексика; морфологические формы; синтаксис; культура речи и стилистика; связная речь. В ученические источники переносить только конкретно проверенные и возрастно соотнесённые материалы, отделяя адаптацию от авторского текста."
+}
