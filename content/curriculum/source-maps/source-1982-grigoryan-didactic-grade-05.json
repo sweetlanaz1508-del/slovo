@@ -998,6 +998,134 @@
       "cardTitle": "Написание не с именами существительными",
       "sourcePages": null,
       "note": "Карточка закрепляет слитное и раздельное написание НЕ с существительными."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NOUN-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 155,
+      "textbookParagraph": 28,
+      "cardTitle": "Правильное образование форм косвенных падежей разносклоняемых существительных",
+      "sourcePages": null,
+      "note": "Исторически карточка пособия 5 класса; по современной последовательности SLOVO направляется в расширенный блок 6 класса."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NOUN-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 156,
+      "textbookParagraph": 28,
+      "cardTitle": "Правильное образование форм косвенных падежей разносклоняемых существительных",
+      "sourcePages": null,
+      "note": "Продолжение темы разносклоняемых существительных; современная маршрутизация — 6 класс."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NOUN-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 161,
+      "textbookParagraph": 30,
+      "cardTitle": "Употребление несклоняемых собственных существительных в косвенных падежах",
+      "sourcePages": null,
+      "note": "Карточка по употреблению несклоняемых фамилий/имён в косвенных падежах."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NOUN-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 162,
+      "textbookParagraph": 30,
+      "cardTitle": "Определение падежа несклоняемых существительных",
+      "sourcePages": null,
+      "note": "Карточка на определение падежа несклоняемых существительных в предложениях."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NOUN-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 163,
+      "textbookParagraph": 30,
+      "cardTitle": "Определение падежа несклоняемых существительных",
+      "sourcePages": null,
+      "note": "Продолжение практики определения падежа несклоняемых существительных."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NOUN-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 165,
+      "textbookParagraph": 31,
+      "cardTitle": "Согласование прилагательного и глагола прошедшего времени с несклоняемыми существительными",
+      "sourcePages": null,
+      "note": "Карточка на согласование по роду с несклоняемыми существительными."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NOUN-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 167,
+      "textbookParagraph": 31,
+      "cardTitle": "Трудности определения рода сложносокращённых слов",
+      "sourcePages": null,
+      "note": "Карточка расширенного уровня о грамматическом роде аббревиатур и сложносокращённых слов."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 201,
+      "textbookParagraph": null,
+      "cardTitle": "Выбор безударной гласной в падежных окончаниях имён существительных",
+      "sourcePages": null,
+      "note": "Карточка на орфографию падежных окончаний существительных; номер параграфа и печатная страница не видны в доступном фрагменте."
     }
   ],
   "historicalToModernRouting": [
@@ -1027,11 +1155,11 @@
     "Для глав на страницах 123–187 требуется детальная маршрутизация карточек по современным классам и микронавыкам.",
     "Не установлено общее число карточек и полный диапазон их внутренних идентификаторов.",
     "Права на массовое воспроизведение условий карточек не подтверждены; дословные тексты не размещаются.",
-    "Карточки №136–142 не извлечены в текущем проходе; их содержание не восстанавливать по соседним номерам.",
-    "Для карточек №69 обозначение параграфа повреждено OCR; не присваивать окончательный textbookParagraph до сверки изображения."
+    "Для карточек №69 обозначение параграфа повреждено OCR; не присваивать окончательный textbookParagraph до сверки изображения.",
+    "Полная нумерация всех карточек пособия не сверена: номера, не встретившиеся в доступных OCR-фрагментах, не считаются доказанно отсутствующими."
   ],
   "exerciseAudit": {
-    "status": "43-observed-card-headings-indexed-full-card-inventory-pending",
+    "status": "51-observed-card-headings-indexed-full-card-inventory-pending",
     "observedCardNumbers": [
       1,
       2,
@@ -1068,6 +1196,13 @@
       149,
       150,
       151,
+      155,
+      156,
+      161,
+      162,
+      163,
+      165,
+      167,
       185,
       186,
       187,
@@ -1077,7 +1212,8 @@
       191,
       192,
       193,
-      194
+      194,
+      201
     ],
     "confirmedPrintedPages": [
       {
@@ -1098,7 +1234,7 @@
       141,
       142
     ],
-    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194."
+    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194. Дополнительно индексированы карточки №155–156, №161–163, №165, №167 и №201. Карточки по продвинутой морфологии существительного направлены в 6 класс."
   },
   "nextAudit": "Постранично пройти карточки с первой главы, записать подтверждённый ID карточки и печатную страницу, затем распределить их по темам/умениям. Начать с «О русском языке» и повторения IV класса."
 }
