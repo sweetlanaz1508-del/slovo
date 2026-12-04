@@ -1126,6 +1126,247 @@
       "cardTitle": "Выбор безударной гласной в падежных окончаниях имён существительных",
       "sourcePages": null,
       "note": "Карточка на орфографию падежных окончаний существительных; номер параграфа и печатная страница не видны в доступном фрагменте."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPHO-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 137,
+      "textbookParagraph": 27,
+      "paragraphCandidate": null,
+      "cardTitle": "Сопоставление словоизменения существительного, прилагательного и глагола",
+      "sourcePages": null,
+      "note": "Интегративная карточка на сравнение склонения имён и спряжения глаголов."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPHO-01",
+        "RU5-SYN-05",
+        "RU5-SYN-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 138,
+      "textbookParagraph": 27,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение синтаксической роли самостоятельных частей речи",
+      "sourcePages": null,
+      "note": "Карточка просит составить предложения и определить синтаксические функции существительных, прилагательных и глаголов."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NOUN-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 139,
+      "textbookParagraph": 27,
+      "paragraphCandidate": null,
+      "cardTitle": "Выделение общего признака имён",
+      "sourcePages": null,
+      "note": "Карточка затрагивает род несклоняемых имён и сопоставление грамматических признаков."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-ADJ-04"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 212,
+      "textbookParagraph": 40,
+      "paragraphCandidate": null,
+      "cardTitle": "Написание безударных гласных в окончаниях имён прилагательных",
+      "sourcePages": null,
+      "note": "Карточка на согласование прилагательных с существительными и выбор окончаний."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-ADJ-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 213,
+      "textbookParagraph": 40,
+      "paragraphCandidate": null,
+      "cardTitle": "Выбор о и е после шипящих и ц в окончаниях прилагательных",
+      "sourcePages": null,
+      "note": "Карточка по выбору гласных после шипящих и ц в окончаниях прилагательных."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-ADJ-01",
+        "RU5-ADJ-04"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 214,
+      "textbookParagraph": 40,
+      "paragraphCandidate": null,
+      "cardTitle": "Написание кратких прилагательных с основой на шипящую",
+      "sourcePages": null,
+      "note": "Карточка по орфографическим особенностям кратких прилагательных."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-ADJ-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 216,
+      "textbookParagraph": 41,
+      "paragraphCandidate": null,
+      "cardTitle": "Нормативное образование сравнительной степени прилагательных",
+      "sourcePages": null,
+      "note": "Карточка повышенного уровня по литературной норме сравнительной степени."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-ADJ-02"
+      ],
+      "alignment": "card-heading-indexed-paragraph-provisional",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 218,
+      "textbookParagraph": null,
+      "paragraphCandidate": 41,
+      "cardTitle": "Соблюдение норм при образовании сравнительной степени прилагательных",
+      "sourcePages": null,
+      "note": "OCR-помета параграфа повреждена; вероятная связь с §41 сохранена как кандидат."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-ADJ-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 225,
+      "textbookParagraph": 42,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание качественных прилагательных",
+      "sourcePages": null,
+      "note": "Карточка на распознавание качественных прилагательных и способов выражения степени признака."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-ADJ-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 226,
+      "textbookParagraph": 42,
+      "paragraphCandidate": null,
+      "cardTitle": "Обозначение разной степени проявления признака",
+      "sourcePages": null,
+      "note": "Карточка на средства выражения интенсивности признака."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-ADJ-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 234,
+      "textbookParagraph": 44,
+      "paragraphCandidate": null,
+      "cardTitle": "Разграничение притяжательных прилагательных",
+      "sourcePages": null,
+      "note": "Карточка на распознавание притяжательных прилагательных в тексте."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-ADJ-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "modern-curriculum-grade-6",
+      "cardNumber": 237,
+      "textbookParagraph": 45,
+      "paragraphCandidate": null,
+      "cardTitle": "Соблюдение последовательности морфологического разбора прилагательных",
+      "sourcePages": null,
+      "note": "Карточка на полный морфологический разбор прилагательных по алгоритму."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-ADJ-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 245,
+      "textbookParagraph": 47,
+      "paragraphCandidate": null,
+      "cardTitle": "Применение правила написания не с прилагательными",
+      "sourcePages": null,
+      "note": "Карточка закрепляет слитное и раздельное написание НЕ с прилагательными."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-ADJ-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "adjective",
+      "sourceGroupTitle": "Имя прилагательное",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 272,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Выяснение роли прилагательных в художественной литературе",
+      "sourcePages": null,
+      "note": "Карточка направляет внимание на смысловую и изобразительную роль прилагательных в художественном тексте."
     }
   ],
   "historicalToModernRouting": [
@@ -1156,10 +1397,11 @@
     "Не установлено общее число карточек и полный диапазон их внутренних идентификаторов.",
     "Права на массовое воспроизведение условий карточек не подтверждены; дословные тексты не размещаются.",
     "Для карточек №69 обозначение параграфа повреждено OCR; не присваивать окончательный textbookParagraph до сверки изображения.",
-    "Полная нумерация всех карточек пособия не сверена: номера, не встретившиеся в доступных OCR-фрагментах, не считаются доказанно отсутствующими."
+    "Полная нумерация всех карточек пособия не сверена: номера, не встретившиеся в доступных OCR-фрагментах, не считаются доказанно отсутствующими.",
+    "Для карточки №218 номер параграфа повреждён OCR; §41 сохранён только как кандидат."
   ],
   "exerciseAudit": {
-    "status": "51-observed-card-headings-indexed-full-card-inventory-pending",
+    "status": "65-observed-card-headings-indexed-full-card-inventory-pending",
     "observedCardNumbers": [
       1,
       2,
@@ -1187,6 +1429,9 @@
       133,
       134,
       135,
+      137,
+      138,
+      139,
       143,
       144,
       145,
@@ -1213,7 +1458,18 @@
       192,
       193,
       194,
-      201
+      201,
+      212,
+      213,
+      214,
+      216,
+      218,
+      225,
+      226,
+      234,
+      237,
+      245,
+      272
     ],
     "confirmedPrintedPages": [
       {
@@ -1234,7 +1490,7 @@
       141,
       142
     ],
-    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194. Дополнительно индексированы карточки №155–156, №161–163, №165, №167 и №201. Карточки по продвинутой морфологии существительного направлены в 6 класс."
+    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194. Дополнительно индексированы карточки №155–156, №161–163, №165, №167 и №201. Карточки по продвинутой морфологии существительного направлены в 6 класс. Дополнительно подтверждены карточки №137–139, №212–214, №216, №218 (OCR-параграф неуверен), №225–226, №234, №237, №245 и №272."
   },
   "nextAudit": "Постранично пройти карточки с первой главы, записать подтверждённый ID карточки и печатную страницу, затем распределить их по темам/умениям. Начать с «О русском языке» и повторения IV класса."
 }
