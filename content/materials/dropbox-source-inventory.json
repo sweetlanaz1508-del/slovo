@@ -7,9 +7,9 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 13,
-      "sourceMapFiles": 13,
-      "sourceMapEntries": 418,
+      "indexedBookSources": 14,
+      "sourceMapFiles": 14,
+      "sourceMapEntries": 423,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
       "exerciseLevelBreakdown": {
@@ -193,8 +193,11 @@
           ],
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1964_Кулибаба и др_Изложения в 5–8 классах.djvu",
           "bytes": 6828226,
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "sourceIndexStatus": "bibliography-and-method-classification-indexed-text-inventory-pending",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false,
+          "declaredTextCount": 158
         },
         {
           "year": 1983,
