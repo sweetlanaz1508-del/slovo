@@ -7,9 +7,9 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 19,
-      "sourceMapFiles": 19,
-      "sourceMapEntries": 436,
+      "indexedBookSources": 20,
+      "sourceMapFiles": 20,
+      "sourceMapEntries": 441,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
       "exerciseLevelBreakdown": {
@@ -183,8 +183,12 @@
           ],
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1952_Ушаков и др_Сборник упражнений по правописанию_4 класс.pdf",
           "bytes": 10871070,
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "sourceIndexStatus": "bibliography-and-toc-indexed-exercise-content-audit-pending",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false,
+          "knownExerciseTypes": 11,
+          "paginationNeedsReview": true
         },
         {
           "year": 1964,
