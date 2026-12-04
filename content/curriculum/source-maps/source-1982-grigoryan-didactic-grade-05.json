@@ -597,6 +597,81 @@
       "cardTitle": "Выбор букв е и и в безударных падежных окончаниях имён существительных",
       "sourcePages": null,
       "note": "Задание на определение числа, склонения и падежа существительных; печатная страница не установлена."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LANG-01",
+        "RU5-LEX-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "language",
+      "sourceGroupTitle": "О русском языке",
+      "cardNumber": 1,
+      "textbookParagraph": null,
+      "cardTitle": "Знакомство по словарям с лексическим запасом русского языка",
+      "sourcePages": null,
+      "note": "Вводная карточка по представлению лексического богатства русского языка через словари; точная страница не установлена."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LANG-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "language",
+      "sourceGroupTitle": "О русском языке",
+      "cardNumber": 2,
+      "textbookParagraph": null,
+      "cardTitle": "Знакомство с оценками русского языка в высказываниях писателей и поэтов",
+      "sourcePages": null,
+      "note": "Вводная карточка с высказываниями писателей и поэтов о русском языке; точная страница не установлена."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPH-05",
+        "RU5-MORPH-06",
+        "RU5-MORPH-08",
+        "RU5-MORPH-09"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "cardNumber": 9,
+      "textbookParagraph": 2,
+      "cardTitle": "Нахождение орфограмм в приставках и корнях слов",
+      "sourcePages": null,
+      "note": "В источнике указан параграф 2; карточка направлена на распознавание орфограмм в корне и приставке."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPH-05",
+        "RU5-MORPH-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "cardNumber": 10,
+      "textbookParagraph": 2,
+      "cardTitle": "Различение проверяемых и непроверяемых орфограмм в корнях слов",
+      "sourcePages": null,
+      "note": "Карточка отмечена как повышенной трудности; в источнике указан параграф 2."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-SYN-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "cardNumber": 14,
+      "textbookParagraph": 3,
+      "cardTitle": "Разграничение именных и глагольных словосочетаний",
+      "sourcePages": null,
+      "note": "В источнике указан параграф 3; задание классифицирует словосочетания по главному слову."
     }
   ],
   "historicalToModernRouting": [
@@ -629,13 +704,18 @@
     "Карточки №136–142 не извлечены в текущем проходе; их содержание не восстанавливать по соседним номерам."
   ],
   "exerciseAudit": {
-    "status": "19-observed-card-headings-indexed-full-card-inventory-pending",
+    "status": "24-observed-card-headings-indexed-full-card-inventory-pending",
     "observedCardNumbers": [
+      1,
+      2,
       7,
       8,
+      9,
+      10,
       11,
       12,
       13,
+      14,
       131,
       132,
       133,
@@ -670,7 +750,7 @@
       141,
       142
     ],
-    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты."
+    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно."
   },
   "nextAudit": "Постранично пройти карточки с первой главы, записать подтверждённый ID карточки и печатную страницу, затем распределить их по темам/умениям. Начать с «О русском языке» и повторения IV класса."
 }
