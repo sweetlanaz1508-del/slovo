@@ -228,7 +228,7 @@ test('каталог учебной программы РФ в московск�
   assert.equal(grade.data.curriculum.grade, 10);
   assert.equal(grade.data.programme.id, 'ru-rf');
   assert.equal(grade.data.metadata.region, 'moscow');
-  assert.match(grade.data.curriculum.normative.url, /2025_soo_frp_russkij-yazyk_10_11\\.pdf$/);
+  assert.ok(grade.data.curriculum.normative.url.endsWith('2025_soo_frp_russkij-yazyk_10_11.pdf'));
 
   const unsupportedProgramme = await call('/api/curriculum?programme=unknown');
   assert.equal(unsupportedProgramme.status, 400);
