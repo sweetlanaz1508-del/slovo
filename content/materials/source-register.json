@@ -731,11 +731,11 @@
       "onlineCopy": "https://files.sheba.spb.ru/shkola/ru5-didaktika-1982.htm",
       "sourceIndexPath": "content/materials/source-1982-grigoryan-didactic-grade-05.json",
       "sourceMapPath": "content/curriculum/source-maps/source-1982-grigoryan-didactic-grade-05.json",
-      "mappingCount": 34,
+      "mappingCount": 39,
       "rightsStatus": "unknown",
       "transferStatus": "structure-indexed-card-level-audit-pending",
       "exerciseAudit": {
-        "status": "19-observed-card-headings-indexed-full-inventory-pending",
+        "status": "24-observed-card-headings-indexed-full-inventory-pending",
         "observedCardIdentifiers": [
           {
             "id": "§ 1.7",
@@ -774,14 +774,19 @@
           }
         ],
         "cardCount": null,
-        "note": "Порядковый номер карточки и номер параграфа исходного учебника разделены. Сведения о 19 карточках подтверждены по цифровому тексту; полный перечень карточек и точная пагинация не завершены.",
-        "confirmedCardCount": 19,
+        "note": "Подтверждены 24 карточки по распознанному тексту. Для №9–10 указан параграф 2, для №14 — параграф 3; №134–135 связаны с §27 и печатной страницей 68. Остальные координаты уточняются; полный список неизвестен.",
+        "confirmedCardCount": 24,
         "observedCardNumbers": [
+          1,
+          2,
           7,
           8,
+          9,
+          10,
           11,
           12,
           13,
+          14,
           131,
           132,
           133,
