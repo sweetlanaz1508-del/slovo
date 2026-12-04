@@ -162,10 +162,13 @@ function gradeSummary(frame) {
   };
 }
 
-function availableGrades() {
+function availableGrades(programmeId = 'ru-rf') {
   return GRADES.flatMap((grade) => {
     const frame = readGradeFrame(grade);
-    return frame ? [gradeSummary(frame)] : [];
+    if (!frame) return [];
+    const isRussianFederalProgramme = /ФРП/i.test(frame.normative?.title || '');
+    if (programmeId === 'ru-rf' && !isRussianFederalProgramme) return [];
+    return [gradeSummary(frame)];
   });
 }
 
