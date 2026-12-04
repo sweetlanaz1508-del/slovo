@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "programmeId": "md-ru-national",
+  "country": "Republic of Moldova",
+  "schoolInstructionLanguage": "Romanian",
+  "subject": "Russian language",
+  "grade": 5,
+  "title": "Русский язык, V класс — русскоязычный предмет в учреждениях с румынским языком обучения",
+  "curriculumStatus": "source_index_imported_review_pending",
+  "studentReady": false,
+  "normativeStatus": "cnc_approved_2026-12-04_final_signed_edition_to_be_verified",
+  "source": {
+    "documentTitle": "Curriculum la disciplina Limba rusă în instituțiile de învățământ cu instruire în limba română — nivel gimnazial, clasele V–IX",
+    "publisher": "Ministerul Educației și Cercetării al Republicii Moldova",
+    "edition": "Chișinău, 2026",
+    "documentType": "project_pdf_linked_from_official_consultation_page",
+    "url": "https://mec.gov.md/sites/default/files/proiect_limba_rusa_scoala_nationalacomponenta_invariabila_.pdf",
+    "approvalEvidenceUrl": "https://edu.gov.md/ro/content/consiliul-national-pentru-curriculum-aprobat-35-de-curricula-la-disciplinele-scolare-alte-30",
+    "approvalEvidenceDate": "2026-12-04",
+    "pdfPageIndexRange": [
+      9,
+      16
+    ],
+    "sourceLineRange": [
+      267,
+      877
+    ],
+    "extractionDate": "2026-12-05",
+    "extractionMethod": "manual_structural_index_from_officially_linked_pdf_text",
+    "rightsStatus": "not_assessed",
+    "finalSignedEditionVerified": false
+  },
+  "competencyFramework": [
+    {
+      "id": "SC1",
+      "summary": "Понимать и интерпретировать устные, письменные и мультимодальные тексты."
+    },
+    {
+      "id": "SC2",
+      "summary": "Взаимодействовать и создавать устные, письменные и цифровые высказывания."
+    },
+    {
+      "id": "SC3",
+      "summary": "Применять знания о русском языке для уместного выбора языковых средств."
+    },
+    {
+      "id": "SC4",
+      "summary": "Критически анализировать информацию из печатных, цифровых и медийных источников."
+    },
+    {
+      "id": "SC5",
+      "summary": "Использовать русский язык для межкультурного взаимодействия и сотрудничества."
+    }
+  ],
+  "annualHours": 68,
+  "timeStructure": [
+    {
+      "id": "oral-course",
+      "title": "Устный вводный курс",
+      "hours": 5,
+      "unitNumbers": [
+        1
+      ],
+      "sourceLineRange": [
+        298,
+        360
+      ],
+      "pdfPageIndexRange": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "alphabetic-period",
+      "title": "Букварный период",
+      "hours": 25,
+      "unitNumbers": [
+        2,
+        3,
+        4
+      ],
+      "sourceLineRange": [
+        360,
+        543
+      ],
+      "pdfPageIndexRange": [
+        10,
+        12
+      ]
+    },
+    {
+      "id": "post-alphabetic-period",
+      "title": "Послебукварный период",
+      "hours": 38,
+      "unitNumbers": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sourceLineRange": [
+        543,
+        877
+      ],
+      "pdfPageIndexRange": [
+        12,
+        16
+      ]
+    }
+  ],
+  "units": [
+    {
+      "number": 1,
+      "title": "Повседневное общение",
+      "hours": 5,
+      "phase": "oral-course",
+      "focus": [
+        "знакомство",
+        "семья и школа",
+        "элементарный диалог",
+        "речевой этикет"
+      ],
+      "observedCompetencyCodes": [
+        "1.1",
+        "2.1",
+        "2.4",
+        "3.1",
+        "5.1",
+        "5.4"
+      ],
+      "competencyCodeExtraction": "observed_not_independently_reconciled",
+      "pdfPageIndexRange": [
+        9,
+        10
+      ],
+      "sourceLineRange": [
+        298,
+        360
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Семья, дом и близкие",
+      "hours": 12,
+      "phase": "alphabetic-period",
+      "focus": [
+        "семья",
+        "домашние обязанности",
+        "свободное время",
+        "чтение и письмо по буквам"
+      ],
+      "observedCompetencyCodes": [
+        "1.1",
+        "1.3",
+        "2.1",
+        "2.3",
+        "3.1",
+        "3.3",
+        "5.1"
+      ],
+      "competencyCodeExtraction": "observed_not_independently_reconciled",
+      "pdfPageIndexRange": [
+        10,
+        11
+      ],
+      "sourceLineRange": [
+        361,
+        414
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Школьная среда",
+      "hours": 7,
+      "phase": "alphabetic-period",
+      "focus": [
+        "школа и класс",
+        "учебная деятельность",
+        "вопросы и ответы",
+        "цифровые ресурсы"
+      ],
+      "observedCompetencyCodes": [
+        "1.1",
+        "1.3",
+        "2.1",
+        "2.2",
+        "3.1",
+        "3.2",
+        "3.3",
+        "4.2",
+        "4.4",
+        "5.1"
+      ],
+      "competencyCodeExtraction": "observed_not_independently_reconciled",
+      "pdfPageIndexRange": [
+        11,
+        12
+      ],
+      "sourceLineRange": [
+        414,
+        481
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Животные и окружающая природа",
+      "hours": 6,
+      "phase": "alphabetic-period",
+      "focus": [
+        "домашние и дикие животные",
+        "описание и сравнение",
+        "буквы и звукобуквенные соответствия",
+        "бережное отношение к природе"
+      ],
+      "observedCompetencyCodes": [
+        "1.1",
+        "1.3",
+        "2.1",
+        "2.3",
+        "3.1",
+        "3.2",
+        "5.1",
+        "5.4"
+      ],
+      "competencyCodeExtraction": "observed_not_independently_reconciled",
+      "pdfPageIndexRange": [
+        12,
+        12
+      ],
+      "sourceLineRange": [
+        481,
+        543
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Календарь, время и сезоны",
+      "hours": 10,
+      "phase": "post-alphabetic-period",
+      "focus": [
+        "время суток и календарь",
+        "дни недели и месяцы",
+        "сезонные изменения",
+        "даты и события"
+      ],
+      "observedCompetencyCodes": [
+        "1.1",
+        "1.2",
+        "4.1",
+        "4.2",
+        "5.1"
+      ],
+      "competencyCodeExtraction": "observed_not_independently_reconciled",
+      "pdfPageIndexRange": [
+        12,
+        13
+      ],
+      "sourceLineRange": [
+        544,
+        614
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Питание, покупки и одежда",
+      "hours": 6,
+      "phase": "post-alphabetic-period",
+      "focus": [
+        "продукты и здоровое питание",
+        "магазин и покупки",
+        "одежда и обувь",
+        "цена и количество"
+      ],
+      "observedCompetencyCodes": [
+        "1.1",
+        "1.3",
+        "2.1",
+        "2.4",
+        "3.1",
+        "4.3"
+      ],
+      "competencyCodeExtraction": "observed_not_independently_reconciled",
+      "pdfPageIndexRange": [
+        13,
+        14
+      ],
+      "sourceLineRange": [
+        614,
+        680
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Здоровье и безопасное поведение",
+      "hours": 5,
+      "phase": "post-alphabetic-period",
+      "focus": [
+        "самочувствие",
+        "гигиена и полезные привычки",
+        "безопасность",
+        "просьба о помощи"
+      ],
+      "observedCompetencyCodes": [
+        "1.2",
+        "2.1",
+        "3.1",
+        "4.3",
+        "5.1"
+      ],
+      "competencyCodeExtraction": "observed_not_independently_reconciled",
+      "pdfPageIndexRange": [
+        14,
+        15
+      ],
+      "sourceLineRange": [
+        680,
+        736
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Молдова и диалог культур",
+      "hours": 12,
+      "phase": "post-alphabetic-period",
+      "focus": [
+        "страна и родной край",
+        "культурное наследие",
+        "путешествия",
+        "межкультурное общение"
+      ],
+      "observedCompetencyCodes": [
+        "1.1",
+        "1.2",
+        "2.1",
+        "2.3",
+        "3.1",
+        "3.4",
+        "4.3",
+        "4.4"
+      ],
+      "competencyCodeExtraction": "observed_not_independently_reconciled",
+      "pdfPageIndexRange": [
+        15,
+        16
+      ],
+      "sourceLineRange": [
+        736,
+        808
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Сказки и воображение",
+      "hours": 5,
+      "phase": "post-alphabetic-period",
+      "focus": [
+        "молдавские и русские сказки",
+        "персонажи и поступки",
+        "культурные традиции",
+        "простое высказывание о прочитанном"
+      ],
+      "observedCompetencyCodes": [
+        "1.2",
+        "1.4",
+        "2.2",
+        "2.3",
+        "3.1",
+        "4.1",
+        "4.3"
+      ],
+      "competencyCodeExtraction": "observed_not_independently_reconciled",
+      "pdfPageIndexRange": [
+        16,
+        16
+      ],
+      "sourceLineRange": [
+        808,
+        877
+      ]
+    }
+  ],
+  "expectedOutcomesAtEndOfGrade": [
+    "понимать простые тексты и сообщения в знакомых ситуациях;",
+    "определять тему, основную информацию и намерение короткого текста;",
+    "участвовать в элементарном диалоге с соблюдением речевого этикета;",
+    "создавать короткие высказывания с опорой на образец, план или визуальный материал;",
+    "применять изученный языковой материал в типичных ситуациях;",
+    "соблюдать базовые орфографические и графические нормы;",
+    "находить и использовать информацию из текстовых, визуальных и цифровых источников;",
+    "сотрудничать в парной и групповой работе;",
+    "проявлять интерес к русскому языку, чтению и культурному разнообразию."
+  ],
+  "extractionQuality": {
+    "structureImported": true,
+    "unitTitlesAndHoursChecked": true,
+    "periodHoursChecked": true,
+    "annualHoursCheck": "5 + 25 + 38 = 68",
+    "competencyCodeMappingComplete": false,
+    "unitDetailAndAssessmentDescriptorsImported": false,
+    "finalSignedNormativeCopyVerified": false,
+    "pedagogicalReview": "pending",
+    "rightsReview": "pending",
+    "notes": [
+      "Это индекс структуры и часов, а не полный перенос содержания учебной программы.",
+      "Коды компетенций указаны только как замеченные при первичной структурной сверке; полнота каждой связи ещё не подтверждена.",
+      "Детальные дескрипторы, упражнения и учебные тексты не импортированы.",
+      "Файл нельзя использовать как готовый материал для назначения ученику."
+    ]
+  }
+}
