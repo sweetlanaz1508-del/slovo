@@ -23,7 +23,8 @@
     "Идентификаторы карточек и отдельные задания не распределять по темам до постраничной инвентаризации.",
     "Исторические разделы «Имя числительное» и «Местоимение» маршрутизируются в современный 6 класс.",
     "Глава «Глагол» охватывает материал, который может требовать разделения между современными 5 и 6 классами; до аудита карточек не фиксировать окончательное распределение.",
-    "Повторительные разделы сохранять отдельно от нового тематического материала."
+    "Повторительные разделы сохранять отдельно от нового тематического материала.",
+    "Карточка идентифицируется своим порядковым номером; номер параграфа учебника хранится отдельно в поле textbookParagraph. Не использовать составные подписи вроде «§ 27. 134» как единый ID."
   ],
   "mappings": [
     {
@@ -341,26 +342,28 @@
         "RU5-MORPH-01",
         "RU5-MORPH-02"
       ],
-      "alignment": "partial-card-heading-confirmed",
+      "alignment": "card-heading-indexed",
       "sourceGroupKey": "language",
       "sourceGroupTitle": "О русском языке",
-      "cardId": "§ 1.7",
+      "cardNumber": 7,
+      "textbookParagraph": 1,
       "cardTitle": "Узнавание в тексте однокоренных слов",
       "sourcePages": null,
-      "note": "Карточка предлагает выделить однокоренные слова и формы одного слова; печатная страница не установлена. Идентификатор и заголовок подтверждены цифровым текстом; печатная страница не установлена."
+      "note": "Карточка предлагает выделить однокоренные слова и формы одного слова; печатная страница не установлена."
     },
     {
       "targetGrade": 5,
       "targetUnitCodes": [
         "RU5-MORPHO-01"
       ],
-      "alignment": "partial-card-heading-confirmed",
+      "alignment": "card-heading-indexed",
       "sourceGroupKey": "language",
       "sourceGroupTitle": "О русском языке",
-      "cardId": "§ 1.8",
+      "cardNumber": 8,
+      "textbookParagraph": 1,
       "cardTitle": "Разграничение самостоятельных и служебных частей речи",
       "sourcePages": null,
-      "note": "Карточка предлагает различить слова, называющие предмет/явление, и слова для связи; печатная страница не установлена. Идентификатор и заголовок подтверждены цифровым текстом; печатная страница не установлена."
+      "note": "Карточка предлагает различить слова, называющие предмет/явление, и слова для связи; печатная страница не установлена."
     },
     {
       "targetGrade": 5,
@@ -368,39 +371,232 @@
         "RU5-MORPH-05",
         "RU5-MORPH-06"
       ],
-      "alignment": "partial-card-heading-confirmed",
+      "alignment": "card-heading-indexed",
       "sourceGroupKey": "grade-4-review",
       "sourceGroupTitle": "Повторение изученного в IV классе",
-      "cardId": "§ 2.11",
+      "cardNumber": 11,
+      "textbookParagraph": 2,
       "cardTitle": "Определение орфограмм в корнях слов",
       "sourcePages": null,
-      "note": "Карточка содержит текст с пропусками и работу с корневыми орфограммами; печатная страница не установлена. Идентификатор и заголовок подтверждены цифровым текстом; печатная страница не установлена."
+      "note": "Карточка содержит текст с пропусками и работу с корневыми орфограммами; печатная страница не установлена."
     },
     {
       "targetGrade": 5,
       "targetUnitCodes": [
         "RU5-MORPH-07"
       ],
-      "alignment": "partial-card-heading-confirmed",
+      "alignment": "card-heading-indexed",
       "sourceGroupKey": "grade-4-review",
       "sourceGroupTitle": "Повторение изученного в IV классе",
-      "cardId": "§ 2.12",
+      "cardNumber": 12,
+      "textbookParagraph": 2,
       "cardTitle": "Выбор ё, о, е после шипящих и ц",
       "sourcePages": null,
-      "note": "Карточка посвящена выбору гласных после шипящих и ц; печатная страница не установлена. Идентификатор и заголовок подтверждены цифровым текстом; печатная страница не установлена."
+      "note": "Карточка посвящена выбору гласных после шипящих и ц; печатная страница не установлена."
     },
     {
       "targetGrade": 5,
       "targetUnitCodes": [
         "RU5-MORPH-07"
       ],
-      "alignment": "partial-card-heading-confirmed",
+      "alignment": "card-heading-indexed",
       "sourceGroupKey": "grade-4-review",
       "sourceGroupTitle": "Повторение изученного в IV классе",
-      "cardId": "§ 2.13",
+      "cardNumber": 13,
+      "textbookParagraph": 2,
       "cardTitle": "Выбор и — ы после ц в корне",
       "sourcePages": null,
-      "note": "Карточка посвящена выбору и/ы после ц в корне; печатная страница не установлена. Идентификатор и заголовок подтверждены цифровым текстом; печатная страница не установлена."
+      "note": "Карточка посвящена выбору и/ы после ц в корне; печатная страница не установлена."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-PHON-06",
+        "RU5-MORPH-09"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "word-formation-orthography",
+      "sourceGroupTitle": "Словообразование и орфография",
+      "cardNumber": 131,
+      "textbookParagraph": null,
+      "cardTitle": "Определение видов орфограмм",
+      "sourcePages": null,
+      "note": "Порядковый номер и назначение карточки видны; параграф учебника и печатная страница в извлечённом фрагменте не подтверждены."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-TEXT-01",
+        "RU5-TEXT-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "word-formation-orthography",
+      "sourceGroupTitle": "Словообразование и орфография",
+      "cardNumber": 132,
+      "textbookParagraph": null,
+      "cardTitle": "Нахождение элементов описания помещения в тексте",
+      "sourcePages": null,
+      "note": "Карточка связана с анализом элементов описания помещения; точный параграф и страница не установлены."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-TEXT-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "word-formation-orthography",
+      "sourceGroupTitle": "Словообразование и орфография",
+      "cardNumber": 133,
+      "textbookParagraph": null,
+      "cardTitle": "Составление сложного плана",
+      "sourcePages": null,
+      "note": "Карточка по планированию текста; точный параграф и страница не установлены."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-MORPHO-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 134,
+      "textbookParagraph": 27,
+      "cardTitle": "Разграничение самостоятельных и служебных частей речи",
+      "sourcePages": [
+        68,
+        68
+      ],
+      "note": "В источнике явно указан §27 и печатная страница 68."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-MORPHO-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 135,
+      "textbookParagraph": 27,
+      "cardTitle": "Разграничение самостоятельных и служебных частей речи",
+      "sourcePages": [
+        68,
+        68
+      ],
+      "note": "Продолжение карточек по разграничению частей речи; в извлечённом тексте указано §27, страница 68."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-MORPHO-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 143,
+      "textbookParagraph": 27,
+      "cardTitle": "Определение особенностей изменения различных частей речи",
+      "sourcePages": null,
+      "note": "Упражнение использует таблицы изменения частей речи; точная печатная страница не выделена в доступном фрагменте."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-MORPHO-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 144,
+      "textbookParagraph": 27,
+      "cardTitle": "Классификация самостоятельных частей речи",
+      "sourcePages": null,
+      "note": "Карточка классифицирует самостоятельные части речи; печатная страница не установлена."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-NOUN-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 145,
+      "textbookParagraph": 27,
+      "cardTitle": "Написание существительных собственных и собственных наименований",
+      "sourcePages": null,
+      "note": "Задание на выделение собственных имён и наименований в тексте; печатная страница не установлена."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-NOUN-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 146,
+      "textbookParagraph": 27,
+      "cardTitle": "Написание имён собственных и собственных наименований",
+      "sourcePages": null,
+      "note": "Задание с ответами на вопросы с употреблением собственных имён; печатная страница не установлена."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-NOUN-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 147,
+      "textbookParagraph": 27,
+      "cardTitle": "Написание имён собственных и собственных наименований",
+      "sourcePages": null,
+      "note": "Письменные ответы с собственными именами и наименованиями; печатная страница не установлена."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-NOUN-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 148,
+      "textbookParagraph": 27,
+      "cardTitle": "Употребление большой буквы в именах собственных и собственных наименованиях",
+      "sourcePages": null,
+      "note": "Составление диалога с употреблением собственных имён и наименований; печатная страница не установлена."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-NOUN-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 149,
+      "textbookParagraph": 27,
+      "cardTitle": "Выбор букв е и и в безударных падежных окончаниях имён существительных",
+      "sourcePages": null,
+      "note": "Карточка по выбору е/и в безударных падежных окончаниях существительных; печатная страница не установлена."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-NOUN-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 150,
+      "textbookParagraph": 27,
+      "cardTitle": "Выбор букв е и и в безударных падежных окончаниях имён существительных",
+      "sourcePages": null,
+      "note": "Продолжение тренировки падежных окончаний существительных; печатная страница не установлена."
+    },
+    {
+      "targetUnitCodes": [
+        "RU5-NOUN-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 151,
+      "textbookParagraph": 27,
+      "cardTitle": "Выбор букв е и и в безударных падежных окончаниях имён существительных",
+      "sourcePages": null,
+      "note": "Задание на определение числа, склонения и падежа существительных; печатная страница не установлена."
     }
   ],
   "historicalToModernRouting": [
@@ -429,19 +625,52 @@
     "Не выполнена индивидуальная инвентаризация карточек-упражнений.",
     "Для глав на страницах 123–187 требуется детальная маршрутизация карточек по современным классам и микронавыкам.",
     "Не установлено общее число карточек и полный диапазон их внутренних идентификаторов.",
-    "Права на массовое воспроизведение условий карточек не подтверждены; дословные тексты не размещаются."
+    "Права на массовое воспроизведение условий карточек не подтверждены; дословные тексты не размещаются.",
+    "Карточки №136–142 не извлечены в текущем проходе; их содержание не восстанавливать по соседним номерам."
   ],
   "exerciseAudit": {
-    "status": "five-card-headings-mapped",
-    "cardIdentifiers": [
-      "§ 1.7",
-      "§ 1.8",
-      "§ 2.11",
-      "§ 2.12",
-      "§ 2.13"
+    "status": "19-observed-card-headings-indexed-full-card-inventory-pending",
+    "observedCardNumbers": [
+      7,
+      8,
+      11,
+      12,
+      13,
+      131,
+      132,
+      133,
+      134,
+      135,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151
     ],
-    "printedPagesNotEstablished": true,
-    "remainingCardInventory": "not-complete"
+    "confirmedPrintedPages": [
+      {
+        "cardNumber": 134,
+        "printedPage": 68
+      },
+      {
+        "cardNumber": 135,
+        "printedPage": 68
+      }
+    ],
+    "unobservedBetweenObservedRanges": [
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты."
   },
   "nextAudit": "Постранично пройти карточки с первой главы, записать подтверждённый ID карточки и печатную страницу, затем распределить их по темам/умениям. Начать с «О русском языке» и повторения IV класса."
 }
