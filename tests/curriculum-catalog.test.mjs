@@ -17,7 +17,7 @@ test('каталог разделяет программу РФ и две под
   assert.equal(rf.availability, 'repository_content_present_review_required');
 
   assert.ok(md);
-  assert.equal(md.availability, 'tracks_identified_content_not_ingested');
+  assert.equal(md.availability, 'tracks_identified_partial_structure_imported_not_student_ready');
   assert.deepEqual(md.availableGrades, []);
   assert.deepEqual(md.tracks.map((item) => item.id), ['md-ru-native', 'md-ru-national']);
 });
