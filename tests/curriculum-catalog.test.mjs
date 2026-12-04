@@ -51,6 +51,8 @@ test('списочная форма компетенций 7 класса сох
   assert.ok(Array.isArray(result.curriculum.topics[0].knowList));
   assert.ok(Array.isArray(result.curriculum.topics[0].canList));
   assert.ok(result.metadata.qualityWarnings.some((item) => item.code === 'TOPIC_EDITORIAL_REVIEW'));
+  assert.equal(result.curriculum.topics[17].canList.length, 4);
+  assert.equal(result.curriculum.topics[17].editorialReview.unclassifiedEntries.length, 21);
 });
 
 test('для 10 и 11 классов явно сообщается об отсутствии прямой ссылки на норматив', () => {
