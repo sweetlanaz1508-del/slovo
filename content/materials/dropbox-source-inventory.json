@@ -7,9 +7,9 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 12,
-      "sourceMapFiles": 12,
-      "sourceMapEntries": 409,
+      "indexedBookSources": 13,
+      "sourceMapFiles": 13,
+      "sourceMapEntries": 418,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
       "exerciseLevelBreakdown": {
@@ -157,8 +157,10 @@
           ],
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1977_Виноградова_Уроки русского языка_5 класс.pdf",
           "bytes": 24726165,
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "sourceIndexStatus": "bibliography-and-toc-indexed-exercise-locator-audit-pending",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false
         },
         {
           "year": 1976,
