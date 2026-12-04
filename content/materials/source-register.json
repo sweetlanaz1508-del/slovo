@@ -1318,6 +1318,43 @@
         "status": "not-yet-audited",
         "note": "Нужна инвентаризация всех текстов и грамматических заданий; классам SLOVO пока не сопоставлено."
       }
+    },
+    {
+      "id": "baranov-grigoryan-kulibaba-ladyzhenskaya-soloveichik-trostentsova-didactic-grade-4-1973",
+      "title": "Дидактический материал по русскому языку для IV класса",
+      "subtitle": "Орфография, пунктуация, развитие связной речи, стилистика и культура речи",
+      "authors": [
+        "М. Т. Баранов",
+        "Л. Т. Григорян",
+        "И. И. Кулибаба",
+        "Т. А. Ладыженская",
+        "М. С. Соловейчик",
+        "Л. А. Тростенцова"
+      ],
+      "year": 1973,
+      "gradeMin": 4,
+      "gradeMax": 4,
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "edition": "4-е, исправленное и дополненное",
+      "pageCount": 448,
+      "paginationNote": "Каталожные и библиографические записи дают 448 страниц; распознанное оглавление цифровой копии перечисляет начало последних подразделов на страницах 451–465. До сверки титульного и последних листов конкретного экземпляра каталожный объём и номера оглавления хранятся отдельно.",
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1973_Баранов и др_Дидактический материал по русскому языку_4 класс.djvu",
+      "sourceFileSizeBytes": 8180167,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/ru4-didaktik-1973.htm",
+      "alternativeCatalogue": "https://xn----btbbmabseang8ae5bdpw6e.xn--p1ai/kniga/sh-ru4-didaktik-1973/",
+      "sourceIndexPath": "content/materials/source-1973-baranov-didactic-grade-04.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1973-baranov-didactic-grade-04.json",
+      "mappingCount": 4,
+      "cardCount": 438,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-toc-and-card-range-indexed-full-card-content-not-copied",
+      "exerciseAudit": {
+        "status": "438-card-number-ranges-confirmed-individual-card-index-pending",
+        "cardCount": 438,
+        "note": "Подтверждены диапазоны №1–438; поимённая аннотация отдельных карточек не завершена."
+      }
     }
   ],
   "duplicates": [
@@ -1374,7 +1411,7 @@
     "curriculaLinked": [
       {
         "grade": 4,
-        "maps": 4
+        "maps": 5
       },
       {
         "grade": 5,
