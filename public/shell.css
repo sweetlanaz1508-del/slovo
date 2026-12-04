@@ -537,3 +537,11 @@ html[data-theme] #view h1:not(.sg-h){margin-bottom:10px}
 .ad-t th,.ad-t td{padding:8px 12px;text-align:right;border-bottom:1px solid rgba(120,130,160,.2)}.ad-t th:first-child,.ad-t td:first-child{text-align:left}
 .ad-t tfoot th{border-top:2px solid rgba(120,130,160,.4);border-bottom:0}
 @media (max-width:640px){.tb-adm{padding:6px 10px}}
+
+/* Загрузка материалов (админ) */
+.ad-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:12px}
+.ad-form label,.ad-l{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600}
+.ad-l{margin-top:10px}
+.ad-chk{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:13px}
+.ad-l textarea{resize:vertical;font-family:inherit}
+.ad-tl th,.ad-tl td{text-align:left}

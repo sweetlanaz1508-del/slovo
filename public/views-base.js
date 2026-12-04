@@ -23,10 +23,15 @@ const examDemo = (d, esc) => {
 const topicMaterials = (m, n, esc) => {
   const t = m && (m.topics || []).find((x) => x.n === n);
   if (!t) return '';
-  const tag = (v) => (v ? '<span class="small">· дословно из источника</span>' : '<span class="small bs-draft">· пересказ ИИ, не проверено</span>');
-  const rules = (t.rules || []).map((r) => `<div class="bs-rule"><h5>${esc(r.title)} ${tag(r.verbatim)}</h5><p>${esc(r.text)}</p>${r.example ? `<p class="small"><i>Примеры:</i> ${esc(r.example)}</p>` : ''}<p class="small">Источник: ${esc(r.src)}</p></div>`).join('');
-  const ex = (t.exercises || []).map((e, i) => `<details class="bs-unit"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small">${esc(e.level || '')}</span> ${tag(e.verbatim)}</summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details><p class="small">Источник: ${esc(e.src)}</p></details>`).join('');
+  const tag = (v, m) => (m ? '<span class="small">· загружено вручную</span>' : v ? '<span class="small">· дословно из источника</span>' : '<span class="small bs-draft">· пересказ ИИ, не проверено</span>');
+  const rules = (t.rules || []).map((r) => `<div class="bs-rule"><h5>${esc(r.title)} ${tag(r.verbatim, r.manual)}</h5><p>${esc(r.text)}</p>${r.example ? `<p class="small"><i>Примеры:</i> ${esc(r.example)}</p>` : ''}<p class="small">Источник: ${esc(r.src)}</p></div>`).join('');
+  const ex = (t.exercises || []).map((e, i) => `<details class="bs-unit"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small">${esc(e.level || '')}</span> ${tag(e.verbatim, e.manual)}</summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details><p class="small">Источник: ${esc(e.src)}</p></details>`).join('');
   return `${rules ? `<details class="bs-unit"><summary><b>Правила</b> <span class="small">${t.rules.length}</span></summary>${rules}</details>` : ''}${ex ? `<details class="bs-unit"><summary><b>Упражнения</b> <span class="small">${t.exercises.length}</span></summary>${ex}</details>` : ''}`;
+};
+const manualBlock = (m, esc) => {
+  const l = (m && m.manual) || [];
+  if (!l.length) return '';
+  return `<h2 class="bs-h">Загружено вручную</h2><p class="small">Материалы без привязки к теме.</p><div class="card">${l.map((e, i) => e.isRule ? `<div class="bs-rule"><h5>${esc(e.title)}</h5><p>${esc(e.text)}</p>${e.example ? `<p class="small"><i>Примеры:</i> ${esc(e.example)}</p>` : ''}<p class="small">Источник: ${esc(e.src)}</p></div>` : `<details class="bs-unit"><summary><b>${i + 1}. ${esc(e.kind)}</b></summary>${e.instr ? `<p>${esc(e.instr)}</p>` : ''}<ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><p class="small">Источник: ${esc(e.src)}</p></details>`).join('')}</div>`;
 };
 const olympBlock = (o, esc) => {
   if (!o) return '';
@@ -153,7 +158,7 @@ export function createBaseView(ctx) {
       <p class="page-sub">Тем: ${d.topics.length}. Без часов и дат: темп и порядок определяет преподаватель.</p></div></div>
       <p class="small bs-note">Основа: ${esc(d.normative.title)}${d.normative.url ? ` · <a href="${esc(d.normative.url)}" target="_blank" rel="noopener">документ</a>` : ''}. Тексты тем перенесены из ваших документов без изменений.</p>
       ${d.boundary ? `<div class="card bs-boundary"><b>Граница класса.</b> ${esc(d.boundary)}</div>` : ''}
-      <div class="bs-topics">${topics}</div>${olympBlock(d.materials && d.materials.olympiad, esc)}
+      <div class="bs-topics">${topics}</div>${olympBlock(d.materials && d.materials.olympiad, esc)}${manualBlock(d.materials, esc)}
       ${(d.units || []).length ? `<h2 class="bs-h">Подробная карта · ${d.units.length} единиц</h2><p class="small">Единицы с содержанием и результатами из вашего документа. Раскройте блок, чтобы увидеть темы.</p>${[...new Set(d.units.map((u) => u.block))].map((b) => `<details class="card bs-unit"><summary><b>${esc(b || 'Без блока')}</b> <span class="small">${d.units.filter((u) => u.block === b).length}</span></summary>${d.units.filter((u) => u.block === b).map((u) => `<article><h4><code>${esc(u.code)}</code> ${esc(u.title)}</h4>${u.content.length ? `<h5>Содержание</h5>${list(u.content)}` : ''}${u.results.length ? `<h5>Результаты</h5>${list(u.results)}` : ''}${u.prereq ? `<p class="small"><b>Предпосылки:</b> ${esc(u.prereq)}</p>` : ''}</article>`).join('')}</details>`).join('')}` : ''}
       ${src ? `<h2 class="bs-h">Источники для наполнения (из плана класса)</h2><ul class="bs-src">${src}</ul>` : ''}
       ${(d.commonSources || []).length ? `<h2 class="bs-h">Общий список источников SLOVO для этого класса</h2>${d.commonSources.map((gr) => `<h3 class="bs-sh">${esc(gr.title)}</h3><ul class="bs-src">${gr.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}` : ''}</div>`;

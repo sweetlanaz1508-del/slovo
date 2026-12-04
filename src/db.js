@@ -593,6 +593,24 @@ function migrate(conn) {
       CREATE INDEX IF NOT EXISTS idx_submission_files_sub ON submission_files(submission_id);
     `)],
     ['0012_pay_link', () => { conn.exec("ALTER TABLE teachers ADD COLUMN pay_link TEXT NOT NULL DEFAULT ''"); conn.exec("ALTER TABLE teachers ADD COLUMN pay_qr TEXT NOT NULL DEFAULT ''"); }],
+    ['0015_base_items', () => conn.exec(`
+      CREATE TABLE IF NOT EXISTS base_items (
+        id TEXT PRIMARY KEY,
+        grade INTEGER NOT NULL,
+        topic INTEGER,
+        kind TEXT NOT NULL DEFAULT 'exercise',
+        title TEXT NOT NULL DEFAULT '',
+        instr TEXT NOT NULL DEFAULT '',
+        body TEXT NOT NULL DEFAULT '',
+        answers TEXT NOT NULL DEFAULT '',
+        example TEXT NOT NULL DEFAULT '',
+        src TEXT NOT NULL DEFAULT '',
+        published INTEGER NOT NULL DEFAULT 1,
+        created_at TEXT NOT NULL,
+        updated_at TEXT NOT NULL
+      );
+      CREATE INDEX IF NOT EXISTS idx_base_items_grade ON base_items(grade, topic);
+    `)],
   ];
 
   for (const [id, run] of migrations) {

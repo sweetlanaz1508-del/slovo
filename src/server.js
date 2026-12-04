@@ -67,6 +67,7 @@ import {
 } from './intellect.js';
 import { openDb } from './db.js';
 import { adminOverview } from './admin.js';
+import { listBaseItems, createBaseItem, createBaseItemsBulk, updateBaseItem, deleteBaseItem } from './baseItems.js';
 import { clearCookie, hasCode, isAuthorized, isLoopback, setCode, tryLogin } from './auth.js';
 import {
   backupFile,
@@ -189,6 +190,11 @@ api.post('/api/logout', (req, { res }) => {
 });
 
 api.get('/api/admin/overview', () => adminOverview());
+api.get('/api/admin/base-items', (req, { query }) => listBaseItems({ grade: query?.grade, topic: query?.topic }));
+api.post('/api/admin/base-items', (req, { body }) => createBaseItem(body ?? {}));
+api.post('/api/admin/base-items/bulk', (req, { body }) => createBaseItemsBulk(body ?? {}));
+api.put('/api/admin/base-items/:id', (req, { params, body }) => updateBaseItem(params.id, body ?? {}));
+api.delete('/api/admin/base-items/:id', (req, { params }) => deleteBaseItem(params.id));
 
 /* --- Сводка --- */
 api.get('/api/dashboard', () => dashboard());

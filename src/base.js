@@ -1,6 +1,7 @@
 // Учебная база: единый каталог материалов по семи разделам.
 // Ничего не дублируется: материалы библиотеки и проверенные фрагменты из «Методики» — это те же записи,
 // здесь они лишь собираются в разделы. Вымышленного содержимого нет: пока материалов нет, раздел пуст.
+import { manualForGrade } from './baseItems.js';
 import { getDb } from './db.js';
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -21,9 +22,26 @@ export function planDoc(grade) {
 }
 // Правила и упражнения класса (content/materials/grade-NN.json): у каждой записи указан источник и пометка «пересказ/черновик».
 export function materialsDoc(grade) {
-  const f = `${PLAN_DIR}../materials/grade-${String(Number(grade)).padStart(2, '0')}.json`;
-  if (!existsSync(f)) return null;
-  try { return JSON.parse(readFileSync(f, 'utf-8')); } catch { return null; }
+  const g = Number(grade);
+  const f = `${PLAN_DIR}../materials/grade-${String(g).padStart(2, '0')}.json`;
+  let d = null;
+  if (existsSync(f)) { try { d = JSON.parse(readFileSync(f, 'utf-8')); } catch { d = null; } }
+  let manual = [];
+  try { manual = manualForGrade(g); } catch { manual = []; }
+  if (!manual.length) return d;
+  d = d || { grade: g, status: 'Материалы загружены вручную', topics: [] };
+  d.topics = d.topics || [];
+  d.manual = [];
+  for (const m of manual) {
+    const lines = m.body.split('\n').map((x) => x.trim()).filter(Boolean);
+    const t = m.topic != null ? d.topics.find((x) => x.n === m.topic) : null;
+    const rec = m.kind === 'rule'
+      ? { title: m.title || 'Правило', text: m.body, example: m.example, src: m.src || 'загружено вручную', manual: true, verbatim: true }
+      : { kind: m.kindName + (m.title ? `: ${m.title}` : ''), level: '', instr: m.instr, items: m.kind === 'exercise' ? lines : [m.body], answers: m.answers ? m.answers.split('\n').map((x) => x.trim()).filter(Boolean) : [], src: m.src || 'загружено вручную', manual: true, verbatim: true };
+    if (!t) { d.manual.push({ ...rec, isRule: m.kind === 'rule' }); continue; }
+    if (m.kind === 'rule') (t.rules = t.rules || []).push(rec); else (t.exercises = t.exercises || []).push(rec);
+  }
+  return d;
 }
 // Нормативные сведения экзаменов: только то, что проверено по официальным документам ФИПИ (с адресами).
 export function examInfo(id) {

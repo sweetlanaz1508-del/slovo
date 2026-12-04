@@ -1,6 +1,6 @@
 // Администрирование: техническая сводка владельца. Только чтение; правки — в соответствующих разделах.
 export function createAdminView(ctx) {
-  const { api, esc, view, navigate } = ctx;
+  const { api, esc, view, navigate, toast } = ctx;
   const mb = (b) => (b == null ? '—' : b < 1048576 ? `${Math.round(b / 1024)} КБ` : b < 1073741824 ? `${(b / 1048576).toFixed(1)} МБ` : `${(b / 1073741824).toFixed(1)} ГБ`);
   const dur = (s) => (s < 90 ? `${s} с` : s < 5400 ? `${Math.round(s / 60)} мин` : s < 172800 ? `${Math.round(s / 3600)} ч` : `${Math.round(s / 86400)} дн`);
   const dt = (iso) => { if (!iso) return '—'; const d = new Date(iso); return Number.isNaN(+d) ? '—' : d.toLocaleString('ru-RU', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); };
@@ -19,7 +19,7 @@ export function createAdminView(ctx) {
     if (!d.access.codeSet) warn.push('Код доступа не задан.');
     view.innerHTML = `
       <div class="page-head"><div><h1 class="page-title">Администрирование</h1><p class="page-sub">Техническая часть платформы: состояние, данные, учебная база, копии</p></div>
-        <div class="toolbar" style="margin:0"><button class="btn" id="ad-back">← В кабинет преподавателя</button></div></div>
+        <div class="toolbar" style="margin:0"><button class="btn primary" id="ad-upload">Загрузить материалы</button><button class="btn" id="ad-back">← В кабинет преподавателя</button></div></div>
       ${warn.length ? `<div class="ad-warn" role="status">${warn.map((w) => `<p>${esc(w)}</p>`).join('')}</div>` : '<div class="ad-ok">Всё в порядке: замечаний нет.</div>'}
       <div class="ad-grid">
         <section class="card ad-c"><h2>Платформа</h2>${kv([
@@ -50,8 +50,68 @@ export function createAdminView(ctx) {
           ${d.content.grades.map((g) => `<tr><td>${g.grade}</td><td>${g.topics}</td><td>${g.rules}</td><td>${g.exercises}</td><td>${g.olympiad}</td></tr>`).join('')}
         </tbody><tfoot><tr><th>Всего</th><th>${tot.topics}</th><th>${tot.rules}</th><th>${tot.exercises}</th><th>${tot.olympiad}</th></tr></tfoot></table></div>
       </section>`;
+    view.querySelector('#ad-upload').onclick = () => renderUpload();
     view.querySelector('#ad-back').onclick = () => navigate('overview');
     view.querySelectorAll('[data-go]').forEach((x) => { x.onclick = () => navigate(x.dataset.go); });
+  }
+  const KINDS = [['exercise', 'Упражнение'], ['rule', 'Правило'], ['dictation', 'Диктант'], ['text', 'Текст']];
+  const up = { grade: '5', topic: '', kind: 'exercise', mode: 'one' };
+  async function renderUpload() {
+    const [plan, list] = await Promise.all([
+      api(`/api/base/plan/${up.grade}`).catch(() => null),
+      api(`/api/admin/base-items?grade=${up.grade}`).catch(() => []),
+    ]);
+    const topics = (plan && plan.topics) || [];
+    const opt = (v, t, cur) => `<option value="${esc(v)}" ${String(cur) === String(v) ? 'selected' : ''}>${esc(t)}</option>`;
+    const one = up.mode === 'one';
+    view.innerHTML = `
+      <div class="page-head"><div><h1 class="page-title">Загрузка материалов</h1><p class="page-sub">Добавляйте правила, упражнения, диктанты и тексты сами. Они сразу появятся в Учебной базе в нужном классе и теме.</p></div>
+        <div class="toolbar" style="margin:0"><button class="btn" id="up-back">← Администрирование</button></div></div>
+      <section class="card ad-c ad-wide">
+        <div class="ad-form">
+          <label>Класс<select class="input" id="up-grade">${[1,2,3,4,5,6,7,8,9,10,11].map((g) => opt(g, g + ' класс', up.grade)).join('')}</select></label>
+          <label>Тема<select class="input" id="up-topic">${opt('', 'Без темы (общий блок)', up.topic)}${topics.map((t) => opt(t.n, `${t.n}. ${t.title}`, up.topic)).join('')}</select></label>
+          <label>Что добавляем<select class="input" id="up-kind">${KINDS.map(([k, n]) => opt(k, n, up.kind)).join('')}</select></label>
+        </div>
+        <div class="toolbar"><button class="btn sm ${one ? 'primary' : ''}" data-mode="one">По одному</button><button class="btn sm ${one ? '' : 'primary'}" data-mode="bulk">Много сразу</button></div>
+        ${one ? `
+          <label class="ad-l">Название<input class="input" id="up-title" placeholder="Например: Правописание безударных гласных" /></label>
+          <label class="ad-l">Задание (что нужно сделать)<input class="input" id="up-instr" placeholder="Например: Вставьте пропущенные буквы" /></label>
+          <label class="ad-l">Текст<textarea class="input" id="up-body" rows="8" placeholder="Для упражнения: каждое предложение с новой строки. Для правила и диктанта: сам текст."></textarea></label>
+          <label class="ad-l">Примеры (для правила)<input class="input" id="up-example" /></label>
+          <label class="ad-l">Ответы (каждый с новой строки)<textarea class="input" id="up-answers" rows="3"></textarea></label>
+          <label class="ad-l">Источник и страница<input class="input" id="up-src" placeholder="Например: Разумовская, 5 класс, с. 34" /></label>` : `
+          <label class="ad-l">Задание для всех (необязательно)<input class="input" id="up-instr" placeholder="Например: Спишите, вставьте буквы" /></label>
+          <label class="ad-l">Вставьте материалы<textarea class="input" id="up-text" rows="12" placeholder="Первая строка каждого блока: название. Дальше: предложения или текст.&#10;Блоки отделяйте строкой из трёх дефисов:&#10;---"></textarea></label>
+          <label class="ad-l">Источник и страница<input class="input" id="up-src" /></label>`}
+        <label class="ad-chk"><input type="checkbox" id="up-pub" checked /> Показывать сразу (если снять галочку, материал сохранится как черновик)</label>
+        <div class="ad-act"><button class="btn primary" id="up-save">Сохранить</button></div>
+      </section>
+      <section class="card ad-c ad-wide"><h2>Уже загружено · ${up.grade} класс · ${list.length}</h2>
+        ${list.length ? `<div class="ad-scroll"><table class="ad-t ad-tl"><thead><tr><th>Вид</th><th>Название</th><th>Тема</th><th>Показ</th><th></th></tr></thead><tbody>${list.map((x) => `<tr><td>${esc(x.kindName)}</td><td>${esc(x.title || x.body.slice(0, 60))}</td><td>${x.topic ?? '—'}</td><td>${x.published ? 'да' : 'черновик'}</td><td><button class="btn sm" data-tg="${esc(x.id)}" data-p="${x.published ? 1 : 0}">${x.published ? 'Скрыть' : 'Показать'}</button> <button class="btn sm" data-del="${esc(x.id)}">Удалить</button></td></tr>`).join('')}</tbody></table></div>` : '<p class="ad-note">Пока ничего. Добавьте первый материал выше.</p>'}
+      </section>`;
+    const $ = (id) => view.querySelector(id);
+    $('#up-back').onclick = () => renderAdmin();
+    const remember = () => { up.grade = $('#up-grade').value; up.topic = $('#up-topic').value; up.kind = $('#up-kind').value; };
+    $('#up-grade').onchange = () => { remember(); up.topic = ''; renderUpload(); };
+    $('#up-topic').onchange = remember; $('#up-kind').onchange = remember;
+    view.querySelectorAll('[data-mode]').forEach((b) => { b.onclick = () => { remember(); up.mode = b.dataset.mode; renderUpload(); }; });
+    view.querySelectorAll('[data-del]').forEach((b) => { b.onclick = async () => { if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Точно удалить?'; return; } await api(`/api/admin/base-items/${b.dataset.del}`, { method: 'DELETE' }); toast('Удалено'); renderUpload(); }; });
+    view.querySelectorAll('[data-tg]').forEach((b) => { b.onclick = async () => { await api(`/api/admin/base-items/${b.dataset.tg}`, { method: 'PUT', body: { published: b.dataset.p !== '1' } }); renderUpload(); }; });
+    $('#up-save').onclick = async () => {
+      remember();
+      const base = { grade: up.grade, topic: up.topic, kind: up.kind, published: $('#up-pub').checked, src: $('#up-src').value, instr: $('#up-instr').value };
+      try {
+        if (one) {
+          await api('/api/admin/base-items', { method: 'POST', body: { ...base, title: $('#up-title').value, body: $('#up-body').value, example: $('#up-example').value, answers: $('#up-answers').value } });
+          toast('Сохранено');
+        } else {
+          const r = await api('/api/admin/base-items/bulk', { method: 'POST', body: { ...base, text: $('#up-text').value } });
+          toast(`Добавлено: ${r.created}`);
+        }
+        renderUpload();
+      } catch (e) { toast(e.message || 'Не удалось сохранить'); }
+    };
   }
   return { renderAdmin };
 }
