@@ -67,6 +67,7 @@ import {
 } from './intellect.js';
 import { openDb } from './db.js';
 import { adminOverview } from './admin.js';
+import { listNotes, createNote, updateNote, deleteNote, previewStudent } from './reviewNotes.js';
 import { listBaseItems, createBaseItem, createBaseItemsBulk, updateBaseItem, deleteBaseItem } from './baseItems.js';
 import { clearCookie, hasCode, isAuthorized, isLoopback, setCode, tryLogin } from './auth.js';
 import {
@@ -190,6 +191,11 @@ api.post('/api/logout', (req, { res }) => {
 });
 
 api.get('/api/admin/overview', () => adminOverview());
+api.get('/api/admin/review-notes', () => listNotes());
+api.post('/api/admin/review-notes', (req, { body }) => createNote(body ?? {}));
+api.put('/api/admin/review-notes/:id', (req, { params, body }) => updateNote(params.id, body ?? {}));
+api.delete('/api/admin/review-notes/:id', (req, { params }) => deleteNote(params.id));
+api.post('/api/admin/preview-student/:id', (req, { params, res }) => previewStudent(params.id, res));
 api.get('/api/admin/base-items', (req, { query }) => listBaseItems({ grade: query?.grade, topic: query?.topic }));
 api.post('/api/admin/base-items', (req, { body }) => createBaseItem(body ?? {}));
 api.post('/api/admin/base-items/bulk', (req, { body }) => createBaseItemsBulk(body ?? {}));

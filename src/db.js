@@ -611,6 +611,18 @@ function migrate(conn) {
       );
       CREATE INDEX IF NOT EXISTS idx_base_items_grade ON base_items(grade, topic);
     `)],
+    ['0016_review_notes', () => conn.exec(`
+      CREATE TABLE IF NOT EXISTS review_notes (
+        id TEXT PRIMARY KEY,
+        area TEXT NOT NULL DEFAULT 'teacher',
+        screen TEXT NOT NULL DEFAULT '',
+        kind TEXT NOT NULL DEFAULT 'fix',
+        text TEXT NOT NULL,
+        status TEXT NOT NULL DEFAULT 'open',
+        created_at TEXT NOT NULL,
+        updated_at TEXT NOT NULL
+      );
+    `)],
   ];
 
   for (const [id, run] of migrations) {
