@@ -672,6 +672,332 @@
       "cardTitle": "Разграничение именных и глагольных словосочетаний",
       "sourcePages": null,
       "note": "В источнике указан параграф 3; задание классифицирует словосочетания по главному слову."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-STYLE-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "cardNumber": 45,
+      "textbookParagraph": 9,
+      "paragraphCandidate": null,
+      "cardTitle": "Разграничение стилей речи",
+      "sourcePages": null,
+      "note": "Карточка расположена непосредственно перед заголовком раздела «Лексика и фразеология»; paragraph 9 указан явно."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "cardNumber": 46,
+      "textbookParagraph": 10,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение лексического значения слова в контексте",
+      "sourcePages": null,
+      "note": "Карточка на контекстное определение значения слова и различение значений многозначного слова."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "cardNumber": 47,
+      "textbookParagraph": 10,
+      "paragraphCandidate": null,
+      "cardTitle": "Работа с толковым словарём",
+      "sourcePages": null,
+      "note": "Карточка предлагает устанавливать значения слов по толковому словарю."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-03",
+        "RU5-LEX-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "cardNumber": 48,
+      "textbookParagraph": 10,
+      "paragraphCandidate": null,
+      "cardTitle": "Нахождение синонимов в тексте",
+      "sourcePages": null,
+      "note": "Карточка на поиск глаголов-синонимов и различение оттенков их значения."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "cardNumber": 49,
+      "textbookParagraph": 10,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление многозначного слова в разных лексических значениях",
+      "sourcePages": null,
+      "note": "Карточка закрепляет распознавание разных значений многозначных слов."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-03",
+        "RU5-LEX-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "cardNumber": 50,
+      "textbookParagraph": 10,
+      "paragraphCandidate": null,
+      "cardTitle": "Использование синонимов в речи",
+      "sourcePages": null,
+      "note": "Карточка на сравнение смысловых оттенков синонимов и их употребление."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-02",
+        "RU5-LEX-03",
+        "RU5-LEX-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "cardNumber": 51,
+      "textbookParagraph": 10,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение значений многозначных слов, поиск синонимов и антонимов, работа со словарём",
+      "sourcePages": null,
+      "note": "Комплексная лексическая карточка; текст задания не копировался."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "cardNumber": 66,
+      "textbookParagraph": 14,
+      "paragraphCandidate": null,
+      "cardTitle": "Подбор синонимов-фразеологизмов",
+      "sourcePages": null,
+      "note": "Карточка направлена на подбор фразеологизмов с близким значением."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "cardNumber": 67,
+      "textbookParagraph": 14,
+      "paragraphCandidate": null,
+      "cardTitle": "Подбор антонимов-фразеологизмов",
+      "sourcePages": null,
+      "note": "Карточка на подбор фразеологических антонимов."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "cardNumber": 68,
+      "textbookParagraph": 14,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление фразеологизмов в речи",
+      "sourcePages": null,
+      "note": "Карточка различает устойчивое и свободное употребление сочетаний."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-LEX-01",
+        "RU5-LEX-06",
+        "RU5-LEX-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "lexis-phraseology",
+      "sourceGroupTitle": "Лексика и фразеология",
+      "cardNumber": 69,
+      "textbookParagraph": null,
+      "paragraphCandidate": 17,
+      "cardTitle": "Нахождение в контексте изученных лексических явлений и пользование толковым словарём",
+      "sourcePages": null,
+      "note": "Номер карточки и назначение читаются; обозначение параграфа распознано неуверенно и сохранено как кандидат, не как подтверждённое поле."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-09"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 185,
+      "textbookParagraph": 34,
+      "paragraphCandidate": null,
+      "cardTitle": "Анализ языка былины",
+      "sourcePages": null,
+      "note": "Карточка анализирует уменьшительно-ласкательные суффиксы существительных в тексте былины."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-09"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 186,
+      "textbookParagraph": 34,
+      "paragraphCandidate": null,
+      "cardTitle": "Анализ языка художественного произведения",
+      "sourcePages": null,
+      "note": "Карточка рассматривает оценочную функцию уменьшительно-ласкательных суффиксов существительных."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-11"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 187,
+      "textbookParagraph": 34,
+      "paragraphCandidate": null,
+      "cardTitle": "Исправление ошибок в образовании и употреблении отглагольных существительных",
+      "sourcePages": null,
+      "note": "Карточка по нормативному образованию и употреблению отглагольных существительных."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-09"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 188,
+      "textbookParagraph": 34,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение способа образования имён существительных",
+      "sourcePages": null,
+      "note": "Карточка на способы образования сложных и производных существительных."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-MORPH-04"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 189,
+      "textbookParagraph": 34,
+      "paragraphCandidate": null,
+      "cardTitle": "Произношение и запись сложносокращённых слов",
+      "sourcePages": null,
+      "note": "Карточка по чтению и расшифровке сложносокращённых слов."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-01",
+        "RU5-ADJ-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 190,
+      "textbookParagraph": 34,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление существительных с окончаниями прилагательных",
+      "sourcePages": null,
+      "note": "Карточка по употреблению субстантивированных форм и определению падежных окончаний."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-01",
+        "RU5-ADJ-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 191,
+      "textbookParagraph": 34,
+      "paragraphCandidate": null,
+      "cardTitle": "Разграничение существительных и прилагательных",
+      "sourcePages": null,
+      "note": "Карточка по разграничению частей речи в контексте."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-10"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 192,
+      "textbookParagraph": 35,
+      "paragraphCandidate": null,
+      "cardTitle": "Различение не- как приставки и части корня в существительных",
+      "sourcePages": null,
+      "note": "Карточка по слитному написанию НЕ с существительными и анализу состава слова."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-10"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 193,
+      "textbookParagraph": 35,
+      "paragraphCandidate": null,
+      "cardTitle": "Различение приставки и отрицательной частицы не",
+      "sourcePages": null,
+      "note": "Карточка использует загадки и пословицы для разграничения написаний НЕ."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-NOUN-10"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "noun",
+      "sourceGroupTitle": "Имя существительное",
+      "cardNumber": 194,
+      "textbookParagraph": 35,
+      "paragraphCandidate": null,
+      "cardTitle": "Написание не с именами существительными",
+      "sourcePages": null,
+      "note": "Карточка закрепляет слитное и раздельное написание НЕ с существительными."
     }
   ],
   "historicalToModernRouting": [
@@ -701,10 +1027,11 @@
     "Для глав на страницах 123–187 требуется детальная маршрутизация карточек по современным классам и микронавыкам.",
     "Не установлено общее число карточек и полный диапазон их внутренних идентификаторов.",
     "Права на массовое воспроизведение условий карточек не подтверждены; дословные тексты не размещаются.",
-    "Карточки №136–142 не извлечены в текущем проходе; их содержание не восстанавливать по соседним номерам."
+    "Карточки №136–142 не извлечены в текущем проходе; их содержание не восстанавливать по соседним номерам.",
+    "Для карточек №69 обозначение параграфа повреждено OCR; не присваивать окончательный textbookParagraph до сверки изображения."
   ],
   "exerciseAudit": {
-    "status": "24-observed-card-headings-indexed-full-card-inventory-pending",
+    "status": "43-observed-card-headings-indexed-full-card-inventory-pending",
     "observedCardNumbers": [
       1,
       2,
@@ -716,6 +1043,17 @@
       12,
       13,
       14,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      66,
+      67,
+      68,
+      69,
       131,
       132,
       133,
@@ -729,7 +1067,17 @@
       148,
       149,
       150,
-      151
+      151,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194
     ],
     "confirmedPrintedPages": [
       {
@@ -750,7 +1098,7 @@
       141,
       142
     ],
-    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно."
+    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194."
   },
   "nextAudit": "Постранично пройти карточки с первой главы, записать подтверждённый ID карточки и печатную страницу, затем распределить их по темам/умениям. Начать с «О русском языке» и повторения IV класса."
 }
