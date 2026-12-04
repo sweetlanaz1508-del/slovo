@@ -420,7 +420,10 @@
       "textbookParagraph": null,
       "cardTitle": "Определение видов орфограмм",
       "sourcePages": null,
-      "note": "Порядковый номер и назначение карточки видны; параграф учебника и печатная страница в извлечённом фрагменте не подтверждены."
+      "note": "Порядковый номер и назначение карточки видны; параграф учебника и печатная страница в извлечённом фрагменте не подтверждены.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -434,7 +437,10 @@
       "textbookParagraph": null,
       "cardTitle": "Нахождение элементов описания помещения в тексте",
       "sourcePages": null,
-      "note": "Карточка связана с анализом элементов описания помещения; точный параграф и страница не установлены."
+      "note": "Карточка связана с анализом элементов описания помещения; точный параграф и страница не установлены.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -447,7 +453,10 @@
       "textbookParagraph": null,
       "cardTitle": "Составление сложного плана",
       "sourcePages": null,
-      "note": "Карточка по планированию текста; точный параграф и страница не установлены."
+      "note": "Карточка по планированию текста; точный параграф и страница не установлены.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -463,7 +472,10 @@
         68,
         68
       ],
-      "note": "В источнике явно указан §27 и печатная страница 68."
+      "note": "В источнике явно указан §27 и печатная страница 68.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -479,7 +491,10 @@
         68,
         68
       ],
-      "note": "Продолжение карточек по разграничению частей речи; в извлечённом тексте указано §27, страница 68."
+      "note": "Продолжение карточек по разграничению частей речи; в извлечённом тексте указано §27, страница 68.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -492,7 +507,10 @@
       "textbookParagraph": 27,
       "cardTitle": "Определение особенностей изменения различных частей речи",
       "sourcePages": null,
-      "note": "Упражнение использует таблицы изменения частей речи; точная печатная страница не выделена в доступном фрагменте."
+      "note": "Упражнение использует таблицы изменения частей речи; точная печатная страница не выделена в доступном фрагменте.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -505,7 +523,10 @@
       "textbookParagraph": 27,
       "cardTitle": "Классификация самостоятельных частей речи",
       "sourcePages": null,
-      "note": "Карточка классифицирует самостоятельные части речи; печатная страница не установлена."
+      "note": "Карточка классифицирует самостоятельные части речи; печатная страница не установлена.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -518,7 +539,10 @@
       "textbookParagraph": 27,
       "cardTitle": "Написание существительных собственных и собственных наименований",
       "sourcePages": null,
-      "note": "Задание на выделение собственных имён и наименований в тексте; печатная страница не установлена."
+      "note": "Задание на выделение собственных имён и наименований в тексте; печатная страница не установлена.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -531,7 +555,10 @@
       "textbookParagraph": 27,
       "cardTitle": "Написание имён собственных и собственных наименований",
       "sourcePages": null,
-      "note": "Задание с ответами на вопросы с употреблением собственных имён; печатная страница не установлена."
+      "note": "Задание с ответами на вопросы с употреблением собственных имён; печатная страница не установлена.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -544,7 +571,10 @@
       "textbookParagraph": 27,
       "cardTitle": "Написание имён собственных и собственных наименований",
       "sourcePages": null,
-      "note": "Письменные ответы с собственными именами и наименованиями; печатная страница не установлена."
+      "note": "Письменные ответы с собственными именами и наименованиями; печатная страница не установлена.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -557,7 +587,10 @@
       "textbookParagraph": 27,
       "cardTitle": "Употребление большой буквы в именах собственных и собственных наименованиях",
       "sourcePages": null,
-      "note": "Составление диалога с употреблением собственных имён и наименований; печатная страница не установлена."
+      "note": "Составление диалога с употреблением собственных имён и наименований; печатная страница не установлена.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -570,7 +603,10 @@
       "textbookParagraph": 27,
       "cardTitle": "Выбор букв е и и в безударных падежных окончаниях имён существительных",
       "sourcePages": null,
-      "note": "Карточка по выбору е/и в безударных падежных окончаниях существительных; печатная страница не установлена."
+      "note": "Карточка по выбору е/и в безударных падежных окончаниях существительных; печатная страница не установлена.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -583,7 +619,10 @@
       "textbookParagraph": 27,
       "cardTitle": "Выбор букв е и и в безударных падежных окончаниях имён существительных",
       "sourcePages": null,
-      "note": "Продолжение тренировки падежных окончаний существительных; печатная страница не установлена."
+      "note": "Продолжение тренировки падежных окончаний существительных; печатная страница не установлена.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetUnitCodes": [
@@ -596,7 +635,10 @@
       "textbookParagraph": 27,
       "cardTitle": "Выбор букв е и и в безударных падежных окончаниях имён существительных",
       "sourcePages": null,
-      "note": "Задание на определение числа, склонения и падежа существительных; печатная страница не установлена."
+      "note": "Задание на определение числа, склонения и падежа существительных; печатная страница не установлена.",
+      "targetGrade": 5,
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing"
     },
     {
       "targetGrade": 5,
