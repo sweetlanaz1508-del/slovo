@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "recordType": "dropbox-and-github-source-inventory",
+  "inventoryDate": "2026-12-04",
+  "purpose": "Учитывать уже доступные пользователю материалы до запроса новых загрузок. Не просить повторно материалы, найденные в GitHub, Dropbox или архивах.",
+  "repositories": {
+    "github": {
+      "repository": "sweetlanaz1508-del/slovo",
+      "recursiveTreeFileCount": 311,
+      "indexedBookSources": 8,
+      "sourceMapFiles": 8,
+      "sourceMapEntries": 389,
+      "materialScripts": 33,
+      "existingExerciseDrafts": 400,
+      "exerciseLevelBreakdown": {
+        "basic": 119,
+        "advancedFromLegacyLabelPovyshenny": 242,
+        "olympiadTaggedInTopicFiles": 39,
+        "separateOlympiadDraftEntries": 48
+      },
+      "existingBookSourceIndexes": [
+        {
+          "year": 1957,
+          "title": "Закожурникова, Рождественский. Русский язык, 4 класс",
+          "path": "content/materials/source-1957-zakhozhurnikova-rozhdestvensky-grade-04.json"
+        },
+        {
+          "year": 1962,
+          "title": "Бархударов, Крючков. Русский язык, 5–6 классы, часть 1",
+          "path": "content/materials/source-1962-barkhudarov-kryuchkov-grade-05-06-part-1.json"
+        },
+        {
+          "year": 1967,
+          "title": "Закожурникова, Рождественский. Русский язык, 4 класс",
+          "path": "content/materials/source-1967-zakhozhurnikova-rozhdestvensky-grade-04.json"
+        },
+        {
+          "year": 1974,
+          "title": "Баранов и др. Русский язык, 5–6 классы",
+          "path": "content/materials/source-1974-baranov-grade-05-06.json"
+        },
+        {
+          "year": 1980,
+          "title": "Баранов и др. Русский язык, 5–6 классы",
+          "path": "content/materials/source-1980-baranov-grade-05-06.json"
+        },
+        {
+          "year": 1982,
+          "title": "Григорян и др. Дидактический материал, 5 класс",
+          "path": "content/materials/source-1982-grigoryan-didactic-grade-05.json",
+          "observedCards": 218
+        },
+        {
+          "year": 1988,
+          "title": "Ладыженская и др. Русский язык, 4 класс",
+          "path": "content/materials/source-1988-ladyzhenskaya-grade-04.json"
+        },
+        {
+          "year": 1990,
+          "title": "Бархударов и др. Русский язык, 9 класс",
+          "path": "content/materials/source-1990-baranov-grade-09.json"
+        }
+      ],
+      "exerciseProvenanceNote": "Текущие 400 тематических упражнений созданы ранее как ИИ-черновики скриптами scripts/mat; это не 400 дословных упражнений, перенесённых из учебников. Они сохранены, размечены по уровню и не считаются проверенными первоисточниками."
+    },
+    "dropbox": {
+      "observedFolders": [
+        "ns:14093009025//SLOVO — разработка/03_Учебники",
+        "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия",
+        "ns:14160759137//05_Методика и учебные материалы/02_Общие учебные источники",
+        "ns:14160759137//05_Методика и учебные материалы/00_Единая методическая основа/SLOVO — ЕДИНОЕ РАБОЧЕЕ ПРОСТРАНСТВО",
+        "ns:14093009025//"
+      ],
+      "alreadyIndexedSourceDuplicates": [
+        "1957 Закожурникова — Рождественский, 4 класс",
+        "1962 Бархударов — Крючков, 5–6 классы",
+        "1967 Закожурникова — Рождественский, 4 класс",
+        "1974 Баранов и др., 5–6 классы",
+        "1980 Баранов и др., 5–6 классы",
+        "1982 Григорян и др., дидактический материал, 5 класс",
+        "1988 Ладыженская и др., 4 класс",
+        "1990 Бархударов и др., 9 класс"
+      ],
+      "additionalMethodicalBooks": [
+        {
+          "year": 1983,
+          "title": "Григорян и др. Дидактический материал, 6 класс",
+          "gradeRange": [
+            6,
+            6
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1983_Григорян и др_Дидактический материал_6 класс.pdf",
+          "bytes": 6930368,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1984,
+          "title": "Панов. Занимательная орфография, 7–8 классы",
+          "gradeRange": [
+            7,
+            8
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1984_Панов_Занимательная орфография_7–8 классы.djvu",
+          "bytes": 2483133,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1962,
+          "title": "Астафурова. Творческие работы по русскому языку в V–VIII классах",
+          "gradeRange": [
+            5,
+            8
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1962_Астафурова_Творческие работы по русскому языку в V–VIII классах.djvu",
+          "bytes": 1712570,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1987,
+          "title": "Сборник диктантов — автор и классы требуют уточнения",
+          "gradeRange": null,
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1987_Сборник диктантов_автор и классы уточнить.djvu",
+          "bytes": 1239150,
+          "needsBibliographicIdentification": true,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1967,
+          "title": "Ладыженская. Система обучения сочинениям в V–VIII классах",
+          "gradeRange": [
+            5,
+            8
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1967_Ладыженская_Система обучения сочинениям в V–VIII классах.djvu",
+          "bytes": 9310645,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1977,
+          "title": "Виноградова. Уроки русского языка, 5 класс",
+          "gradeRange": [
+            5,
+            5
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1977_Виноградова_Уроки русского языка_5 класс.pdf",
+          "bytes": 24726165,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1976,
+          "title": "Миллер, Розентретер. Сборник текстов для изложений",
+          "gradeRange": null,
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1976_Миллер_Розентретер_Сборник текстов для изложений.djvu",
+          "bytes": 6432584,
+          "gradeRangeNote": "Классы уточнить по титулу/оглавлению.",
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1952,
+          "title": "Ушаков и др. Сборник упражнений по правописанию, 4 класс",
+          "gradeRange": [
+            4,
+            4
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1952_Ушаков и др_Сборник упражнений по правописанию_4 класс.pdf",
+          "bytes": 10871070,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1964,
+          "title": "Кулибаба и др. Изложения в 5–8 классах",
+          "gradeRange": [
+            5,
+            8
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1964_Кулибаба и др_Изложения в 5–8 классах.djvu",
+          "bytes": 6828226,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1983,
+          "title": "Жуковская, Шаповалова. Изучение словообразования в восьмилетней школе",
+          "gradeRange": [
+            5,
+            8
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1983_Жуковская_Шаповалова_Изучение словообразования в восьмилетней школе.djvu",
+          "bytes": 1780097,
+          "gradeRangeNote": "Классовый охват проверить по содержанию.",
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1974,
+          "title": "Бенцианова. Сборник диктантов по пунктуации, 7–8 классы",
+          "gradeRange": [
+            7,
+            8
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1974_Бенцианова_Сборник диктантов по пунктуации_7–8 классы.pdf",
+          "bytes": 6951923,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1953,
+          "title": "Тюрина. Сборник диктантов для начальной школы, 4 класс",
+          "gradeRange": [
+            4,
+            4
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1953_Тюрина_Сборник диктантов для начальной школы_4 класс.djvu",
+          "bytes": 2170846,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1963,
+          "title": "Ладыженская. Творческие диктанты, 5–8 классы",
+          "gradeRange": [
+            5,
+            8
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1963_Ладыженская_Творческие диктанты_5–8 классы.djvu",
+          "bytes": 2825300,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1991,
+          "title": "Богуславская и др. Методика развития речи на уроках русского языка",
+          "gradeRange": null,
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1991_Богуславская и др_Методика развития речи на уроках русского языка.djvu",
+          "bytes": 8397500,
+          "gradeRangeNote": "Уточнить охват классов по оглавлению.",
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1981,
+          "title": "Ладыженская. Обучение русскому языку в 4 классе: методические указания",
+          "gradeRange": [
+            4,
+            4
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1981_Ладыженская_Обучение русскому языку в 4 классе_методические указания.djvu",
+          "bytes": 6519121,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        },
+        {
+          "year": 1973,
+          "title": "Баранов и др. Дидактический материал по русскому языку, 4 класс",
+          "gradeRange": [
+            4,
+            4
+          ],
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1973_Баранов и др_Дидактический материал по русскому языку_4 класс.djvu",
+          "bytes": 8180167,
+          "sourceIndexStatus": "not-yet-in-source-register",
+          "requiresTransfer": true
+        }
+      ],
+      "coreReferences": [
+        {
+          "title": "2025 НОО ФРП по русскому языку, 1–4 классы",
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/2025_noo_frp_russkij-yazyk_1-4.pdf",
+          "bytes": 2064904,
+          "role": "current-curriculum-reference"
+        },
+        {
+          "title": "2025 ООО ФРП по русскому языку, 5–9 классы",
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/2025_ooo_frp_russkij-yazyk_5-9.pdf",
+          "bytes": 2343232,
+          "role": "current-curriculum-reference"
+        },
+        {
+          "title": "Бабайцева, Чеснокова. Русский язык. Теория, 5–9 классы",
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/В. В. Бабайцева, Л. Д. Чеснокова Русский язык. Теория. 5–9 классы.pdf",
+          "bytes": 55606123,
+          "role": "reference-theory"
+        },
+        {
+          "title": "РУ-9 демонстрационный вариант итогового собеседования",
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/РУ-9_ДЕМО_итоговое_собеседование.pdf",
+          "bytes": 1511008,
+          "role": "assessment-format"
+        },
+        {
+          "title": "РУ-9 спецификация итогового собеседования",
+          "path": "ns:14093009025//SLOVO — разработка/03_Учебники/РУ-9_СПЕЦИФ_итоговое_собеседование.pdf",
+          "bytes": 673762,
+          "role": "assessment-specification"
+        }
+      ],
+      "grade6ThematicDevelopments": [
+        "RU6-ORTH-01 — Тематическая разработка: Чередование в корне -кас-/-кос- и приставки пре-/-при-",
+        "RU6-LEX-06 — Тематическая разработка: Лексические средства выразительности",
+        "RU6-WORD-02 — Тематическая разработка: Основные способы образования слов",
+        "RU6-TEXT-02 — Тематическая разработка: Информационная переработка текста",
+        "RU6-MORPH-NOUN-01 — Тематическая разработка: Имя существительное — словообразование, нормы и морфологический анализ",
+        "RU6-LEX-05 — Тематическая разработка: Фразеологизмы",
+        "RU6-TEXT-01 — Тематическая разработка: Текст и его смысловая организация",
+        "RU6-LEX-03 — Тематическая разработка: Лексика по сфере употребления",
+        "RU6-LEX-02 — Тематическая разработка: Лексика активного и пассивного запаса",
+        "RU6-WORD-04 — Тематическая разработка: Сложные и сложносокращённые слова",
+        "RU6-STYLE-01 — Тематическая разработка: Официально-деловой и научный стили",
+        "RU6-LEX-01 — Тематическая разработка: Лексика по происхождению",
+        "RU6-TEXT-03 — Тематическая разработка: Описание как функционально-смысловой тип речи",
+        "RU6-LEX-07 — Тематическая разработка: Лексический анализ и лексические словари",
+        "RU6-WORD-03 — Тематическая разработка: Морфемный и словообразовательный анализ, этимология",
+        "RU6-WORD-01 — Тематическая разработка: Морфемы и производящая основа",
+        "RU6-SPEECH-01 — Тематическая разработка: Язык и речь, монолог и диалог"
+      ],
+      "additionalWorkingMaterials": [
+        {
+          "title": "academic_russian_grade5_methodology_v0_2.md",
+          "path": "ns:14160759137//academic_russian_grade5_methodology_v0_2.md",
+          "role": "grade-5-methodology"
+        },
+        {
+          "title": "academic_russian_grade5_methodology_v0_2.docx",
+          "path": "ns:14160759137//academic_russian_grade5_methodology_v0_2.docx",
+          "role": "grade-5-methodology"
+        },
+        {
+          "title": "SLOVO_OGE_EGE_2027_predvaritelnyj_otchet.docx",
+          "path": "ns:14160759137//05_Методика и учебные материалы/02_Общие учебные источники/SLOVO_OGE_EGE_2027_predvaritelnyj_otchet.docx",
+          "role": "exam-preparation-research-draft"
+        },
+        {
+          "title": "SLOVO_OGE_EGE_russkij_2027_edinyj_paket.docx",
+          "path": "ns:14160759137//05_Методика и учебные материалы/02_Общие учебные источники/SLOVO_OGE_EGE_russkij_2027_edinyj_paket.docx",
+          "role": "exam-preparation-package"
+        }
+      ],
+      "unidentifiedSource": {
+        "title": "Неустановленный источник_OiWWlfcWJFscZ.djvu",
+        "path": "ns:14160759137//05_Методика и учебные материалы/02_Общие учебные источники/00_Реестр первоисточников/Неустановленный источник_OiWWlfcWJFscZ.djvu",
+        "bytes": 8461075,
+        "status": "identification-required",
+        "reason": "Файл больше лимита текстового извлечения; нужен титульный лист/оглавление или уменьшенная копия."
+      }
+    }
+  },
+  "workingRules": [
+    "Перед запросом новой загрузки сверять этот каталог, GitHub source-register, source-maps, grade material packages и архивы Dropbox.",
+    "Не считать наличие source-index файла доказательством переноса полного текста книги; сохранять уровень детализации и статус каждой записи.",
+    "Не создавать упражнения, если в первоисточнике их нет; не выдавать ИИ-черновики за исходные задания.",
+    "Новый файл просить только тогда, когда обнаружен конкретный разрыв, а во всех доступных каталогах и архивах соответствующего источника нет."
+  ]
+}
