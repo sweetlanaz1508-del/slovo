@@ -4,59 +4,45 @@ import {
   getCurriculumGrade,
   getCurriculumIndex,
   validateCurriculumFrame,
-  validateTrackCurriculumFrame,
 } from '../src/curriculumCatalog.js';
 
-test('каталог разделяет программу РФ и две подпрограммы Молдовы', () => {
+test('каталог содержит одну федеральную программу РФ с московским региональным профилем', () => {
   const result = getCurriculumIndex();
-  const rf = result.programmes.find((item) => item.id === 'ru-rf');
-  const md = result.programmes.find((item) => item.id === 'md-ru');
+  assert.equal(result.programmes.length, 1);
+  const programme = result.programmes[0];
 
-  assert.ok(rf);
-  assert.deepEqual(rf.availableGrades.map((item) => item.grade), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
-  assert.equal(rf.availability, 'repository_content_present_review_required');
-
-  assert.ok(md);
-  assert.equal(md.availability, 'tracks_identified_partial_structure_imported_not_student_ready');
-  assert.deepEqual(md.availableGrades, []);
-  assert.deepEqual(md.tracks.map((item) => item.id), ['md-ru-native', 'md-ru-national']);
+  assert.equal(programme.id, 'ru-rf');
+  assert.deepEqual(programme.gradeRange, [1, 11]);
+  assert.equal(programme.cityProfile.id, 'moscow');
+  assert.equal(programme.cityProfile.status, 'regional_context_not_separate_federal_subject_programme');
+  assert.deepEqual(programme.availableGrades.map((item) => item.grade), [1,2,3,4,5,6,7,8,9,10,11]);
+  assert.deepEqual(programme.missingGrades, []);
 });
 
-test('подпрограмма для русскоязычных учреждений охватывает I–XII и не помечена утверждённой без подтверждения', () => {
-  const result = getCurriculumIndex({ programme: 'md-ru-native' });
-  const track = result.programmes[0];
-
-  assert.equal(track.id, 'md-ru-native');
-  assert.deepEqual(track.gradeRange, [1, 12]);
-  assert.equal(track.approvalStatus, '2026_project_published_approval_not_confirmed');
-  assert.equal(track.primarySource.edition, 'Chișinău, 2026');
-  assert.equal(track.availableGrades.length, 0);
-  assert.equal(track.missingGrades.length, 12);
+test('реестр содержит три федеральные рабочие программы по уровням образования', () => {
+  const programme = getCurriculumIndex().programmes[0];
+  assert.deepEqual(
+    programme.federalWorkingProgrammes.map((item) => [item.id, item.grades]),
+    [
+      ['frp-noo-ru', [1,4]],
+      ['frp-ooo-ru', [5,9]],
+      ['frp-soo-ru', [10,11]],
+    ],
+  );
+  assert.ok(programme.federalWorkingProgrammes.every((item) => /^https:\/\/edsoo\.ru\//.test(item.url)));
 });
 
-test('подпрограмма русского как предмета в национальных школах ограничена V–IX', () => {
-  const result = getCurriculumIndex({ programme: 'md-ru-national' });
-  const track = result.programmes[0];
-
-  assert.equal(track.id, 'md-ru-national');
-  assert.deepEqual(track.gradeRange, [5, 9]);
-  assert.equal(track.approvalStatus, 'cnc_approved_2026-12-04_final_signed_edition_to_be_verified');
-  assert.match(track.approvalEvidence.url, /^https:\/\/edu\.gov\.md\//);
-  assert.deepEqual(track.availableGrades.map((item) => item.grade), [5]);
-  assert.deepEqual(track.missingGrades, [6, 7, 8, 9]);
-  assert.equal(track.availableGrades[0].annualHours, 68);
-  assert.equal(track.availableGrades[0].unitsCount, 9);
-  assert.equal(track.availableGrades[0].studentReady, false);
-});
-
-test('каталог РФ возвращает только выбранную программу', () => {
+test('каталог принимает только идентификатор российской программы', () => {
   const result = getCurriculumIndex({ programme: 'ru-rf' });
-  assert.deepEqual(result.programmes.map((item) => item.id), ['ru-rf']);
+  assert.equal(result.programmes.length, 1);
+  assert.throws(() => getCurriculumIndex({ programme: 'md-ru' }), /российской федеральной программе/);
+  assert.throws(() => getCurriculumIndex({ programme: 'unknown' }), /российской федеральной программе/);
 });
 
-test('учебный план 1 класса сохраняет исходное содержание и нормативную ссылку', () => {
+test('учебный план 1 класса сохраняет содержание, нормативную ссылку и source map', () => {
   const result = getCurriculumGrade(1);
   assert.equal(result.programme.id, 'ru-rf');
+  assert.equal(result.metadata.region, 'moscow');
   assert.equal(result.curriculum.grade, 1);
   assert.equal(result.curriculum.topics[0].title, 'Речь и общение');
   assert.ok(result.curriculum.topics[0].know.length > 0);
@@ -76,7 +62,7 @@ test('детализированные units 5 и 6 классов не теря
   assert.equal(grade5.metadata.topicsCount, 13);
 });
 
-test('списочная форма компетенций 7 класса сохраняется отдельно от текстовой формы', () => {
+test('списочная форма содержания 7 класса сохраняется отдельно от текстовой формы', () => {
   const result = getCurriculumGrade(7);
   assert.equal(result.metadata.topicRepresentation, 'list_fields');
   assert.ok(Array.isArray(result.curriculum.topics[0].knowList));
@@ -86,62 +72,28 @@ test('списочная форма компетенций 7 класса сох
   assert.equal(result.curriculum.topics[17].editorialReview.unclassifiedEntries.length, 21);
 });
 
-test('для 10 и 11 классов явно сообщается об отсутствии прямой ссылки на норматив', () => {
-  for (const grade of [10, 11]) {
+test('для 10 и 11 классов добавлена официальная ссылка на ФРП СОО', () => {
+  const expectedUrl = 'https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_russkij-yazyk_10_11.pdf';
+  for (const grade of [10,11]) {
     const result = getCurriculumGrade(grade);
-    assert.equal(result.metadata.normativeReferenceStatus, 'url_missing');
-    assert.ok(result.metadata.qualityWarnings.some((item) => item.code === 'NORMATIVE_URL_MISSING'));
+    assert.equal(result.metadata.normativeReferenceStatus, 'url_present_not_independently_verified');
+    assert.equal(result.curriculum.normative.url, expectedUrl);
+    assert.ok(!result.metadata.qualityWarnings.some((item) => item.code === 'NORMATIVE_URL_MISSING'));
   }
 });
 
-test('для 12 класса РФ и неизвестной программы запросы отклоняются', () => {
-  assert.throws(() => getCurriculumGrade(0), /1–11/);
-  assert.throws(() => getCurriculumGrade(12), /1–11/);
-  assert.throws(() => getCurriculumIndex({ programme: 'unknown' }), /Неизвестная учебная программа/);
+test('все 11 классов имеют федеральную нормативную ссылку и сохраняют собственную структуру', () => {
+  for (let grade=1; grade<=11; grade++) {
+    const result = getCurriculumGrade(grade);
+    assert.ok(result.curriculum.normative.url, 'Нет URL у ' + grade + ' класса');
+    assert.ok(result.metadata.topicsCount > 0);
+  }
 });
 
-test('Молдову нельзя запросить без выбора конкретной подпрограммы', () => {
-  assert.throws(() => getCurriculumGrade(1, { programme: 'md-ru' }), /выберите конкретную подпрограмму/);
-});
-
-test('структурный индекс V класса Молдовы доступен только как teacher-review и сохраняет 68 часов', () => {
-  const result = getCurriculumGrade(5, { programme: 'md-ru-national' });
-  assert.equal(result.programme.id, 'md-ru-national');
-  assert.equal(result.metadata.grade, 5);
-  assert.equal(result.metadata.studentReady, false);
-  assert.equal(result.metadata.annualHours, 68);
-  assert.equal(result.metadata.unitsCount, 9);
-  assert.equal(result.metadata.competencyCodeMappingComplete, false);
-  assert.equal(result.curriculum.timeStructure.reduce((sum, phase) => sum + phase.hours, 0), 68);
-  assert.equal(result.curriculum.units.reduce((sum, unit) => sum + unit.hours, 0), 68);
-  assert.deepEqual(result.curriculum.units.map((unit) => unit.number), [1,2,3,4,5,6,7,8,9]);
-});
-
-test('для остальных классов молдавских треков контент пока не придумывается', () => {
-  assert.throws(() => getCurriculumGrade(0, { programme: 'md-ru-native' }), /1–12/);
-  assert.throws(() => getCurriculumGrade(13, { programme: 'md-ru-native' }), /1–12/);
-  assert.throws(() => getCurriculumGrade(12, { programme: 'md-ru-native' }), /не импортирована/);
-  assert.throws(() => getCurriculumGrade(4, { programme: 'md-ru-national' }), /5–9/);
-  assert.throws(() => getCurriculumGrade(6, { programme: 'md-ru-national' }), /не импортирована/);
-});
-
-
-test('валидатор структурного индекса отклоняет расхождение часов и готовый к ученику статус', () => {
-  const valid = {
-    schemaVersion: 1,
-    programmeId: 'md-ru-national',
-    grade: 5,
-    title: 'Проверка',
-    studentReady: false,
-    annualHours: 2,
-    timeStructure: [{ id: 'phase', hours: 2 }],
-    units: [{ number: 1, title: 'Тема 1', hours: 2, focus: ['общение'], observedCompetencyCodes: [], competencyCodeExtraction: 'observed_not_independently_reconciled' }],
-    source: { url: 'https://example.org/curriculum.pdf' },
-    extractionQuality: { competencyCodeMappingComplete: false },
-  };
-  assert.equal(validateTrackCurriculumFrame(valid, 'md-ru-national', 5), valid);
-  assert.throws(() => validateTrackCurriculumFrame({ ...valid, studentReady: true }, 'md-ru-national', 5), /не может быть автоматически открыт/);
-  assert.throws(() => validateTrackCurriculumFrame({ ...valid, annualHours: 3 }, 'md-ru-national', 5), /Сумма часов по периодам/);
+test('неизвестный класс или не-RF программа отклоняются', () => {
+  assert.throws(() => getCurriculumGrade(0), /от 1 до 11/);
+  assert.throws(() => getCurriculumGrade(12), /от 1 до 11/);
+  assert.throws(() => getCurriculumGrade(5, { programme: 'md-ru' }), /российской федеральной программе/);
 });
 
 test('валидатор отклоняет дублирующиеся номера тем', () => {
