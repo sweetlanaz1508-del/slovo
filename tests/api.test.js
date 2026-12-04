@@ -237,11 +237,18 @@ test('каталог учебных программ разделяет РФ и 
   assert.equal(nationalTrack.status, 200);
   assert.deepEqual(nationalTrack.data.programmes[0].gradeRange, [5, 9]);
   assert.equal(nationalTrack.data.programmes[0].approvalStatus, 'cnc_approved_2026-12-04_final_signed_edition_to_be_verified');
+  assert.deepEqual(nationalTrack.data.programmes[0].availableGrades.map((item) => item.grade), [5]);
+  assert.deepEqual(nationalTrack.data.programmes[0].missingGrades, [6, 7, 8, 9]);
 
   const ambiguous = await call('/api/curriculum/1?programme=md-ru');
   assert.equal(ambiguous.status, 400);
-  const notYetImported = await call('/api/curriculum/5?programme=md-ru-national');
-  assert.equal(notYetImported.status, 404);
+  const grade5Moldova = await call('/api/curriculum/5?programme=md-ru-national');
+  assert.equal(grade5Moldova.status, 200);
+  assert.equal(grade5Moldova.data.metadata.studentReady, false);
+  assert.equal(grade5Moldova.data.metadata.annualHours, 68);
+  assert.equal(grade5Moldova.data.curriculum.units.length, 9);
+  const grade6Moldova = await call('/api/curriculum/6?programme=md-ru-national');
+  assert.equal(grade6Moldova.status, 404);
 });
 
 test('несуществующий метод API даёт 404', async () => {
