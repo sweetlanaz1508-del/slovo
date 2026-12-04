@@ -1367,6 +1367,127 @@
       "cardTitle": "Выяснение роли прилагательных в художественной литературе",
       "sourcePages": null,
       "note": "Карточка направляет внимание на смысловую и изобразительную роль прилагательных в художественном тексте."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-SYN-01",
+        "RU5-SYN-12"
+      ],
+      "alignment": "card-heading-indexed-paragraph-provisional",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 38,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Применение пунктуационных правил",
+      "sourcePages": null,
+      "note": "Видны порядковый номер и назначение; ссылка на параграф неразборчива."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-SYN-11"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 39,
+      "textbookParagraph": 7,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение роли глаголов речи",
+      "sourcePages": null,
+      "note": "Карточка предлагает преобразовать реплики в диалог и подобрать глаголы речи."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-TEXT-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 40,
+      "textbookParagraph": 8,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение главной мысли текста",
+      "sourcePages": null,
+      "note": "Карточка направлена на формулирование главной мысли текста."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-TEXT-01",
+        "RU5-TEXT-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 41,
+      "textbookParagraph": 8,
+      "paragraphCandidate": null,
+      "cardTitle": "Установление связи заголовка и главной мысли текста",
+      "sourcePages": null,
+      "note": "Карточка помогает соотнести заголовок, содержание и главную мысль."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-TEXT-04"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 42,
+      "textbookParagraph": 8,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение средств связи между предложениями",
+      "sourcePages": null,
+      "note": "Карточка на различение цепной и параллельной связи предложений."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-TEXT-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 43,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание описания и повествования",
+      "sourcePages": null,
+      "note": "Карточка обозначена как работа по развитию речи; параграф учебника отдельно не указан."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-STYLE-02"
+      ],
+      "alignment": "card-heading-indexed-paragraph-provisional",
+      "sourceGroupKey": "grade-4-review",
+      "sourceGroupTitle": "Повторение изученного в IV классе",
+      "historicalGrade": 5,
+      "routeReason": "current-curriculum-grade-5",
+      "cardNumber": 44,
+      "textbookParagraph": null,
+      "paragraphCandidate": 9,
+      "cardTitle": "Определение стилей речи",
+      "sourcePages": null,
+      "note": "Название карточки видно; OCR-ссылка на параграф повреждена, кандидат §9 не считается подтверждённым."
     }
   ],
   "historicalToModernRouting": [
@@ -1401,7 +1522,7 @@
     "Для карточки №218 номер параграфа повреждён OCR; §41 сохранён только как кандидат."
   ],
   "exerciseAudit": {
-    "status": "65-observed-card-headings-indexed-full-card-inventory-pending",
+    "status": "72-observed-card-headings-indexed-full-card-inventory-pending",
     "observedCardNumbers": [
       1,
       2,
@@ -1413,6 +1534,13 @@
       12,
       13,
       14,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
       45,
       46,
       47,
@@ -1490,7 +1618,7 @@
       141,
       142
     ],
-    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194. Дополнительно индексированы карточки №155–156, №161–163, №165, №167 и №201. Карточки по продвинутой морфологии существительного направлены в 6 класс. Дополнительно подтверждены карточки №137–139, №212–214, №216, №218 (OCR-параграф неуверен), №225–226, №234, №237, №245 и №272."
+    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194. Дополнительно индексированы карточки №155–156, №161–163, №165, №167 и №201. Карточки по продвинутой морфологии существительного направлены в 6 класс. Дополнительно подтверждены карточки №137–139, №212–214, №216, №218 (OCR-параграф неуверен), №225–226, №234, №237, №245 и №272. Добавлены карточки №38–44; ссылки на параграфы для №38 и №44 не подтверждены."
   },
   "nextAudit": "Постранично пройти карточки с первой главы, записать подтверждённый ID карточки и печатную страницу, затем распределить их по темам/умениям. Начать с «О русском языке» и повторения IV класса."
 }
