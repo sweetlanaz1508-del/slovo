@@ -1289,6 +1289,35 @@
         "status": "practical-exercises-confirmed-individual-locator-audit-pending",
         "note": "Упражнения подтверждены, число и номера заданий ещё не каталогизированы."
       }
+    },
+    {
+      "id": "miller-rozentreter-expositions-with-grammar-tasks-1976-teacher-colleges",
+      "title": "Сборник текстов для изложений с грамматическим заданием",
+      "authors": [
+        "Ц. Г. Миллер",
+        "Е. А. Розентретер"
+      ],
+      "year": 1976,
+      "gradeMin": null,
+      "gradeMax": null,
+      "audience": "teacher-training-colleges",
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "pageCount": 208,
+      "edition": "3-е, переработанное и дополненное",
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1976_Миллер_Розентретер_Сборник текстов для изложений.djvu",
+      "sourceFileSizeBytes": 6432584,
+      "onlineCopy": "https://www.files.sheba.spb.ru/shkola/sbor-izlozh-1976.htm",
+      "sourceIndexPath": "content/materials/source-1976-miller-rozentreter-expositions-grammar-tasks.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1976-miller-rozentreter-expositions-grammar-tasks.json",
+      "mappingCount": 0,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-audience-indexed-detailed-content-review-pending",
+      "exerciseAudit": {
+        "status": "not-yet-audited",
+        "note": "Нужна инвентаризация всех текстов и грамматических заданий; классам SLOVO пока не сопоставлено."
+      }
     }
   ],
   "duplicates": [
