@@ -1488,6 +1488,1373 @@
       "cardTitle": "Определение стилей речи",
       "sourcePages": null,
       "note": "Название карточки видно; OCR-ссылка на параграф повреждена, кандидат §9 не считается подтверждённым."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 277,
+      "textbookParagraph": 52,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание частей речи",
+      "sourcePages": null,
+      "note": "Карточка находится в разделе «Имя числительное»; задание классифицирует слова по частям речи."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 278,
+      "textbookParagraph": 52,
+      "paragraphCandidate": null,
+      "cardTitle": "Нахождение числительных",
+      "sourcePages": null,
+      "note": "Поиск числительных в загадках и текстах; полное содержание не копировалось."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 279,
+      "textbookParagraph": 52,
+      "paragraphCandidate": null,
+      "cardTitle": "Разграничение количественных и порядковых числительных",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 280,
+      "textbookParagraph": 53,
+      "paragraphCandidate": null,
+      "cardTitle": "Обозначение числительных одним и несколькими словами",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-04"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 281,
+      "textbookParagraph": 53,
+      "paragraphCandidate": null,
+      "cardTitle": "Запись чисел словами",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 282,
+      "textbookParagraph": 53,
+      "paragraphCandidate": null,
+      "cardTitle": "Разграничение числительных на простые и составные",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 285,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Использование числительных в разговорном стиле речи",
+      "sourcePages": null,
+      "note": "Заголовок и номер видны; OCR-помета параграфа искажена, поэтому textbookParagraph не назначен."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 286,
+      "textbookParagraph": 53,
+      "paragraphCandidate": null,
+      "cardTitle": "Деление числительных на простые и составные",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 287,
+      "textbookParagraph": 53,
+      "paragraphCandidate": null,
+      "cardTitle": "Разграничение числительных на простые и составные",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 288,
+      "textbookParagraph": 54,
+      "paragraphCandidate": null,
+      "cardTitle": "Узнавание разряда количественных числительных: целые, дробные, собирательные",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 289,
+      "textbookParagraph": 54,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение разряда количественных числительных",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-04"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 291,
+      "textbookParagraph": 54,
+      "paragraphCandidate": null,
+      "cardTitle": "Запись числительных словами",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-03"
+      ],
+      "alignment": "card-heading-indexed-paragraph-provisional",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 300,
+      "textbookParagraph": null,
+      "paragraphCandidate": 56,
+      "cardTitle": "Сопоставление склонения числительных и существительных",
+      "sourcePages": null,
+      "note": "Сопоставление форм склонения; OCR-обозначение параграфа повреждено, сохранён только заголовок."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 301,
+      "textbookParagraph": 56,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение падежа числительных",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-03"
+      ],
+      "alignment": "card-heading-indexed-paragraph-provisional",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 302,
+      "textbookParagraph": null,
+      "paragraphCandidate": 56,
+      "cardTitle": "Определение и выделение падежных окончаний числительных",
+      "sourcePages": null,
+      "note": "Заголовок и номер видны; OCR-номер параграфа повреждён, §56 оставлен только как кандидат."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 305,
+      "textbookParagraph": 58,
+      "paragraphCandidate": null,
+      "cardTitle": "Составление словосочетаний с собирательными числительными",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 306,
+      "textbookParagraph": 58,
+      "paragraphCandidate": null,
+      "cardTitle": "Овладение нормой правильного употребления собирательных числительных",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 307,
+      "textbookParagraph": 58,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление собирательных числительных",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 308,
+      "textbookParagraph": 58,
+      "paragraphCandidate": null,
+      "cardTitle": "Согласование собирательных числительных с существительными",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 311,
+      "textbookParagraph": 59,
+      "paragraphCandidate": null,
+      "cardTitle": "Разграничение порядковых и количественных числительных",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 312,
+      "textbookParagraph": 59,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание порядковых и количественных числительных",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01",
+        "RU6-MORPH-NUM-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 314,
+      "textbookParagraph": 59,
+      "paragraphCandidate": null,
+      "cardTitle": "Значение и употребление числительных",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 318,
+      "textbookParagraph": 60,
+      "paragraphCandidate": null,
+      "cardTitle": "Обобщение изученного о числительном",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-NUM-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "numeral",
+      "sourceGroupTitle": "Имя числительное",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 320,
+      "textbookParagraph": 60,
+      "paragraphCandidate": null,
+      "cardTitle": "Узнавание числительных в заглавиях некоторых произведений",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-04"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 334,
+      "textbookParagraph": 66,
+      "paragraphCandidate": null,
+      "cardTitle": "Узнавание неопределённых местоимений",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-04"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 335,
+      "textbookParagraph": 66,
+      "paragraphCandidate": null,
+      "cardTitle": "Значение и правописание неопределённых местоимений",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 337,
+      "textbookParagraph": 66,
+      "paragraphCandidate": null,
+      "cardTitle": "Овладение нормами правильного употребления неопределённых местоимений",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 338,
+      "textbookParagraph": 66,
+      "paragraphCandidate": null,
+      "cardTitle": "Значение и употребление неопределённых местоимений",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 350,
+      "textbookParagraph": 68,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление местоимений ты, твой",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 351,
+      "textbookParagraph": 68,
+      "paragraphCandidate": null,
+      "cardTitle": "Значение и употребление местоимения наш",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-03",
+        "RU6-MORPH-PRON-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 352,
+      "textbookParagraph": 68,
+      "paragraphCandidate": null,
+      "cardTitle": "Правильное употребление личных и притяжательных местоимений",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-03",
+        "RU6-MORPH-PRON-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 353,
+      "textbookParagraph": 68,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление личных и притяжательных местоимений",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-03",
+        "RU6-MORPH-PRON-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 354,
+      "textbookParagraph": 68,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление личных и притяжательных местоимений при замене косвенной речи прямой",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 355,
+      "textbookParagraph": 69,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление местоимения этот",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 357,
+      "textbookParagraph": 69,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление местоимения этот в стихотворной речи",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-04"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 358,
+      "textbookParagraph": 70,
+      "paragraphCandidate": null,
+      "cardTitle": "Осмысление значения определительных местоимений; повторение правописания отрицательных местоимений",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 359,
+      "textbookParagraph": 70,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание определительного местоимения самый",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 360,
+      "textbookParagraph": 70,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление определительных местоимений",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 361,
+      "textbookParagraph": 70,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление местоимений сам и самый",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 364,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание местоимений с обобщающим значением; пунктуация при однородных членах",
+      "sourcePages": null,
+      "note": "Карточка и назначение читаются в OCR; параграф не закреплён, так как обозначение повреждено."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-03",
+        "RU6-MORPH-PRON-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 375,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание словосочетаний с местоимениями",
+      "sourcePages": null,
+      "note": "Номер и заголовок видны в заключительном фрагменте раздела о местоимении."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-PRON-02",
+        "RU6-MORPH-PRON-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "pronoun",
+      "sourceGroupTitle": "Местоимение",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 376,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание местоимений в роли обобщающих слов при однородных членах",
+      "sourcePages": null,
+      "note": "Номер и заголовок видны в заключительном фрагменте раздела о местоимении."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 378,
+      "textbookParagraph": 72,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание глагола как части речи",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-01",
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 379,
+      "textbookParagraph": 72,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание глагола как части речи; морфемный разбор глагола",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 380,
+      "textbookParagraph": 72,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение спряжения глагола",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 384,
+      "textbookParagraph": 72,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление глаголов, передающих слуховые впечатления",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-02",
+        "RU5-VERB-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 385,
+      "textbookParagraph": 72,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение вида и времени глагола",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 388,
+      "textbookParagraph": 73,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение глаголов особого спряжения",
+      "sourcePages": null,
+      "note": "Связь с разноспрягаемыми глаголами отнесена к расширенному уровню 6 класса."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 389,
+      "textbookParagraph": 74,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение переходности глаголов",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 392,
+      "textbookParagraph": 74,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание переходных глаголов",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 394,
+      "textbookParagraph": 75,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание глаголов в изъявительном наклонении",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 395,
+      "textbookParagraph": 76,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание глаголов в условном наклонении",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 396,
+      "textbookParagraph": 76,
+      "paragraphCandidate": null,
+      "cardTitle": "Различение глаголов в изъявительном и условном наклонениях",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 398,
+      "textbookParagraph": 77,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение и распознавание глаголов в повелительном наклонении",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-07"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 402,
+      "textbookParagraph": 77,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание способов побуждения к действию",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 403,
+      "textbookParagraph": 78,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение наклонений глагола",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 404,
+      "textbookParagraph": 78,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение наклонений глагола",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 407,
+      "textbookParagraph": 79,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание безличных глаголов",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 408,
+      "textbookParagraph": 79,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание безличных глаголов и личных глаголов в безличном значении",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-02"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 409,
+      "textbookParagraph": 79,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание безличных глаголов и глаголов, употреблённых в безличном значении",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-14"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 412,
+      "textbookParagraph": 80,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение морфологических признаков глагола",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-14"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 413,
+      "textbookParagraph": 80,
+      "paragraphCandidate": null,
+      "cardTitle": "Полный морфологический разбор глагола",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 419,
+      "textbookParagraph": 81,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление некоторых глаголов с приставками",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 420,
+      "textbookParagraph": 81,
+      "paragraphCandidate": null,
+      "cardTitle": "Различение значения и состава глаголов с приставками",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-03"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 429,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение наклонений глагола",
+      "sourcePages": null,
+      "note": "Расширенное задание на классификацию глаголов по наклонениям; конкретный параграф в OCR-фрагменте не читается."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 430,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение непостоянных морфологических признаков глагола",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-03",
+        "RU5-VERB-10"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 431,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление в глаголах -ся или -сь",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-12"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 432,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение глагольных суффиксов",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 6,
+      "targetUnitCodes": [
+        "RU6-MORPH-VERB-03",
+        "RU6-MORPH-VERB-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-6-curriculum-content-routing",
+      "cardNumber": 433,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Употребление наклонений; основные морфологические признаки",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-13"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 434,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Закрепление написания не с глаголами, а также не и ни с другими частями речи",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-TEXT-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 435,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Выделение начальной части рассказов с обрамлением",
+      "sourcePages": null,
+      "note": "Карточка по развитию связной речи в конце раздела; назначение связано со структурой текста."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-TEXT-05"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 436,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Выделение начальной и конечной частей рассказов с обрамлением",
+      "sourcePages": null,
+      "note": "Карточка по развитию связной речи в конце раздела; назначение связано со структурой текста."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-13"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 445,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Написание не с глаголами, а также с другими частями речи",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-14"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 446,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Обобщение знаний о постоянных и непостоянных морфологических признаках глагола",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 447,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Распознавание спряжений глагола",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-06"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 448,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Различение безударных окончаний глаголов",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-VERB-01",
+        "RU5-VERB-14"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "verb",
+      "sourceGroupTitle": "Глагол",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 449,
+      "textbookParagraph": null,
+      "paragraphCandidate": null,
+      "cardTitle": "Определение синтаксической функции глаголов",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-REVIEW-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "year-review",
+      "sourceGroupTitle": "Повторение в конце года",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 450,
+      "textbookParagraph": 83,
+      "paragraphCandidate": null,
+      "cardTitle": "Обобщение знаний по фонетике",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
+    },
+    {
+      "targetGrade": 5,
+      "targetUnitCodes": [
+        "RU5-REVIEW-05",
+        "RU5-MORPHO-01"
+      ],
+      "alignment": "card-heading-indexed",
+      "sourceGroupKey": "year-review",
+      "sourceGroupTitle": "Повторение в конце года",
+      "historicalGrade": 5,
+      "routeReason": "modern-5-curriculum-content-routing",
+      "cardNumber": 451,
+      "textbookParagraph": 83,
+      "paragraphCandidate": null,
+      "cardTitle": "Разграничение единиц языка, изученных в грамматике",
+      "sourcePages": null,
+      "note": "Короткое назначение зафиксировано по OCR-фрагменту; условие карточки и исходный текст не перепечатывались."
     }
   ],
   "historicalToModernRouting": [
@@ -1514,15 +2881,16 @@
   ],
   "gaps": [
     "Не выполнена индивидуальная инвентаризация карточек-упражнений.",
-    "Для глав на страницах 123–187 требуется детальная маршрутизация карточек по современным классам и микронавыкам.",
     "Не установлено общее число карточек и полный диапазон их внутренних идентификаторов.",
     "Права на массовое воспроизведение условий карточек не подтверждены; дословные тексты не размещаются.",
     "Для карточек №69 обозначение параграфа повреждено OCR; не присваивать окончательный textbookParagraph до сверки изображения.",
     "Полная нумерация всех карточек пособия не сверена: номера, не встретившиеся в доступных OCR-фрагментах, не считаются доказанно отсутствующими.",
-    "Для карточки №218 номер параграфа повреждён OCR; §41 сохранён только как кандидат."
+    "Для карточки №218 номер параграфа повреждён OCR; §41 сохранён только как кандидат.",
+    "Карточки на страницах 123–187 частично промаркированы; требуется дальнейшая проверка неохваченных OCR-фрагментов и страниц по скану.",
+    "Раздел «Повторение в конце года» начат карточками №450–451; остальные карточки раздела ещё не инвентаризированы."
   ],
   "exerciseAudit": {
-    "status": "74-observed-card-headings-indexed-full-card-inventory-pending",
+    "status": "153-observed-card-headings-indexed-full-inventory-pending",
     "observedCardNumbers": [
       1,
       2,
@@ -1597,7 +2965,86 @@
       234,
       237,
       245,
-      272
+      272,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      285,
+      286,
+      287,
+      288,
+      289,
+      291,
+      300,
+      301,
+      302,
+      305,
+      306,
+      307,
+      308,
+      311,
+      312,
+      314,
+      318,
+      320,
+      334,
+      335,
+      337,
+      338,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      357,
+      358,
+      359,
+      360,
+      361,
+      364,
+      375,
+      376,
+      378,
+      379,
+      380,
+      384,
+      385,
+      388,
+      389,
+      392,
+      394,
+      395,
+      396,
+      398,
+      402,
+      403,
+      404,
+      407,
+      408,
+      409,
+      412,
+      413,
+      419,
+      420,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451
     ],
     "confirmedPrintedPages": [
       {
@@ -1618,7 +3065,7 @@
       141,
       142
     ],
-    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194. Дополнительно индексированы карточки №155–156, №161–163, №165, №167 и №201. Карточки по продвинутой морфологии существительного направлены в 6 класс. Дополнительно подтверждены карточки №137–139, №212–214, №216, №218 (OCR-параграф неуверен), №225–226, №234, №237, №245 и №272. Добавлены карточки №38–44; ссылки на параграфы для №38 и №44 не подтверждены."
+    "note": "Порядковые номера карточек не смешиваются с номерами параграфов исходного учебника. В карточном каталоге указаны только видимые заголовки/назначения и подтверждённые координаты. Дополнительно внесены карточки №1, №2, №9, №10 и №14; номер параграфа учебника сохранён отдельно. Дополнительно подтверждены карточки №45–51, №66–68, №69 (номер параграфа OCR-damaged), №185–194. Дополнительно индексированы карточки №155–156, №161–163, №165, №167 и №201. Карточки по продвинутой морфологии существительного направлены в 6 класс. Дополнительно подтверждены карточки №137–139, №212–214, №216, №218 (OCR-параграф неуверен), №225–226, №234, №237, №245 и №272. Добавлены карточки №38–44; ссылки на параграфы для №38 и №44 не подтверждены. В проходе от 04.12.2026 дополнительно подтверждены заголовки/назначения: числительное — 277, 278, 279, 280, 281, 282, 285, 286, 287, 288, 289, 291, 300, 301, 302, 305, 306, 307, 308, 311, 312, 314, 318, 320; местоимение — 334, 335, 337, 338, 350, 351, 352, 353, 354, 355, 357, 358, 359, 360, 361, 364, 375, 376; глагол — 378, 379, 380, 384, 385, 388, 389, 392, 394, 395, 396, 398, 402, 403, 404, 407, 408, 409, 412, 413, 419, 420, 429, 430, 431, 432, 433, 434, 435, 436, 445, 446, 447, 448, 449; итоговое повторение — 450, 451. Необнаруженные номера не считаются отсутствующими. Номер карточки хранится отдельно от номера параграфа; OCR-неопределённость для №285, №300 и №302 сохранена."
   },
-  "nextAudit": "Постранично пройти карточки с первой главы, записать подтверждённый ID карточки и печатную страницу, затем распределить их по темам/умениям. Начать с «О русском языке» и повторения IV класса."
+  "nextAudit": "Продолжить постраничную инвентаризацию этого же пособия: проверить карточки между уже наблюдаемыми номерами, уточнить страницы и OCR-параграфы по скану, затем завершить раздел «Повторение в конце года». Не создавать новые упражнения и не считать номера, не найденные в OCR, отсутствующими."
 }
