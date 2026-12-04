@@ -7,9 +7,9 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 16,
-      "sourceMapFiles": 16,
-      "sourceMapEntries": 429,
+      "indexedBookSources": 17,
+      "sourceMapFiles": 17,
+      "sourceMapEntries": 432,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
       "exerciseLevelBreakdown": {
@@ -203,14 +203,16 @@
           "year": 1983,
           "title": "Жуковская, Шаповалова. Изучение словообразования в восьмилетней школе",
           "gradeRange": [
-            5,
-            8
+            4,
+            6
           ],
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1983_Жуковская_Шаповалова_Изучение словообразования в восьмилетней школе.djvu",
           "bytes": 1780097,
-          "gradeRangeNote": "Классовый охват проверить по содержанию.",
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "gradeRangeNote": "Во введении цифровой копии прямо сказано, что тема словообразования относится к школьному курсу IV–VI классов.",
+          "sourceIndexStatus": "bibliography-and-contents-indexed-practical-example-audit-pending",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false
         },
         {
           "year": 1974,
