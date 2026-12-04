@@ -7,9 +7,9 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 11,
-      "sourceMapFiles": 11,
-      "sourceMapEntries": 405,
+      "indexedBookSources": 12,
+      "sourceMapFiles": 12,
+      "sourceMapEntries": 409,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
       "exerciseLevelBreakdown": {
@@ -143,8 +143,10 @@
           ],
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1967_Ладыженская_Система обучения сочинениям в V–VIII классах.djvu",
           "bytes": 9310645,
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "sourceIndexStatus": "bibliography-and-toc-indexed-method-content-review-pending",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false
         },
         {
           "year": 1977,
