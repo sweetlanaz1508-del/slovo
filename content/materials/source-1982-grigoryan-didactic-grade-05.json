@@ -40,11 +40,16 @@
       "status": "major-section-page-anchors-indexed-card-level-audit-pending",
       "cardCount": null,
       "observedCardIdentifiers": [
+        1,
+        2,
         7,
         8,
+        9,
+        10,
         11,
         12,
         13,
+        14,
         131,
         132,
         133,
@@ -61,8 +66,35 @@
         151
       ],
       "observedCardNote": "Эти идентификаторы карточек видны в извлечённом цифровом тексте; перечень не является полным реестром карточек и не заменяет постраничную инвентаризацию.",
-      "note": "Карточки имеют два отдельных реквизита: порядковый номер карточки и номер параграфа исходного учебника (если он виден на полях). В GitHub хранятся только короткие описания назначения и навигационные координаты, не условия упражнений.",
+      "note": "Карточки имеют два отдельных реквизита: порядковый номер карточки и номер параграфа исходного учебника (если он виден на полях). В GitHub хранятся только короткие описания назначения и навигационные координаты, не условия упражнений. Дополнительно по цифровому тексту подтверждены карточки №1, №2, №9, №10 и №14; №9–10 привязаны к §2, №14 — к §3.",
       "observedCards": [
+        {
+          "cardNumber": 1,
+          "textbookParagraph": null,
+          "title": "Знакомство по словарям с лексическим запасом русского языка",
+          "sectionKey": "language",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LANG-01",
+            "RU5-LEX-06"
+          ],
+          "confidence": "directly-observed-in-searchable-digital-text",
+          "note": "Вводная карточка по представлению лексического богатства русского языка через словари; точная страница не установлена."
+        },
+        {
+          "cardNumber": 2,
+          "textbookParagraph": null,
+          "title": "Знакомство с оценками русского языка в высказываниях писателей и поэтов",
+          "sectionKey": "language",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-LANG-01"
+          ],
+          "confidence": "directly-observed-in-searchable-digital-text",
+          "note": "Вводная карточка с высказываниями писателей и поэтов о русском языке; точная страница не установлена."
+        },
         {
           "cardNumber": 7,
           "textbookParagraph": 1,
@@ -89,6 +121,36 @@
           ],
           "confidence": "previously-indexed-card-heading; paragraph-and-card-number-parsed-from-original-label",
           "note": "Карточка предлагает различить слова, называющие предмет/явление, и слова для связи; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 9,
+          "textbookParagraph": 2,
+          "title": "Нахождение орфограмм в приставках и корнях слов",
+          "sectionKey": "grade-4-review",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-MORPH-05",
+            "RU5-MORPH-06",
+            "RU5-MORPH-08",
+            "RU5-MORPH-09"
+          ],
+          "confidence": "directly-observed-with-textbook-paragraph",
+          "note": "В источнике указан параграф 2; карточка направлена на распознавание орфограмм в корне и приставке."
+        },
+        {
+          "cardNumber": 10,
+          "textbookParagraph": 2,
+          "title": "Различение проверяемых и непроверяемых орфограмм в корнях слов",
+          "sectionKey": "grade-4-review",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-MORPH-05",
+            "RU5-MORPH-06"
+          ],
+          "confidence": "directly-observed-with-textbook-paragraph",
+          "note": "Карточка отмечена как повышенной трудности; в источнике указан параграф 2."
         },
         {
           "cardNumber": 11,
@@ -129,6 +191,19 @@
           ],
           "confidence": "previously-indexed-card-heading; paragraph-and-card-number-parsed-from-original-label",
           "note": "Карточка посвящена выбору и/ы после ц в корне; печатная страница не установлена."
+        },
+        {
+          "cardNumber": 14,
+          "textbookParagraph": 3,
+          "title": "Разграничение именных и глагольных словосочетаний",
+          "sectionKey": "grade-4-review",
+          "printedPage": null,
+          "targetGrade": 5,
+          "targetUnitCodes": [
+            "RU5-SYN-02"
+          ],
+          "confidence": "directly-observed-with-textbook-paragraph",
+          "note": "В источнике указан параграф 3; задание классифицирует словосочетания по главному слову."
         },
         {
           "cardNumber": 131,
@@ -302,8 +377,8 @@
         }
       ],
       "cardLevelCoverage": {
-        "status": "19-card-headings-indexed-partially",
-        "confirmedCount": 19,
+        "status": "24-card-headings-indexed-partially",
+        "confirmedCount": 24,
         "pagesConfirmed": [
           {
             "cardNumber": 134,
@@ -381,19 +456,22 @@
           }
         ],
         "gapsInObservedSequence": [
-          136,
-          137,
-          138,
-          139,
-          140,
-          141,
-          142
+          3,
+          4,
+          5,
+          6,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
         ],
         "note": "Указаны только карточки, которые удалось различить в доступных фрагментах. Наличие номера в списке не означает, что полный текст задания перенесён. Номера 136–142 в текущем просмотренном фрагменте не встретились и не заполнялись предположительно."
       },
-      "confirmedCardCount": 19
+      "confirmedCardCount": 24
     },
-    "completionNote": "Оглавление и 11 крупных разделов индексированы. На текущем этапе зарегистрированы 19 наблюдаемых карточек: №7, 8, 11–13, 131–135 и 143–151. Для №134–135 подтверждены §27 и печатная страница 68; для остальных часть страниц/параграфов остаётся открытой. Полный реестр карточек не завершён, тексты условий не копировались."
+    "completionNote": "Структура 11 разделов индексирована; зарегистрированы 24 наблюдаемые карточки: №1, 2, 7–14, 131–135 и 143–151. Для карточек №9–10 подтверждён §2, для №14 — §3; для №134–135 подтверждены §27 и печатная страница 68. Полный список карточек не установлен."
   },
   "structure": {
     "contentsSource": "Оглавление цифровой копии Sheba; библиографический объём 208 страниц подтверждён библиотечной записью.",
