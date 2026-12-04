@@ -7,9 +7,9 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 9,
-      "sourceMapFiles": 9,
-      "sourceMapEntries": 399,
+      "indexedBookSources": 10,
+      "sourceMapFiles": 10,
+      "sourceMapEntries": 401,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
       "exerciseLevelBreakdown": {
@@ -105,8 +105,10 @@
           ],
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1984_Панов_Занимательная орфография_7–8 классы.djvu",
           "bytes": 2483133,
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "sourceIndexStatus": "bibliography-and-toc-indexed-content-review-pending",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false
         },
         {
           "year": 1962,
