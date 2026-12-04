@@ -17,6 +17,7 @@ import { createMethodicView } from './views-methodic.js';
 import { createMainView } from './views-main.js';
 import { createBaseView } from './views-base.js';
 import { createSettingsView } from './views-settings.js';
+import { createAdminView } from './views-admin.js';
 
 const state = {
   route: 'lessons',
@@ -1512,6 +1513,7 @@ const ROUTES = {
   intellect: (...args) => intellectView.renderIntellect(...args),
   assistant: renderAssistant,
   work: (...args) => workView.renderWork(...args),
+  admin: () => adminView.renderAdmin(),
 };
 
 // Общий контекст для вынесенных разделов — один набор утилит, чтобы вид был одинаковый.
@@ -1557,6 +1559,7 @@ const signalView = createSignalView(viewContext);
 const mainView = createMainView(viewContext);
 const baseView = createBaseView(viewContext);
 const settingsView = createSettingsView(viewContext);
+const adminView = createAdminView(viewContext);
 const diagnosticView = createDiagnosticView(viewContext);
 const callsUi = createCallsUi(viewContext);
 callsUi.start();
@@ -1673,6 +1676,8 @@ async function init() {
   } catch {
     state.session = { authorized: true, loopback: true };
   }
+  const adm = document.getElementById('tb-admin');
+  if (adm) adm.onclick = () => navigate(state.route === 'admin' ? 'overview' : 'admin');
   const logout = document.getElementById('logout');
   if (logout) {
     if (state.session.loopback) {

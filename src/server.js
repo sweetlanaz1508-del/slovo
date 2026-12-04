@@ -66,6 +66,7 @@ import {
   updatePlan,
 } from './intellect.js';
 import { openDb } from './db.js';
+import { adminOverview } from './admin.js';
 import { clearCookie, hasCode, isAuthorized, isLoopback, setCode, tryLogin } from './auth.js';
 import {
   backupFile,
@@ -186,6 +187,8 @@ api.post('/api/logout', (req, { res }) => {
   res.setHeader('set-cookie', clearCookie());
   return { ok: true };
 });
+
+api.get('/api/admin/overview', () => adminOverview());
 
 /* --- Сводка --- */
 api.get('/api/dashboard', () => dashboard());
