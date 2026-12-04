@@ -7,9 +7,9 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 8,
-      "sourceMapFiles": 8,
-      "sourceMapEntries": 389,
+      "indexedBookSources": 9,
+      "sourceMapFiles": 9,
+      "sourceMapEntries": 399,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
       "exerciseLevelBreakdown": {
@@ -91,8 +91,10 @@
           ],
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1983_Григорян и др_Дидактический материал_6 класс.pdf",
           "bytes": 6930368,
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "sourceIndexStatus": "index-created-bibliography-and-toc; exercise-locator-audit-pending",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false
         },
         {
           "year": 1984,
