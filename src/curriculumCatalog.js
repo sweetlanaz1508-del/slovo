@@ -8,6 +8,11 @@ const CURRICULUM_DIR = resolve(
 );
 const PROGRAMME_REGISTRY_FILE = resolve(CURRICULUM_DIR, 'programmes.json');
 
+function insideProject(file) {
+  const rel = relative(PROJECT_ROOT, file);
+  return Boolean(rel) && rel !== '..' && !rel.startsWith('..' + sep) && !isAbsolute(rel);
+}
+
 function readProgrammeRegistry() {
   let registry;
   try {
@@ -39,6 +44,11 @@ function readProgrammeRegistry() {
         if (track.primarySource?.url && !/^https:\/\//i.test(track.primarySource.url)) {
           throw new Error('Ссылка на первичный документ должна использовать HTTPS.');
         }
+        if (track.contentPath !== undefined &&
+            (typeof track.contentPath !== 'string' ||
+             !/^content\/curriculum\/[a-z0-9-]+\/grade-XX\.json$/.test(track.contentPath))) {
+          throw new Error('Путь учебных файлов подпрограммы имеет недопустимый формат: ' + track.id);
+        }
       }
     } else if (programme.type === 'single') {
       validateGradeRange(programme.gradeRange, programme.id);
@@ -59,7 +69,6 @@ function validateGradeRange(range, id) {
 
 const PROGRAMME_REGISTRY = readProgrammeRegistry();
 const PROGRAMMES = PROGRAMME_REGISTRY.programmes;
-const ALL_GRADE_MAX = 12;
 
 function gradeList(range) {
   return Array.from({ length: range[1] - range[0] + 1 }, (_, index) => range[0] + index);
@@ -139,8 +148,7 @@ export function validateCurriculumFrame(frame, expectedGrade) {
   return frame;
 }
 
-function readGradeFrame(grade) {
-  const file = resolve(CURRICULUM_DIR, 'grade-' + String(grade).padStart(2, '0') + '.json');
+function readJsonFile(file, label) {
   let raw;
   try {
     raw = readFileSync(file, 'utf8');
@@ -148,14 +156,77 @@ function readGradeFrame(grade) {
     if (error?.code === 'ENOENT') return null;
     throw error;
   }
-
-  let frame;
   try {
-    frame = JSON.parse(raw);
+    return JSON.parse(raw);
   } catch (error) {
-    throw new Error('Не удалось прочитать JSON учебного плана ' + grade + ' класса: ' + error.message);
+    throw new Error('Не удалось прочитать JSON ' + label + ': ' + error.message);
   }
-  return validateCurriculumFrame(frame, grade);
+}
+
+function readGradeFrame(grade) {
+  const file = resolve(CURRICULUM_DIR, 'grade-' + String(grade).padStart(2, '0') + '.json');
+  const frame = readJsonFile(file, 'учебного плана ' + grade + ' класса');
+  return frame ? validateCurriculumFrame(frame, grade) : null;
+}
+
+export function validateTrackCurriculumFrame(frame, expectedProgrammeId, expectedGrade) {
+  const errors = [];
+  if (!frame || typeof frame !== 'object' || Array.isArray(frame)) {
+    throw new Error('Файл подпрограммы должен содержать JSON-объект.');
+  }
+  if (frame.schemaVersion !== 1) errors.push('Неподдерживаемая версия схемы учебного файла.');
+  if (frame.programmeId !== expectedProgrammeId) errors.push('Идентификатор программы в файле не совпадает с запросом.');
+  if (Number(frame.grade) !== expectedGrade) errors.push('Номер класса в файле не совпадает с именем файла.');
+  if (frame.studentReady !== false) errors.push('Импортированный структурный индекс не может быть автоматически открыт для учеников.');
+  if (!Number.isInteger(frame.annualHours) || frame.annualHours < 1) errors.push('Не указано корректное годовое количество часов.');
+  if (!Array.isArray(frame.timeStructure) || !frame.timeStructure.length) errors.push('Не указано распределение часов по периодам.');
+  if (!Array.isArray(frame.units) || !frame.units.length) errors.push('Не указан список учебных единиц.');
+
+  if (Array.isArray(frame.timeStructure)) {
+    const phaseHours = frame.timeStructure.reduce((sum, phase) => sum + (Number(phase?.hours) || 0), 0);
+    if (phaseHours !== frame.annualHours) errors.push('Сумма часов по периодам не совпадает с годовым объёмом.');
+  }
+  if (Array.isArray(frame.units)) {
+    const seen = new Set();
+    let unitHours = 0;
+    for (const unit of frame.units) {
+      if (!unit || typeof unit !== 'object' || Array.isArray(unit)) {
+        errors.push('Каждая учебная единица должна быть объектом.');
+        continue;
+      }
+      if (!Number.isInteger(unit.number) || unit.number < 1 || seen.has(unit.number)) {
+        errors.push('Номера учебных единиц должны быть положительными и уникальными.');
+      } else {
+        seen.add(unit.number);
+      }
+      if (typeof unit.title !== 'string' || !unit.title.trim()) errors.push('У учебной единицы должно быть название.');
+      if (!Number.isInteger(unit.hours) || unit.hours < 1) errors.push('У учебной единицы должно быть положительное количество часов.');
+      else unitHours += unit.hours;
+      if (!Array.isArray(unit.focus) || unit.focus.length === 0) errors.push('У учебной единицы должно быть краткое предметное описание.');
+      if (!Array.isArray(unit.observedCompetencyCodes)) errors.push('Коды компетенций должны быть массивом наблюдавшихся значений.');
+      if (unit.competencyCodeExtraction !== 'observed_not_independently_reconciled') {
+        errors.push('Неполная карта кодов компетенций должна иметь явный статус.');
+      }
+    }
+    if (unitHours !== frame.annualHours) errors.push('Сумма часов учебных единиц не совпадает с годовым объёмом.');
+  }
+  if (!frame.source?.url || !/^https:\/\//i.test(frame.source.url)) errors.push('Не указана HTTPS-ссылка на первоисточник.');
+  if (!frame.extractionQuality || frame.extractionQuality.competencyCodeMappingComplete !== false) {
+    errors.push('Нужно явно указать, что карта компетенций ещё не прошла полную сверку.');
+  }
+  if (errors.length) {
+    throw new Error('Некорректный структурный индекс ' + expectedProgrammeId + ', класс ' + expectedGrade + ': ' + errors.join(' '));
+  }
+  return frame;
+}
+
+function readTrackFrame(programme, grade) {
+  if (!programme.contentPath) return null;
+  const relativePath = programme.contentPath.replace('grade-XX.json', 'grade-' + String(grade).padStart(2, '0') + '.json');
+  const file = resolve(PROJECT_ROOT, relativePath);
+  if (!insideProject(file)) throw new Error('Путь подпрограммы выходит за пределы репозитория.');
+  const frame = readJsonFile(file, programme.id + ', класс ' + grade);
+  return frame ? validateTrackCurriculumFrame(frame, programme.id, grade) : null;
 }
 
 function topicRepresentation(frame) {
@@ -180,9 +251,7 @@ function sourceMappingInfo(frame) {
       continue;
     }
     const target = resolve(PROJECT_ROOT, ref);
-    const rel = relative(PROJECT_ROOT, target);
-    const outsideRoot = !rel || rel === '..' || rel.startsWith('..' + sep) || isAbsolute(rel);
-    if (outsideRoot || !existsSync(target)) missing.push(ref);
+    if (!insideProject(target) || !existsSync(target)) missing.push(ref);
   }
   return {
     declaredCount: refs.length,
@@ -253,25 +322,47 @@ function availableGrades(programmeId = 'ru-rf') {
   });
 }
 
+function trackAvailableGrades(programme) {
+  return gradeList(programme.gradeRange).flatMap((grade) => {
+    const frame = readTrackFrame(programme, grade);
+    if (!frame) return [];
+    return [{
+      grade,
+      title: frame.title,
+      annualHours: frame.annualHours,
+      unitsCount: frame.units.length,
+      studentReady: frame.studentReady,
+      contentStatus: frame.curriculumStatus,
+      qualityWarnings: frame.extractionQuality?.notes ?? [],
+    }];
+  });
+}
+
 function programmeIndexEntry(programme) {
   if (programme.type === 'group') {
     return {
       ...programme,
       availableGrades: [],
       missingGrades: [],
-      tracks: programme.tracks.map((track) => ({
-        ...track,
-        availableGrades: [],
-        missingGrades: gradeList(track.gradeRange),
-      })),
+      tracks: programme.tracks.map((track) => {
+        const grades = trackAvailableGrades(track);
+        const available = new Set(grades.map((item) => item.grade));
+        return {
+          ...track,
+          availableGrades: grades,
+          missingGrades: gradeList(track.gradeRange).filter((grade) => !available.has(grade)),
+        };
+      }),
     };
   }
 
   if (programme.type === 'track') {
+    const grades = trackAvailableGrades(programme);
+    const available = new Set(grades.map((item) => item.grade));
     return {
       ...programme,
-      availableGrades: [],
-      missingGrades: gradeList(programme.gradeRange),
+      availableGrades: grades,
+      missingGrades: gradeList(programme.gradeRange).filter((grade) => !available.has(grade)),
     };
   }
 
@@ -297,11 +388,32 @@ export function getCurriculumGrade(gradeValue, { programme: requestedProgramme =
   const range = programme.gradeRange ?? [1, 11];
   const grade = normalizeGrade(gradeValue, range);
 
-  if (programme.id !== 'ru-rf') {
-    throw notFound(
-      'Подпрограмма найдена в реестре, но её учебные единицы ещё не импортированы. Статус: ' +
-      (programme.approvalStatus || programme.availability || 'требуется проверка') + '.',
-    );
+  if (programme.type === 'track') {
+    const frame = readTrackFrame(programme, grade);
+    if (!frame) {
+      throw notFound(
+        'Структура учебного плана для ' + grade + ' класса ещё не импортирована. Статус: ' +
+        (programme.contentStatus || programme.approvalStatus || 'требуется проверка') + '.',
+      );
+    }
+    return {
+      programme: {
+        id: programme.id,
+        parentProgrammeId: programme.parentProgrammeId,
+        title: programme.title,
+      },
+      metadata: {
+        grade,
+        contentStatus: frame.curriculumStatus,
+        studentReady: frame.studentReady,
+        annualHours: frame.annualHours,
+        unitsCount: frame.units.length,
+        competencyCodeMappingComplete: frame.extractionQuality.competencyCodeMappingComplete,
+        finalSignedNormativeCopyVerified: frame.extractionQuality.finalSignedNormativeCopyVerified,
+        rightsStatus: frame.source.rightsStatus,
+      },
+      curriculum: frame,
+    };
   }
 
   const frame = readGradeFrame(grade);
