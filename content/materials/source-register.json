@@ -1386,6 +1386,35 @@
         "status": "exercise-types-and-topic-headings-confirmed-individual-exercise-audit-pending",
         "note": "Нумерация и число отдельных упражнений не установлены."
       }
+    },
+    {
+      "id": "tyurina-dictations-primary-grades-1-4-1953",
+      "title": "Сборник диктантов для начальной школы",
+      "authors": [
+        "К. Ф. Тюрина"
+      ],
+      "year": 1953,
+      "gradeMin": 1,
+      "gradeMax": 4,
+      "subject": "russian",
+      "publisher": "Учпедгиз",
+      "publicationPlace": "Москва; Ленинград",
+      "edition": "3-е",
+      "pageCount": 212,
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1953_Тюрина_Сборник диктантов для начальной школы_4 класс.djvu",
+      "sourceFileSizeBytes": 2170846,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/sbornik-diktantov-1953.htm",
+      "searchableDigitalCopy": "https://ru.djvu.online/file/SOvkUo7e50dDL",
+      "bibliographicRecord": "https://search.rsl.ru/ru/record/01006039990",
+      "sourceIndexPath": "content/materials/source-1953-tyurina-dictations-grades-01-04.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1953-tyurina-dictations-grades-01-04.json",
+      "mappingCount": 4,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-grade-section-toc-indexed-dictation-title-audit-pending",
+      "exerciseAudit": {
+        "status": "grade-and-topic-sections-confirmed-individual-dictation-list-pending",
+        "note": "Нужен поимённый каталог диктантов по классам."
+      }
     }
   ],
   "duplicates": [
@@ -1441,8 +1470,20 @@
   "coverage": {
     "curriculaLinked": [
       {
+        "grade": 1,
+        "maps": 1
+      },
+      {
+        "grade": 2,
+        "maps": 1
+      },
+      {
+        "grade": 3,
+        "maps": 1
+      },
+      {
         "grade": 4,
-        "maps": 6
+        "maps": 7
       },
       {
         "grade": 5,
