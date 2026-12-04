@@ -19,7 +19,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 2
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 2,
@@ -52,7 +72,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 4
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 3,
@@ -71,7 +111,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 2
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 4,
@@ -97,7 +157,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 3
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 5,
@@ -123,7 +203,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 3
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 6,
@@ -156,7 +256,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 4
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 7,
@@ -189,7 +309,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 4
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 8,
@@ -222,7 +362,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 4
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 9,
@@ -248,7 +408,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 3
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 10,
@@ -288,7 +468,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 5
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 11,
@@ -321,7 +521,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 4
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 12,
@@ -354,7 +574,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 4
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 13,
@@ -373,7 +613,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 2
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 14,
@@ -427,7 +687,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 7
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     },
     {
       "n": 15,
@@ -453,7 +733,27 @@
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
           "verbatim": false
         }
-      ]
+      ],
+      "levelCoverage": {
+        "basic": {
+          "status": "draft-unverified",
+          "availableItems": 3
+        },
+        "standard": {
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "availableItems": 0
+        },
+        "olympiad": {
+          "required": true,
+          "status": "grade-bank-not-mapped",
+          "availableItems": 0
+        }
+      }
     }
   ],
   "olympiad": {
@@ -494,6 +794,110 @@
         "title": "Методические рекомендации ВсОШ по русскому языку (школьный и муниципальный этапы, 2020/21)",
         "url": "https://www.olympmo.ru/news_img/20202021/mun/metod_rec/Метод рекомендации_ШиМЭ_ВсОШ 2020-21_русский язык.pdf",
         "grades": "5–11"
+      }
+    ],
+    "trackRequired": true,
+    "contentStatus": "sources-only-no-task-bank",
+    "aiDraftTaskCount": 0,
+    "verifiedPublishedTaskCount": 0,
+    "publishableTaskCount": 0,
+    "tasks": [],
+    "taskPolicy": "Черновики ИИ не считаются заданиями из реальных олимпиад; проверка по источнику и предметная редактура обязательны."
+  },
+  "learningLevels": {
+    "policyFile": "content/materials/learning-levels.json",
+    "requiredTrackIds": [
+      "basic",
+      "standard",
+      "advanced",
+      "olympiad"
+    ],
+    "labels": {
+      "basic": "Базовый",
+      "standard": "Основной",
+      "advanced": "Усложнённый",
+      "olympiad": "Олимпиадный"
+    },
+    "advancedRequired": true,
+    "advancedPerTopicRequired": true,
+    "advanced": {
+      "status": "not-populated",
+      "topicSlots": 15,
+      "populatedTopicSlots": 0
+    },
+    "olympiad": {
+      "required": true,
+      "status": "sources-only-no-task-bank",
+      "aiDraftTaskCount": 0,
+      "verifiedPublishedTaskCount": 0
+    }
+  },
+  "advanced": {
+    "required": true,
+    "label": "Усложнённый уровень",
+    "status": "not-populated",
+    "perTopicRequired": true,
+    "tasks": [],
+    "topicCoverage": [
+      {
+        "topicNumber": 1,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 2,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 3,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 4,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 5,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 6,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 7,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 8,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 9,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 10,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 11,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 12,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 13,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 14,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 15,
+        "status": "not-populated"
       }
     ]
   }
