@@ -7,8 +7,8 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 22,
-      "sourceMapFiles": 22,
+      "indexedBookSources": 23,
+      "sourceMapFiles": 23,
       "sourceMapEntries": 451,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
@@ -270,9 +270,12 @@
           "gradeRange": null,
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1991_Богуславская и др_Методика развития речи на уроках русского языка.djvu",
           "bytes": 8397500,
-          "gradeRangeNote": "Уточнить охват классов по оглавлению.",
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "gradeRangeNote": "Общая книга для учителя русского языка; в этом проходе не определена конкретная классовая адресация отдельных приёмов.",
+          "sourceIndexStatus": "bibliography-authorship-and-method-sections-indexed-shared-cross-grade",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false,
+          "audience": "teachers"
         },
         {
           "year": 1981,
