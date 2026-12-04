@@ -7,9 +7,9 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 15,
-      "sourceMapFiles": 15,
-      "sourceMapEntries": 425,
+      "indexedBookSources": 16,
+      "sourceMapFiles": 16,
+      "sourceMapEntries": 429,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
       "exerciseLevelBreakdown": {
@@ -248,8 +248,10 @@
           ],
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1963_Ладыженская_Творческие диктанты_5–8 классы.djvu",
           "bytes": 2825300,
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "sourceIndexStatus": "bibliography-and-topic-indexed-dictation-locator-audit-pending",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false
         },
         {
           "year": 1991,
