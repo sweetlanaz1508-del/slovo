@@ -1057,6 +1057,33 @@
         "status": "not-yet-audited",
         "note": "Номера карточек/упражнений, печатные страницы и параграфы ещё не проверены по полному скану."
       }
+    },
+    {
+      "id": "panov-zanimatelnaya-orfografiya-1984-grades-7-8",
+      "title": "Занимательная орфография: книга для внеклассного чтения учащихся 7–8 классов",
+      "authors": [
+        "М. В. Панов"
+      ],
+      "year": 1984,
+      "gradeMin": 7,
+      "gradeMax": 8,
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "pageCount": 159,
+      "paginationNote": "158, [1] с.",
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1984_Панов_Занимательная орфография_7–8 классы.djvu",
+      "sourceFileSizeBytes": 2483133,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/zanim-orfo-1984.htm",
+      "sourceIndexPath": "content/materials/source-1984-panov-zanimatelnaya-orfografiya-grade-07-08.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1984-panov-zanimatelnaya-orfografiya.json",
+      "mappingCount": 2,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-toc-indexed-content-review-pending",
+      "exerciseAudit": {
+        "status": "not-yet-audited",
+        "note": "Главы и содержимое по страницам ещё не проверялись."
+      }
     }
   ],
   "duplicates": [
@@ -1125,7 +1152,7 @@
       },
       {
         "grade": 7,
-        "maps": 4
+        "maps": 5
       },
       {
         "grade": 9,
