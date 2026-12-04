@@ -220,7 +220,7 @@ test('каталог учебных программ разделяет РФ и 
   const md = index.data.programmes.find((item) => item.id === 'md-ru');
   assert.ok(rf.availableGrades.some((item) => item.grade === 1));
   assert.ok(rf.availableGrades.some((item) => item.grade === 11));
-  assert.equal(md.availability, 'tracks_identified_content_not_ingested');
+  assert.equal(md.availability, 'tracks_identified_partial_structure_imported_not_student_ready');
   assert.deepEqual(md.tracks.map((item) => item.id), ['md-ru-native', 'md-ru-national']);
 
   const grade = await call('/api/curriculum/1?programme=ru-rf');
