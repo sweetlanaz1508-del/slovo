@@ -136,6 +136,7 @@ const TOPIC_RESOURCE_PURPOSE = {
 function topicResourceItems({ grade, q } = {}) {
   const grades = grade ? [Number(grade)] : Array.from({ length: 11 }, (_, i) => i + 1);
   const result = [];
+  const nl = String.fromCharCode(10);
   for (const g of grades) {
     const d = planDoc(g);
     const m = d && d.materials;
@@ -145,30 +146,22 @@ function topicResourceItems({ grade, q } = {}) {
       for (const [kind, section] of Object.entries(TOPIC_RESOURCE_SECTIONS)) {
         const list = t[kind] || [];
         list.forEach((r, index) => {
-          const id = `g${g}-t${t.n}-${kind}-${index + 1}`;
+          const id = 'g' + g + '-t' + t.n + '-' + kind + '-' + (index + 1);
           let content = r.content || '';
-          if (kind === 'rules') content = [r.text || '', r.example ? `Пример: ${r.example}` : ''].filter(Boolean).join('\\n\\n');
+          if (kind === 'rules') content = [r.text || '', r.example ? 'Пример: ' + r.example : ''].filter(Boolean).join(nl + nl);
           if (kind === 'exercises') content = [
             r.instr || '',
-            (r.items || []).map((item, i) => `${i + 1}. ${item}`).join('\\n'),
-            (r.answers || []).length ? `Ответы:\\n${r.answers.map((answer, i) => `${i + 1}. ${answer}`).join('\\n')}` : '',
-          ].filter(Boolean).join('\\n\\n');
-          if (kind === 'visuals' && r.headers && r.rows) {
-            content = [r.headers.join(' | '), ...r.rows.map((row) => row.join(' | ')), r.note || ''].filter(Boolean).join('\\n');
-          }
-          if (kind === 'analysis' && r.steps) {
-            content = [
-              r.steps.map((step, i) => `${i + 1}. ${step}`).join('\\n'),
-              r.example ? `Пример: ${r.example}` : '',
-            ].filter(Boolean).join('\\n\\n');
-          }
+            (r.items || []).map((item, i) => (i + 1) + '. ' + item).join(nl),
+            (r.answers || []).length ? 'Ответы:' + nl + r.answers.map((answer, i) => (i + 1) + '. ' + answer).join(nl) : '',
+          ].filter(Boolean).join(nl + nl);
+          if (kind === 'visuals' && r.headers && r.rows) content = [r.headers.join(' | '), ...r.rows.map((row) => row.join(' | ')), r.note || ''].filter(Boolean).join(nl);
+          if (kind === 'analysis' && r.steps) content = [r.steps.map((step, i) => (i + 1) + '. ' + step).join(nl), r.example ? 'Пример: ' + r.example : ''].filter(Boolean).join(nl + nl);
           if (!content && r.note) content = r.note;
-          const approved = r.manual || r.publishable === true || r.reviewStatus === 'approved' ||
-            r.verificationStatus === 'answer-key-checked' || r.verificationStatus === 'teacher-ready-adaptation';
+          const approved = r.manual || r.publishable === true || r.reviewStatus === 'approved' || r.verificationStatus === 'answer-key-checked' || r.verificationStatus === 'teacher-ready-adaptation';
           result.push({
-            key: `topicResource:${id}`, type: 'topicResource', id, section,
-            title: r.title || r.kind || `Материал ${index + 1}`, grades: String(g), gradeMin: g, gradeMax: g,
-            topic: titles.has(t.n) ? titles.get(t.n) : `Тема ${t.n}`, purpose: TOPIC_RESOURCE_PURPOSE[kind],
+            key: 'topicResource:' + id, type: 'topicResource', id, section,
+            title: r.title || r.kind || 'Материал ' + (index + 1), grades: String(g), gradeMin: g, gradeMax: g,
+            topic: titles.has(t.n) ? titles.get(t.n) : 'Тема ' + t.n, purpose: TOPIC_RESOURCE_PURPOSE[kind],
             source: { title: 'Сборник диктантов по пунктуации', authors: 'Э. Ш. Бенцианова', year: 1974, location: r.src || '' },
             status: approved ? 'approved' : 'draft', aiAllowed: false,
             content, resourceKind: kind, instr: r.instr || '', items: r.items || [], answers: r.answers || [],
