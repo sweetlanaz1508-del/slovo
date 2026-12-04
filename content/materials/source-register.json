@@ -1146,6 +1146,33 @@
         "status": "not-yet-audited",
         "note": "Внутренние методические приёмы, тексты и примеры ещё не инвентаризированы."
       }
+    },
+    {
+      "id": "vinogradova-lessons-russian-grade-5-1977",
+      "title": "Уроки русского языка в 5 классе",
+      "authors": [
+        "Л. А. Виноградова"
+      ],
+      "year": 1977,
+      "gradeMin": 5,
+      "gradeMax": 5,
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "pageCount": 208,
+      "series": "Из опыта работы. Пособие для учителей",
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1977_Виноградова_Уроки русского языка_5 класс.pdf",
+      "sourceFileSizeBytes": 24726165,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/ru-5-uroki-1977.htm",
+      "sourceIndexPath": "content/materials/source-1977-vinogradova-lessons-grade-05.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1977-vinogradova-lessons-grade-05.json",
+      "mappingCount": 9,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-toc-indexed-exercise-locator-audit-pending",
+      "exerciseAudit": {
+        "status": "not-yet-audited",
+        "note": "Номера тренировочных упражнений и контрольных работ ещё не инвентаризированы."
+      }
     }
   ],
   "duplicates": [
@@ -1206,11 +1233,11 @@
       },
       {
         "grade": 5,
-        "maps": 6
+        "maps": 7
       },
       {
         "grade": 6,
-        "maps": 7
+        "maps": 8
       },
       {
         "grade": 7,
