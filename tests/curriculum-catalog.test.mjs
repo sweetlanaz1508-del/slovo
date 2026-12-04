@@ -4,6 +4,7 @@ import {
   getCurriculumGrade,
   getCurriculumIndex,
   validateCurriculumFrame,
+  validateTrackCurriculumFrame,
 } from '../src/curriculumCatalog.js';
 
 test('каталог разделяет программу РФ и две подпрограммы Молдовы', () => {
@@ -41,8 +42,11 @@ test('подпрограмма русского как предмета в на�
   assert.deepEqual(track.gradeRange, [5, 9]);
   assert.equal(track.approvalStatus, 'cnc_approved_2026-12-04_final_signed_edition_to_be_verified');
   assert.match(track.approvalEvidence.url, /^https:\/\/edu\.gov\.md\//);
-  assert.equal(track.availableGrades.length, 0);
-  assert.deepEqual(track.missingGrades, [5, 6, 7, 8, 9]);
+  assert.deepEqual(track.availableGrades.map((item) => item.grade), [5]);
+  assert.deepEqual(track.missingGrades, [6, 7, 8, 9]);
+  assert.equal(track.availableGrades[0].annualHours, 68);
+  assert.equal(track.availableGrades[0].unitsCount, 9);
+  assert.equal(track.availableGrades[0].studentReady, false);
 });
 
 test('каталог РФ возвращает только выбранную программу', () => {
@@ -100,12 +104,44 @@ test('Молдову нельзя запросить без выбора кон�
   assert.throws(() => getCurriculumGrade(1, { programme: 'md-ru' }), /выберите конкретную подпрограмму/);
 });
 
-test('запросы по подпрограммам Молдовы проверяют диапазон, но не выдают черновик за импортированный план', () => {
+test('структурный индекс V класса Молдовы доступен только как teacher-review и сохраняет 68 часов', () => {
+  const result = getCurriculumGrade(5, { programme: 'md-ru-national' });
+  assert.equal(result.programme.id, 'md-ru-national');
+  assert.equal(result.metadata.grade, 5);
+  assert.equal(result.metadata.studentReady, false);
+  assert.equal(result.metadata.annualHours, 68);
+  assert.equal(result.metadata.unitsCount, 9);
+  assert.equal(result.metadata.competencyCodeMappingComplete, false);
+  assert.equal(result.curriculum.timeStructure.reduce((sum, phase) => sum + phase.hours, 0), 68);
+  assert.equal(result.curriculum.units.reduce((sum, unit) => sum + unit.hours, 0), 68);
+  assert.deepEqual(result.curriculum.units.map((unit) => unit.number), [1,2,3,4,5,6,7,8,9]);
+});
+
+test('для остальных классов молдавских треков контент пока не придумывается', () => {
   assert.throws(() => getCurriculumGrade(0, { programme: 'md-ru-native' }), /1–12/);
   assert.throws(() => getCurriculumGrade(13, { programme: 'md-ru-native' }), /1–12/);
-  assert.throws(() => getCurriculumGrade(12, { programme: 'md-ru-native' }), /ещё не импортированы/);
+  assert.throws(() => getCurriculumGrade(12, { programme: 'md-ru-native' }), /не импортирована/);
   assert.throws(() => getCurriculumGrade(4, { programme: 'md-ru-national' }), /5–9/);
-  assert.throws(() => getCurriculumGrade(5, { programme: 'md-ru-national' }), /ещё не импортированы/);
+  assert.throws(() => getCurriculumGrade(6, { programme: 'md-ru-national' }), /не импортирована/);
+});
+
+
+test('валидатор структурного индекса отклоняет расхождение часов и готовый к ученику статус', () => {
+  const valid = {
+    schemaVersion: 1,
+    programmeId: 'md-ru-national',
+    grade: 5,
+    title: 'Проверка',
+    studentReady: false,
+    annualHours: 2,
+    timeStructure: [{ id: 'phase', hours: 2 }],
+    units: [{ number: 1, title: 'Тема 1', hours: 2, focus: ['общение'], observedCompetencyCodes: [], competencyCodeExtraction: 'observed_not_independently_reconciled' }],
+    source: { url: 'https://example.org/curriculum.pdf' },
+    extractionQuality: { competencyCodeMappingComplete: false },
+  };
+  assert.equal(validateTrackCurriculumFrame(valid, 'md-ru-national', 5), valid);
+  assert.throws(() => validateTrackCurriculumFrame({ ...valid, studentReady: true }, 'md-ru-national', 5), /не может быть автоматически открыт/);
+  assert.throws(() => validateTrackCurriculumFrame({ ...valid, annualHours: 3 }, 'md-ru-national', 5), /Сумма часов по периодам/);
 });
 
 test('валидатор отклоняет дублирующиеся номера тем', () => {
