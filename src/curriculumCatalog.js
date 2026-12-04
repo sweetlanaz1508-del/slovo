@@ -36,7 +36,7 @@ function readProgrammeRegistry() {
         }
         ids.add(track.id);
         validateGradeRange(track.gradeRange, track.id);
-        if (track.primarySource?.url && !/^https:\\/\\//i.test(track.primarySource.url)) {
+        if (track.primarySource?.url && !/^https:\/\//i.test(track.primarySource.url)) {
           throw new Error('Ссылка на первичный документ должна использовать HTTPS.');
         }
       }
