@@ -731,11 +731,11 @@
       "onlineCopy": "https://files.sheba.spb.ru/shkola/ru5-didaktika-1982.htm",
       "sourceIndexPath": "content/materials/source-1982-grigoryan-didactic-grade-05.json",
       "sourceMapPath": "content/curriculum/source-maps/source-1982-grigoryan-didactic-grade-05.json",
-      "mappingCount": 60,
+      "mappingCount": 68,
       "rightsStatus": "unknown",
       "transferStatus": "structure-indexed-card-level-audit-pending",
       "exerciseAudit": {
-        "status": "43-observed-card-headings-indexed-full-inventory-pending",
+        "status": "51-observed-card-headings-indexed-full-inventory-pending",
         "observedCardIdentifiers": [
           {
             "id": "§ 1.7",
@@ -774,8 +774,8 @@
           }
         ],
         "cardCount": null,
-        "note": "Дополнительно зарегистрированы карточки №45–51 и №66–68 по лексике/фразеологии, №69 с неуверенным OCR параграфа, №185–194 по существительному. Полный реестр карточек не завершён.",
-        "confirmedCardCount": 45,
+        "note": "В дополнение к ранее индексированным карточкам подтверждены №155–156, №161–163, №165, №167 и №201. Карточки о разносклоняемых/несклоняемых существительных и роде сложносокращённых слов направлены в современный 6 класс. Полная последовательность карточек не проверена.",
+        "confirmedCardCount": 53,
         "observedCardNumbers": [
           1,
           2,
@@ -812,6 +812,13 @@
           149,
           150,
           151,
+          155,
+          156,
+          161,
+          162,
+          163,
+          165,
+          167,
           185,
           186,
           187,
@@ -821,7 +828,8 @@
           191,
           192,
           193,
-          194
+          194,
+          201
         ],
         "confirmedPrintedPages": [
           {
@@ -832,15 +840,6 @@
             "cardNumber": 135,
             "printedPage": 68
           }
-        ],
-        "gaps": [
-          136,
-          137,
-          138,
-          139,
-          140,
-          141,
-          142
         ]
       }
     }
