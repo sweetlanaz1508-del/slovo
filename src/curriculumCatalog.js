@@ -177,6 +177,7 @@ function qualityWarnings(frame) {
 }
 
 function gradeSummary(frame) {
+  const sourceMappings = sourceMappingInfo(frame);
   const warnings = qualityWarnings(frame);
   return {
     grade: Number(frame.grade),
