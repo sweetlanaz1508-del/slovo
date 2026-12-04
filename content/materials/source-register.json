@@ -1355,6 +1355,37 @@
         "cardCount": 438,
         "note": "Подтверждены диапазоны №1–438; поимённая аннотация отдельных карточек не завершена."
       }
+    },
+    {
+      "id": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
+      "title": "Сборник упражнений по правописанию для 4-го класса",
+      "authors": [
+        "Д. Н. Ушаков",
+        "Н. Н. Щепетова",
+        "С. П. Редозубов"
+      ],
+      "year": 1952,
+      "gradeMin": 4,
+      "gradeMax": 4,
+      "subject": "russian",
+      "publisher": "Учпедгиз",
+      "publicationPlace": "Москва",
+      "edition": "12-е (по карточке цифрового каталога; титульный лист конкретного экземпляра требует сверки)",
+      "pageCount": null,
+      "paginationNote": "В доступной цифровой карточке указано 59 страниц/экранов, тогда как OCR-оглавление содержит печатные страницы до 89. Физический объём и нумерацию следует сверить по самому PDF; поэтому pageCount не проставлен.",
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1952_Ушаков и др_Сборник упражнений по правописанию_4 класс.pdf",
+      "sourceFileSizeBytes": 10871070,
+      "onlineCopy": "https://files.sheba.spb.ru/shkola/ru-pravo-4-1952.htm",
+      "alternativeCatalogue": "https://xn----btbbmabseang8ae5bdpw6e.xn--p1ai/kniga/sh-ru-pravo-4-1952/",
+      "sourceIndexPath": "content/materials/source-1952-ushakov-spelling-exercises-grade-04.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1952-ushakov-spelling-exercises-grade-04.json",
+      "mappingCount": 5,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-and-toc-indexed-exercise-content-audit-pending",
+      "exerciseAudit": {
+        "status": "exercise-types-and-topic-headings-confirmed-individual-exercise-audit-pending",
+        "note": "Нумерация и число отдельных упражнений не установлены."
+      }
     }
   ],
   "duplicates": [
@@ -1411,7 +1442,7 @@
     "curriculaLinked": [
       {
         "grade": 4,
-        "maps": 5
+        "maps": 6
       },
       {
         "grade": 5,
