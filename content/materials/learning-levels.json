@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "recordType": "learning-level-framework",
+  "language": "ru",
+  "subject": "russian",
+  "title": "Обязательная система уровней SLOVO, 1–11 классы",
+  "status": "adopted-as-content-structure",
+  "effectiveDate": "2026-12-04",
+  "gradeRange": [
+    1,
+    11
+  ],
+  "policy": {
+    "requiredForEveryGrade": true,
+    "requiredForEveryTopic": true,
+    "levels": [
+      "basic",
+      "standard",
+      "advanced",
+      "olympiad"
+    ],
+    "advancedIsMandatory": true,
+    "olympiadIsSeparateTrack": true,
+    "noSyntheticSourceContent": true,
+    "noUnverifiedContentInStudentReadyStatus": true,
+    "note": "Усложнённый уровень обязателен в каждом классе и по каждой теме. Олимпиадный уровень ведётся отдельной линией и не заменяет усложнённый."
+  },
+  "levels": [
+    {
+      "id": "basic",
+      "label": "Базовый",
+      "required": true,
+      "purpose": "Усвоение обязательного минимума: распознавание явления, понимание правила, выполнение типового действия.",
+      "taskDesign": [
+        "узнать",
+        "выбрать",
+        "подставить",
+        "выполнить по образцу"
+      ],
+      "completionEvidence": "Ученик выполняет типовое задание самостоятельно или после короткой опоры."
+    },
+    {
+      "id": "standard",
+      "label": "Основной",
+      "required": true,
+      "purpose": "Уверенное применение школьной темы в разных стандартных контекстах.",
+      "taskDesign": [
+        "применить правило в новом предложении",
+        "объяснить выбор",
+        "найти и исправить ошибку",
+        "выполнить комплексное упражнение"
+      ],
+      "completionEvidence": "Ученик самостоятельно применяет материал в стандартных учебных ситуациях."
+    },
+    {
+      "id": "advanced",
+      "label": "Усложнённый",
+      "required": true,
+      "purpose": "Обязательная ступень выше основного курса: перенос навыка, анализ неоднозначности, работа с исключениями и взаимодействием нескольких языковых явлений.",
+      "taskDesign": [
+        "сопоставить конкурирующие объяснения",
+        "обосновать решение и отклонить альтернативу",
+        "найти закономерность по языковому материалу",
+        "отредактировать сложный фрагмент",
+        "решить комплексную задачу на несколько тем",
+        "выполнить лингвистический эксперимент или мини-исследование"
+      ],
+      "completionEvidence": "Ученик объясняет ход рассуждения, переносит способ действия на незнакомый материал и аргументирует ответ.",
+      "minimumCoverageRule": "Для каждой темы каждого класса предусмотрен отдельный блок усложнённого уровня; его нельзя заменить олимпиадным блоком."
+    },
+    {
+      "id": "olympiad",
+      "label": "Олимпиадный",
+      "required": true,
+      "purpose": "Отдельная линия подготовки к школьным, муниципальным, региональным, заключительным и другим лингвистическим олимпиадам.",
+      "taskDesign": [
+        "языковые головоломки и закономерности",
+        "историческая и сравнительная лингвистика в возрастном объёме",
+        "нестандартная морфемика и семантика",
+        "анализ языковых фактов и контрпримеров",
+        "комплексные задачи на объяснение",
+        "задачи с несколькими корректными стратегиями"
+      ],
+      "completionEvidence": "Ученик самостоятельно строит гипотезу, доказывает её на языковых данных и представляет решение.",
+      "scopeRule": "Олимпиадная подготовка доступна в каждом классе 1–11; набор, тип и сложность задач соответствуют возрасту и этапу обучения."
+    }
+  ],
+  "taskRecordRequirements": {
+    "mandatoryFields": [
+      "id",
+      "grade",
+      "topic",
+      "level",
+      "kind",
+      "instruction",
+      "content",
+      "answer",
+      "solutionOrReasoning",
+      "sourceType",
+      "sourceTitle",
+      "sourceAuthorOrOrganizer",
+      "sourceYear",
+      "pageOrTaskNumber",
+      "rightsStatus",
+      "verificationStatus"
+    ],
+    "sourceTypeValues": [
+      "published-source",
+      "original-author",
+      "ai-assisted-author-draft"
+    ],
+    "verificationStatusValues": [
+      "unverified",
+      "checked-against-source",
+      "pedagogically-reviewed",
+      "approved-for-students"
+    ],
+    "rules": [
+      "Нельзя помечать задание из источника без точной ссылки на издание, страницу или номер.",
+      "ИИ-черновик не считается опубликованным олимпиадным заданием.",
+      "Авторское задание можно добавить только с явной маркировкой original-author и последующей проверкой предметной корректности.",
+      "Условия и тексты учебников не перепечатывать дословно в публичный репозиторий без подтверждённого права.",
+      "Усложнённый уровень должен иметь собственные задания по теме, а не только ссылку на олимпиадный блок.",
+      "В каждом олимпиадном задании хранить не только ответ, но и объяснение решения / ход рассуждения."
+    ]
+  },
+  "contentQualityGates": [
+    "Библиографическая и тематическая привязка проверена.",
+    "Возрастная адекватность и соответствие тематическому планированию проверены.",
+    "Правило или ключ проверены по авторитетному источнику.",
+    "Ответ и объяснение решения проверены.",
+    "Дубликаты между классами и уровнями проверены.",
+    "Статус утверждения выставлен; неподтверждённый черновик не отображается как готовый материал."
+  ],
+  "coverageSnapshot": {
+    "date": "2026-12-04",
+    "grades": [
+      {
+        "grade": 1,
+        "topics": 7,
+        "rules": 28,
+        "exercises": 40,
+        "olympiadDraftEntries": 4,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      },
+      {
+        "grade": 2,
+        "topics": 12,
+        "rules": 48,
+        "exercises": 55,
+        "olympiadDraftEntries": 4,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      },
+      {
+        "grade": 3,
+        "topics": 13,
+        "rules": 51,
+        "exercises": 55,
+        "olympiadDraftEntries": 4,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      },
+      {
+        "grade": 4,
+        "topics": 15,
+        "rules": 54,
+        "exercises": 0,
+        "olympiadDraftEntries": 0,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      },
+      {
+        "grade": 5,
+        "topics": 13,
+        "rules": 59,
+        "exercises": 59,
+        "olympiadDraftEntries": 5,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      },
+      {
+        "grade": 6,
+        "topics": 10,
+        "rules": 43,
+        "exercises": 39,
+        "olympiadDraftEntries": 5,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      },
+      {
+        "grade": 7,
+        "topics": 18,
+        "rules": 55,
+        "exercises": 46,
+        "olympiadDraftEntries": 6,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      },
+      {
+        "grade": 8,
+        "topics": 15,
+        "rules": 43,
+        "exercises": 30,
+        "olympiadDraftEntries": 6,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      },
+      {
+        "grade": 9,
+        "topics": 14,
+        "rules": 37,
+        "exercises": 24,
+        "olympiadDraftEntries": 4,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      },
+      {
+        "grade": 10,
+        "topics": 12,
+        "rules": 35,
+        "exercises": 29,
+        "olympiadDraftEntries": 5,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      },
+      {
+        "grade": 11,
+        "topics": 15,
+        "rules": 34,
+        "exercises": 23,
+        "olympiadDraftEntries": 5,
+        "advancedTopicsPopulated": 0,
+        "olympiadPublishedTasks": 0
+      }
+    ],
+    "totals": {
+      "topics": 144,
+      "rules": 487,
+      "existingExercises": 400,
+      "olympiadDraftEntries": 48,
+      "advancedTopicSlotsRequired": 144,
+      "advancedTopicSlotsPopulated": 0,
+      "verifiedPublishedOlympiadTasks": 0
+    },
+    "interpretation": "Числа характеризуют текущие JSON-материалы, а не утверждённое содержание курса. Правила и задания в классных пакетах преимущественно помечены как ИИ-черновики и не сверены с первоисточниками; 48 олимпиадных записей — это черновики ИИ, а не верифицированные задачи прошлых олимпиад. Для 4 класса активных упражнений и олимпиадных задач пока нет."
+  },
+  "nextWork": {
+    "priorityOrder": [
+      "проверка школьной базы по первоисточникам",
+      "заполнение обязательного усложнённого уровня по всем темам 1–11",
+      "подбор и проверка олимпиадных материалов по классам 1–11",
+      "проверка ответов, объяснений, дубликатов и прав"
+    ],
+    "firstContentPass": "Начать с 4 класса как явного пробела активных упражнений; затем 1–3 и 7–11 по реальным первоисточникам. 5–6 класс продолжать по уже открытому списку учебников и пособий.",
+    "sourcePolicy": "Сначала использовать доступные учебники/пособия пользователя и проверяемые официальные публикации. Отсутствующие в источнике задания не придумывать под видом переноса."
+  }
+}
