@@ -162,7 +162,9 @@ function topicResourceItems({ grade, q } = {}) {
             key: 'topicResource:' + id, type: 'topicResource', id, section,
             title: r.title || r.kind || 'Материал ' + (index + 1), grades: String(g), gradeMin: g, gradeMax: g,
             topic: titles.has(t.n) ? titles.get(t.n) : 'Тема ' + t.n, purpose: TOPIC_RESOURCE_PURPOSE[kind],
-            source: { title: 'Сборник диктантов по пунктуации', authors: 'Э. Ш. Бенцианова', year: 1974, location: r.src || '' },
+            source: String(r.sourceId || '').startsWith('bentsianova-1974')
+              ? { title: 'Сборник диктантов по пунктуации', authors: 'Э. Ш. Бенцианова', year: 1974, location: r.src || '' }
+              : { title: r.src || 'Источник не указан' },
             status: approved ? 'approved' : 'draft', aiAllowed: false,
             content, resourceKind: kind, instr: r.instr || '', items: r.items || [], answers: r.answers || [],
             steps: r.steps || [], example: r.example || '', headers: r.headers || [], rows: r.rows || [], note: r.note || '',
