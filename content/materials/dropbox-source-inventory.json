@@ -7,9 +7,9 @@
     "github": {
       "repository": "sweetlanaz1508-del/slovo",
       "recursiveTreeFileCount": 311,
-      "indexedBookSources": 18,
-      "sourceMapFiles": 18,
-      "sourceMapEntries": 432,
+      "indexedBookSources": 19,
+      "sourceMapFiles": 19,
+      "sourceMapEntries": 436,
       "materialScripts": 33,
       "existingExerciseDrafts": 400,
       "exerciseLevelBreakdown": {
@@ -288,8 +288,12 @@
           ],
           "path": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1973_Баранов и др_Дидактический материал по русскому языку_4 класс.djvu",
           "bytes": 8180167,
-          "sourceIndexStatus": "not-yet-in-source-register",
-          "requiresTransfer": true
+          "sourceIndexStatus": "bibliography-toc-and-card-range-indexed-438-cards-full-card-content-not-copied",
+          "requiresTransfer": false,
+          "binaryPreservedInDropbox": true,
+          "binaryInGithub": false,
+          "cardCount": 438,
+          "edition": "4-е, исправленное и дополненное"
         }
       ],
       "coreReferences": [
