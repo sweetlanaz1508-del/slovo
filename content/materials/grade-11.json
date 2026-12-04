@@ -10,7 +10,10 @@
           "text": "Экология языка — забота о чистоте и сохранении языка. Угрозы: засорение жаргонизмами, нецензурной лексикой, неоправданными заимствованиями, канцеляритом. Культура речи — владение нормами и умение выбирать уместные средства.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -29,27 +32,29 @@
             "Мероприятие прошло хорошо."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 1
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -61,14 +66,20 @@
           "text": "Синтаксис изучает словосочетания и предложения. Единицы: словосочетание, простое предложение, сложное предложение, текст.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Синтаксический анализ",
           "text": "Простое: цель, интонация, состав основы, осложнение, полнота. Сложное: тип связи, части, средства связи. Словосочетание: главное и зависимое слово, вид связи (согласование, управление, примыкание).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -89,27 +100,29 @@
             "БСП"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -121,7 +134,10 @@
           "text": "Риторический вопрос, восклицание, обращение, повтор, анафора, эпифора, градация, антитеза, инверсия, период, парцелляция, многосоюзие, бессоюзие, умолчание. Они усиливают выразительность речи.",
           "example": "анафора — единоначалие, эпифора — повтор в конце",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -142,27 +158,29 @@
             "антитеза/метафора (тире)"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 1
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -174,14 +192,20 @@
           "text": "Сказуемое согласуется с подлежащим в числе, роде. Со словами много, мало, несколько, большинство, ряд допустимы обе формы: Пришло несколько человек / пришли несколько человек. С количественно-именными сочетаниями сказуемое чаще ед. числа: Пришло пять человек. Если подлежащее — существительное ср. рода или аббревиатура, учитывается род главного слова: МГУ открыл набор.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Порядок слов",
           "text": "Прямой порядок: подлежащее перед сказуемым, определение перед определяемым. Инверсия (обратный порядок) — стилистический приём. Нарушение порядка слов может привести к двусмысленности.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -200,7 +224,11 @@
             "открыл (по роду главного слова «университет»)"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Порядок слов",
@@ -215,27 +243,29 @@
             "Мама любит дочь больше, чем любит её отец / чем отец любит дочь."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -247,14 +277,20 @@
           "text": "Управление — подчинение зависимого слова главному. Нормы: удивиться чему? (Д.п.), поражаться чему, возмущаться чем, оплатить что (В.п.) / заплатить за что, отзыв о ком/чём, отчёт о чём, предостеречь от чего, обращать внимание на что, гордиться кем/чем, возражать кому/чему, ответственность за что, обеспокоенность чем.",
           "example": "удивляться чему, оплатить проезд, заплатить за проезд",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Типичные ошибки",
           "text": "Ошибки: «оплатить за проезд» (надо: оплатить проезд), «согласно приказу» (не «согласно приказа»), «благодаря помощи» (не «помощью»), «вопреки приказу», «по прибытии» (не «по приезду»), «по окончании» (не «по окончанию»), «отзыв о книге» (не «отзыв на книгу»), «обращать внимание на что», «беспокоиться о ком/чём» (не «за»), «осудить что» (не «над чем»), «руководить кем/чем».",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -279,7 +315,11 @@
             "беспокоиться о ребёнке"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Выбери форму",
@@ -298,27 +338,29 @@
             "оплатить что"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -330,14 +372,20 @@
           "text": "Однородные члены должны быть одной грамматической формы: нельзя смешивать существительное и инфинитив, причастный оборот и придаточное. Нельзя соединять в ряду слова разных логических категорий.",
           "example": "Он любит читать и музыку — неверно. Он любит читать и слушать музыку — верно.",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Двойные союзы",
           "text": "Двойные союзы: не только… но и, как… так и, хотя и… но. Части должны быть построены одинаково: Он занимался не только русским языком, но и литературой.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -358,27 +406,29 @@
             "верно"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -390,28 +440,40 @@
           "text": "Причастный оборот — причастие с зависимыми словами; обособляется запятыми, если стоит после определяемого слова. Причастие согласуется с определяемым словом в роде, числе и падеже.",
           "example": "Дом, стоящий на горе, виден издалека.",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Деепричастный оборот",
           "text": "Деепричастный оборот обозначает добавочное действие, которое относится к подлежащему и совершается тем же лицом. Нельзя: «Читая книгу, мне стало скучно» — действие читать и стало скучно относятся к разным лицам. Верно: «Читая книгу, я заскучал».",
           "example": "Подходя к дому, я увидел свет",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Типичные ошибки",
           "text": "Ошибки: деепричастный оборот и сказуемое относятся к разным лицам; деепричастный оборот при безличном сказуемом; несогласованный причастный оборот (Согласование причастия с определяемым словом: Дом, стоящий на горе, виден).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Нормы образования причастий",
           "text": "Причастия образуются не от всех глаголов: от глагола победить нет формы настоящего времени; от глаголов на -ся не образуются страдательные причастия; не образуются причастия от глаголов быть, мочь.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -430,7 +492,11 @@
             "Когда я вошёл в комнату, стало светло."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Причастный оборот",
@@ -447,27 +513,29 @@
             "Письмо, написанное мной, лежит на столе."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 4
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -479,14 +547,20 @@
           "text": "Ошибки: нарушение порядка слов, лишние союзы (хотя… но), смешение прямой и косвенной речи, неверный выбор союзного слова (который), разнородные придаточные, употребление частицы бы. Нельзя ставить рядом два одинаковых союза без нужды.",
           "example": "Хотя шёл дождь, но мы пошли гулять — неверно.",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Союзные слова",
           "text": "Слово который должно относиться к ближайшему существительному и согласоваться с ним в роде и числе: Я прочитал книгу, которая лежала на столе.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -505,27 +579,29 @@
             "Книга, которая лежала на столе, упала."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -537,14 +613,20 @@
           "text": "Пунктуация — система знаков препинания: разделительные (запятая, точка с запятой, точка, тире, двоеточие) и выделительные (запятые парные, тире парное, скобки, кавычки). Знаки бывают обязательные, факультативные и авторские. Принципы: формально-грамматический, смысловой, интонационный.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Функции знаков",
           "text": "Запятая отделяет однородные члены, части сложного предложения, выделяет обособленные члены, обращения, вводные слова. Тире — между подлежащим и сказуемым, при пропуске, в БСП. Двоеточие — после обобщающего слова, в БСП. Кавычки — прямая речь, цитаты, названия.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -563,27 +645,29 @@
             "запятая перед и между частями ССП"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -595,21 +679,30 @@
           "text": "Однородные члены: запятая без союза, перед а, но, да (= но), при двойных и повторяющихся союзах (и… и, не только… но и). Обособленные определения (причастные обороты после определяемого слова), приложения, обстоятельства (деепричастные обороты), уточняющие члены. Обращения. Вводные слова: конечно, может быть, по-моему, к счастью, наверное, во-первых, следовательно, кстати. Не вводные: будто, вдруг, словно, как будто, вряд ли, пожалуй (вводное), якобы, вроде, всё-таки, примерно, почти, даже, именно, действительно (в значении «в самом деле» — вводное).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Тире в простом предложении",
           "text": "Тире между подлежащим и сказуемым: оба существительные в И.п.; сказуемое — инфинитив; есть слова это, вот, значит. Не ставится: частица не, сравнительный союз как; личное местоимение подлежащее: Я учитель. Тире при пропуске члена: Я люблю лето, а он — зиму. Перед обобщающим словом после однородных: Лес, поле, река — всё радовало.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Двоеточие и тире при обобщающем слове",
           "text": "После обобщающего слова перед однородными членами — двоеточие; после однородных членов перед обобщающим — тире.",
           "example": "Всё: лес, поле, река — радовало глаз.",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -634,7 +727,11 @@
             "запятых нет (будто — не вводное)"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Тире",
@@ -655,27 +752,29 @@
             "Дважды два — четыре."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 3
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -687,28 +786,40 @@
           "text": "Между частями ССП перед союзом ставим запятую. Не ставим запятую, если есть общий второстепенный член или общая придаточная часть: Вечером стемнело и подул ветер.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "СПП",
           "text": "Придаточная часть отделяется запятой от главной; придаточная внутри главной выделяется запятыми с двух сторон. Перед составными союзами (потому что, оттого что, в то время как, благодаря тому что) запятая ставится перед всем союзом. Запятая не ставится, если перед союзом стоит частица не, усилительное слово или слова только, именно: Он остался дома именно потому, что шёл дождь.",
           "example": "Он остался дома, потому что шёл дождь.",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "БСП",
           "text": "Запятая — перечисление событий: Дул ветер, шёл дождь. Двоеточие — пояснение: Я знал: он не придёт. Тире — следствие, противопоставление, быстрая смена событий: Пойдёшь в лес — найдёшь грибы.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Сложные предложения с разными видами связи",
           "text": "Знаки по каждому виду связи. Между двумя подчинительными союзами запятая, если далее нет то, но: Он сказал, что, если пойдёт дождь, останется. Нет запятой, если есть то: Он сказал, что если пойдёт дождь, то останется. Союз и перед придаточной: Он вошёл, и когда зажёгся свет, все замолчали.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -727,7 +838,11 @@
             "Светило солнце, но было холодно."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "СПП",
@@ -746,7 +861,11 @@
             "Он сказал, что если пойдёт дождь, то останется."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "БСП",
@@ -765,27 +884,29 @@
             "Лес стоял тихий — всё замерло. / : всё замерло."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 4
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 3
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 3,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -797,14 +918,20 @@
           "text": "Прямая речь передаётся дословно, косвенная — придаточным. Схемы: А: «П». «П», — а. «П?» — а. Диалог — реплики с тире. Цитаты заключаются в кавычки; если цитата — часть предложения, пишется со строчной буквы, если самостоятельное предложение — с прописной.",
           "example": "Мама сказала: «Иди домой». «Иди домой», — сказала мама.",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Знаки при цитатах",
           "text": "Цитата вводится словами автора: А: «Ц»; Ц, — а. Цитата — часть предложения: Л. Толстой называл «чувство родины» силой. Эпиграф записывается без кавычек, после — фамилия автора.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -825,7 +952,11 @@
             "«Ура!» — закричали дети."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Цитата",
@@ -840,27 +971,29 @@
             "Л. Толстой называл это «чувством родины»."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -872,14 +1005,20 @@
           "text": "Разговорная речь: неофициальное общение, непринуждённость, простота синтаксиса, эмоциональность, неполные предложения, экспрессивная лексика. Жанры: беседа, спор, рассказ. Языковые средства: просторечие, частицы, междометия.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Научный стиль",
           "text": "Научный стиль: точность, логичность, объективность, терминология, сложные предложения, безличные конструкции. Подстили: научный, научно-популярный, учебно-научный. Жанры: статья, монография, доклад, реферат, аннотация.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -898,27 +1037,29 @@
             "официально-деловой"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -930,21 +1071,30 @@
           "text": "Публицистический стиль: воздействие на читателя, оценочность, эмоциональность, призывы, образность, риторические приёмы. Жанры: очерк, статья, репортаж, интервью, эссе.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Официально-деловой стиль",
           "text": "Официально-деловой стиль: точность, стандартность, безличность. Жанры: заявление, доверенность, расписка, резюме, объяснительная записка, деловое письмо, протокол. Языковые средства: клише, отглагольные существительные, безличные конструкции.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Язык художественной литературы",
           "text": "Язык художественной литературы: образность, эмоциональность, использование всех языковых средств. Средства выразительности: тропы (метафора, эпитет, сравнение, олицетворение, метонимия, гипербола, литота) и фигуры речи.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -963,7 +1113,11 @@
             "художественный"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "kind": "Тропы",
@@ -984,27 +1138,29 @@
             "гипербола"
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 3
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 2
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
-          "status": "not-populated",
-          "availableItems": 0
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "not-populated",
+          "taskCount": 0
         }
       }
     },
@@ -1016,14 +1172,20 @@
           "text": "Комплексные задания: синтаксический анализ, пунктуация, орфография, нормы, анализ текста, средства выразительности, сочинение. Работа по критериям ЕГЭ (К1–К10).",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         },
         {
           "title": "Алгоритм сочинения",
           "text": "1) Формулировка проблемы; 2) комментарий (два примера-иллюстрации + пояснение + смысловая связь); 3) авторская позиция; 4) своё отношение; 5) аргумент; 6) вывод. Объём — не менее 150 слов. Каждый пункт связан с критериями.",
           "example": "",
           "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
-          "verbatim": false
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "exercises": [
@@ -1044,27 +1206,29 @@
             "Хотя шёл дождь, мы пошли."
           ],
           "src": "Составлено ИИ",
-          "verbatim": false
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
         }
       ],
       "levelCoverage": {
         "basic": {
-          "status": "draft-unverified",
-          "availableItems": 2
-        },
-        "standard": {
-          "status": "draft-unverified",
-          "availableItems": 1
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
         },
         "advanced": {
           "required": true,
           "status": "not-populated",
-          "availableItems": 0
+          "taskCount": 0,
+          "legacyLabel": "повышенный"
         },
         "olympiad": {
           "required": true,
-          "status": "grade-bank-not-mapped",
-          "availableItems": 0
+          "status": "ai-draft-unverified",
+          "taskCount": 1
         }
       }
     }
@@ -1095,7 +1259,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Латинское выражение",
@@ -1111,7 +1276,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Ударения",
@@ -1161,7 +1327,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Паронимы",
@@ -1181,7 +1348,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       },
       {
         "kind": "Этимология",
@@ -1201,7 +1369,8 @@
         "verbatim": false,
         "sourceType": "ai-assisted-author-draft",
         "verificationStatus": "unverified",
-        "publishable": false
+        "publishable": false,
+        "levelId": "olympiad"
       }
     ],
     "sources": [
@@ -1246,101 +1415,125 @@
     "aiDraftTaskCount": 5,
     "verifiedPublishedTaskCount": 0,
     "publishableTaskCount": 0,
-    "taskPolicy": "Черновики ИИ не считаются заданиями из реальных олимпиад; проверка по источнику и предметная редактура обязательны."
+    "taskPolicy": "Существующие задания помечены как ИИ-черновики; они не считаются заданиями из реальных олимпиад и не допускаются к публикации до проверки источника, содержания и ключей.",
+    "embeddedTopicDraftTaskCount": 1
   },
   "learningLevels": {
     "policyFile": "content/materials/learning-levels.json",
     "requiredTrackIds": [
       "basic",
-      "standard",
       "advanced",
       "olympiad"
     ],
     "labels": {
       "basic": "Базовый",
-      "standard": "Основной",
       "advanced": "Усложнённый",
       "olympiad": "Олимпиадный"
     },
     "advancedRequired": true,
     "advancedPerTopicRequired": true,
-    "advanced": {
+    "basic": {
       "status": "not-populated",
-      "topicSlots": 15,
-      "populatedTopicSlots": 0
+      "taskCount": 0
+    },
+    "advanced": {
+      "status": "partially-populated-draft",
+      "taskCount": 22,
+      "populatedTopicSlots": 14,
+      "totalTopicSlots": 15,
+      "legacyLabel": "повышенный"
     },
     "olympiad": {
       "required": true,
-      "status": "ai-draft-unverified",
-      "aiDraftTaskCount": 5,
+      "status": "separate-ai-draft-bank-unverified",
+      "separateAiDraftTaskCount": 5,
+      "embeddedAiDraftTaskCount": 1,
       "verifiedPublishedTaskCount": 0
     }
   },
   "advanced": {
     "required": true,
     "label": "Усложнённый уровень",
-    "status": "not-populated",
+    "status": "partially-populated-draft",
     "perTopicRequired": true,
-    "tasks": [],
+    "legacyLabel": "повышенный",
+    "taskCount": 22,
+    "populatedTopicSlots": 14,
+    "totalTopicSlots": 15,
     "topicCoverage": [
       {
         "topicNumber": 1,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 2,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 3,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 4,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 5,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 6,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 7,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 8,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 9,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 10,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 11,
-        "status": "not-populated"
+        "taskCount": 3,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 12,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 13,
-        "status": "not-populated"
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 14,
-        "status": "not-populated"
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
       },
       {
         "topicNumber": 15,
+        "taskCount": 0,
         "status": "not-populated"
       }
     ]
