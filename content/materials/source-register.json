@@ -1466,6 +1466,43 @@
           369
         ]
       }
+    },
+    {
+      "id": "boguslavskaya-kapinos-kupalova-kupina-ladyzhenskaya-et-al-speech-development-method-1991",
+      "title": "Методика развития речи на уроках русского языка",
+      "authors": [
+        "Н. Е. Богуславская",
+        "В. И. Капинос",
+        "А. Ю. Купалова",
+        "Н. А. Купина",
+        "Т. А. Ладыженская",
+        "М. Ф. Скорнякова",
+        "Т. И. Тамбовкина"
+      ],
+      "editor": "Т. А. Ладыженская",
+      "year": 1991,
+      "gradeMin": null,
+      "gradeMax": null,
+      "audience": "teachers",
+      "subject": "russian",
+      "publisher": "Просвещение",
+      "publicationPlace": "Москва",
+      "edition": "2-е, исправленное и дополненное",
+      "pageCount": 240,
+      "isbn": "5-09-003178-9",
+      "sourceFile": "ns:14093009025//SLOVO — разработка/03_Учебники/03_Методические пособия/1991_Богуславская и др_Методика развития речи на уроках русского языка.djvu",
+      "sourceFileSizeBytes": 8397500,
+      "onlineCopy": "https://ru.djvu.online/file/xoAct0HISi4vr",
+      "sourceIndexPath": "content/materials/source-1991-methodika-razvitiya-rechi-teacher-guide.json",
+      "sourceMapPath": "content/curriculum/source-maps/source-1991-methodika-razvitiya-rechi-cross-grade.json",
+      "mappingCount": 0,
+      "crossGradeTeacherResource": true,
+      "rightsStatus": "unknown",
+      "transferStatus": "bibliography-authorship-and-method-sections-indexed-full-method-text-not-copied",
+      "exerciseAudit": {
+        "status": "exercise-typology-and-sample-instructions-confirmed-no-card-count",
+        "note": "Типология упражнений описана; конкретный карточный корпус и его количество не установлены."
+      }
     }
   ],
   "duplicates": [
