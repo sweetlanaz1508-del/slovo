@@ -382,7 +382,7 @@ const ROUTE_HINTS = {
   'Связная письменная речь': 'Пересказ и изложение по плану.',
 };
 
-export function finishSession(sessionId, body = {}) {
+export function finishSession(sessionId) {
   const row = ownSession(sessionId);
   if (row.status === 'finished') return teacherGet(sessionId);
   const t = loadTemplate(row.template);
@@ -395,35 +395,60 @@ export function finishSession(sessionId, body = {}) {
       errsBy.set(sl.skill, [...(errsBy.get(sl.skill) ?? []), er]);
     }
   }
-  const sections = sum.bySkill.filter((x) => x.max > 0).map((x) => ({ skill: x.skill, score: x.percent, comment: `${LV[x.level]} · ${x.score} из ${x.max}${x.statuses.length ? ` · статусы: ${x.statuses.join(' ')}` : ''}${errsBy.has(x.skill) ? ` · ошибки: ${[...new Set(errsBy.get(x.skill))].join(', ')}` : ''}` }));
-  const diag = createDiagnostic(row.student_id, { title: t.title, sections, notes: [row.state.notes?.general, row.state.notes?.reading && `Чтение: ${row.state.notes.reading}`].filter(Boolean).join('\n') });
+  const sections = sum.bySkill.filter((x) => x.max > 0).map((x) => ({
+    skill: x.skill,
+    score: x.percent,
+    comment: `${LV[x.level]} · ${x.score} из ${x.max}${x.statuses.length ? ` · статусы: ${x.statuses.join(' ')}` : ''}${errsBy.has(x.skill) ? ` · ошибки: ${[...new Set(errsBy.get(x.skill))].join(', ')}` : ''}`,
+  }));
+  const diag = createDiagnostic(row.student_id, {
+    title: t.title,
+    sections,
+    notes: [row.state.notes?.general, row.state.notes?.reading && `Чтение: ${row.state.notes.reading}`].filter(Boolean).join('\\n'),
+  });
+  row.status = 'finished';
+  row.diagnostic_id = diag.id;
+  row.route_id = null;
+  save(row);
+  audit('diag.finish', 'diag_session', sessionId, { diagnosticId: diag.id, routeId: null, routeRequiresTeacherApproval: true });
+  return teacherGet(sessionId);
+}
+
+/** Создаёт предварительный маршрут только после отдельного действия преподавателя. */
+export function createRouteFromDiagnostic(sessionId) {
+  const row = ownSession(sessionId);
+  if (row.status !== 'finished') throw badRequest('Сначала завершите диагностику и проверьте результаты');
+  if (row.route_id) return teacherGet(sessionId);
+
+  const t = loadTemplate(row.template);
+  const sum = summarize(t, row.state);
   const weak = sum.bySkill
     .filter((x) => x.max > 0 && x.touchedSlides > 0 && x.percent < 70 && x.skill)
     .sort((a, b) => a.percent - b.percent);
-  let routeId = null;
-  if (body.buildRoute !== false && weak.length) {
-    const route = createRoute(row.student_id, {
-      title: `Предварительный маршрут после диагностики · ${t.grade} класс`,
-      goal: 'Проверить и закрепить предварительные сигналы диагностики; шаги подтверждает преподаватель',
-      steps: weak.map((w) => ({
-        title: `Проверить и закрепить: ${w.skill}`,
-        description: [
-          ROUTE_HINTS[w.skill] ?? 'Подобрать короткое задание по этому навыку и разобрать ход решения.',
-          `На диагностике результат: ${w.percent >= 45 ? 'ниже ожидаемого, местами с поддержкой' : 'низкий по этому блоку'}.`,
-          w.touchedSlides < 2
-            ? 'Это предварительный сигнал по одному диагностическому блоку; подтвердите отдельным заданием, прежде чем считать пробел устойчивым.'
-            : 'Сверьте вывод с работами ученика и наблюдениями преподавателя.',
-        ].join(' '),
-        skill: w.skill,
-      })),
-    });
-    routeId = route.id;
-  }
-  row.status = 'finished';
-  row.diagnostic_id = diag.id;
-  row.route_id = routeId;
+  if (!weak.length) return teacherGet(sessionId);
+
+  const route = createRoute(row.student_id, {
+    title: `Предварительный маршрут после диагностики · ${t.grade} класс`,
+    goal: 'Проверить и закрепить предварительные сигналы диагностики; шаги подтверждает преподаватель',
+    steps: weak.map((w) => ({
+      title: `Проверить и закрепить: ${w.skill}`,
+      description: [
+        ROUTE_HINTS[w.skill] ?? 'Подобрать короткое задание по этому навыку и разобрать ход решения.',
+        `На диагностике результат: ${w.percent >= 45 ? 'ниже ожидаемого, местами с поддержкой' : 'низкий по этому блоку'}.`,
+        w.touchedSlides < 2
+          ? 'Это предварительный сигнал по одному диагностическому блоку; подтвердите отдельным заданием, прежде чем считать пробел устойчивым.'
+          : 'Сверьте вывод с работами ученика и наблюдениями преподавателя.',
+      ].join(' '),
+      skill: w.skill,
+    })),
+  });
+  row.route_id = route.id;
   save(row);
-  audit('diag.finish', 'diag_session', sessionId, { diagnosticId: diag.id, routeId });
+  audit('diag.route.create', 'diag_session', sessionId, {
+    diagnosticId: row.diagnostic_id ?? null,
+    routeId: route.id,
+    stepCount: route.steps.length,
+    teacherApproved: true,
+  });
   return teacherGet(sessionId);
 }
 
@@ -503,6 +528,7 @@ export function registerDiagRoutes(api) {
   api.get('/api/diag/sessions/:id', (req, { params }) => teacherGet(params.id));
   api.patch('/api/diag/sessions/:id', (req, { params, body }) => teacherUpdate(params.id, body ?? {}));
   api.post('/api/diag/sessions/:id/finish', (req, { params, body }) => finishSession(params.id, body ?? {}));
+  api.post('/api/diag/sessions/:id/route', (req, { params }) => createRouteFromDiagnostic(params.id));
   api.get('/api/diag/sessions/:id/scan/:slide', (req, { params }) => teacherScan(params.id, params.slide));
   api.get('/api/diag/sessions/:id/photo/:slide', (req, { params }) => teacherPhoto(params.id, params.slide));
   api.delete('/api/diag/sessions/:id', (req, { params }) => deleteSession(params.id));
