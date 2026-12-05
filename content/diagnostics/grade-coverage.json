@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "recordType": "diagnostic-grade-coverage",
+  "programmeId": "ru-rf",
+  "subject": "russian",
+  "country": "RU",
+  "regionContext": "moscow",
+  "asOf": "2026-12-05",
+  "summary": {
+    "grades": 11,
+    "curriculumTopics": 144,
+    "gradesWithDiagnosticTemplates": 4,
+    "gradesWithoutDiagnosticTemplates": 7,
+    "existingTemplateSlides": 78,
+    "gradesWithDesignBlueprints": 7,
+    "blueprintTopics": 93
+  },
+  "grades": [
+    {
+      "grade": 1,
+      "topics": 7,
+      "diagnosticStatus": "no_template",
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 7
+    },
+    {
+      "grade": 2,
+      "topics": 12,
+      "diagnosticStatus": "no_template",
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 12
+    },
+    {
+      "grade": 3,
+      "topics": 13,
+      "template": "ru-3-primary",
+      "mappedSlides": 15,
+      "diagnosticStatus": "existing_template_needs_content_review",
+      "competencyCrosswalk": "initial_candidate_mapping",
+      "curriculumTopicCrosswalk": "initial_candidate_mapping",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+    },
+    {
+      "grade": 4,
+      "topics": 15,
+      "template": "ru-4-primary",
+      "mappedSlides": 21,
+      "diagnosticStatus": "existing_template_needs_content_review",
+      "competencyCrosswalk": "initial_candidate_mapping",
+      "curriculumTopicCrosswalk": "initial_candidate_mapping",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+    },
+    {
+      "grade": 5,
+      "topics": 13,
+      "template": "ru-5-primary",
+      "mappedSlides": 23,
+      "diagnosticStatus": "existing_template_needs_content_review",
+      "competencyCrosswalk": "initial_candidate_mapping",
+      "curriculumTopicCrosswalk": "initial_candidate_mapping",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+    },
+    {
+      "grade": 6,
+      "topics": 10,
+      "template": "ru-6-primary",
+      "mappedSlides": 19,
+      "diagnosticStatus": "existing_template_needs_content_review",
+      "competencyCrosswalk": "initial_candidate_mapping",
+      "curriculumTopicCrosswalk": "initial_candidate_mapping",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+    },
+    {
+      "grade": 7,
+      "topics": 18,
+      "diagnosticStatus": "no_template",
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 18
+    },
+    {
+      "grade": 8,
+      "topics": 15,
+      "diagnosticStatus": "no_template",
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 15
+    },
+    {
+      "grade": 9,
+      "topics": 14,
+      "diagnosticStatus": "no_template",
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 14
+    },
+    {
+      "grade": 10,
+      "topics": 12,
+      "diagnosticStatus": "no_template",
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 12
+    },
+    {
+      "grade": 11,
+      "topics": 15,
+      "diagnosticStatus": "no_template",
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 15
+    }
+  ],
+  "rules": [
+    "Наличие шаблона не означает полное покрытие тем класса.",
+    "Число слайдов не равно числу независимо измеряемых компетенций.",
+    "Для классов без шаблона диагностика не создаётся автоматически и шаблон другого класса не используется.",
+    "Индивидуальный маршрут строится только по валидным свидетельствам, а не по общему баллу одного комплекта."
+  ]
+}

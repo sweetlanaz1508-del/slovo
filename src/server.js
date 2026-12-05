@@ -66,6 +66,8 @@ import {
   updatePlan,
 } from './intellect.js';
 import { openDb } from './db.js';
+import { runWithTeacherId } from './tenantContext.js';
+import { loginTeacher, logoutTeacher, resolveTeacherSession } from './teacherAuth.js';
 import { adminOverview } from './admin.js';
 import { listNotes, createNote, updateNote, deleteNote, previewStudent } from './reviewNotes.js';
 import { listBaseItems, createBaseItem, createBaseItemsBulk, updateBaseItem, deleteBaseItem } from './baseItems.js';
@@ -147,6 +149,7 @@ import { registerStudentCabinetRoutes } from './studentCabinet.js';
 import { registerBaseRoutes } from './base.js';
 import { registerStudentConnectRoutes } from './studentConnect.js';
 import { registerExtraRoutes, setupExtras } from './extras.js';
+import { getCurriculumGrade, getCurriculumIndex } from './curriculumCatalog.js';
 
 // Хостинг: первый код доступа можно задать переменной SLOVO_ACCESS_CODE (только если кода ещё нет).
 if (process.env.SLOVO_ACCESS_CODE && !hasCode()) {
@@ -172,11 +175,15 @@ const MIME = {
 const api = createRouter();
 
 /* --- Доступ --- */
-api.get('/api/session', (req) => ({
-  authorized: isLoopback(req) || isAuthorized(req),
-  loopback: isLoopback(req),
-  codeRequired: hasCode(),
-}));
+api.get('/api/session', (req) => {
+  const teacherId = resolveTeacherSession(req);
+  return {
+    authorized: isLoopback(req) || isAuthorized(req) || Boolean(teacherId),
+    loopback: isLoopback(req),
+    codeRequired: hasCode(),
+    teacherSession: Boolean(teacherId),
+  };
+});
 
 api.post('/api/login', (req, { body }) => {
   if (!hasCode()) throw badRequest('Код доступа не задан на компьютере');
@@ -185,10 +192,13 @@ api.post('/api/login', (req, { body }) => {
   return { ok: true, cookie: result.cookie };
 });
 
-api.post('/api/logout', (req, { res }) => {
-  res.setHeader('set-cookie', clearCookie());
-  return { ok: true };
-});
+api.post('/api/teacher/login', (req, { body }) => loginTeacher(req, body ?? {}));
+api.post('/api/teacher/logout', (req) => logoutTeacher(req));
+
+api.post('/api/logout', (req) => ({
+  ok: true,
+  cookie: [clearCookie(), logoutTeacher(req).cookie],
+}));
 
 api.get('/api/admin/overview', () => adminOverview());
 api.get('/api/admin/review-notes', () => listNotes());
@@ -239,6 +249,12 @@ api.get('/api/materials', (req, { query }) => listMaterials(query));
 api.post('/api/materials', (req, { body }) => createMaterial(body));
 api.patch('/api/materials/:id', (req, { params, body }) => updateMaterial(params.id, body));
 api.delete('/api/materials/:id', (req, { params }) => deleteMaterial(params.id));
+
+/* --- Учебные программы: read-only каталог исходных планов --- */
+api.get('/api/curriculum', (req, { query }) => getCurriculumIndex({ programme: query.programme }));
+api.get('/api/curriculum/:grade', (req, { params, query }) =>
+  getCurriculumGrade(params.grade, { programme: query.programme || 'ru-rf' }),
+);
 
 /* --- Интеллектуальный контур: граф методической базы --- */
 api.get('/api/intellect/overview', () => intellectOverview());
@@ -478,15 +494,19 @@ const server = createServer(async (req, res) => {
 
       // Всё, кроме служебных ручек доступа, требует авторизации с внешних адресов.
       // Ученический контур защищён собственной сессией, поэтому он не в общем шлюзе.
-      const open = ['/api/health', '/api/session', '/api/login', '/api/logout'];
+      const open = ['/api/health', '/api/session', '/api/login', '/api/logout', '/api/teacher/login', '/api/teacher/logout'];
       const studentArea = pathname.startsWith('/api/student/');
-      if (!open.includes(pathname) && !studentArea && !isLoopback(req) && !isAuthorized(req)) {
-        return sendJson(res, 401, { error: 'Нужен код доступа' });
+      const scopedTeacherId = studentArea ? null : resolveTeacherSession(req);
+      if (!open.includes(pathname) && !studentArea && !isLoopback(req) && !isAuthorized(req) && !scopedTeacherId) {
+        return sendJson(res, 401, { error: 'Нужна авторизация преподавателя' });
       }
 
       const query = Object.fromEntries(url.searchParams.entries());
-      const body = await readBody(req, pathname === '/api/restore' ? 64 * 1024 * 1024 : /^\/api\/student\/assignments\/[^/]+\/submit$/.test(pathname) ? 28 * 1024 * 1024 : 2 * 1024 * 1024);
-      const result = await matched.handler(req, { params: matched.params, query, body, res });
+      const body = await readBody(req, pathname === '/api/restore' ? 64 * 1024 * 1024 : new RegExp('^/api/student/assignments/[^/]+/submit$').test(pathname) ? 28 * 1024 * 1024 : 2 * 1024 * 1024);
+      const handler = () => matched.handler(req, { params: matched.params, query, body, res });
+      const result = scopedTeacherId
+        ? await runWithTeacherId(scopedTeacherId, handler)
+        : await handler();
 
       // Ответ не в JSON (например, календарь .ics)
       if (result && typeof result === 'object' && typeof result.raw === 'string') {
@@ -543,7 +563,7 @@ const server = createServer(async (req, res) => {
     // Файлы оформления и скриптов (без данных) отдаются всем: нужны страницам ученика и входа. Сами данные закрыты API.
     const isAsset = /\.(js|css|svg|png|jpg|jpeg|webp|ico|webmanifest|woff2?)$/i.test(pathname) && pathname !== '/login.html';
     // Рабочее место закрыто для внешних адресов до ввода кода
-    if (!isStudentPage && !isAsset && !isLoopback(req) && !isAuthorized(req)) {
+    if (!isStudentPage && !isAsset && !isLoopback(req) && !isAuthorized(req) && !resolveTeacherSession(req)) {
       const served = await serveFile('/login.html', res);
       if (!served) res.writeHead(500).end('Страница входа недоступна');
       return;

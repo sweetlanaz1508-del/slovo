@@ -75,10 +75,15 @@ export function createTopic(body) {
   const gradeMax = clampInt(body.gradeMax, 4, 11, Math.max(gradeMin, 11));
   if (gradeMax < gradeMin) throw badRequest('Верхняя граница класса меньше нижней');
   const db = getDb();
+  const tid = teacherId();
+  if (body.parentId) {
+    const parent = db.prepare('SELECT id FROM topics WHERE id = ? AND teacher_id = ?').get(body.parentId, tid);
+    if (!parent) throw notFound('Родительская тема не найдена');
+  }
   const rowId = id('tpc');
   db.prepare(
     'INSERT INTO topics (id, teacher_id, name, area, grade_min, grade_max, parent_id, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
-  ).run(rowId, teacherId(), name, String(body.area ?? '').trim(), gradeMin, gradeMax, body.parentId || null, now());
+  ).run(rowId, tid, name, String(body.area ?? '').trim(), gradeMin, gradeMax, body.parentId || null, now());
   return { id: rowId, name, area: String(body.area ?? '').trim(), gradeMin, gradeMax, parentId: body.parentId || null };
 }
 
@@ -88,14 +93,21 @@ export function updateTopic(topicId, body) {
   if (!row) throw notFound('Тема не найдена');
   const gradeMin = body.gradeMin !== undefined ? clampInt(body.gradeMin, 5, 11, row.grade_min) : row.grade_min;
   const gradeMax = body.gradeMax !== undefined ? clampInt(body.gradeMax, 5, 11, row.grade_max) : row.grade_max;
+  const parentId = body.parentId !== undefined ? body.parentId || null : row.parent_id;
+  if (parentId) {
+    if (parentId === topicId) throw badRequest('Тема не может быть родителем самой себя');
+    const parent = db.prepare('SELECT id FROM topics WHERE id = ? AND teacher_id = ?').get(parentId, teacherId());
+    if (!parent) throw notFound('Родительская тема не найдена');
+  }
   if (gradeMax < gradeMin) throw badRequest('Верхняя граница класса меньше нижней');
-  db.prepare('UPDATE topics SET name = ?, area = ?, grade_min = ?, grade_max = ?, parent_id = ? WHERE id = ?').run(
+  db.prepare('UPDATE topics SET name = ?, area = ?, grade_min = ?, grade_max = ?, parent_id = ? WHERE id = ? AND teacher_id = ?').run(
     body.name !== undefined ? String(body.name).trim() : row.name,
     body.area !== undefined ? String(body.area).trim() : row.area,
     gradeMin,
     gradeMax,
-    body.parentId !== undefined ? body.parentId || null : row.parent_id,
+    parentId,
     topicId,
+    teacherId(),
   );
   return { ok: true };
 }

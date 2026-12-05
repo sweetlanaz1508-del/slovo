@@ -37,16 +37,18 @@ function context(studentId) {
   const skillRows = db
     .prepare(
       `SELECT s.name, ss.mastery, ss.attempts, ss.due_at, ss.last_practice_at
-       FROM student_skill_state ss JOIN skills s ON s.id = ss.skill_id WHERE ss.student_id = ?`,
+       FROM student_skill_state ss
+       JOIN skills s ON s.id = ss.skill_id AND s.teacher_id = ?
+       WHERE ss.student_id = ?`,
     )
-    .all(studentId);
+    .all(st.teacher_id, studentId);
   const skills = new Map(skillRows.map((r) => [norm(r.name), r]));
   const lessons = db
-    .prepare("SELECT id, starts_at, topic, status FROM lessons WHERE student_id = ? AND status != 'cancelled'")
-    .all(studentId);
+    .prepare("SELECT id, starts_at, topic, status FROM lessons WHERE student_id = ? AND teacher_id = ? AND status != 'cancelled'")
+    .all(studentId, st.teacher_id);
   const assignments = db
-    .prepare("SELECT id, title, topic, skill, status, due_at FROM assignments WHERE student_id = ? AND status IN ('published','submitted','checked','returned')")
-    .all(studentId);
+    .prepare("SELECT id, title, topic, skill, status, due_at FROM assignments WHERE student_id = ? AND teacher_id = ? AND status IN ('published','submitted','checked','returned')")
+    .all(studentId, st.teacher_id);
   return { st, skills, lessons, assignments };
 }
 
@@ -138,9 +140,9 @@ export function studentProgress(studentId) {
   const skills = db
     .prepare(
       `SELECT s.name, s.area, ss.mastery, ss.last_practice_at FROM student_skill_state ss JOIN skills s ON s.id = ss.skill_id
-       WHERE ss.student_id = ? AND ss.attempts > 0 ORDER BY s.area, s.name`,
+       WHERE ss.student_id = ? AND s.teacher_id = ? AND ss.attempts > 0 ORDER BY s.area, s.name`,
     )
-    .all(studentId)
+    .all(studentId, ctx.st.teacher_id)
     .map((r) => {
       const level = levelOf(r.mastery);
       byLevel[level] += 1;
@@ -152,9 +154,9 @@ export function studentProgress(studentId) {
   const badges = BADGES.map((b) => ({ id: b.id, title: b.title, hint: b.hint, earned: b.test(metrics) }));
   const recent = db
     .prepare(
-      `SELECT a.title, a.updated_at FROM assignments a WHERE a.student_id = ? AND a.status = 'checked' ORDER BY a.updated_at DESC LIMIT 5`,
+      `SELECT a.title, a.updated_at FROM assignments a WHERE a.student_id = ? AND a.teacher_id = ? AND a.status = 'checked' ORDER BY a.updated_at DESC LIMIT 5`,
     )
-    .all(studentId)
+    .all(studentId, ctx.st.teacher_id)
     .map((r) => ({ title: r.title, at: r.updated_at }));
   return {
     grade: topics.grade,
@@ -211,20 +213,22 @@ export function setPrefs(studentId, body) {
 /* ---------- Уведомления на главной ---------- */
 export function studentNotices(studentId) {
   const db = getDb();
+  const st = studentRow(studentId);
   const out = [];
   const since = new Date(Date.now() - 7 * 86400000).toISOString();
-  db.prepare("SELECT title, published_at FROM assignments WHERE student_id = ? AND status = 'published' AND published_at >= ? ORDER BY published_at DESC LIMIT 3")
-    .all(studentId, since).forEach((a) => out.push({ kind: 'task', text: `Новое задание: ${a.title}`, at: a.published_at }));
-  db.prepare("SELECT title, updated_at FROM assignments WHERE student_id = ? AND status = 'returned' ORDER BY updated_at DESC LIMIT 3")
-    .all(studentId).forEach((a) => out.push({ kind: 'returned', text: `Задание вернули на доработку: ${a.title}`, at: a.updated_at }));
-  db.prepare("SELECT title, updated_at FROM assignments WHERE student_id = ? AND status = 'checked' AND updated_at >= ? ORDER BY updated_at DESC LIMIT 3")
-    .all(studentId, since).forEach((a) => out.push({ kind: 'checked', text: `Проверено: ${a.title}`, at: a.updated_at }));
+  db.prepare("SELECT title, published_at FROM assignments WHERE student_id = ? AND teacher_id = ? AND status = 'published' AND published_at >= ? ORDER BY published_at DESC LIMIT 3")
+    .all(studentId, st.teacher_id, since).forEach((a) => out.push({ kind: 'task', text: `Новое задание: ${a.title}`, at: a.published_at }));
+  db.prepare("SELECT title, updated_at FROM assignments WHERE student_id = ? AND teacher_id = ? AND status = 'returned' ORDER BY updated_at DESC LIMIT 3")
+    .all(studentId, st.teacher_id).forEach((a) => out.push({ kind: 'returned', text: `Задание вернули на доработку: ${a.title}`, at: a.updated_at }));
+  db.prepare("SELECT title, updated_at FROM assignments WHERE student_id = ? AND teacher_id = ? AND status = 'checked' AND updated_at >= ? ORDER BY updated_at DESC LIMIT 3")
+    .all(studentId, st.teacher_id, since).forEach((a) => out.push({ kind: 'checked', text: `Проверено: ${a.title}`, at: a.updated_at }));
   db.prepare(
-    `SELECT c.kind, c.created_at, l.starts_at, l.topic FROM lesson_changes c JOIN lessons l ON l.id = c.lesson_id
-     WHERE l.student_id = ? AND c.kind IN ('moved','cancelled') AND c.created_at >= ?
+    `SELECT c.kind, c.created_at, l.starts_at, l.topic FROM lesson_changes c
+     JOIN lessons l ON l.id = c.lesson_id
+     WHERE l.student_id = ? AND l.teacher_id = ? AND c.kind IN ('moved','cancelled') AND c.created_at >= ?
        AND c.created_at = (SELECT MAX(c2.created_at) FROM lesson_changes c2 WHERE c2.lesson_id = c.lesson_id AND c2.kind IN ('moved','cancelled'))
      ORDER BY c.created_at DESC LIMIT 3`,
-  ).all(studentId, since).forEach((c) => out.push({ kind: c.kind, text: c.kind === 'moved' ? `Занятие перенесено на ${new Date(c.starts_at).toLocaleString('ru-RU', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })}` : 'Занятие отменено', at: c.created_at }));
+  ).all(studentId, st.teacher_id, since).forEach((c) => out.push({ kind: c.kind, text: c.kind === 'moved' ? `Занятие перенесено на ${new Date(c.starts_at).toLocaleString('ru-RU', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })}` : 'Занятие отменено', at: c.created_at }));
   return out.sort((a, b) => String(b.at).localeCompare(String(a.at))).slice(0, 6);
 }
 

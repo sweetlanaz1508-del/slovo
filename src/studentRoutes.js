@@ -1,7 +1,7 @@
 import { getDb } from './db.js';
 import { materialsDoc } from './base.js';
 import { HttpError, badRequest, notFound, now } from './util.js';
-import { teacherId } from './repo.js';
+
 import {
   issueStudentSession,
   logoutStudent,
@@ -194,14 +194,16 @@ export function registerStudentRoutes(api) {
     const studentId = requireStudent(req);
     const db = getDb();
     // Ученик видит только готовые материалы своего класса.
-    const grade = db.prepare('SELECT grade FROM students WHERE id = ?').get(studentId)?.grade ?? 0;
+    const student = db.prepare('SELECT grade, teacher_id FROM students WHERE id = ?').get(studentId);
+    if (!student) throw notFound('Ученик не найден');
+    const grade = Number(student.grade) || 0;
     return db
       .prepare(
         `SELECT id, title, kind, body, url, tags FROM materials
          WHERE teacher_id = ? AND status = 'ready' AND publish_ok = 1 AND grade_min <= ? AND grade_max >= ?
          ORDER BY updated_at DESC LIMIT 100`,
       )
-      .all(teacherId(), grade, grade)
+      .all(student.teacher_id, grade, grade)
       .map((r) => ({
         id: r.id,
         title: r.title,

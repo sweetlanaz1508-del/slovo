@@ -1,5 +1,6 @@
 import { openDb, getDb } from './db.js';
 import { HttpError, id, now, parseJson, requireFields, clampInt, badRequest, notFound } from './util.js';
+import { currentTeacherId } from './tenantContext.js';
 
 const TEACHER_NAME = 'Светлана';
 
@@ -39,7 +40,42 @@ export function ensureTeacher() {
 }
 
 export function teacherId() {
-  return ensureTeacher().id;
+  return currentTeacherId() || ensureTeacher().id;
+}
+
+// Любая ссылка на ученика проверяется по владельцу до чтения или изменения связанных данных.
+function requireOwnedStudent(studentId) {
+  if (!studentId) throw notFound('Ученик не найден');
+  const row = getDb()
+    .prepare('SELECT id FROM students WHERE id = ? AND teacher_id = ?')
+    .get(studentId, teacherId());
+  if (!row) throw notFound('Ученик не найден');
+  return row;
+}
+
+function requireOwnedRoute(routeIdValue) {
+  const row = getDb()
+    .prepare(
+      `SELECT r.* FROM learning_routes r
+       JOIN students s ON s.id = r.student_id
+       WHERE r.id = ? AND s.teacher_id = ?`,
+    )
+    .get(routeIdValue, teacherId());
+  if (!row) throw notFound('Маршрут не найден');
+  return row;
+}
+
+function requireOwnedStep(stepId) {
+  const row = getDb()
+    .prepare(
+      `SELECT st.* FROM route_steps st
+       JOIN learning_routes r ON r.id = st.route_id
+       JOIN students s ON s.id = r.student_id
+       WHERE st.id = ? AND s.teacher_id = ?`,
+    )
+    .get(stepId, teacherId());
+  if (!row) throw notFound('Шаг не найден');
+  return row;
 }
 
 /* ---------- Ученики ---------- */
@@ -95,9 +131,9 @@ export function getStudent(studentId) {
 
   student.lessons = db
     .prepare(
-      `SELECT * FROM lessons WHERE student_id = ? ORDER BY starts_at DESC LIMIT 10`,
+      `SELECT * FROM lessons WHERE student_id = ? AND teacher_id = ? ORDER BY starts_at DESC LIMIT 10`,
     )
-    .all(studentId)
+    .all(studentId, teacherId())
     .map(mapLesson);
 
   student.diagnostics = db
@@ -252,7 +288,7 @@ export function listLessons({ from, to, studentId, status } = {}) {
   return db
     .prepare(
       `SELECT l.*, s.full_name AS student_name, s.grade AS grade
-       FROM lessons l LEFT JOIN students s ON s.id = l.student_id
+       FROM lessons l LEFT JOIN students s ON s.id = l.student_id AND s.teacher_id = l.teacher_id
        WHERE ${where.join(' AND ')} ORDER BY l.starts_at`,
     )
     .all(...args)
@@ -264,7 +300,7 @@ export function getLesson(lessonId) {
   const row = db
     .prepare(
       `SELECT l.*, s.full_name AS student_name, s.grade AS grade
-       FROM lessons l LEFT JOIN students s ON s.id = l.student_id
+       FROM lessons l LEFT JOIN students s ON s.id = l.student_id AND s.teacher_id = l.teacher_id
        WHERE l.id = ? AND l.teacher_id = ?`,
     )
     .get(lessonId, teacherId());
@@ -288,6 +324,8 @@ export function createLesson(body) {
     meeting_url: cleanUrl(body.meetingUrl),
     objective: String(body.objective ?? '').trim(),
   };
+  if (row.student_id) requireOwnedStudent(row.student_id);
+
   // Цена занятия фиксируется в момент создания: ставка ученика или цена, названная явно.
   // Позже ставка ученика может измениться — старые занятия при этом не пересчитываются.
   let price = null;
@@ -338,6 +376,7 @@ export function updateLesson(lessonId, body) {
     price:
       body.price !== undefined ? (body.price === null || body.price === '' ? null : clampInt(body.price, 0, 1000000, existing.price ?? 0)) : existing.price,
   };
+  if (next.student_id) requireOwnedStudent(next.student_id);
   db.prepare(
     `UPDATE lessons SET student_id = ?, starts_at = ?, duration_min = ?, topic = ?, format = ?, status = ?,
        attendance = ?, paid = ?, notes = ?, meeting_url = ?, objective = ?, price = ?, updated_at = ?
@@ -391,6 +430,7 @@ function mapDiagnostic(row) {
 }
 
 export function listDiagnostics(studentId) {
+  requireOwnedStudent(studentId);
   const db = getDb();
   const rows = db
     .prepare('SELECT * FROM diagnostics WHERE student_id = ? ORDER BY taken_at DESC')
@@ -406,7 +446,7 @@ function recalcOverall(sections) {
 
 export function createDiagnostic(studentId, body) {
   const db = getDb();
-  db.prepare('SELECT 1 FROM students WHERE id = ? AND teacher_id = ?').get(studentId, teacherId());
+  requireOwnedStudent(studentId);
   const sections = Array.isArray(body.sections)
     ? body.sections.map((s) => ({
         skill: String(s.skill ?? '').trim(),
@@ -434,7 +474,10 @@ export function createDiagnostic(studentId, body) {
 
 export function deleteDiagnostic(diagnosticId) {
   const db = getDb();
-  const result = db.prepare('DELETE FROM diagnostics WHERE id = ?').run(diagnosticId);
+  const result = db.prepare(
+    `DELETE FROM diagnostics
+     WHERE id = ? AND student_id IN (SELECT id FROM students WHERE teacher_id = ?)`,
+  ).run(diagnosticId, teacherId());
   if (result.changes === 0) throw notFound('Диагностика не найдена');
   return { ok: true };
 }
@@ -479,15 +522,19 @@ function mapRoute(row) {
 
 export function listRoutes(studentId) {
   const db = getDb();
-  const rows = studentId
-    ? db.prepare('SELECT * FROM learning_routes WHERE student_id = ? ORDER BY created_at DESC').all(studentId)
-    : db
-        .prepare(
-          `SELECT r.*, s.full_name AS student_name, s.grade AS student_grade
-           FROM learning_routes r JOIN students s ON s.id = r.student_id
-           WHERE s.teacher_id = ? ORDER BY r.created_at DESC`,
-        )
-        .all(teacherId());
+  let rows;
+  if (studentId) {
+    requireOwnedStudent(studentId);
+    rows = db.prepare('SELECT * FROM learning_routes WHERE student_id = ? ORDER BY created_at DESC').all(studentId);
+  } else {
+    rows = db
+      .prepare(
+        `SELECT r.*, s.full_name AS student_name, s.grade AS student_grade
+         FROM learning_routes r JOIN students s ON s.id = r.student_id
+         WHERE s.teacher_id = ? ORDER BY r.created_at DESC`,
+      )
+      .all(teacherId());
+  }
   return rows.map((row) => {
     const route = mapRoute(row);
     // Имя нужно в списке маршрутов: без него непонятно, чья это траектория.
@@ -500,7 +547,7 @@ export function listRoutes(studentId) {
 export function createRoute(studentId, body) {
   requireFields(body, ['title']);
   const db = getDb();
-  db.prepare('SELECT 1 FROM students WHERE id = ? AND teacher_id = ?').get(studentId, teacherId());
+  requireOwnedStudent(studentId);
   const routeIdValue = id('rte');
   db.prepare(
     `INSERT INTO learning_routes (id, student_id, title, goal, status, created_at, updated_at)
@@ -538,8 +585,7 @@ export function createRoute(studentId, body) {
 export function addStep(routeIdValue, body) {
   requireFields(body, ['title']);
   const db = getDb();
-  const route = db.prepare('SELECT * FROM learning_routes WHERE id = ?').get(routeIdValue);
-  if (!route) throw notFound('Маршрут не найден');
+  const route = requireOwnedRoute(routeIdValue);
   const max = db
     .prepare('SELECT COALESCE(MAX(position), 0) AS m FROM route_steps WHERE route_id = ?')
     .get(routeIdValue).m;
@@ -564,8 +610,7 @@ export function addStep(routeIdValue, body) {
 
 export function updateStep(stepId, body) {
   const db = getDb();
-  const step = db.prepare('SELECT * FROM route_steps WHERE id = ?').get(stepId);
-  if (!step) throw notFound('Шаг не найден');
+  const step = requireOwnedStep(stepId);
   const status = STEP_STATUSES.includes(body.status) ? body.status : step.status;
   db.prepare(
     `UPDATE route_steps SET title = ?, description = ?, skill = ?, status = ?, due_at = ? WHERE id = ?`,
@@ -583,8 +628,7 @@ export function updateStep(stepId, body) {
 
 export function deleteStep(stepId) {
   const db = getDb();
-  const step = db.prepare('SELECT * FROM route_steps WHERE id = ?').get(stepId);
-  if (!step) throw notFound('Шаг не найден');
+  const step = requireOwnedStep(stepId);
   db.prepare('DELETE FROM route_steps WHERE id = ?').run(stepId);
   db.prepare('UPDATE learning_routes SET updated_at = ? WHERE id = ?').run(now(), step.route_id);
   return { ok: true };
@@ -592,7 +636,10 @@ export function deleteStep(stepId) {
 
 export function deleteRoute(routeIdValue) {
   const db = getDb();
-  const result = db.prepare('DELETE FROM learning_routes WHERE id = ?').run(routeIdValue);
+  const result = db.prepare(
+    `DELETE FROM learning_routes
+     WHERE id = ? AND student_id IN (SELECT id FROM students WHERE teacher_id = ?)`,
+  ).run(routeIdValue, teacherId());
   if (result.changes === 0) throw notFound('Маршрут не найден');
   return { ok: true };
 }
@@ -795,8 +842,11 @@ export function dashboard() {
       return acc;
     }, {});
 
+  const currentTeacher = db.prepare('SELECT full_name FROM teachers WHERE id = ?').get(tid);
+  if (!currentTeacher) throw notFound('Преподаватель не найден');
+
   return {
-    teacher: ensureTeacher().full_name,
+    teacher: currentTeacher.full_name,
     counts: {
       students,
       activeStudents,

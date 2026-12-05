@@ -70,8 +70,8 @@ export function listSkillGraph() {
       `SELECT e.id, e.kind, e.note, e.from_skill_id, e.to_skill_id,
               f.name AS from_name, t.name AS to_name
        FROM skill_edges e
-       JOIN skills f ON f.id = e.from_skill_id
-       JOIN skills t ON t.id = e.to_skill_id
+       JOIN skills f ON f.id = e.from_skill_id AND f.teacher_id = e.teacher_id
+       JOIN skills t ON t.id = e.to_skill_id AND t.teacher_id = e.teacher_id
        WHERE e.teacher_id = ? ORDER BY t.name, f.name`,
     )
     .all(teacherId())
@@ -129,8 +129,8 @@ export function listTopicGraph() {
       `SELECT e.id, e.kind, e.note, e.from_topic_id, e.to_topic_id,
               f.name AS from_name, t.name AS to_name
        FROM topic_edges e
-       JOIN topics f ON f.id = e.from_topic_id
-       JOIN topics t ON t.id = e.to_topic_id
+       JOIN topics f ON f.id = e.from_topic_id AND f.teacher_id = e.teacher_id
+       JOIN topics t ON t.id = e.to_topic_id AND t.teacher_id = e.teacher_id
        WHERE e.teacher_id = ? ORDER BY t.name`,
     )
     .all(teacherId())
@@ -146,7 +146,7 @@ export function listTopicGraph() {
   const topicSkills = db
     .prepare(
       `SELECT ts.id, ts.topic_id, ts.skill_id, ts.weight, s.name AS skill_name, t.name AS topic_name
-       FROM topic_skills ts JOIN skills s ON s.id = ts.skill_id JOIN topics t ON t.id = ts.topic_id
+       FROM topic_skills ts JOIN skills s ON s.id = ts.skill_id AND s.teacher_id = ts.teacher_id JOIN topics t ON t.id = ts.topic_id AND t.teacher_id = ts.teacher_id
        WHERE ts.teacher_id = ? ORDER BY t.name, s.name`,
     )
     .all(teacherId())
@@ -193,10 +193,10 @@ export function linkTopicSkill(body) {
   const skill = requireSkill(body.skillId ?? body.skill);
   const weight = clampInt(body.weight, 1, 5, 1);
   const existing = db
-    .prepare('SELECT id FROM topic_skills WHERE topic_id = ? AND skill_id = ?')
-    .get(topic.id, skill.id);
+     .prepare('SELECT id FROM topic_skills WHERE topic_id = ? AND skill_id = ? AND teacher_id = ?')
+    .get(topic.id, skill.id, teacherId());
   if (existing) {
-    db.prepare('UPDATE topic_skills SET weight = ? WHERE id = ?').run(weight, existing.id);
+    db.prepare('UPDATE topic_skills SET weight = ? WHERE id = ? AND teacher_id = ?').run(weight, existing.id, teacherId());
     return { id: existing.id, topic: topic.name, skill: skill.name, weight };
   }
   const rowId = id('tps');
@@ -226,9 +226,9 @@ export function listMaterialLinks({ materialId } = {}) {
       `SELECT ml.id, ml.material_id, ml.role, ml.skill_id, ml.topic_id,
               m.title AS material_title, s.name AS skill_name, t.name AS topic_name
        FROM material_links ml
-       JOIN materials m ON m.id = ml.material_id
-       LEFT JOIN skills s ON s.id = ml.skill_id
-       LEFT JOIN topics t ON t.id = ml.topic_id
+       JOIN materials m ON m.id = ml.material_id AND m.teacher_id = ml.teacher_id
+       LEFT JOIN skills s ON s.id = ml.skill_id AND s.teacher_id = ml.teacher_id
+       LEFT JOIN topics t ON t.id = ml.topic_id AND t.teacher_id = ml.teacher_id
        WHERE ${where.join(' AND ')} ORDER BY m.title`,
     )
     .all(...args)
@@ -292,8 +292,8 @@ export function skillGaps(studentId) {
               f.id AS prerequisite_id, f.name AS prerequisite,
               COALESCE(st.mastery, 0) AS mastery, st.due_at
        FROM skill_edges e
-       JOIN skills s ON s.id = e.to_skill_id
-       JOIN skills f ON f.id = e.from_skill_id
+       JOIN skills s ON s.id = e.to_skill_id AND s.teacher_id = e.teacher_id
+       JOIN skills f ON f.id = e.from_skill_id AND f.teacher_id = e.teacher_id
        LEFT JOIN student_skill_state st ON st.skill_id = f.id AND st.student_id = ?
        WHERE e.teacher_id = ? AND e.kind IN ('prerequisite', 'part_of')
          AND COALESCE(st.mastery, 0) < 60
@@ -337,10 +337,10 @@ export function studentSkillProfile(studentId) {
   const rows = db
     .prepare(
       `SELECT st.*, s.name AS skill_name, s.area
-       FROM student_skill_state st JOIN skills s ON s.id = st.skill_id
+       FROM student_skill_state st JOIN skills s ON s.id = st.skill_id AND s.teacher_id = ?
        WHERE st.student_id = ? ORDER BY st.mastery, s.name`,
     )
-    .all(studentId)
+    .all(teacherId(), studentId)
     .map((r) => ({
       skillId: r.skill_id,
       skill: r.skill_name,
@@ -362,11 +362,11 @@ export function studentSkillProfile(studentId) {
       `SELECT a.id, a.correct, a.hints_used, a.error_kind, a.seconds, a.created_at,
               s.name AS skill_name, t.name AS topic_name
        FROM practice_attempts a
-       LEFT JOIN skills s ON s.id = a.skill_id
-       LEFT JOIN topics t ON t.id = a.topic_id
-       WHERE a.student_id = ? ORDER BY a.created_at DESC LIMIT 20`,
+       LEFT JOIN skills s ON s.id = a.skill_id AND s.teacher_id = a.teacher_id
+       LEFT JOIN topics t ON t.id = a.topic_id AND t.teacher_id = a.teacher_id
+       WHERE a.student_id = ? AND a.teacher_id = ? ORDER BY a.created_at DESC LIMIT 20`,
     )
-    .all(studentId)
+    .all(studentId, teacherId())
     .map((r) => ({
       id: r.id,
       correct: Boolean(r.correct),
@@ -443,6 +443,39 @@ export function recordAttempt(studentId, body = {}) {
   let topic = null;
   if (body.topicId) {
     topic = db.prepare('SELECT * FROM topics WHERE id = ? AND teacher_id = ?').get(body.topicId, teacherId());
+    if (!topic) throw notFound('Тема не найдена');
+  }
+
+  let assignmentId = null;
+  let questionId = null;
+  if (body.assignmentId) {
+    const assignment = db
+      .prepare('SELECT id, student_id FROM assignments WHERE id = ? AND teacher_id = ?')
+      .get(body.assignmentId, teacherId());
+    if (!assignment) throw notFound('Задание не найдено');
+    if (assignment.student_id && assignment.student_id !== studentId) {
+      throw badRequest('Задание относится к другому ученику');
+    }
+    assignmentId = assignment.id;
+  }
+  if (body.questionId) {
+    const question = db
+      .prepare(
+        `SELECT q.id, q.assignment_id, a.student_id
+         FROM assignment_questions q
+         JOIN assignments a ON a.id = q.assignment_id
+         WHERE q.id = ? AND a.teacher_id = ?`,
+      )
+      .get(body.questionId, teacherId());
+    if (!question) throw notFound('Вопрос задания не найден');
+    if (assignmentId && question.assignment_id !== assignmentId) {
+      throw badRequest('Вопрос относится к другому заданию');
+    }
+    if (question.student_id && question.student_id !== studentId) {
+      throw badRequest('Вопрос относится к заданию другого ученика');
+    }
+    assignmentId = question.assignment_id;
+    questionId = question.id;
   }
   const correct = body.correct === true || body.correct === 1 || body.correct === '1';
   const hintsUsed = clampInt(body.hintsUsed, 0, 10, 0);
@@ -459,8 +492,8 @@ export function recordAttempt(studentId, body = {}) {
     studentId,
     skill?.id ?? null,
     topic?.id ?? null,
-    body.assignmentId || null,
-    body.questionId || null,
+    assignmentId,
+    questionId,
     String(body.source ?? 'manual').trim() || 'manual',
     correct ? 1 : 0,
     hintsUsed,
@@ -480,7 +513,7 @@ export function recordAttempt(studentId, body = {}) {
       `UPDATE student_skill_state
        SET mastery = ?, attempts = attempts + 1, correct = correct + ?, streak = ?, lapses = ?,
            hints_used = hints_used + ?, ease = ?, interval_days = ?, last_practice_at = ?, due_at = ?, updated_at = ?
-       WHERE id = ?`,
+       WHERE id = ? AND student_id = ? AND skill_id = ?`,
     ).run(
       next.mastery,
       correct ? 1 : 0,
@@ -493,8 +526,10 @@ export function recordAttempt(studentId, body = {}) {
       next.dueAt,
       now(),
       prev.id,
+      studentId,
+      skill.id,
     );
-    state = db.prepare('SELECT * FROM student_skill_state WHERE id = ?').get(prev.id);
+    state = db.prepare('SELECT * FROM student_skill_state WHERE id = ? AND student_id = ? AND skill_id = ?').get(prev.id, studentId, skill.id);
   }
 
   return {
@@ -542,15 +577,15 @@ export function suggestHypotheses({ studentId, skill, correct, hintsUsed, errorK
           `SELECT COUNT(*) AS total,
                   SUM(CASE WHEN correct = 1 THEN 1 ELSE 0 END) AS good,
                   SUM(hints_used) AS hints
-           FROM practice_attempts WHERE student_id = ? AND skill_id = ?`,
+           FROM practice_attempts WHERE student_id = ? AND skill_id = ? AND teacher_id = ?`,
         )
-        .get(studentId, skillId)
+        .get(studentId, skillId, teacherId())
     : null;
   const prereqWeak = skillId
     ? db
         .prepare(
           `SELECT f.name AS name, COALESCE(st.mastery, 0) AS mastery
-           FROM skill_edges e JOIN skills f ON f.id = e.from_skill_id
+           FROM skill_edges e JOIN skills f ON f.id = e.from_skill_id AND f.teacher_id = e.teacher_id
            LEFT JOIN student_skill_state st ON st.skill_id = f.id AND st.student_id = ?
            WHERE e.to_skill_id = ? AND e.teacher_id = ? AND e.kind IN ('prerequisite','part_of')
              AND COALESCE(st.mastery, 0) < 60
@@ -620,11 +655,11 @@ function dueSkillsFor(studentId, limit = 5) {
   return db
     .prepare(
       `SELECT st.*, s.name AS skill_name, s.area
-       FROM student_skill_state st JOIN skills s ON s.id = st.skill_id
+       FROM student_skill_state st JOIN skills s ON s.id = st.skill_id AND s.teacher_id = ?
        WHERE st.student_id = ? AND st.due_at IS NOT NULL AND st.due_at <= ?
        ORDER BY st.due_at LIMIT ?`,
     )
-    .all(studentId, now(), limit)
+    .all(teacherId(), studentId, now(), limit)
     .map((r) => ({ skillId: r.skill_id, skill: r.skill_name, mastery: r.mastery, dueAt: r.due_at }));
 }
 
@@ -633,11 +668,11 @@ function weakSkillsFor(studentId, limit = 3) {
   return db
     .prepare(
       `SELECT st.skill_id, s.name AS skill_name, st.mastery
-       FROM student_skill_state st JOIN skills s ON s.id = st.skill_id
+       FROM student_skill_state st JOIN skills s ON s.id = st.skill_id AND s.teacher_id = ?
        WHERE st.student_id = ? AND st.mastery < 60
        ORDER BY st.mastery LIMIT ?`,
     )
-    .all(studentId, limit)
+    .all(teacherId(), studentId, limit)
     .map((r) => ({ skillId: r.skill_id, skill: r.skill_name, mastery: r.mastery }));
 }
 
@@ -646,7 +681,7 @@ function materialsForSkill(skillId, role) {
   return db
     .prepare(
       `SELECT m.id, m.title, m.kind, m.status, ml.role
-       FROM material_links ml JOIN materials m ON m.id = ml.material_id
+       FROM material_links ml JOIN materials m ON m.id = ml.material_id AND m.teacher_id = ml.teacher_id
        WHERE ml.skill_id = ? AND ml.teacher_id = ? AND m.status = 'ready' AND m.ai_allowed = 1
          AND (? = '' OR ml.role = ?)
        ORDER BY m.updated_at DESC LIMIT 3`,
@@ -666,6 +701,15 @@ export function buildLessonPlan(studentId, body = {}) {
     .prepare('SELECT * FROM students WHERE id = ? AND teacher_id = ?')
     .get(studentId, teacherId());
   if (!student) throw notFound('Ученик не найден');
+  if (body.lessonId) {
+    const lesson = db
+      .prepare('SELECT id, student_id FROM lessons WHERE id = ? AND teacher_id = ?')
+      .get(body.lessonId, teacherId());
+    if (!lesson) throw notFound('Занятие не найдено');
+    if (lesson.student_id && lesson.student_id !== studentId) {
+      throw badRequest('Занятие относится к другому ученику');
+    }
+  }
 
   const duration = clampInt(body.durationMin, 20, 180, 60);
   const objective = String(body.objective ?? '').trim() || `Занятие по цели ученика: ${student.goals || 'уточнить цель'}`;
@@ -852,14 +896,14 @@ export function reviseLessonPlan(planId, text) {
   }
 
   const next = buildLessonPlan(old.studentId, opts);
-  if (old.status === 'draft') db.prepare('DELETE FROM lesson_plans WHERE id = ?').run(old.id);
+  if (old.status === 'draft') db.prepare('DELETE FROM lesson_plans WHERE id = ? AND teacher_id = ?').run(old.id, teacherId());
   return { plan: next, changes, replacedDraft: old.status === 'draft' };
 }
 
 function mapPlan(row) {
   if (!row) return null;
   const db = getDb();
-  const student = db.prepare('SELECT full_name, grade FROM students WHERE id = ?').get(row.student_id);
+  const student = db.prepare('SELECT full_name, grade FROM students WHERE id = ? AND teacher_id = ?').get(row.student_id, row.teacher_id);
   return {
     id: row.id,
     lessonId: row.lesson_id,
@@ -929,7 +973,7 @@ export function advancePlan(planId, body = {}) {
   const nextIndex = Math.min(steps.length, index + 1);
   const finished = nextIndex >= steps.length;
   db.prepare(
-    'UPDATE lesson_plans SET current_step = ?, log = ?, status = ?, updated_at = ?, finished_at = ? WHERE id = ?',
+    'UPDATE lesson_plans SET current_step = ?, log = ?, status = ?, updated_at = ?, finished_at = ? WHERE id = ? AND teacher_id = ?',
   ).run(
     nextIndex,
     log,
@@ -937,6 +981,7 @@ export function advancePlan(planId, body = {}) {
     now(),
     finished ? now() : row.finished_at,
     planId,
+    teacherId(),
   );
   return getPlan(planId);
 }
@@ -945,10 +990,11 @@ export function approvePlan(planId) {
   const db = getDb();
   const row = db.prepare('SELECT * FROM lesson_plans WHERE id = ? AND teacher_id = ?').get(planId, teacherId());
   if (!row) throw notFound('Сценарий не найден');
-  db.prepare("UPDATE lesson_plans SET status = 'approved', approved_at = ?, updated_at = ? WHERE id = ?").run(
+  db.prepare("UPDATE lesson_plans SET status = 'approved', approved_at = ?, updated_at = ? WHERE id = ? AND teacher_id = ?").run(
     now(),
     now(),
     planId,
+    teacherId(),
   );
   return getPlan(planId);
 }
@@ -969,11 +1015,12 @@ export function updatePlan(planId, body = {}) {
     materials: Array.isArray(s.materials) ? s.materials : [],
     branch: s.branch && typeof s.branch === 'object' ? s.branch : {},
   }));
-  db.prepare('UPDATE lesson_plans SET objective = ?, steps = ?, updated_at = ? WHERE id = ?').run(
+  db.prepare('UPDATE lesson_plans SET objective = ?, steps = ?, updated_at = ? WHERE id = ? AND teacher_id = ?').run(
     body.objective !== undefined ? String(body.objective).slice(0, 500) : row.objective,
     JSON.stringify(normalized),
     now(),
     planId,
+    teacherId(),
   );
   return getPlan(planId);
 }

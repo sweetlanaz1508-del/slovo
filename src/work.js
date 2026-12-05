@@ -77,7 +77,8 @@ export function listReview({ studentId, status = 'open', dueOnly = false } = {})
   if (dueOnly) { where.push('r.due_at <= ?'); args.push(now()); }
   return getDb()
     .prepare(
-      `SELECT r.*, s.full_name AS student_name FROM review_items r JOIN students s ON s.id = r.student_id
+      `SELECT r.*, s.full_name AS student_name FROM review_items r
+       JOIN students s ON s.id = r.student_id AND s.teacher_id = r.teacher_id
        WHERE ${where.join(' AND ')} ORDER BY r.status, r.due_at LIMIT 300`,
     )
     .all(...args)
@@ -143,7 +144,9 @@ function mapTask(r) {
 }
 
 const TASK_SELECT = `SELECT t.*, s.full_name AS student_name, l.starts_at AS lesson_starts_at, l.topic AS lesson_topic
-  FROM tasks t LEFT JOIN students s ON s.id = t.student_id LEFT JOIN lessons l ON l.id = t.lesson_id`;
+  FROM tasks t
+  LEFT JOIN students s ON s.id = t.student_id AND s.teacher_id = t.teacher_id
+  LEFT JOIN lessons l ON l.id = t.lesson_id AND l.teacher_id = t.teacher_id`;
 
 export function listTasks({ status = 'open', studentId } = {}) {
   const where = ['t.teacher_id = ?'];
@@ -162,7 +165,12 @@ export function createTask(body = {}) {
   if (!title) throw badRequest('Опишите задачу');
   const db = getDb();
   if (body.studentId) student(body.studentId);
-  if (body.lessonId) getLesson(body.lessonId);
+  if (body.lessonId) {
+    const lesson = getLesson(body.lessonId);
+    if (body.studentId && lesson.studentId && lesson.studentId !== body.studentId) {
+      throw badRequest('Занятие относится к другому ученику');
+    }
+  }
   const tid = id('tsk');
   db.prepare(
     `INSERT INTO tasks (id, teacher_id, title, kind, student_id, lesson_id, due_at, status, created_at)
@@ -214,8 +222,10 @@ function mapAbsence(r) {
 }
 
 const ABS_SELECT = `SELECT a.*, s.full_name AS student_name, l.topic AS lesson_topic, m.starts_at AS makeup_starts_at
-  FROM absences a LEFT JOIN students s ON s.id = a.student_id LEFT JOIN lessons l ON l.id = a.lesson_id
-  LEFT JOIN lessons m ON m.id = a.makeup_lesson_id`;
+  FROM absences a
+  LEFT JOIN students s ON s.id = a.student_id AND s.teacher_id = a.teacher_id
+  LEFT JOIN lessons l ON l.id = a.lesson_id AND l.teacher_id = a.teacher_id
+  LEFT JOIN lessons m ON m.id = a.makeup_lesson_id AND m.teacher_id = a.teacher_id`;
 
 export function listAbsences({ studentId, pending = false } = {}) {
   const where = ['a.teacher_id = ?'];
@@ -259,7 +269,9 @@ export function scheduleMakeup(absId, body = {}) {
   const a = db.prepare('SELECT * FROM absences WHERE id = ? AND teacher_id = ?').get(absId, teacherId());
   if (!a) throw notFound('Запись не найдена');
   if (!body.startsAt) throw badRequest('Укажите дату и время отработки');
-  const src = a.lesson_id ? db.prepare('SELECT topic, duration_min, price FROM lessons WHERE id = ?').get(a.lesson_id) : null;
+  const src = a.lesson_id
+    ? db.prepare('SELECT topic, duration_min, price FROM lessons WHERE id = ? AND teacher_id = ?').get(a.lesson_id, teacherId())
+    : null;
   const lesson = createLesson({
     studentId: a.student_id,
     startsAt: body.startsAt,
@@ -284,8 +296,8 @@ export function restoreLesson(lessonId) {
 
 function creditOf(db, studentId) {
   const r = db
-    .prepare("SELECT COALESCE(SUM(CASE WHEN kind='in' THEN amount ELSE 0 END),0) AS i, COALESCE(SUM(CASE WHEN kind='apply' THEN amount ELSE 0 END),0) AS a FROM payments WHERE student_id = ?")
-    .get(studentId);
+    .prepare("SELECT COALESCE(SUM(CASE WHEN kind='in' THEN amount ELSE 0 END),0) AS i, COALESCE(SUM(CASE WHEN kind='apply' THEN amount ELSE 0 END),0) AS a FROM payments WHERE student_id = ? AND teacher_id = ?")
+    .get(studentId, teacherId());
   return Math.max(0, r.i - r.a);
 }
 
@@ -295,16 +307,16 @@ const lessonPrice = (l, s) => Number(l.price ?? s.default_rate ?? 0) || 0;
 function allocate(db, studentId, firstLessonId = null) {
   const s = student(studentId);
   const lessons = db
-    .prepare("SELECT * FROM lessons WHERE student_id = ? AND status = 'done' AND paid = 0 ORDER BY starts_at")
-    .all(studentId);
+    .prepare("SELECT * FROM lessons WHERE student_id = ? AND teacher_id = ? AND status = 'done' AND paid = 0 ORDER BY starts_at")
+    .all(studentId, teacherId());
   lessons.sort((a, b) => (a.id === firstLessonId ? -1 : b.id === firstLessonId ? 1 : 0));
   let credit = creditOf(db, studentId);
   for (const l of lessons) {
     const price = lessonPrice(l, s);
-    if (price <= 0) { db.prepare('UPDATE lessons SET paid = 1 WHERE id = ?').run(l.id); continue; }
+    if (price <= 0) { db.prepare('UPDATE lessons SET paid = 1 WHERE id = ? AND teacher_id = ?').run(l.id, teacherId()); continue; }
     if (credit < price) continue;
     credit -= price;
-    db.prepare('UPDATE lessons SET paid = 1 WHERE id = ?').run(l.id);
+    db.prepare('UPDATE lessons SET paid = 1 WHERE id = ? AND teacher_id = ?').run(l.id, teacherId());
     db.prepare("INSERT INTO payments (id, teacher_id, student_id, lesson_id, amount, paid_at, note, created_at, kind) VALUES (?, ?, ?, ?, ?, ?, 'зачтено за урок', ?, 'apply')")
       .run(id('pay'), teacherId(), studentId, l.id, price, now(), now());
   }
@@ -335,9 +347,9 @@ export function addSubscription(body = {}) {
 
 function moneyOf(db, studentId) {
   const s = student(studentId);
-  const done = db.prepare("SELECT * FROM lessons WHERE student_id = ? AND status = 'done' ORDER BY starts_at").all(studentId);
+  const done = db.prepare("SELECT * FROM lessons WHERE student_id = ? AND teacher_id = ? AND status = 'done' ORDER BY starts_at").all(studentId, teacherId());
   const unpaid = done.filter((l) => !l.paid);
-  const subs = db.prepare('SELECT * FROM subscriptions WHERE student_id = ? ORDER BY started_at').all(studentId);
+  const subs = db.prepare('SELECT * FROM subscriptions WHERE student_id = ? AND teacher_id = ? ORDER BY started_at').all(studentId, teacherId());
   let subscription = null;
   if (subs.length) {
     const total = subs.reduce((a, x) => a + x.lessons_total, 0);
@@ -345,7 +357,7 @@ function moneyOf(db, studentId) {
     const used = done.filter((l) => l.starts_at >= since).length;
     subscription = { total, used: Math.min(used, total), remaining: Math.max(0, total - used) };
   }
-  const last = db.prepare("SELECT paid_at FROM payments WHERE student_id = ? AND kind = 'in' ORDER BY paid_at DESC LIMIT 1").get(studentId);
+  const last = db.prepare("SELECT paid_at FROM payments WHERE student_id = ? AND teacher_id = ? AND kind = 'in' ORDER BY paid_at DESC LIMIT 1").get(studentId, teacherId());
   const m0 = new Date(); m0.setDate(1); m0.setHours(0, 0, 0, 0);
   return {
     studentId,
@@ -487,14 +499,15 @@ export function deleteTemplate(templateId) {
 /* ================= Закрытие урока ================= */
 
 export function getNote(lessonId) {
-  const r = getDb().prepare('SELECT * FROM lesson_notes WHERE lesson_id = ?').get(lessonId);
+  getLesson(lessonId);
+  const r = getDb().prepare('SELECT * FROM lesson_notes WHERE lesson_id = ? AND teacher_id = ?').get(lessonId, teacherId());
   return r ? { lessonId, learned: r.learned, shaky: r.shaky, nextFocus: r.next_focus, homework: r.homework, updatedAt: r.updated_at } : null;
 }
 
 function nextLessonOf(db, studentId, afterIso) {
   return db
-    .prepare("SELECT * FROM lessons WHERE student_id = ? AND status = 'planned' AND starts_at > ? ORDER BY starts_at LIMIT 1")
-    .get(studentId, afterIso);
+    .prepare("SELECT * FROM lessons WHERE student_id = ? AND teacher_id = ? AND status = 'planned' AND starts_at > ? ORDER BY starts_at LIMIT 1")
+    .get(studentId, teacherId(), afterIso);
 }
 
 /**
@@ -527,10 +540,10 @@ export function closeLesson(lessonId, body = {}) {
 
   // заметки — единственный источник «памяти» для сводки перед следующим уроком
   if (learned || shaky || nextFocus || homework) {
-    const old = db.prepare('SELECT id FROM lesson_notes WHERE lesson_id = ?').get(lessonId);
+    const old = db.prepare('SELECT id FROM lesson_notes WHERE lesson_id = ? AND teacher_id = ?').get(lessonId, teacherId());
     if (old) {
-      db.prepare('UPDATE lesson_notes SET learned = ?, shaky = ?, next_focus = ?, homework = ?, updated_at = ? WHERE id = ?')
-        .run(learned, shaky, nextFocus, homework, now(), old.id);
+      db.prepare('UPDATE lesson_notes SET learned = ?, shaky = ?, next_focus = ?, homework = ?, updated_at = ? WHERE id = ? AND teacher_id = ?')
+        .run(learned, shaky, nextFocus, homework, now(), old.id, teacherId());
     } else {
       db.prepare('INSERT INTO lesson_notes (id, teacher_id, lesson_id, student_id, learned, shaky, next_focus, homework, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
         .run(id('nte'), teacherId(), lessonId, sid, learned, shaky, nextFocus, homework, now(), now());
@@ -539,7 +552,7 @@ export function closeLesson(lessonId, body = {}) {
 
   if (sid) {
     // что получилось — закрывает такие же темы в повторении
-    const open = db.prepare("SELECT * FROM review_items WHERE student_id = ? AND status = 'open'").all(sid);
+    const open = db.prepare("SELECT * FROM review_items WHERE student_id = ? AND teacher_id = ? AND status = 'open'").all(sid, teacherId());
     for (const line of toLines(learned)) {
       const hit = open.find((r) => norm(r.title) === norm(line) || (norm(line).length > 4 && norm(r.title).includes(norm(line))));
       if (hit) { reviewResult(hit.id, true); created.resolved.push(hit.title); }
@@ -563,7 +576,7 @@ export function closeLesson(lessonId, body = {}) {
       }));
     }
     // отработка засчитана
-    db.prepare("UPDATE absences SET makeup = 'done', resolved_at = ? WHERE makeup_lesson_id = ?").run(now(), lessonId);
+    db.prepare("UPDATE absences SET makeup = 'done', resolved_at = ? WHERE makeup_lesson_id = ? AND teacher_id = ?").run(now(), lessonId, teacherId());
 
     // деньги
     const s = student(sid);
@@ -588,7 +601,7 @@ export function closeLesson(lessonId, body = {}) {
     }
   }
 
-  db.prepare("UPDATE lesson_plans SET status = 'finished', finished_at = ? WHERE lesson_id = ? AND status != 'finished'").run(now(), lessonId);
+  db.prepare("UPDATE lesson_plans SET status = 'finished', finished_at = ? WHERE lesson_id = ? AND teacher_id = ? AND status != 'finished'").run(now(), lessonId, teacherId());
   return { lesson: getLesson(lessonId), ...created, money: sid ? moneyOf(db, sid) : null };
 }
 
@@ -596,6 +609,7 @@ export function closeLesson(lessonId, body = {}) {
 
 /** Разделы последней диагностики, которые ещё не взяты в повторение или маршрут. */
 export function diagnosticGaps(studentId) {
+  student(studentId);
   const db = getDb();
   const d = db.prepare('SELECT * FROM diagnostics WHERE student_id = ? ORDER BY taken_at DESC LIMIT 1').get(studentId);
   if (!d) return { at: null, gaps: [] };
@@ -634,14 +648,15 @@ export function prepBrief(studentId, lessonId = null) {
   const s = student(studentId);
   const lesson = lessonId
     ? getLesson(lessonId)
-    : (() => { const r = db.prepare("SELECT id FROM lessons WHERE student_id = ? AND status = 'planned' AND starts_at > ? ORDER BY starts_at LIMIT 1").get(studentId, new Date(Date.now() - 3600e3).toISOString()); return r ? getLesson(r.id) : null; })();
+    : (() => { const r = db.prepare("SELECT id FROM lessons WHERE student_id = ? AND teacher_id = ? AND status = 'planned' AND starts_at > ? ORDER BY starts_at LIMIT 1").get(studentId, teacherId(), new Date(Date.now() - 3600e3).toISOString()); return r ? getLesson(r.id) : null; })();
   const before = lesson ? lesson.startsAt : now();
   const notes = db
     .prepare(
       `SELECT n.*, l.starts_at, l.topic FROM lesson_notes n JOIN lessons l ON l.id = n.lesson_id
-       WHERE n.student_id = ? AND l.starts_at < ? ORDER BY l.starts_at DESC LIMIT 8`,
+       WHERE n.student_id = ? AND n.teacher_id = ? AND l.teacher_id = ?
+         AND l.starts_at < ? ORDER BY l.starts_at DESC LIMIT 8`,
     )
-    .all(studentId, before);
+    .all(studentId, teacherId(), teacherId(), before);
   const last = notes[0] || null;
 
   // повторяющееся: тема «не закрепилась» в разных уроках, плюс ошибки из практики
@@ -717,14 +732,18 @@ export function studentTimeline(studentId) {
     if (v.gaps.length) bits.push(`пока не освоено: ${v.gaps.join(', ')}`);
     events.push({ at: d.taken_at, kind: 'diagnostic', title: i === 0 ? 'Начали с диагностики' : 'Повторная диагностика', text: `${d.title}. ${bits.join('; ') || 'разделы не заполнены'}` });
   });
-  const notes = db.prepare('SELECT n.*, l.starts_at, l.topic FROM lesson_notes n JOIN lessons l ON l.id = n.lesson_id WHERE n.student_id = ? ORDER BY l.starts_at').all(studentId);
+  const notes = db.prepare(
+    `SELECT n.*, l.starts_at, l.topic FROM lesson_notes n
+     JOIN lessons l ON l.id = n.lesson_id AND l.teacher_id = n.teacher_id
+     WHERE n.student_id = ? AND n.teacher_id = ? ORDER BY l.starts_at`,
+  ).all(studentId, teacherId());
   for (const n of notes) {
     if (n.learned) events.push({ at: n.starts_at, kind: 'learned', title: 'Получилось', text: toLines(n.learned).join('; '), topic: n.topic });
     if (n.shaky) events.push({ at: n.starts_at, kind: 'shaky', title: 'Не закрепилось', text: toLines(n.shaky).join('; '), topic: n.topic });
   }
-  const solved = db.prepare("SELECT * FROM review_items WHERE student_id = ? AND status = 'resolved'").all(studentId);
+  const solved = db.prepare("SELECT * FROM review_items WHERE student_id = ? AND teacher_id = ? AND status = 'resolved'").all(studentId, teacherId());
   for (const r of solved) events.push({ at: r.resolved_at, kind: 'solved', title: 'Проблема решена', text: r.title });
-  const abs = db.prepare('SELECT * FROM absences WHERE student_id = ?').all(studentId);
+  const abs = db.prepare('SELECT * FROM absences WHERE student_id = ? AND teacher_id = ?').all(studentId, teacherId());
   for (const a of abs) events.push({ at: a.created_at, kind: a.kind, title: a.kind === 'moved' ? 'Перенос' : a.kind === 'missed' ? 'Пропуск' : 'Отмена', text: a.reason || '' });
   events.sort((a, b) => String(b.at).localeCompare(String(a.at)));
 
@@ -738,14 +757,14 @@ export function studentTimeline(studentId) {
       skills.push({ skill: sec.skill, from, to, fromLabel: LEVELS[from], toLabel: LEVELS[to], status: RANK[to] > RANK[from] ? (from === 'gap' && to === 'sure' ? 'solved' : 'improved') : RANK[to] < RANK[from] ? 'worse' : 'same' });
     }
   }
-  const lessonsDone = db.prepare("SELECT COUNT(*) AS c FROM lessons WHERE student_id = ? AND status = 'done'").get(studentId).c;
+  const lessonsDone = db.prepare("SELECT COUNT(*) AS c FROM lessons WHERE student_id = ? AND teacher_id = ? AND status = 'done'").get(studentId, teacherId()).c;
   return {
     student: { id: s.id, name: s.full_name, grade: s.grade, goals: s.goals },
     start: first ? view(first) : null,
     now: latest && latest !== first ? view(latest) : null,
     skills,
     solved: solved.length,
-    open: db.prepare("SELECT COUNT(*) AS c FROM review_items WHERE student_id = ? AND status = 'open'").get(studentId).c,
+    open: db.prepare("SELECT COUNT(*) AS c FROM review_items WHERE student_id = ? AND teacher_id = ? AND status = 'open'").get(studentId, teacherId()).c,
     lessonsDone,
     events: events.slice(0, 60),
   };

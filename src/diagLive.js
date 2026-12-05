@@ -51,7 +51,7 @@ export function ensureDiagSchema() {
 
 const cache = new Map();
 export function listTemplates() {
-  return readdirSync(DIR).filter((f) => f.endsWith('.json')).map((f) => {
+  return readdirSync(DIR).filter((f) => /^ru-\d+-[a-z0-9-]+\.json$/i.test(f)).map((f) => {
     const t = loadTemplate(f.replace(/\.json$/, ''));
     return { id: t.id, title: t.title, grade: t.grade, durationMin: t.durationMin, slides: t.slides.length, max: totals(t).base, extraMax: totals(t).extra };
   });
@@ -75,7 +75,7 @@ function totals(t) {
 /** Версия шаблона для ученика: без ключей и ожидаемых ответов. */
 function studentSlides(t) {
   return t.slides.map((s) => {
-    const { teacherNote, rubric, oral, parts, dictation, retellingNote, ...rest } = s;
+    const { teacherNote, rubric, oral, parts, dictation, retellingNote, competencyRefs, competencyMappingStatus, evidenceTypes, ...rest } = s;
     return {
       ...rest,
       oral: (oral ?? []).map((o) => ({ id: o.id, q: o.ask })).filter((o) => o.q),
@@ -90,7 +90,10 @@ function studentSlides(t) {
 /* ---------- Автопроверка ---------- */
 
 const norm = (v) => String(v ?? '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-я0-9\s-]/g, '').replace(/\s+/g, ' ').trim();
-const sameSet = (a, b) => a.length === b.length && a.every((x) => b.includes(x));
+const sameSet = (a, b) => a.length === b.length
+  && new Set(a).size === a.length
+  && new Set(b).size === b.length
+  && a.every((x) => b.includes(x));
 
 export function scorePart(part, ans) {
   const max = part.max;
@@ -100,7 +103,10 @@ export function scorePart(part, ans) {
     case 'multi': {
       const picks = Array.isArray(ans) ? ans : [];
       if (part.exact) return sameSet([...picks].sort(), [...part.key].sort()) ? max : 0;
-      const good = picks.filter((x) => part.key.includes(x)).length;
+      // Повтор одного варианта не должен давать дополнительный балл.
+      // Каждый повтор сверх первого считается ошибочным выбором.
+      const unique = [...new Set(picks)];
+      const good = unique.filter((x) => part.key.includes(x)).length;
       const bad = picks.length - good;
       return Math.max(0, Math.min(max, good - bad));
     }
@@ -114,8 +120,11 @@ export function scorePart(part, ans) {
     }
     case 'order': {
       const a = Array.isArray(ans) ? ans : [];
-      if (a.length === part.key.length && a.every((x, i) => x === part.key[i])) return max;
-      return a.filter((x, i) => x === part.key[i]).length >= 3 ? 1 : 0;
+      const correct = a.filter((x, i) => x === part.key[i]).length;
+      if (a.length === part.key.length && correct === part.key.length) return max;
+      // Частичный балл: не менее 60% последовательности на своих местах.
+      const threshold = Math.max(1, Math.ceil(part.key.length * 0.6));
+      return correct >= threshold ? Math.max(1, Math.floor(max / 2)) : 0;
     }
     case 'roles': {
       const m = ans && typeof ans === 'object' ? ans : {};
@@ -176,10 +185,24 @@ export function summarize(t, state) {
     const r = sc[s.id];
     if (!r) continue;
     if (r.status === 'И') { skipped += r.max; continue; }
-    if (s.extra) { extraEarned += r.score; extraMax += r.max; } else { earned += r.score; max += r.max; }
-    const cur = skills.get(s.skill) ?? { skill: s.skill, score: 0, max: 0, statuses: [], touched: false };
+    if (s.extra) {
+      extraEarned += r.score;
+      extraMax += r.max;
+      continue; // Дополнительные задания не меняют профиль основных компетенций.
+    }
+    earned += r.score;
+    max += r.max;
+    if (!s.skill) continue;
+    const cur = skills.get(s.skill) ?? {
+      skill: s.skill, score: 0, max: 0, statuses: [], touched: false,
+      evidenceCount: 0, touchedSlides: 0,
+    };
     cur.touched ||= r.touched;
-    cur.score += r.score; cur.max += r.max; if (r.status) cur.statuses.push(r.status);
+    cur.evidenceCount += 1;
+    if (r.touched) cur.touchedSlides += 1;
+    cur.score += r.score;
+    cur.max += r.max;
+    if (r.status) cur.statuses.push(r.status);
     skills.set(s.skill, cur);
   }
   const areas = new Map();
@@ -192,7 +215,10 @@ export function summarize(t, state) {
   const bySkill = [...skills.values()].map((x) => {
     const percent = x.max ? Math.round((x.score / x.max) * 100) : 0;
     const helped = x.statuses.some((st) => st === 'П' || st === 'Н');
-    const level = !x.max || !x.touched ? 'check' : percent >= 85 && !helped ? 'stable' : percent >= 60 ? 'unstable' : percent >= 25 ? 'forming' : 'none';
+    // Один блок — только предварительный сигнал, а не доказательство устойчивого навыка.
+    const level = !x.max || !x.touched || x.touchedSlides < 2
+      ? 'check'
+      : percent >= 85 && !helped ? 'stable' : percent >= 60 ? 'unstable' : percent >= 25 ? 'forming' : 'none';
     return { ...x, percent, level };
   });
   return { earned, max, percent: max ? Math.round((earned / max) * 100) : 0, extraEarned, extraMax, skippedMax: skipped, bySkill, byArea: [...areas.values()] };
@@ -236,15 +262,42 @@ const mapListItem = (r) => {
 export function createSession(studentId, { template } = {}) {
   ensureDiagSchema();
   const st = ownStudent(studentId);
-  loadTemplate(template || 'ru-3-primary');
+
+  // Комплект выбирается строго по классу ученика. Молчаливый fallback на 3 класс
+  // недопустим: он создаёт ложные результаты и неверный профиль навыков.
+  let selectedTemplate;
+  if (template) {
+    selectedTemplate = loadTemplate(template);
+    if (Number(selectedTemplate.grade) !== Number(st.grade)) {
+      throw badRequest('Класс ученика не совпадает с классом диагностического комплекта', {
+        studentGrade: st.grade,
+        template: selectedTemplate.id,
+        templateGrade: selectedTemplate.grade,
+      });
+    }
+  } else {
+    const matching = listTemplates()
+      .filter((item) => Number(item.grade) === Number(st.grade))
+      .sort((a, b) => a.id.localeCompare(b.id));
+    if (!matching.length) {
+      const availableGrades = [...new Set(listTemplates().map((item) => Number(item.grade)))].sort((a, b) => a - b);
+      throw badRequest(`Для ${st.grade} класса пока нет диагностического комплекта`, {
+        studentGrade: st.grade,
+        availableGrades,
+      });
+    }
+    selectedTemplate = loadTemplate(matching[0].id);
+  }
+
+  const selectedId = selectedTemplate.id;
   const db = getDb();
-  // Незавершённая диагностика у ученика одна: продолжаем её.
-  const open = db.prepare("SELECT * FROM diag_sessions WHERE student_id = ? AND status = 'active' AND template = ? ORDER BY created_at DESC LIMIT 1").get(studentId, template || 'ru-3-primary');
+  // Незавершённую сессию продолжаем только для того же класса и комплекта.
+  const open = db.prepare("SELECT * FROM diag_sessions WHERE student_id = ? AND status = 'active' AND template = ? ORDER BY created_at DESC LIMIT 1").get(studentId, selectedId);
   if (open) return mapListItem(parse(open));
   const sid = id('dgs');
   db.prepare('INSERT INTO diag_sessions (id, student_id, template, token, state, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)')
-    .run(sid, st.id, template || 'ru-3-primary', randomBytes(18).toString('base64url'), JSON.stringify(baseState()), now(), now());
-  audit('diag.start', 'diag_session', sid, { template: template || 'ru-3-primary', studentId: st.id });
+    .run(sid, st.id, selectedId, randomBytes(18).toString('base64url'), JSON.stringify(baseState()), now(), now());
+  audit('diag.start', 'diag_session', sid, { template: selectedId, studentId: st.id, grade: st.grade });
   return mapListItem(ownSession(sid));
 }
 
@@ -329,31 +382,73 @@ const ROUTE_HINTS = {
   'Связная письменная речь': 'Пересказ и изложение по плану.',
 };
 
-export function finishSession(sessionId, body = {}) {
+export function finishSession(sessionId) {
   const row = ownSession(sessionId);
   if (row.status === 'finished') return teacherGet(sessionId);
   const t = loadTemplate(row.template);
   const sum = summarize(t, row.state);
   const LV = { stable: 'устойчиво', unstable: 'нестабильно', forming: 'формируется', none: 'не выявлено', check: 'нужна проверка' };
   const errsBy = new Map();
-  for (const sl of t.slides) for (const er of row.state.eval?.[sl.id]?.errors ?? []) errsBy.set(sl.skill, [...(errsBy.get(sl.skill) ?? []), er]);
-  const sections = sum.bySkill.filter((x) => x.max > 0).map((x) => ({ skill: x.skill, score: x.percent, comment: `${LV[x.level]} · ${x.score} из ${x.max}${x.statuses.length ? ` · статусы: ${x.statuses.join(' ')}` : ''}${errsBy.has(x.skill) ? ` · ошибки: ${[...new Set(errsBy.get(x.skill))].join(', ')}` : ''}` }));
-  const diag = createDiagnostic(row.student_id, { title: t.title, sections, notes: [row.state.notes?.general, row.state.notes?.reading && `Чтение: ${row.state.notes.reading}`].filter(Boolean).join('\n') });
-  const weak = sum.bySkill.filter((x) => x.max > 0 && x.touched && x.percent < 70 && x.skill).sort((a, b) => a.percent - b.percent);
-  let routeId = null;
-  if (body.buildRoute !== false && weak.length) {
-    const route = createRoute(row.student_id, {
-      title: `Маршрут после диагностики · ${t.grade} класс`,
-      goal: 'Закрыть пробелы, найденные на первичной диагностике',
-      steps: weak.map((w) => ({ title: w.skill, description: `${ROUTE_HINTS[w.skill] ?? ''} На диагностике: ${w.percent >= 45 ? 'получается с подсказкой' : 'пока не освоено'}.`.trim(), skill: w.skill })),
-    });
-    routeId = route.id;
+  for (const sl of t.slides) {
+    if (sl.extra || !sl.skill) continue;
+    for (const er of row.state.eval?.[sl.id]?.errors ?? []) {
+      errsBy.set(sl.skill, [...(errsBy.get(sl.skill) ?? []), er]);
+    }
   }
+  const sections = sum.bySkill.filter((x) => x.max > 0).map((x) => ({
+    skill: x.skill,
+    score: x.percent,
+    comment: `${LV[x.level]} · ${x.score} из ${x.max}${x.statuses.length ? ` · статусы: ${x.statuses.join(' ')}` : ''}${errsBy.has(x.skill) ? ` · ошибки: ${[...new Set(errsBy.get(x.skill))].join(', ')}` : ''}`,
+  }));
+  const diag = createDiagnostic(row.student_id, {
+    title: t.title,
+    sections,
+    notes: [row.state.notes?.general, row.state.notes?.reading && `Чтение: ${row.state.notes.reading}`].filter(Boolean).join('\\n'),
+  });
   row.status = 'finished';
   row.diagnostic_id = diag.id;
-  row.route_id = routeId;
+  row.route_id = null;
   save(row);
-  audit('diag.finish', 'diag_session', sessionId, { diagnosticId: diag.id, routeId });
+  audit('diag.finish', 'diag_session', sessionId, { diagnosticId: diag.id, routeId: null, routeRequiresTeacherApproval: true });
+  return teacherGet(sessionId);
+}
+
+/** Создаёт предварительный маршрут только после отдельного действия преподавателя. */
+export function createRouteFromDiagnostic(sessionId) {
+  const row = ownSession(sessionId);
+  if (row.status !== 'finished') throw badRequest('Сначала завершите диагностику и проверьте результаты');
+  if (row.route_id) return teacherGet(sessionId);
+
+  const t = loadTemplate(row.template);
+  const sum = summarize(t, row.state);
+  const weak = sum.bySkill
+    .filter((x) => x.max > 0 && x.touchedSlides > 0 && x.percent < 70 && x.skill)
+    .sort((a, b) => a.percent - b.percent);
+  if (!weak.length) return teacherGet(sessionId);
+
+  const route = createRoute(row.student_id, {
+    title: `Предварительный маршрут после диагностики · ${t.grade} класс`,
+    goal: 'Проверить и закрепить предварительные сигналы диагностики; шаги подтверждает преподаватель',
+    steps: weak.map((w) => ({
+      title: `Проверить и закрепить: ${w.skill}`,
+      description: [
+        ROUTE_HINTS[w.skill] ?? 'Подобрать короткое задание по этому навыку и разобрать ход решения.',
+        `На диагностике результат: ${w.percent >= 45 ? 'ниже ожидаемого, местами с поддержкой' : 'низкий по этому блоку'}.`,
+        w.touchedSlides < 2
+          ? 'Это предварительный сигнал по одному диагностическому блоку; подтвердите отдельным заданием, прежде чем считать пробел устойчивым.'
+          : 'Сверьте вывод с работами ученика и наблюдениями преподавателя.',
+      ].join(' '),
+      skill: w.skill,
+    })),
+  });
+  row.route_id = route.id;
+  save(row);
+  audit('diag.route.create', 'diag_session', sessionId, {
+    diagnosticId: row.diagnostic_id ?? null,
+    routeId: route.id,
+    stepCount: route.steps.length,
+    teacherApproved: true,
+  });
   return teacherGet(sessionId);
 }
 
@@ -433,6 +528,7 @@ export function registerDiagRoutes(api) {
   api.get('/api/diag/sessions/:id', (req, { params }) => teacherGet(params.id));
   api.patch('/api/diag/sessions/:id', (req, { params, body }) => teacherUpdate(params.id, body ?? {}));
   api.post('/api/diag/sessions/:id/finish', (req, { params, body }) => finishSession(params.id, body ?? {}));
+  api.post('/api/diag/sessions/:id/route', (req, { params }) => createRouteFromDiagnostic(params.id));
   api.get('/api/diag/sessions/:id/scan/:slide', (req, { params }) => teacherScan(params.id, params.slide));
   api.get('/api/diag/sessions/:id/photo/:slide', (req, { params }) => teacherPhoto(params.id, params.slide));
   api.delete('/api/diag/sessions/:id', (req, { params }) => deleteSession(params.id));

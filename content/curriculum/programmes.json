@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "programme": {
+    "id": "ru-rf",
+    "country": "Российская Федерация",
+    "title": "Русский язык — Российская Федерация",
+    "gradeRange": [
+      1,
+      11
+    ],
+    "status": "federal_programme_with_moscow_context",
+    "normativeBasis": {
+      "law": "Федеральный закон от 29.12.2012 № 273-ФЗ «Об образовании в Российской Федерации», статья 12",
+      "lawUrl": "https://www.consultant.ru/document/cons_doc_LAW_140174/38e6fc208f73b94f1595dbebf3aafb62c3f41281/",
+      "note": "Основные общеобразовательные программы реализуются в соответствии с ФГОС и федеральными основными общеобразовательными программами. В обязательной части предусматривается непосредственное применение федеральных рабочих программ по русскому языку."
+    },
+    "cityProfile": {
+      "id": "moscow",
+      "title": "Москва",
+      "status": "regional_context_not_separate_normative_programme",
+      "note": "Москва — целевой регион использования SLOVO. Федеральная программа остаётся нормативной основой; московский контекст применяется для локальных материалов, культурной среды, событий, школьных практик и региональных возможностей только при наличии проверенного источника. Не создавать отдельный набор нормативных требований без официального основания.",
+      "sources": [
+        {
+          "title": "Информационно-методическое письмо об особенностях преподавания русского языка и родного (русского) языка в 2026/2027 учебном году",
+          "url": "https://edsoo.ru/wp-content/uploads/2026/08/russkij-yazyk.pdf",
+          "status": "official_methodological_guidance_2026_2027"
+        },
+        {
+          "title": "Федеральный реестр образовательных программ",
+          "url": "https://fgosreestr.edsoo.ru/educational-programs",
+          "status": "official_registry"
+        }
+      ]
+    },
+    "federalWorkingProgrammes": [
+      {
+        "id": "frp-noo-ru",
+        "level": "НОО",
+        "grades": [
+          1,
+          4
+        ],
+        "edition": "2025",
+        "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_noo_frp_russkij-yazyk_1-4.pdf"
+      },
+      {
+        "id": "frp-ooo-ru",
+        "level": "ООО",
+        "grades": [
+          5,
+          9
+        ],
+        "edition": "2025",
+        "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_ooo_frp_russkij-yazyk_5-9.pdf"
+      },
+      {
+        "id": "frp-soo-ru",
+        "level": "СОО",
+        "grades": [
+          10,
+          11
+        ],
+        "edition": "2025",
+        "profile": "Базовый уровень",
+        "url": "https://edsoo.ru/wp-content/uploads/2025/07/2025_soo_frp_russkij-yazyk_10_11.pdf"
+      }
+    ],
+    "contentPath": "content/curriculum/grade-XX.json",
+    "notes": [
+      "В репозитории есть тематические планы 1–11 классов; каждый класс должен быть сверяем с применимой федеральной рабочей программой своего уровня.",
+      "Московская локализация не заменяет федеральные требования и не должна создавать второй нормативный контур без документального основания."
+    ]
+  }
+}

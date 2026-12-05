@@ -213,6 +213,29 @@ test('статический интерфейс отдаётся', async () => {
   assert.match(html, /Слово/);
 });
 
+test('каталог учебной программы РФ в московском профиле', async () => {
+  const index = await call('/api/curriculum');
+  assert.equal(index.status, 200);
+  assert.equal(index.data.programmes.length, 1);
+  const rf = index.data.programmes[0];
+  assert.equal(rf.id, 'ru-rf');
+  assert.equal(rf.cityProfile.id, 'moscow');
+  assert.deepEqual(rf.availableGrades.map((item) => item.grade), [1,2,3,4,5,6,7,8,9,10,11]);
+  assert.deepEqual(rf.missingGrades, []);
+
+  const grade = await call('/api/curriculum/10?programme=ru-rf');
+  assert.equal(grade.status, 200);
+  assert.equal(grade.data.curriculum.grade, 10);
+  assert.equal(grade.data.programme.id, 'ru-rf');
+  assert.equal(grade.data.metadata.region, 'moscow');
+  assert.ok(grade.data.curriculum.normative.url.endsWith('2025_soo_frp_russkij-yazyk_10_11.pdf'));
+
+  const unsupportedProgramme = await call('/api/curriculum?programme=unknown');
+  assert.equal(unsupportedProgramme.status, 400);
+  const unsupportedGrade = await call('/api/curriculum/12?programme=ru-rf');
+  assert.equal(unsupportedGrade.status, 400);
+});
+
 test('несуществующий метод API даёт 404', async () => {
   const res = await call('/api/nothing-here');
   assert.equal(res.status, 404);
