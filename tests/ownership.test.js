@@ -13,6 +13,8 @@ const assignments = await import('../src/assignments.js');
 const studentAuth = await import('../src/studentAuth.js');
 const work = await import('../src/work.js');
 const schedule = await import('../src/schedule.js');
+const boards = await import('../src/boards.js');
+const reviewNotes = await import('../src/reviewNotes.js');
 let db;
 
 after(() => {
@@ -100,6 +102,11 @@ test('диагностика, маршруты и занятия не раскр
     `INSERT INTO absences (id, teacher_id, lesson_id, student_id, kind, initiator, reason, makeup, created_at)
      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
   ).run(foreignAbsenceId, ownTeacher.id, foreignLessonId, foreignStudentId, 'missed', 'student', '', 'needed', timestamp);
+  const foreignBoardId = 'brd_foreign_link_test';
+  db.prepare(
+    `INSERT INTO boards (id, teacher_id, student_id, lesson_id, title, data, published, revision, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+  ).run(foreignBoardId, ownTeacher.id, foreignStudentId, foreignLessonId, 'Чужая доска', JSON.stringify({ pages: [{ title: 'x', items: [] }], index: 0 }), 1, 1, timestamp, timestamp);
 
   assert.ok(ownTeacher.id);
   assert.equal(repo.listDiagnostics(ownStudent.id).length, 1);
@@ -123,6 +130,19 @@ test('диагностика, маршруты и занятия не раскр
   assert.ok(studentAuth.createInvite(ownStudent.id).code);
   assert.ok(Array.isArray(studentAuth.listInvites(ownStudent.id)));
   assert.deepEqual(studentAuth.listSessions(ownStudent.id), []);
+  const ownBoard = boards.createBoard({
+    title: 'Своя доска',
+    studentId: ownStudent.id,
+    lessonId: ownLesson.id,
+  });
+  assert.equal(ownBoard.studentId, ownStudent.id);
+  boards.publishBoard(ownBoard.id, true);
+  assert.equal(boards.studentBoards(ownStudent.id).some((item) => item.id === ownBoard.id), true);
+  assert.equal(boards.studentBoard(ownStudent.id, ownBoard.id).title, 'Своя доска');
+  const previewHeaders = {};
+  assert.equal(reviewNotes.previewStudent(ownStudent.id, { setHeader: (key, value) => { previewHeaders[key] = value; } }).ok, true);
+  assert.match(previewHeaders['set-cookie'], /slovo_student=/);
+
   const ownTask = work.createTask({
     title: 'Своя задача',
     studentId: ownStudent.id,
@@ -194,6 +214,23 @@ test('диагностика, маршруты и занятия не раскр
   assertNotFound(
     () => assignments.createAssignment(ownTeacher.id, { studentId: foreignStudentId, title: 'Чужому ученику' }),
     'нельзя создать задание чужому ученику',
+  );
+  assertNotFound(() => boards.createBoard({ studentId: foreignStudentId, title: 'Чужая доска' }), 'нельзя создать доску чужому ученику');
+  assertNotFound(() => boards.createBoard({ lessonId: foreignLessonId, title: 'Доска чужого урока' }), 'нельзя привязать доску к чужому уроку');
+  assert.throws(
+    () => boards.createBoard({ studentId: ownStudent.id, lessonId: anotherOwnLesson.id }),
+    (error) => error?.status === 400,
+    'доска не должна связывать ученика с занятием другого ученика',
+  );
+  assert.equal(boards.studentBoards(foreignStudentId).some((item) => item.id === foreignBoardId), false);
+  assertNotFound(() => boards.studentBoard(foreignStudentId, foreignBoardId), 'чужой кабинет не открывает доску другого преподавателя');
+  assertNotFound(
+    () => boards.studentSaveBoard(foreignStudentId, foreignBoardId, { data: { pages: [{ items: [] }], index: 0 } }),
+    'чужой кабинет не изменяет доску другого преподавателя',
+  );
+  assertNotFound(
+    () => reviewNotes.previewStudent(foreignStudentId, { setHeader() {} }),
+    'нельзя выпустить сессию предпросмотра для чужого ученика',
   );
   assertNotFound(
     () => assignments.createAssignment(ownTeacher.id, { studentId: ownStudent.id, lessonId: foreignLessonId, title: 'С чужим занятием' }),
