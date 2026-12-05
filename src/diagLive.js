@@ -90,7 +90,10 @@ function studentSlides(t) {
 /* ---------- Автопроверка ---------- */
 
 const norm = (v) => String(v ?? '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-я0-9\s-]/g, '').replace(/\s+/g, ' ').trim();
-const sameSet = (a, b) => a.length === b.length && a.every((x) => b.includes(x));
+const sameSet = (a, b) => a.length === b.length
+  && new Set(a).size === a.length
+  && new Set(b).size === b.length
+  && a.every((x) => b.includes(x));
 
 export function scorePart(part, ans) {
   const max = part.max;
@@ -100,7 +103,10 @@ export function scorePart(part, ans) {
     case 'multi': {
       const picks = Array.isArray(ans) ? ans : [];
       if (part.exact) return sameSet([...picks].sort(), [...part.key].sort()) ? max : 0;
-      const good = picks.filter((x) => part.key.includes(x)).length;
+      // Повтор одного варианта не должен давать дополнительный балл.
+      // Каждый повтор сверх первого считается ошибочным выбором.
+      const unique = [...new Set(picks)];
+      const good = unique.filter((x) => part.key.includes(x)).length;
       const bad = picks.length - good;
       return Math.max(0, Math.min(max, good - bad));
     }
