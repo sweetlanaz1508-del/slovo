@@ -111,8 +111,12 @@ function topicRows() {
 
 function skillsByTopic() {
   const rows = getDb().prepare(
-    `SELECT ts.topic_id AS tid, sk.name AS name FROM topic_skills ts JOIN skills sk ON sk.id = ts.skill_id`,
-  ).all();
+    `SELECT ts.topic_id AS tid, sk.name AS name
+     FROM topic_skills ts
+     JOIN topics t ON t.id = ts.topic_id AND t.teacher_id = ts.teacher_id
+     JOIN skills sk ON sk.id = ts.skill_id AND sk.teacher_id = ts.teacher_id
+     WHERE ts.teacher_id = ?`,
+  ).all(teacherId());
   const m = new Map();
   for (const r of rows) { const a = m.get(r.tid) || []; a.push(r.name); m.set(r.tid, a); }
   return m;
