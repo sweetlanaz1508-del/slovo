@@ -842,8 +842,11 @@ export function dashboard() {
       return acc;
     }, {});
 
+  const currentTeacher = db.prepare('SELECT full_name FROM teachers WHERE id = ?').get(tid);
+  if (!currentTeacher) throw notFound('Преподаватель не найден');
+
   return {
-    teacher: ensureTeacher().full_name,
+    teacher: currentTeacher.full_name,
     counts: {
       students,
       activeStudents,
