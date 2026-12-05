@@ -56,7 +56,7 @@ export function createAdminView(ctx) {
     view.querySelectorAll('[data-go]').forEach((x) => { x.onclick = () => navigate(x.dataset.go); });
   }
   const KINDS = [['exercise', 'Упражнение'], ['rule', 'Правило'], ['dictation', 'Диктант'], ['text', 'Текст']];
-  const up = { grade: '5', topic: '', kind: 'exercise', mode: 'one', edit: null };
+  const up = { grade: '5', topic: '', kind: 'exercise', profile: '', difficulty: '', mode: 'one', edit: null };
   async function renderUpload() {
     const [plan, list] = await Promise.all([
       api(`/api/base/plan/${up.grade}`).catch(() => null),
@@ -76,6 +76,8 @@ export function createAdminView(ctx) {
           <label>Класс<select class="input" id="up-grade">${[1,2,3,4,5,6,7,8,9,10,11].map((g) => opt(g, g + ' класс', up.grade)).join('')}</select></label>
           <label>Тема<select class="input" id="up-topic">${opt('', 'Без темы (общий блок)', up.topic)}${topics.map((t) => opt(t.n, `${t.n}. ${t.title}`, up.topic)).join('')}</select></label>
           <label>Что добавляем<select class="input" id="up-kind">${KINDS.map(([k, n]) => opt(k, n, up.kind)).join('')}</select></label>
+          <label>Для ученика<select class="input" id="up-prof">${[['', 'Для всех'], ['weak', 'Слабый'], ['mid', 'Средний'], ['strong', 'Сильный']].map(([k, n]) => opt(k, n, up.profile)).join('')}</select></label>
+          <label>Сложность<select class="input" id="up-lvl">${[['', 'Не указана'], ['basic', 'Базовая'], ['mid', 'Средняя'], ['hard', 'Повышенная']].map(([k, n]) => opt(k, n, up.difficulty)).join('')}</select></label>
         </div>
         ${ed ? `<div class="ad-warn"><p>Вы правите: «${esc(ed.title || ed.kindName)}».</p></div>` : ''}<div class="toolbar" ${ed ? 'hidden' : ''}><button class="btn sm ${one ? 'primary' : ''}" data-mode="one">По одному</button><button class="btn sm ${one ? '' : 'primary'}" data-mode="bulk">Много сразу</button></div>
         ${one ? `
@@ -92,21 +94,21 @@ export function createAdminView(ctx) {
         <div class="ad-act"><button class="btn primary" id="up-save">${ed ? 'Сохранить изменения' : 'Сохранить'}</button>${ed ? ' <button class="btn" id="up-cancel">Отменить правку</button>' : ''}</div>
       </section>
       <section class="card ad-c ad-wide"><h2>Уже загружено · ${up.grade} класс · ${list.length}</h2>
-        ${list.length ? `<div class="ad-scroll"><table class="ad-t ad-tl"><thead><tr><th>Вид</th><th>Название</th><th>Тема</th><th>Показ</th><th></th></tr></thead><tbody>${list.map((x) => `<tr><td>${esc(x.kindName)}</td><td>${esc(x.title || x.body.slice(0, 60))}</td><td>${x.topic ?? '—'}</td><td>${x.published ? 'да' : 'черновик'}</td><td><button class="btn sm" data-ed="${esc(x.id)}">Править</button> <button class="btn sm" data-tg="${esc(x.id)}" data-p="${x.published ? 1 : 0}">${x.published ? 'Скрыть' : 'Показать'}</button> <button class="btn sm" data-del="${esc(x.id)}">Удалить</button></td></tr>`).join('')}</tbody></table></div>` : '<p class="ad-note">Пока ничего. Добавьте первый материал выше.</p>'}
+        ${list.length ? `<div class="ad-scroll"><table class="ad-t ad-tl"><thead><tr><th>Вид</th><th>Название</th><th>Тема</th><th>Для кого</th><th>Показ</th><th></th></tr></thead><tbody>${list.map((x) => `<tr><td>${esc(x.kindName)}</td><td>${esc(x.title || x.body.slice(0, 60))}</td><td>${x.topic ?? '—'}</td><td>${esc([{ weak: 'слабый', mid: 'средний', strong: 'сильный' }[x.profile], { basic: 'базовая', mid: 'средняя', hard: 'повышенная' }[x.difficulty]].filter(Boolean).join(', ') || 'все')}</td><td>${x.published ? 'да' : 'черновик'}</td><td><button class="btn sm" data-ed="${esc(x.id)}">Править</button> <button class="btn sm" data-tg="${esc(x.id)}" data-p="${x.published ? 1 : 0}">${x.published ? 'Скрыть' : 'Показать'}</button> <button class="btn sm" data-del="${esc(x.id)}">Удалить</button></td></tr>`).join('')}</tbody></table></div>` : '<p class="ad-note">Пока ничего. Добавьте первый материал выше.</p>'}
       </section>`;
     const $ = (id) => view.querySelector(id);
     $('#up-back').onclick = () => renderAdmin();
-    const remember = () => { up.grade = $('#up-grade').value; up.topic = $('#up-topic').value; up.kind = $('#up-kind').value; };
+    const remember = () => { up.grade = $('#up-grade').value; up.topic = $('#up-topic').value; up.kind = $('#up-kind').value; up.profile = $('#up-prof').value; up.difficulty = $('#up-lvl').value; };
     $('#up-grade').onchange = () => { remember(); up.topic = ''; renderUpload(); };
-    $('#up-topic').onchange = remember; $('#up-kind').onchange = remember;
+    $('#up-topic').onchange = remember; $('#up-kind').onchange = remember; $('#up-prof').onchange = remember; $('#up-lvl').onchange = remember;
     view.querySelectorAll('[data-mode]').forEach((b) => { b.onclick = () => { remember(); up.mode = b.dataset.mode; renderUpload(); }; });
     view.querySelectorAll('[data-del]').forEach((b) => { b.onclick = async () => { if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Точно удалить?'; return; } await api(`/api/admin/base-items/${b.dataset.del}`, { method: 'DELETE' }); toast('Удалено'); renderUpload(); }; });
-    view.querySelectorAll('[data-ed]').forEach((b) => { b.onclick = () => { const x = list.find((i) => i.id === b.dataset.ed); up.edit = x.id; up.mode = 'one'; up.grade = String(x.grade); up.topic = x.topic ?? ''; up.kind = x.kind; renderUpload().then(() => window.scrollTo({ top: 0, behavior: 'smooth' })); }; });
+    view.querySelectorAll('[data-ed]').forEach((b) => { b.onclick = () => { const x = list.find((i) => i.id === b.dataset.ed); up.edit = x.id; up.mode = 'one'; up.grade = String(x.grade); up.topic = x.topic ?? ''; up.kind = x.kind; up.profile = x.profile || ''; up.difficulty = x.difficulty || ''; renderUpload().then(() => window.scrollTo({ top: 0, behavior: 'smooth' })); }; });
     const cn = $('#up-cancel'); if (cn) cn.onclick = () => { up.edit = null; renderUpload(); };
     view.querySelectorAll('[data-tg]').forEach((b) => { b.onclick = async () => { await api(`/api/admin/base-items/${b.dataset.tg}`, { method: 'PUT', body: { published: b.dataset.p !== '1' } }); renderUpload(); }; });
     $('#up-save').onclick = async () => {
       remember();
-      const base = { grade: up.grade, topic: up.topic, kind: up.kind, published: $('#up-pub').checked, src: $('#up-src').value, instr: $('#up-instr').value };
+      const base = { grade: up.grade, topic: up.topic, kind: up.kind, profile: up.profile || '', difficulty: up.difficulty || '', published: $('#up-pub').checked, src: $('#up-src').value, instr: $('#up-instr').value };
       try {
         if (ed) {
           await api(`/api/admin/base-items/${ed.id}`, { method: 'PUT', body: { ...base, title: $('#up-title').value, body: $('#up-body').value, example: $('#up-example').value, answers: $('#up-answers').value } });

@@ -623,6 +623,10 @@ function migrate(conn) {
         updated_at TEXT NOT NULL
       );
     `)],
+    ['0017_base_items_profile', () => conn.exec(`
+      ALTER TABLE base_items ADD COLUMN profile TEXT NOT NULL DEFAULT '';
+      ALTER TABLE base_items ADD COLUMN difficulty TEXT NOT NULL DEFAULT '';
+    `)],
   ];
 
   for (const [id, run] of migrations) {
