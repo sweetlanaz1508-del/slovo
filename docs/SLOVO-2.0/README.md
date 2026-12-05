@@ -27,6 +27,10 @@ SLOVO 2.0 — развитие существующей рабочей сред�
 - [08. Миграция и план реализации](08-MIGRATION-ROADMAP.md)
 - [09. Аудит данных учебных планов 1–11 классов](09-CURRICULUM-DATA-AUDIT.md)
 - [10. Федеральная программа РФ и московский контекст](10-RUSSIA-MOSCOW-CURRICULUM.md)
+- [12. Аудит покрытия диагностик 1–11 классов](12-DIAGNOSTICS-COVERAGE-AUDIT.md)
+- [13. Предложение по схеме диагностики v2](13-DIAGNOSTICS-SCHEMA-PROPOSAL.md)
+- [14. Первичная разметка диагностик компетенциями](14-DIAGNOSTICS-COMPETENCY-MAPPING.md)
+- [15. Сверка диагностик с федеральной программой](15-DIAGNOSTICS-CURRICULUM-CROSSWALK.md)
 
 ## 3. Архитектурная позиция
 
