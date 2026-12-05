@@ -538,7 +538,9 @@
           "max": 2
         }
       ],
-      "competencyRefs": [],
+      "competencyRefs": [
+        "spelling"
+      ],
       "competencyMappingStatus": "candidate_needs_teacher_review",
       "evidenceTypes": [
         "auto_response",
