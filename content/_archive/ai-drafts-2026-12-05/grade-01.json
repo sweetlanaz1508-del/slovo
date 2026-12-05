@@ -1,0 +1,1653 @@
+{
+  "grade": 1,
+  "status": "Черновик ИИ: правила изложены по традиции школьного курса (Розенталь, советские учебники), упражнения составлены ИИ; не сверено с первоисточником.",
+  "topics": [
+    {
+      "n": 1,
+      "rules": [
+        {
+          "title": "Зачем нужна речь",
+          "text": "Речь нужна, чтобы общаться: рассказывать, спрашивать, просить, узнавать новое. В разговоре всегда есть тот, кто говорит, и тот, кто слушает.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Правила вежливого общения",
+          "text": "Здороваемся при встрече, прощаемся при расставании, говорим «пожалуйста» и «спасибо», не перебиваем, смотрим на собеседника и слушаем его.",
+          "example": "Здравствуйте. Спасибо. Пожалуйста. До свидания.",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Тема и цель разговора",
+          "text": "У разговора есть тема — о чём мы говорим, и цель — зачем мы говорим: спросить, рассказать, попросить, поблагодарить.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Выбери вежливое слово",
+          "level": "базовый",
+          "instr": "Выбери слово, которое подходит по смыслу.",
+          "items": [
+            "Утром при встрече говорим: ...",
+            "Когда нам помогли, говорим: ...",
+            "Когда просим передать тетрадь, говорим: ... передай",
+            "Когда расстаёмся, говорим: ...",
+            "Когда нечаянно толкнули, говорим: ..."
+          ],
+          "answers": [
+            "Доброе утро / Здравствуйте",
+            "Спасибо",
+            "Пожалуйста",
+            "До свидания",
+            "Извини / Извините"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "О чём говорим",
+          "level": "базовый",
+          "instr": "Определи тему: о чём говорят в каждом случае?",
+          "items": [
+            "Миша рассказывает, как он гулял с собакой.",
+            "Девочка спрашивает, который час.",
+            "Мама просит убрать игрушки.",
+            "Учитель объясняет, как правильно держать ручку."
+          ],
+          "answers": [
+            "О прогулке с собакой",
+            "О времени",
+            "Об уборке игрушек",
+            "О письме / как держать ручку"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Что хочет сделать говорящий",
+          "level": "базовый",
+          "instr": "Скажи, зачем человек говорит: спросить, попросить, рассказать или поблагодарить.",
+          "items": [
+            "Дай мне, пожалуйста, карандаш.",
+            "Какая сегодня погода?",
+            "Спасибо за подарок!",
+            "Вчера мы ходили в зоопарк."
+          ],
+          "answers": [
+            "попросить",
+            "спросить",
+            "поблагодарить",
+            "рассказать"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Правильно или неправильно",
+          "level": "базовый",
+          "instr": "Скажи «правильно» или «неправильно».",
+          "items": [
+            "Когда говорит учитель, можно разговаривать с соседом.",
+            "Слушаем собеседника, не перебиваем.",
+            "Здороваться нужно только с друзьями.",
+            "Слово «спасибо» — вежливое слово."
+          ],
+          "answers": [
+            "неправильно",
+            "правильно",
+            "неправильно",
+            "правильно"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Составь рассказ",
+          "level": "повышенный",
+          "instr": "Составь рассказ из 3 предложений по плану: кто? что делал? где? Выбери одно начало и закончи (ответ — один из возможных).",
+          "items": [
+            "Кошка ... на ...",
+            "Мальчик ... в ..."
+          ],
+          "answers": [
+            "Например: Кошка спит на диване. Она свернулась клубком. Ей тепло.",
+            "Например: Мальчик играет во дворе. Он катает мяч. Ему весело."
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "draft-unverified",
+          "taskCount": 4
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 2,
+      "rules": [
+        {
+          "title": "Слово",
+          "text": "Слово называет предмет, признак предмета или действие. У слова есть звучание и значение.",
+          "example": "стол, красный, бежит",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Слово и предложение",
+          "text": "Из слов составляется предложение. Слова в предложении пишутся отдельно, между ними оставляем пробел.",
+          "example": "Мама мыла раму.",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Как узнать значение слова",
+          "text": "Значение незнакомого слова можно узнать по смыслу предложения, спросить у взрослого или посмотреть в словаре.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Слово или предложение",
+          "level": "базовый",
+          "instr": "Скажи, что записано: слово или предложение.",
+          "items": [
+            "Весна",
+            "Пришла весна.",
+            "Ученик читает книгу.",
+            "Берёза",
+            "Мы играем."
+          ],
+          "answers": [
+            "слово",
+            "предложение",
+            "предложение",
+            "слово",
+            "предложение"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Сколько слов",
+          "level": "базовый",
+          "instr": "Сосчитай слова в предложении.",
+          "items": [
+            "Мама купила хлеб.",
+            "Солнце светит.",
+            "Дети играют во дворе.",
+            "Я люблю читать.",
+            "Зимой выпал снег."
+          ],
+          "answers": [
+            "3",
+            "2",
+            "4",
+            "3",
+            "3"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Подбери слово по значению",
+          "level": "базовый",
+          "instr": "Назови слово по значению.",
+          "items": [
+            "Что надевают на голову зимой?",
+            "Что пишут в тетради ручкой?",
+            "Кто лечит людей?",
+            "Что растёт в огороде и красное?",
+            "Что нужно, чтобы открыть дверь?"
+          ],
+          "answers": [
+            "шапка",
+            "буквы / слова",
+            "врач",
+            "помидор",
+            "ключ"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Что значит слово",
+          "level": "повышенный",
+          "instr": "Выбери верное значение слова.",
+          "items": [
+            "Ландыш — это 1) цветок 2) птица 3) город",
+            "Пенал — это 1) коробка для ручек 2) обувь 3) еда",
+            "Лужа — это 1) вода на земле после дождя 2) гора 3) лес",
+            "Портфель — это 1) сумка для учебников 2) шапка 3) ложка"
+          ],
+          "answers": [
+            "1) цветок",
+            "1) коробка для ручек",
+            "1) вода на земле после дождя",
+            "1) сумка для учебников"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Найди лишнее слово",
+          "level": "повышенный",
+          "instr": "Найди слово, которое не подходит к остальным, и объясни почему.",
+          "items": [
+            "стол, стул, шкаф, яблоко",
+            "кошка, собака, корова, ромашка",
+            "красный, синий, весёлый, зелёный",
+            "бежит, прыгает, мяч, плывёт"
+          ],
+          "answers": [
+            "яблоко (не мебель)",
+            "ромашка (не животное)",
+            "весёлый (не цвет)",
+            "мяч (не действие)"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "draft-unverified",
+          "taskCount": 3
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 3,
+      "rules": [
+        {
+          "title": "Гласные и согласные звуки",
+          "text": "Гласные звуки мы поём голосом, воздух выходит свободно: [а], [о], [у], [ы], [э], [и]. Согласные звуки произносим с преградой: [м], [т], [к] и другие.",
+          "example": "[а], [у]; [п], [с]",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Ударение",
+          "text": "Ударение — выделение голосом одного слога в слове. Ударный слог произносится громче и дольше. Гласный в ударном слоге — ударный.",
+          "example": "вода́, мо́ре",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Слог",
+          "text": "Слог — часть слова, которую произносим одним толчком воздуха. В слове столько слогов, сколько в нём гласных звуков.",
+          "example": "ма-ма (2), ко-ро-ва (3)",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Твёрдые и мягкие согласные",
+          "text": "Согласные бывают твёрдые и мягкие: [т] — [т’], [с] — [с’]. Мягкость на письме показывают буквы е, ё, ю, я, и, ь после согласного.",
+          "example": "мел — мель",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Сколько слогов",
+          "level": "базовый",
+          "instr": "Раздели слова на слоги и скажи, сколько в каждом слогов.",
+          "items": [
+            "мама",
+            "кот",
+            "корова",
+            "школа",
+            "арбуз",
+            "ромашка"
+          ],
+          "answers": [
+            "ма-ма, 2",
+            "кот, 1",
+            "ко-ро-ва, 3",
+            "шко-ла, 2",
+            "ар-буз, 2",
+            "ро-маш-ка, 3"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Найди ударный слог",
+          "level": "базовый",
+          "instr": "Поставь ударение и назови ударный гласный.",
+          "items": [
+            "трава",
+            "окно",
+            "зима",
+            "берёза",
+            "река"
+          ],
+          "answers": [
+            "трава́, а",
+            "окно́, о",
+            "зима́, а",
+            "берёза, ё",
+            "река́, а"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Гласный или согласный звук",
+          "level": "базовый",
+          "instr": "Скажи, какой звук в начале слова: гласный или согласный.",
+          "items": [
+            "арбуз",
+            "мак",
+            "утка",
+            "слон",
+            "игла"
+          ],
+          "answers": [
+            "гласный [а]",
+            "согласный [м]",
+            "гласный [у]",
+            "согласный [с]",
+            "гласный [и]"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Сколько звуков",
+          "level": "повышенный",
+          "instr": "Посчитай звуки в слове.",
+          "items": [
+            "дом",
+            "мак",
+            "лес",
+            "ёж",
+            "мяч"
+          ],
+          "answers": [
+            "3: [д][о][м]",
+            "3: [м][а][к]",
+            "3: [л’][э][с]",
+            "3 звука: [й’][о][ш] (букв две, звуков три)",
+            "3: [м’][а][ч’]"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Подбери слово с нужным числом слогов",
+          "level": "повышенный",
+          "instr": "Назови своё слово с заданным числом слогов (примеры ответов).",
+          "items": [
+            "1 слог",
+            "2 слога",
+            "3 слога",
+            "4 слога"
+          ],
+          "answers": [
+            "дом, кот, лес",
+            "ма-ма, ли-са",
+            "ко-ро-ва, ма-ши-на",
+            "по-ми-до-ры, ка-ран-да-ши — 4 слога"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Одинаковые ли звуки",
+          "level": "олимпиадный",
+          "instr": "Сравни слова: чем они отличаются одним звуком?",
+          "items": [
+            "дом — том",
+            "мак — рак",
+            "лук — люк",
+            "кот — кит",
+            "Допиши слово: ме.. (песок у озера, где сидит рыбак)"
+          ],
+          "answers": [
+            "первым звуком: [д] — [т]",
+            "первым звуком: [м] — [р]",
+            "мягкостью согласного: [л] — [л’]",
+            "гласным звуком: [о] — [и]",
+            "мель"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "draft-unverified",
+          "taskCount": 3
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "ai-draft-unverified",
+          "taskCount": 1
+        }
+      }
+    },
+    {
+      "n": 4,
+      "rules": [
+        {
+          "title": "Звук и буква",
+          "text": "Звуки мы слышим и произносим, буквы видим и пишем. Буква обозначает звук.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Алфавит",
+          "text": "Алфавит — все буквы, расположенные в определённом порядке. В русском алфавите 33 буквы. Алфавит помогает находить слова в словаре и располагать слова по порядку.",
+          "example": "а, б, в, г, д, е, ё, ж, з, и, й, к, л, м, н, о, п, р, с, т, у, ф, х, ц, ч, ш, щ, ъ, ы, ь, э, ю, я",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Буквы е, ё, ю, я",
+          "text": "После согласных буквы е, ё, ю, я показывают мягкость согласного: лес, мёд, люк, мяч. В начале слова и после гласных они обозначают два звука: ель — [й’э], ёлка — [й’о], юла — [й’у], яма — [й’а].",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Мягкий знак в конце слова",
+          "text": "Буква ь на конце слова показывает, что предыдущий согласный мягкий: угол — уголь, мел — мель.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Расставь по алфавиту",
+          "level": "базовый",
+          "instr": "Запиши слова в алфавитном порядке.",
+          "items": [
+            "мак, арбуз, дом",
+            "слон, кот, лиса",
+            "рыба, волк, белка",
+            "яблоко, груша, банан",
+            "ёж, жук, енот"
+          ],
+          "answers": [
+            "арбуз, дом, мак",
+            "кот, лиса, слон",
+            "белка, волк, рыба",
+            "банан, груша, яблоко",
+            "енот, ёж, жук"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Сколько букв и сколько звуков",
+          "level": "базовый",
+          "instr": "Сравни число букв и звуков.",
+          "items": [
+            "лиса",
+            "мяч",
+            "мель",
+            "яма",
+            "ель"
+          ],
+          "answers": [
+            "4 буквы, 4 звука",
+            "3 буквы, 3 звука",
+            "4 буквы, 3 звука (ь не даёт звука)",
+            "3 буквы, 4 звука [й’а-м-а]",
+            "3 буквы, 3 звука [й’э-л’]"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Мягкий или твёрдый",
+          "level": "базовый",
+          "instr": "Скажи, какой согласный перед выделенной буквой.",
+          "items": [
+            "лЕс — [л’]",
+            "лОс",
+            "мЯч",
+            "мАк",
+            "нЮх — [н’]"
+          ],
+          "answers": [
+            "мягкий",
+            "твёрдый",
+            "мягкий",
+            "твёрдый",
+            "мягкий"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Добавь ь",
+          "level": "повышенный",
+          "instr": "Допиши мягкий знак там, где он нужен.",
+          "items": [
+            "Допиши слово: уго.. (чёрный, горит в печке)",
+            "Допиши слово: ме.. (мелкое место в реке)",
+            "Допиши слово: кон.. (животное, на нём ездят)",
+            "Допиши слово: ден.. (светлое время суток)",
+            "Нужен ли ь в слове бра..? (брат у сестры)"
+          ],
+          "answers": [
+            "уголь",
+            "мель",
+            "конь",
+            "день",
+            "не нужен: брат, [т] твёрдый"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Найди слово по буквам",
+          "level": "олимпиадный",
+          "instr": "Составь слово из букв (ответ один).",
+          "items": [
+            "к, о, т",
+            "м, а, к",
+            "л, о, с",
+            "н, о, с",
+            "д, о, м"
+          ],
+          "answers": [
+            "кот",
+            "мак",
+            "лос",
+            "нос",
+            "дом"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "draft-unverified",
+          "taskCount": 3
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "ai-draft-unverified",
+          "taskCount": 1
+        }
+      }
+    },
+    {
+      "n": 5,
+      "rules": [
+        {
+          "title": "Слова пишем раздельно",
+          "text": "Слова в предложении пишем раздельно. Между словами оставляем пробел.",
+          "example": "Мама мыла раму.",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Жи–ши",
+          "text": "Буквосочетания жи, ши пишем с буквой и (даже если слышится ы).",
+          "example": "жир, шины, лыжи, ёжик",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Ча–ща, чу–щу",
+          "text": "Буквосочетания ча, ща пишем с буквой а, а чу, щу — с буквой у. Буквы я и ю после ч, щ не пишем.",
+          "example": "чайка, роща, чудо, щука",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Чк, чн",
+          "text": "Сочетания чк и чн пишем с буквами ч и к, ч и н. Мягкий знак в них не пишем.",
+          "example": "дочка, точка, очки, ночной, речной",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Заглавная буква",
+          "text": "Первое слово в предложении пишем с заглавной буквы. С заглавной буквы пишем имена, фамилии, клички животных, названия городов, рек.",
+          "example": "Маша, Иванов, Барсик, Москва, Волга",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Знаки в конце предложения",
+          "text": "В конце повествовательного предложения ставим точку, вопросительного — вопросительный знак, восклицательного (с сильным чувством) — восклицательный знак.",
+          "example": "Идёт дождь. Какая погода? Как красиво!",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Перенос слов",
+          "text": "Слова переносим по слогам: ма-ма, ре-ка. Одну букву нельзя оставлять на строке и нельзя переносить на другую строку. Слова из одного слога не переносим.",
+          "example": "ма-ма, ре-ка, ли-са",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Вставь и или ы",
+          "level": "базовый",
+          "instr": "Вставь пропущенную букву после ж и ш.",
+          "items": [
+            "ж..рафа",
+            "ш..на",
+            "лыж..",
+            "маш..на",
+            "ёж..к",
+            "каранда́ш.."
+          ],
+          "answers": [
+            "жирафа",
+            "шина",
+            "лыжи",
+            "машина",
+            "ёжик",
+            "карандаши"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Вставь а или я, у или ю",
+          "level": "базовый",
+          "instr": "Вставь пропущенную букву после ч и щ.",
+          "items": [
+            "ч..до",
+            "щ..ка",
+            "ч..сы",
+            "ро..а (деревья)",
+            "ч..йка",
+            "пищ..т"
+          ],
+          "answers": [
+            "чудо",
+            "щука",
+            "часы",
+            "роща",
+            "чайка",
+            "пищат"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Вставь буквы",
+          "level": "базовый",
+          "instr": "Вставь пропущенные буквы.",
+          "items": [
+            "точ..а",
+            "ноч..ой",
+            "доч..а",
+            "реч..ой",
+            "очк.. (одни ...)"
+          ],
+          "answers": [
+            "точка",
+            "ночной",
+            "дочка",
+            "речной",
+            "очки"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Заглавная или строчная",
+          "level": "базовый",
+          "instr": "Напиши слово правильно.",
+          "items": [
+            "москва",
+            "кот барсик",
+            "волга",
+            "иванов петя",
+            "собака"
+          ],
+          "answers": [
+            "Москва",
+            "Кот Барсик",
+            "Волга",
+            "Иванов Петя",
+            "собака — с маленькой буквы: это не кличка"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Поставь знак в конце",
+          "level": "базовый",
+          "instr": "Поставь нужный знак в конце предложения.",
+          "items": [
+            "Какое сегодня число",
+            "Наступила осень",
+            "Ура, мы победили",
+            "Где ты живёшь",
+            "Мы идём в школу",
+            "Как здесь красиво"
+          ],
+          "answers": [
+            "?",
+            ".",
+            "!",
+            "?",
+            ".",
+            "!"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Раздели слова чертой",
+          "level": "повышенный",
+          "instr": "Раздели слитно записанный текст на слова.",
+          "items": [
+            "Котсидитнаокне",
+            "Мамамоетраму",
+            "Детииграютвдворе",
+            "Ялюблючитать",
+            "Веснапришла"
+          ],
+          "answers": [
+            "Кот сидит на окне",
+            "Мама моет раму",
+            "Дети играют во дворе",
+            "Я люблю читать",
+            "Весна пришла"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Перенос слов",
+          "level": "повышенный",
+          "instr": "Покажи, как можно перенести слово (чёрточкой разделяем слоги).",
+          "items": [
+            "река",
+            "машина",
+            "зима",
+            "ромашка",
+            "лисица"
+          ],
+          "answers": [
+            "ре-ка",
+            "ма-ши-на",
+            "зи-ма",
+            "ро-маш-ка",
+            "ли-си-ца"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Исправь ошибки",
+          "level": "олимпиадный",
+          "instr": "Найди и исправь ошибки.",
+          "items": [
+            "Жураф ел листья.",
+            "Чайка летит над рекой.",
+            "шуки плавают в озере.",
+            "Наташа покупает очьки.",
+            "на небе светит солнце."
+          ],
+          "answers": [
+            "Жираф ел листья.",
+            "ошибок нет",
+            "Щуки плавают в озере. (заглавная; щу-)",
+            "Наташа покупает очки.",
+            "На небе светит солнце."
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "draft-unverified",
+          "taskCount": 5
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "ai-draft-unverified",
+          "taskCount": 1
+        }
+      }
+    },
+    {
+      "n": 6,
+      "rules": [
+        {
+          "title": "Предложение",
+          "text": "Предложение — слово или несколько слов, которые выражают законченную мысль. Предложение начинается с заглавной буквы, в конце ставим точку, вопросительный или восклицательный знак.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Слова в предложении связаны по смыслу",
+          "text": "Слова в предложении связаны по смыслу: от одного слова к другому можно задать вопрос.",
+          "example": "Дети (кто?) играют (что делают?).",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Порядок слов",
+          "text": "Если слова поставить в другом порядке, смысл может измениться или потеряться.",
+          "example": "Мальчик ест кашу. — Кашу ест мальчик. (смысл тот же) / Ест мальчик каша. — нет смысла",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Предложение или нет",
+          "level": "базовый",
+          "instr": "Скажи, где предложение.",
+          "items": [
+            "Белый снег",
+            "Снег белый.",
+            "Лес осенью",
+            "Осенью лес красивый.",
+            "Птицы улетают на юг."
+          ],
+          "answers": [
+            "нет: это два слова без законченной мысли",
+            "предложение",
+            "нет: нет законченной мысли",
+            "предложение",
+            "предложение"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Собери предложение",
+          "level": "базовый",
+          "instr": "Расставь слова так, чтобы получилось предложение.",
+          "items": [
+            "играют, дети, во дворе",
+            "читает, девочка, книгу",
+            "осенью, листья, падают",
+            "растёт, в лесу, гриб",
+            "лает, собака, громко"
+          ],
+          "answers": [
+            "Дети играют во дворе.",
+            "Девочка читает книгу.",
+            "Осенью падают листья. / Листья падают осенью.",
+            "В лесу растёт гриб.",
+            "Собака громко лает."
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Задай вопрос",
+          "level": "базовый",
+          "instr": "Задай вопрос от слова к слову.",
+          "items": [
+            "Дети читают.",
+            "Книга лежит на столе.",
+            "Птица поёт.",
+            "Мальчик рисует дом."
+          ],
+          "answers": [
+            "Дети что делают? читают",
+            "Книга где лежит? на столе",
+            "Кто поёт? птица",
+            "Мальчик что рисует? дом"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Закончи предложение",
+          "level": "повышенный",
+          "instr": "Закончи предложение по смыслу (пример ответа).",
+          "items": [
+            "Зимой выпал ...",
+            "Дети катаются на ...",
+            "Мама испекла ...",
+            "Птицы вьют ..."
+          ],
+          "answers": [
+            "снег",
+            "санках / лыжах / коньках",
+            "пирог",
+            "гнёзда"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Лишнее слово",
+          "level": "олимпиадный",
+          "instr": "Найди слово, которое не подходит по смыслу, и вычеркни его.",
+          "items": [
+            "Кошка пьёт молоко стол.",
+            "Мальчик читает интересная книгу.",
+            "Красное яблоко упало на землю высокий.",
+            "Птицы улетают на тетрадь юг."
+          ],
+          "answers": [
+            "стол",
+            "интересная (не связано с «книгу»; верно: интересную)",
+            "высокий",
+            "тетрадь"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "draft-unverified",
+          "taskCount": 3
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "ai-draft-unverified",
+          "taskCount": 1
+        }
+      }
+    },
+    {
+      "n": 7,
+      "rules": [
+        {
+          "title": "Слова-предметы",
+          "text": "Слова могут называть предметы: кто? что? Это слова, которые отвечают на вопросы кто? что?",
+          "example": "кот, стол, дом, ученик",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Слова-признаки",
+          "text": "Слова могут называть признаки предмета: какой? какая? какое? какие?",
+          "example": "красный, большая, зимнее, добрые",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Слова-действия",
+          "text": "Слова могут называть действия предмета: что делает? что делают? что сделал?",
+          "example": "бежит, читают, рисовал",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Из каких сторон состоит язык",
+          "text": "Мы слышим звуки (звуковая сторона), понимаем значение слов (словарная сторона), строим предложения (грамматическая сторона). Это только знакомство, подробнее будем изучать позже.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Кто? Что?",
+          "level": "базовый",
+          "instr": "Запиши вопрос: кто? или что? К каждому слову.",
+          "items": [
+            "ученик",
+            "стол",
+            "лиса",
+            "облако",
+            "мальчик",
+            "книга"
+          ],
+          "answers": [
+            "кто?",
+            "что?",
+            "кто?",
+            "что?",
+            "кто?",
+            "что?"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Какой? Какая?",
+          "level": "базовый",
+          "instr": "Подбери вопрос к слову: какой? какая? какое? какие?",
+          "items": [
+            "красный",
+            "зимняя",
+            "синее",
+            "добрые",
+            "большой"
+          ],
+          "answers": [
+            "какой?",
+            "какая?",
+            "какое?",
+            "какие?",
+            "какой?"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Что делает?",
+          "level": "базовый",
+          "instr": "Подбери вопрос: что делает? что делают?",
+          "items": [
+            "рисует",
+            "играют",
+            "читает",
+            "поют",
+            "бежит"
+          ],
+          "answers": [
+            "что делает?",
+            "что делают?",
+            "что делает?",
+            "что делают?",
+            "что делает?"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Найди слово-действие",
+          "level": "повышенный",
+          "instr": "Выпиши слово, которое называет действие.",
+          "items": [
+            "Кот спит на диване.",
+            "Дети рисуют солнце.",
+            "Над лесом летит птица.",
+            "Девочка поливает цветы."
+          ],
+          "answers": [
+            "спит",
+            "рисуют",
+            "летит",
+            "поливает"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Подбери признак",
+          "level": "повышенный",
+          "instr": "Подбери к слову слово-признак (примеры ответов).",
+          "items": [
+            "яблоко",
+            "зима",
+            "лиса",
+            "день"
+          ],
+          "answers": [
+            "красное / сладкое",
+            "холодная / снежная",
+            "рыжая / хитрая",
+            "солнечный / тёплый"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Три группы слов",
+          "level": "олимпиадный",
+          "instr": "Распредели слова на три группы: предметы, признаки, действия.",
+          "items": [
+            "кот, быстрый, прыгает",
+            "дом, высокий, строят",
+            "снег, белый, тает"
+          ],
+          "answers": [
+            "предмет: кот; признак: быстрый; действие: прыгает",
+            "предмет: дом; признак: высокий; действие: строят",
+            "предмет: снег; признак: белый; действие: тает"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "draft-unverified",
+          "taskCount": 3
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "ai-draft-unverified",
+          "taskCount": 1
+        }
+      }
+    }
+  ],
+  "olympiad": {
+    "intro": "Занимательные языковые задачи для маленьких: слова, звуки, превращения.",
+    "status": "Задания составлены ИИ по образцу олимпиадных. Реальные олимпиадные тексты и ответы — по ссылкам ниже (откройте файлы; их дословный перенос возможен после загрузки вами файлов).",
+    "tasks": [
+      {
+        "kind": "Перевёртыши",
+        "level": "олимпиадный",
+        "instr": "Прочитай слово наоборот: получилось новое слово?",
+        "items": [
+          "сон",
+          "кот",
+          "лес",
+          "зал"
+        ],
+        "answers": [
+          "нос",
+          "ток",
+          "сел",
+          "лаз"
+        ],
+        "src": "Составлено ИИ",
+        "verbatim": false,
+        "sourceType": "ai-assisted-author-draft",
+        "verificationStatus": "unverified",
+        "publishable": false,
+        "levelId": "olympiad"
+      },
+      {
+        "kind": "Превращения слов",
+        "level": "олимпиадный",
+        "instr": "Меняй по одной букве так, чтобы каждый раз получалось слово.",
+        "items": [
+          "мак → лук",
+          "кот → кит",
+          "рак → ром"
+        ],
+        "answers": [
+          "мак → лак → лук",
+          "кот → кит",
+          "рак → рок → ром"
+        ],
+        "src": "Составлено ИИ",
+        "verbatim": false,
+        "sourceType": "ai-assisted-author-draft",
+        "verificationStatus": "unverified",
+        "publishable": false,
+        "levelId": "olympiad"
+      },
+      {
+        "kind": "Слова из слова",
+        "level": "олимпиадный",
+        "instr": "Составь как можно больше слов из букв слова ПЛАТОК.",
+        "items": [
+          "ПЛАТОК"
+        ],
+        "answers": [
+          "например: плот, пот, пол, лак, ток, кот, так"
+        ],
+        "src": "Составлено ИИ",
+        "verbatim": false,
+        "sourceType": "ai-assisted-author-draft",
+        "verificationStatus": "unverified",
+        "publishable": false,
+        "levelId": "olympiad"
+      },
+      {
+        "kind": "Звуков больше, чем букв",
+        "level": "олимпиадный",
+        "instr": "В каких словах звуков больше, чем букв? Посчитай.",
+        "items": [
+          "ёлка",
+          "яма",
+          "мель",
+          "юла"
+        ],
+        "answers": [
+          "4 буквы, 5 звуков: больше",
+          "3 буквы, 4 звука: больше",
+          "4 буквы, 3 звука: меньше",
+          "3 буквы, 4 звука: больше"
+        ],
+        "src": "Составлено ИИ",
+        "verbatim": false,
+        "sourceType": "ai-assisted-author-draft",
+        "verificationStatus": "unverified",
+        "publishable": false,
+        "levelId": "olympiad"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Всероссийская олимпиада школьников по русскому языку: задания и ответы школьного и муниципального этапов",
+        "url": "https://tasks.olimpiada.ru/",
+        "grades": "5–11"
+      },
+      {
+        "title": "Муниципальный этап ВсОШ, 10–11 классы, Республика Коми 2025/26 — задания",
+        "url": "https://tasks.olimpiada.ru/upload/files/tasks/80/2025/tasks-russ-10-11-mun-komi-25-26.pdf",
+        "grades": "10–11"
+      },
+      {
+        "title": "Муниципальный этап ВсОШ, 10–11 классы, Республика Коми 2025/26 — ответы",
+        "url": "https://tasks.olimpiada.ru/upload/files/tasks/80/2025/ans-russ-10-11-mun-komi-25-26.pdf",
+        "grades": "10–11"
+      },
+      {
+        "title": "Муниципальный этап ВсОШ, 11 класс, Свердловская область 2023/24",
+        "url": "https://tasks.olimpiada.ru/upload/files/tasks/80/2023/tasks-russ-11-mun-sverd-23-24.pdf",
+        "grades": "11"
+      },
+      {
+        "title": "Муниципальный этап ВсОШ, 10–11 классы, Кострома 2024/25",
+        "url": "https://tasks.olimpiada.ru/upload/files/tasks/80/2024/tasks-russ-10-11-mun-kostroma-24-25.pdf",
+        "grades": "10–11"
+      },
+      {
+        "title": "Лингвистическая олимпиада НИУ ВШЭ: задания для 3–4 классов",
+        "url": "https://hse.ru/data/2021/10/19/1466279266/Olimpiada_3-4_%D0%BA%D0%BB%D0%B0%D1%81%D1%81.pdf",
+        "grades": "3–4"
+      },
+      {
+        "title": "Методические рекомендации ВсОШ по русскому языку (школьный и муниципальный этапы, 2020/21)",
+        "url": "https://www.olympmo.ru/news_img/20202021/mun/metod_rec/Метод рекомендации_ШиМЭ_ВсОШ 2020-21_русский язык.pdf",
+        "grades": "5–11"
+      }
+    ],
+    "trackRequired": true,
+    "contentStatus": "ai-authored-draft-unverified",
+    "aiDraftTaskCount": 4,
+    "verifiedPublishedTaskCount": 0,
+    "publishableTaskCount": 0,
+    "taskPolicy": "Существующие задания помечены как ИИ-черновики; они не считаются заданиями из реальных олимпиад и не допускаются к публикации до проверки источника, содержания и ключей.",
+    "embeddedTopicDraftTaskCount": 5
+  },
+  "learningLevels": {
+    "policyFile": "content/materials/learning-levels.json",
+    "requiredTrackIds": [
+      "basic",
+      "advanced",
+      "olympiad"
+    ],
+    "labels": {
+      "basic": "Базовый",
+      "advanced": "Усложнённый",
+      "olympiad": "Олимпиадный"
+    },
+    "advancedRequired": true,
+    "advancedPerTopicRequired": true,
+    "basic": {
+      "status": "present-as-draft",
+      "taskCount": 24
+    },
+    "advanced": {
+      "status": "present-in-every-topic-draft",
+      "taskCount": 11,
+      "populatedTopicSlots": 7,
+      "totalTopicSlots": 7,
+      "legacyLabel": "повышенный"
+    },
+    "olympiad": {
+      "required": true,
+      "status": "separate-ai-draft-bank-unverified",
+      "separateAiDraftTaskCount": 4,
+      "embeddedAiDraftTaskCount": 5,
+      "verifiedPublishedTaskCount": 0
+    }
+  },
+  "advanced": {
+    "required": true,
+    "label": "Усложнённый уровень",
+    "status": "present-in-every-topic-draft",
+    "perTopicRequired": true,
+    "legacyLabel": "повышенный",
+    "taskCount": 11,
+    "populatedTopicSlots": 7,
+    "totalTopicSlots": 7,
+    "topicCoverage": [
+      {
+        "topicNumber": 1,
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 2,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 3,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 4,
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 5,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 6,
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 7,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      }
+    ]
+  }
+}

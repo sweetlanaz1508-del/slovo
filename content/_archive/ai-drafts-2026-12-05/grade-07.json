@@ -1,0 +1,2875 @@
+{
+  "grade": 7,
+  "status": "Смешанный набор: имеются прежние черновые материалы SLOVO и добавленные адаптированные правила и упражнения по сборнику Бенциановой 1974 года. Новые карточки имеют отдельную маркировку и ключи ответов.",
+  "topics": [
+    {
+      "n": 1,
+      "rules": [
+        {
+          "title": "Язык развивается",
+          "text": "Язык постоянно изменяется: появляются новые слова (неологизмы), уходят устаревшие, меняются значения и нормы произношения.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Заимствования",
+          "text": "Слова приходят из других языков и осваиваются: компьютер, спорт, салат. Их значение можно проверить в словаре иностранных слов.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Новое или устаревшее",
+          "level": "повышенный",
+          "instr": "Определи, где неологизм, где устаревшее слово.",
+          "items": [
+            "смартфон",
+            "очи",
+            "гаджет",
+            "перст"
+          ],
+          "answers": [
+            "неологизм",
+            "устаревшее",
+            "неологизм",
+            "устаревшее"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Из какого языка",
+          "level": "повышенный",
+          "instr": "Определи, это исконно русское или заимствованное слово.",
+          "items": [
+            "вода",
+            "футбол",
+            "компьютер",
+            "мама"
+          ],
+          "answers": [
+            "исконное",
+            "заимствованное",
+            "заимствованное",
+            "исконное"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 2,
+      "rules": [
+        {
+          "title": "Монолог",
+          "text": "Монолог — речь одного человека. Виды: рассказ, описание, рассуждение, доклад. Строится по плану: вступление, основная часть, заключение.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Диалог",
+          "text": "Диалог — разговор двух людей. Реплики-стимулы и реплики-реакции. Виды диалога: этикетный, диалог-расспрос, диалог-побуждение, диалог-обмен мнениями.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Оформление диалога",
+          "text": "Каждая реплика пишется с новой строки с тире: — Здравствуй! — Привет!",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Определи вид диалога",
+          "level": "повышенный",
+          "instr": "Определи вид диалога.",
+          "items": [
+            "— Который час? — Три часа.",
+            "— Давай пойдём в кино. — Давай.",
+            "— Здравствуйте! — Добрый день!"
+          ],
+          "answers": [
+            "диалог-расспрос",
+            "диалог-побуждение",
+            "этикетный диалог"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Оформи диалог",
+          "level": "повышенный",
+          "instr": "Запиши диалог по правилам.",
+          "items": [
+            "Привет как дела Хорошо а у тебя"
+          ],
+          "answers": [
+            "— Привет! Как дела? — Хорошо. А у тебя?"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 3,
+      "rules": [
+        {
+          "title": "Текст",
+          "text": "Текст — несколько предложений, связанных по смыслу, с общей темой и главной мыслью. Признаки: тема, основная мысль, связность, законченность, членение на абзацы.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Связь предложений в тексте",
+          "text": "Цепная связь — каждое следующее предложение продолжает предыдущее; параллельная — предложения построены одинаково; присоединительная — вводятся пояснения. Средства: повтор, местоимение, синоним, союз, наречие.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Тема и основная мысль",
+          "level": "повышенный",
+          "instr": "Определи тему и основную мысль.",
+          "items": [
+            "Лес — наш друг. Он очищает воздух, даёт грибы и ягоды. Беречь лес надо всем."
+          ],
+          "answers": [
+            "тема: лес; мысль: лес надо беречь"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Вид связи",
+          "level": "повышенный",
+          "instr": "Определи вид связи предложений.",
+          "items": [
+            "Пришла зима. Зима принесла снег. Снег покрыл поля.",
+            "Утром выпал снег. Днём засветило солнце. Вечером подул ветер."
+          ],
+          "answers": [
+            "цепная",
+            "параллельная"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 4,
+      "rules": [
+        {
+          "title": "Способы сокращения текста",
+          "text": "Информационная переработка текста: план, тезисы, конспект, выписки, сжатый пересказ. Приёмы сжатия: исключение, обобщение, упрощение.",
+          "example": "Исключение подробностей, обобщение однородных членов",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Простой и сложный план",
+          "text": "Простой план — названия частей; сложный — с пунктами и подпунктами; цитатный — из цитат.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Приёмы сжатия",
+          "level": "повышенный",
+          "instr": "Определи приём сжатия.",
+          "items": [
+            "Он надел шапку, шарф, куртку → он оделся",
+            "убрать подробности",
+            "Сложное предложение → простое"
+          ],
+          "answers": [
+            "обобщение",
+            "исключение",
+            "упрощение"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Тезис",
+          "level": "повышенный",
+          "instr": "Сформулируй тезис.",
+          "items": [
+            "Текст о пользе чтения"
+          ],
+          "answers": [
+            "Чтение развивает память, речь и воображение."
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 5,
+      "rules": [
+        {
+          "title": "Рассуждение",
+          "text": "Рассуждение — тип речи, в котором доказывают или объясняют мысль. Структура: тезис, доказательства (аргументы), вывод.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Типы рассуждений",
+          "text": "Рассуждение-объяснение (почему?), рассуждение-доказательство, рассуждение-размышление. Слова-связки: поэтому, потому что, следовательно, итак.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Тезис и аргументы",
+          "level": "повышенный",
+          "instr": "Найди тезис, аргумент и вывод.",
+          "items": [
+            "Читать полезно. Чтение развивает речь. Значит, нужно читать больше."
+          ],
+          "answers": [
+            "тезис: читать полезно; аргумент: чтение развивает речь; вывод: нужно читать больше"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Составь рассуждение",
+          "level": "повышенный",
+          "instr": "Составь рассуждение по плану: тезис, довод, вывод.",
+          "items": [
+            "Тема: «Почему нужно беречь природу»"
+          ],
+          "answers": [
+            "Природа — наш дом. Она даёт воздух, воду, пищу. Значит, её нужно беречь."
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 6,
+      "rules": [
+        {
+          "title": "Функциональные стили",
+          "text": "Разговорный стиль — бытовое общение. Научный — объяснение явлений. Официально-деловой — документы. Публицистический — воздействие на читателя. Художественный — создание образов.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Особенности стилей",
+          "text": "Разговорный: простые слова, жесты. Научный: термины, точность. Официально-деловой: штампы, точность. Публицистический: оценочные слова. Художественный: образные средства.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Определи стиль",
+          "level": "повышенный",
+          "instr": "Определи стиль текста.",
+          "items": [
+            "Прошу предоставить мне отпуск.",
+            "Вода кипит при 100 градусах.",
+            "Привет, как дела?",
+            "Берегите природу!"
+          ],
+          "answers": [
+            "официально-деловой",
+            "научный",
+            "разговорный",
+            "публицистический"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 7,
+      "rules": [
+        {
+          "title": "Публицистический стиль",
+          "text": "Публицистический стиль используется в СМИ, цель — воздействовать на читателя. Жанры: очерк, репортаж, интервью, статья. Признаки: оценочность, эмоциональность, призывы.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Жанры",
+          "text": "Репортаж — описание событий с места происшествия. Интервью — беседа с человеком. Очерк — рассказ о человеке или событии с авторской оценкой.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Определи жанр",
+          "level": "повышенный",
+          "instr": "Определи жанр публицистики.",
+          "items": [
+            "Беседа журналиста со спортсменом",
+            "Рассказ с места события, где автор видел происходящее",
+            "Статья о судьбе человека с оценкой автора"
+          ],
+          "answers": [
+            "интервью",
+            "репортаж",
+            "очерк"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Составь заметку",
+          "level": "повышенный",
+          "instr": "Составь 3 предложения для школьной газеты (пример).",
+          "items": [
+            "Тема: «День школьной библиотеки»"
+          ],
+          "answers": [
+            "В школе прошёл день библиотеки. Дети выбирали книги и участвовали в конкурсе. Приходите ещё!"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 8,
+      "rules": [
+        {
+          "title": "Инструкция",
+          "text": "Инструкция — официально-деловой текст, объясняет, как выполнить действие. Признаки: точность, последовательность, глаголы в повелительном наклонении или неопределённой форме.",
+          "example": "Нажмите кнопку. Дождитесь сигнала.",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Структура инструкции",
+          "text": "Название, цель, список необходимого, пошаговое описание, предупреждения.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Составь инструкцию",
+          "level": "повышенный",
+          "instr": "Составь инструкцию в 4 шага (пример).",
+          "items": [
+            "Как заварить чай"
+          ],
+          "answers": [
+            "1. Налейте воду в чайник. 2. Вскипятите воду. 3. Положите заварку в чашку. 4. Залейте кипятком."
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Признаки инструкции",
+          "level": "повышенный",
+          "instr": "Определи, что относится к инструкции.",
+          "items": [
+            "точность",
+            "образные эпитеты",
+            "последовательность шагов",
+            "глаголы повелительного наклонения"
+          ],
+          "answers": [
+            "да",
+            "нет",
+            "да",
+            "да"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 9,
+      "rules": [
+        {
+          "title": "Причастие",
+          "text": "Причастие — особая форма глагола, обозначает признак предмета по действию и отвечает на вопросы какой? что делающий? что сделавший? Сочетает признаки глагола (вид, время, возвратность) и прилагательного (род, число, падеж).",
+          "example": "читающий мальчик, прочитанная книга",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Действительные и страдательные причастия",
+          "text": "Действительные обозначают признак предмета, который сам совершает действие: читающий, прочитавший. Страдательные — признак предмета, над которым совершается действие: читаемый, прочитанный.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Образование действительных причастий",
+          "text": "Настоящее время: основа настоящего времени + -ущ-, -ющ- (I спр.), -ащ-, -ящ- (II спр.): читающий, слышащий. Прошедшее: основа прошедшего времени + -вш-, -ш-: прочитавший, принёсший.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Образование страдательных причастий",
+          "text": "Настоящее время: основа настоящего времени + -ем- (I спр.), -им- (II спр.): читаемый, любимый. Прошедшее: основа инфинитива + -нн-, -енн-, -т-: прочитанный, решённый, открытый.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Правописание гласных в суффиксах причастий",
+          "text": "В суффиксах действительных причастий гласная определяется спряжением: -ущ-/-ющ-, -ащ-/-ящ-. В суффиксах страдательных причастий настоящего времени: -ем-, -ом- (I спр.), -им- (II спр.): читаемый, ведомый, любимый.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Н и НН в причастиях",
+          "text": "В суффиксах полных страдательных причастий прошедшего времени пишем -нн- (прочитанный, решённый, сделанный). В кратких причастиях пишем одну н: прочитан, решена. В отглагольных прилагательных без приставки от глаголов несовершенного вида пишем одну н: жареный, кованый; с приставкой или зависимыми словами — нн: зажаренный, жаренный на масле.",
+          "example": "прочитанный, решённая, жареный, зажаренный",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Причастный оборот",
+          "text": "Причастный оборот — причастие с зависимыми словами. После определяемого слова выделяется запятыми; перед определяемым словом запятой нет.",
+          "example": "Книга, прочитанная мной, интересна. Прочитанная мной книга интересна.",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Не с причастиями",
+          "text": "Не с причастиями пишется раздельно, если есть зависимые слова или противопоставление: не прочитанная мной книга; слитно, если слово без не не употребляется: ненавидящий; невзрачный.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Причастный оборот после определяемого слова",
+          "text": "Причастный оборот — причастие с зависимыми словами. Если он стоит после определяемого слова, его обычно выделяют запятыми. Перед определяемым словом оборот обычно не обособляется.",
+          "example": "Дерево, покрытое инеем, блестело. / Покрытое инеем дерево блестело.",
+          "src": "Краткая адаптация по разделу «Обособленные и необособленные определения» сборника Э. Ш. Бенциановой (1974), печатные с. 75–79.",
+          "verbatim": false,
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "teacher-ready-adaptation",
+          "publishable": true
+        },
+        {
+          "title": "Как найти причастный оборот",
+          "text": "Найдите причастие, задайте от него вопросы к зависимым словам и определите слово, к которому относится весь оборот.",
+          "example": "Дом, окружённый соснами, стоял у реки.",
+          "src": "Краткая адаптация по разделу «Обособленные определения» сборника Э. Ш. Бенциановой (1974), печатные с. 75–79.",
+          "verbatim": false,
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "teacher-ready-adaptation",
+          "publishable": true
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Определи вид причастия",
+          "level": "повышенный",
+          "instr": "Определи действительное или страдательное причастие.",
+          "items": [
+            "читающий",
+            "прочитанный",
+            "любимый",
+            "бегущий",
+            "написавший"
+          ],
+          "answers": [
+            "действительное",
+            "страдательное",
+            "страдательное",
+            "действительное",
+            "действительное"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Образуй причастие",
+          "level": "повышенный",
+          "instr": "Образуй причастие настоящего времени.",
+          "items": [
+            "читать (действительное)",
+            "слышать (действительное)",
+            "любить (страдательное)",
+            "читать (страдательное)"
+          ],
+          "answers": [
+            "читающий",
+            "слышащий",
+            "любимый",
+            "читаемый"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Вставь гласную",
+          "level": "повышенный",
+          "instr": "Вставь букву в суффиксе причастия.",
+          "items": [
+            "слыш..щий",
+            "чит..емый",
+            "люб..мый",
+            "стро..щий",
+            "вед..мый"
+          ],
+          "answers": [
+            "слышащий",
+            "читаемый",
+            "любимый",
+            "строящий",
+            "ведомый"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Н или НН",
+          "level": "повышенный",
+          "instr": "Вставь н или нн.",
+          "items": [
+            "прочита..ая книга",
+            "решё..ая задача",
+            "жаре..ая картошка",
+            "кова..ый меч",
+            "книга прочита..а"
+          ],
+          "answers": [
+            "прочитанная",
+            "решённая",
+            "жареная",
+            "кованый",
+            "прочитана"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Запятые при причастном обороте",
+          "level": "повышенный",
+          "instr": "Расставь запятые.",
+          "items": [
+            "Книга прочитанная мной интересна.",
+            "Прочитанная мной книга интересна.",
+            "Дом стоящий на горе виден издалека."
+          ],
+          "answers": [
+            "Книга, прочитанная мной, интересна.",
+            "запятых нет",
+            "Дом, стоящий на горе, виден издалека."
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Не с причастиями",
+          "level": "повышенный",
+          "instr": "Раскрой скобки.",
+          "items": [
+            "(не)прочитанная мной книга",
+            "(не)видящий",
+            "(не)решённая задача"
+          ],
+          "answers": [
+            "не прочитанная мной книга (есть зависимое слово)",
+            "невидящий (причастие без зависимых слов и противопоставления — слитно)",
+            "нерешённая (без зависимых слов — слитно)"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Расставляем запятые при причастном обороте",
+          "level": "Базовый",
+          "levelId": "basic",
+          "instr": "Перепишите предложения, расставляя необходимые знаки.",
+          "items": [
+            "Тропа ведущая к озеру скрылась за деревьями.",
+            "Мы увидели дом окружённый садом.",
+            "Окружённый садом дом казался сказочным.",
+            "Письмо написанное вчера уже отправили."
+          ],
+          "answers": [
+            "Тропа, ведущая к озеру, скрылась за деревьями.",
+            "Мы увидели дом, окружённый садом.",
+            "Окружённый садом дом казался сказочным.",
+            "Письмо, написанное вчера, уже отправили."
+          ],
+          "src": "Задание составлено SLOVO по теме «Обособленные определения» сборника Э. Ш. Бенциановой (1974), печатные с. 75–79; примеры созданы заново.",
+          "verbatim": false,
+          "sourceType": "book-derived-original",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "answer-key-checked",
+          "publishable": true
+        },
+        {
+          "kind": "Сравниваем положение причастного оборота",
+          "level": "Базовый",
+          "levelId": "basic",
+          "instr": "Расставьте запятые. Обозначьте определяемое слово и причастный оборот.",
+          "items": [
+            "Уставшие после дороги туристы остановились у ручья.",
+            "Туристы уставшие после дороги остановились у ручья.",
+            "За окном шумели деревья освещённые луной.",
+            "Освещённые луной деревья казались серебряными."
+          ],
+          "answers": [
+            "Уставшие после дороги туристы остановились у ручья.",
+            "Туристы, уставшие после дороги, остановились у ручья.",
+            "За окном шумели деревья, освещённые луной.",
+            "Освещённые луной деревья казались серебряными."
+          ],
+          "src": "Задание составлено SLOVO по теме «Обособленные определения» сборника Э. Ш. Бенциановой (1974), печатные с. 75–79; примеры созданы заново.",
+          "verbatim": false,
+          "sourceType": "book-derived-original",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "answer-key-checked",
+          "publishable": true
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 6,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      },
+      "references": [
+        {
+          "title": "Справочник: причастный оборот и обособленное определение",
+          "content": "**Определяемое слово** — слово, от которого задаётся вопрос к определению.\n**Причастный оборот** — причастие с зависимыми словами.\n**Обособление** — смысловое и интонационное выделение второстепенного члена предложения на письме запятыми или другими знаками.\n**Позиция оборота** — расположение до или после определяемого слова; от неё зависит пунктуация.",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Обособленные и необособленные определения; печатные с. 75–79.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ],
+      "visuals": [
+        {
+          "title": "Положение причастного оборота",
+          "headers": [
+            "Положение",
+            "Обычное оформление",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "После определяемого слова",
+              "Выделяется запятыми",
+              "Тропа, ведущая к озеру, скрылась."
+            ],
+            [
+              "Перед определяемым словом",
+              "Обычно без запятых",
+              "Ведущая к озеру тропа скрылась."
+            ]
+          ],
+          "note": "Проверяйте, к какому слову относится оборот и нет ли дополнительных условий обособления.",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Обособленные и необособленные определения; печатные с. 75–79.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "rules": [
+        {
+          "title": "Деепричастие",
+          "text": "Деепричастие — особая форма глагола, обозначает добавочное действие, отвечает на вопросы что делая? что сделав? Не изменяется. Сочетает признаки глагола и наречия.",
+          "example": "читая, прочитав",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Образование",
+          "text": "Несовершенный вид: основа настоящего времени + -а, -я: читая, неся. Совершенный вид: основа инфинитива + -в, -вши, -ши: прочитав, принеся (от принести — принеся).",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Деепричастный оборот",
+          "text": "Деепричастный оборот — деепричастие с зависимыми словами. Выделяется запятыми (в начале, середине, конце предложения).",
+          "example": "Читая книгу, я не заметил времени.",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Одиночное деепричастие",
+          "text": "Одиночное деепричастие выделяется запятой, если оно не потеряло глагольного значения: Он шёл, улыбаясь. Не выделяется, если близко к наречию: Он шёл не оглядываясь; Он стоял молча.",
+          "example": "Спит сидя. Сидя читать нельзя. — нет запятой (наречие)",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Не с деепричастиями",
+          "text": "Не с деепричастиями пишем раздельно: не думая, не читая; слитно только если без не не употребляется: негодуя.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Деепричастие и деепричастный оборот",
+          "text": "Деепричастие обозначает добавочное действие. Деепричастный оборот и одиночное деепричастие обычно выделяются запятыми; основное и добавочное действия относятся к одному лицу.",
+          "example": "Поднявшись на холм, путешественники остановились.",
+          "src": "Краткая адаптация по разделу «Обособленные обстоятельства» сборника Э. Ш. Бенциановой (1974), печатные с. 82–86.",
+          "verbatim": false,
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "teacher-ready-adaptation",
+          "publishable": true
+        },
+        {
+          "title": "Устойчивые сочетания",
+          "text": "Деепричастие в устойчивом сочетании, утратившем значение отдельного добавочного действия, обычно не обособляется.",
+          "example": "Он работал спустя рукава.",
+          "src": "Краткая адаптация по разделу «Обособленные обстоятельства» сборника Э. Ш. Бенциановой (1974), печатные с. 82–86.",
+          "verbatim": false,
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "teacher-ready-adaptation",
+          "publishable": true
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Образуй деепричастие",
+          "level": "повышенный",
+          "instr": "Образуй деепричастие.",
+          "items": [
+            "читать",
+            "прочитать",
+            "слушать",
+            "принести",
+            "вспомнить"
+          ],
+          "answers": [
+            "читая",
+            "прочитав",
+            "слушая",
+            "принеся",
+            "вспомнив"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Запятые",
+          "level": "повышенный",
+          "instr": "Расставь запятые.",
+          "items": [
+            "Читая книгу я не заметил времени.",
+            "Он вошёл улыбаясь.",
+            "Увидев меня она обрадовалась."
+          ],
+          "answers": [
+            "Читая книгу, я не заметил времени.",
+            "Он вошёл, улыбаясь.",
+            "Увидев меня, она обрадовалась."
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Деепричастие или причастие",
+          "level": "повышенный",
+          "instr": "Определи.",
+          "items": [
+            "читающий",
+            "читая",
+            "прочитавший",
+            "прочитав"
+          ],
+          "answers": [
+            "причастие",
+            "деепричастие",
+            "причастие",
+            "деепричастие"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Не с деепричастиями",
+          "level": "повышенный",
+          "instr": "Раскрой скобки.",
+          "items": [
+            "(не)думая",
+            "(не)читая",
+            "(не)оглядываясь"
+          ],
+          "answers": [
+            "не думая",
+            "не читая",
+            "не оглядываясь"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Выделяем деепричастные обороты",
+          "level": "Базовый",
+          "levelId": "basic",
+          "instr": "Расставьте запятые и подчеркните грамматические основы.",
+          "items": [
+            "Подойдя к окну она раздвинула шторы.",
+            "Ветер усиливался приближаясь к берегу.",
+            "Не оглядываясь девочка шла по тропинке.",
+            "Он слушал улыбаясь."
+          ],
+          "answers": [
+            "Подойдя к окну, она раздвинула шторы.",
+            "Ветер усиливался, приближаясь к берегу.",
+            "Не оглядываясь, девочка шла по тропинке.",
+            "Он слушал, улыбаясь."
+          ],
+          "src": "Задание составлено SLOVO по теме «Обособленные обстоятельства» сборника Э. Ш. Бенциановой (1974), печатные с. 82–86; примеры созданы заново.",
+          "verbatim": false,
+          "sourceType": "book-derived-original",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "answer-key-checked",
+          "publishable": true
+        },
+        {
+          "kind": "Проверяем границы оборота",
+          "level": "Базовый",
+          "levelId": "basic",
+          "instr": "Расставьте знаки. Объясните отсутствие запятой в последнем предложении.",
+          "items": [
+            "Завидев хозяина собака залаяла.",
+            "Работая в саду дедушка напевал песню.",
+            "Дети шли не торопясь.",
+            "Мальчик бежал не переводя дыхания."
+          ],
+          "answers": [
+            "Завидев хозяина, собака залаяла.",
+            "Работая в саду, дедушка напевал песню.",
+            "Дети шли, не торопясь.",
+            "Мальчик бежал не переводя дыхания: устойчивое сочетание."
+          ],
+          "src": "Задание составлено SLOVO по теме «Обособленные обстоятельства» сборника Э. Ш. Бенциановой (1974), печатные с. 82–86; примеры созданы заново.",
+          "verbatim": false,
+          "sourceType": "book-derived-original",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "answer-key-checked",
+          "publishable": true
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 4,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      },
+      "references": [
+        {
+          "title": "Справочник: деепричастие и добавочное действие",
+          "content": "**Деепричастие** обозначает добавочное действие при основном действии.\n**Деепричастный оборот** — деепричастие с зависимыми словами.\n**Обособленное обстоятельство** — обстоятельство, которое выделяется на письме; типичный случай — деепричастный оборот.\n**Общее действующее лицо** — исполнитель основного и добавочного действий; оно должно совпадать.",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Обособленные обстоятельства; печатные с. 82–86.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ],
+      "analysis": [
+        {
+          "title": "Алгоритм проверки деепричастного оборота",
+          "steps": [
+            "Найдите деепричастие и зависимые от него слова.",
+            "Установите, какое основное действие названо сказуемым.",
+            "Проверьте, относится ли добавочное действие к тому же лицу или предмету.",
+            "Определите границы оборота и выделите его запятыми.",
+            "Проверьте, не является ли сочетание устойчивым и не утратило ли оно значение отдельного действия."
+          ],
+          "example": "Поднявшись на холм, туристы остановились. Действия «поднявшись» и «остановились» выполняют туристы.",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Обособленные обстоятельства; печатные с. 82–86.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "rules": [
+        {
+          "title": "Наречие",
+          "text": "Наречие — неизменяемая часть речи, обозначает признак действия или другого признака. Отвечает на вопросы как? где? куда? откуда? когда? зачем? почему? насколько?",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Разряды наречий",
+          "text": "Наречия места (далеко, здесь), времени (вчера, утром), образа действия (быстро, хорошо), меры и степени (очень, слишком), причины (сгоряча), цели (назло).",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Степени сравнения наречий",
+          "text": "Простая сравнительная: быстрее, лучше, дальше; составная: более быстро. Превосходная: быстрее всего, лучше всего.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Правописание гласных на конце наречий",
+          "text": "На конце наречий с приставками из-, до-, с- пишем -а: издалека, досуха, слева, справа, сначала. С приставками в-, на-, за- пишем -о: вправо, налево, замертво.",
+          "example": "издалека, слева, вправо, налево",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Н и НН в наречиях",
+          "text": "В наречиях на -о, -е пишем столько н, сколько в прилагательных, от которых они образованы: искренний — искренне, быстрый — быстро, отчаянный — отчаянно, медленный — медленно, мужественный — мужественно.",
+          "example": "искренне, отчаянно, медленно",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Ь на конце наречий",
+          "text": "На конце наречий после шипящих ь пишем: вскачь, вплавь, наотмашь, настежь. Не пишем в словах уж, замуж, невтерпёж.",
+          "example": "вскачь, настежь; уж, замуж",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Слитное, раздельное и дефисное написание",
+          "text": "Слитно: наречия с приставками: вдаль, навсегда, сначала. Через дефис: по-русски, по-своему, во-первых, кое-как, как-нибудь. Раздельно: в начале, в конце, в глубине (существительное с предлогом).",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Не с наречиями",
+          "text": "Не с наречиями на -о, -е пишем слитно, если слово без не не употребляется (неряшливо, невзначай) или заменяется синонимом (немало = много). Раздельно — при противопоставлении: не близко, а далеко. Ни- в отрицательных наречиях: нигде, никогда, никуда, ниоткуда пишем слитно.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Разряд наречия",
+          "level": "повышенный",
+          "instr": "Определи разряд.",
+          "items": [
+            "далеко",
+            "вчера",
+            "быстро",
+            "очень",
+            "сгоряча"
+          ],
+          "answers": [
+            "места",
+            "времени",
+            "образа действия",
+            "меры и степени",
+            "причины"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Степени сравнения",
+          "level": "повышенный",
+          "instr": "Образуй сравнительную степень.",
+          "items": [
+            "быстро",
+            "хорошо",
+            "далеко",
+            "высоко"
+          ],
+          "answers": [
+            "быстрее",
+            "лучше",
+            "дальше",
+            "выше"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Гласная на конце",
+          "level": "повышенный",
+          "instr": "Вставь а или о.",
+          "items": [
+            "слев..",
+            "справ..",
+            "издалек..",
+            "досух..",
+            "нал..во",
+            "впра..о"
+          ],
+          "answers": [
+            "слева",
+            "справа",
+            "издалека",
+            "досуха",
+            "налево",
+            "вправо"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Н или НН",
+          "level": "повышенный",
+          "instr": "Вставь н или нн.",
+          "items": [
+            "искре..е (от искренний)",
+            "отчая..о (от отчаянный)",
+            "медле..о (от медленный)",
+            "мужестве..о (от мужественный)"
+          ],
+          "answers": [
+            "искренне",
+            "отчаянно",
+            "медленно",
+            "мужественно"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Слитно, раздельно, через дефис",
+          "level": "повышенный",
+          "instr": "Раскрой скобки.",
+          "items": [
+            "(по)русски",
+            "(в)конце улицы",
+            "(в)первых",
+            "(на)всегда",
+            "(кое)как"
+          ],
+          "answers": [
+            "по-русски",
+            "в конце улицы",
+            "во-первых",
+            "навсегда",
+            "кое-как"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Не с наречиями",
+          "level": "повышенный",
+          "instr": "Раскрой скобки.",
+          "items": [
+            "(не)близко, а далеко",
+            "(не)далеко",
+            "(не)ряшливо",
+            "(не)мало"
+          ],
+          "answers": [
+            "не близко",
+            "недалеко (рядом)",
+            "неряшливо",
+            "немало (= много)"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 6,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 12,
+      "rules": [
+        {
+          "title": "Слова категории состояния",
+          "text": "Слова категории состояния обозначают состояние (природы, человека, окружающей среды), отвечают на вопросы как? каково? и в предложении являются сказуемым в безличном предложении: жарко, холодно, весело, можно, нужно, надо. Не изменяются.",
+          "example": "На улице холодно. Мне весело. Можно войти.",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Отличие от наречий",
+          "text": "Наречие относится к глаголу и обозначает признак действия: Он говорит тихо. Слово категории состояния — сказуемое безличного предложения: В комнате тихо.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Наречие или слово категории состояния",
+          "level": "повышенный",
+          "instr": "Определи часть речи выделенного слова.",
+          "items": [
+            "Вокруг было тихо (безличное предложение).",
+            "Он говорил тихо.",
+            "Мне стало жарко.",
+            "Дети бегут быстро."
+          ],
+          "answers": [
+            "слово категории состояния",
+            "наречие",
+            "слово категории состояния",
+            "наречие"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Найди слова категории состояния",
+          "level": "повышенный",
+          "instr": "Выпиши слова категории состояния.",
+          "items": [
+            "На улице холодно, и мне грустно.",
+            "Можно войти?",
+            "Надо торопиться."
+          ],
+          "answers": [
+            "холодно, грустно",
+            "можно",
+            "надо"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 13,
+      "rules": [
+        {
+          "title": "Предлог",
+          "text": "Предлог — служебная часть речи, выражает зависимость существительных, числительных, местоимений от других слов. Предлоги бывают производные (благодаря, вследствие, в течение) и непроизводные (в, на, к).",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Слитное написание производных предлогов",
+          "text": "Слитно: вместо, вроде, навстречу, насчёт, сверх, внутри, вслед, ввиду, вследствие, наподобие, несмотря на. Через дефис: из-за, из-под, по-над. Раздельно: в течение, в продолжение, в отличие от, в связи с, по мере, по поводу.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Отличие предлогов от слов других частей речи",
+          "text": "Предлоги вследствие, ввиду, насчёт, наподобие пишем слитно; существительные с предлогом пишем раздельно: в течение (предлог) — в течении реки (сущ.). Благодаря: Благодаря помощи друга (предлог); Он, благодаря, ... — деепричастие.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Слитно или раздельно",
+          "level": "повышенный",
+          "instr": "Раскрой скобки.",
+          "items": [
+            "(в)следствие дождя",
+            "(в)течение часа",
+            "(в)виду плохой погоды",
+            "(на)счёт",
+            "(из)за леса"
+          ],
+          "answers": [
+            "вследствие дождя (предлог)",
+            "в течение часа",
+            "ввиду плохой погоды",
+            "насчёт",
+            "из-за леса"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Предлог или существительное",
+          "level": "олимпиадный",
+          "instr": "Определи часть речи.",
+          "items": [
+            "в течение недели",
+            "в течении реки",
+            "в продолжение беседы",
+            "в продолжении романа"
+          ],
+          "answers": [
+            "предлог",
+            "существительное с предлогом",
+            "предлог",
+            "существительное с предлогом"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "ai-draft-unverified",
+          "taskCount": 1
+        }
+      }
+    },
+    {
+      "n": 14,
+      "rules": [
+        {
+          "title": "Союз",
+          "text": "Союз — служебная часть речи, соединяет однородные члены и части сложного предложения. Сочинительные: и, а, но, да, или. Подчинительные: что, чтобы, потому что, если, когда, хотя.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Правописание союзов",
+          "text": "Слитно: также, тоже, чтобы, зато, поэтому, притом, оттого. Раздельно: что бы, так же, то же, за то, по этому. Различай: также (= и) / так же (как); тоже (= и) / то же (самое); чтобы (союз) / что бы (местоимение + частица).",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Запятые в сложных предложениях",
+          "text": "Перед союзами а, но, зато, однако ставим запятую; перед и — если соединяются части сложного предложения.",
+          "example": "Светило солнце, но было холодно.",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Запятая между однородными членами",
+          "text": "Между однородными членами без союзов ставится запятая. Перед одиночными союзами и, или, либо запятая обычно не нужна; перед а и но ставится.",
+          "example": "В корзине лежали яблоки, груши и сливы.",
+          "src": "Краткая адаптация по разделу «Однородные члены и союзы» сборника Э. Ш. Бенциановой (1974), печатные с. 25–33.",
+          "verbatim": false,
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "teacher-ready-adaptation",
+          "publishable": true
+        },
+        {
+          "title": "Повторяющиеся и двойные союзы",
+          "text": "При повторении союза запятые разделяют однородные члены. При двойных союзах не только…, но и…; как…, так и… запятая ставится перед второй частью.",
+          "example": "То дождь начинался, то выглядывало солнце.",
+          "src": "Краткая адаптация по разделу «Повторяющиеся и двойные союзы» сборника Э. Ш. Бенциановой (1974), печатные с. 27–33.",
+          "verbatim": false,
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "teacher-ready-adaptation",
+          "publishable": true
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Слитно или раздельно",
+          "level": "повышенный",
+          "instr": "Раскрой скобки.",
+          "items": [
+            "(тоже) самое задание",
+            "Я (тоже) пойду.",
+            "(так же) как ты",
+            "Я (также) помогу.",
+            "(что)бы мне ни говорили",
+            "Я пришёл, (что)бы помочь."
+          ],
+          "answers": [
+            "то же",
+            "тоже",
+            "так же",
+            "также",
+            "что бы (что — местоимение)",
+            "чтобы"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Запятые",
+          "level": "повышенный",
+          "instr": "Расставь запятые.",
+          "items": [
+            "Светило солнце но было холодно.",
+            "Я устал зато был доволен.",
+            "Дождь кончился и выглянуло солнце."
+          ],
+          "answers": [
+            "Светило солнце, но было холодно.",
+            "Я устал, зато был доволен.",
+            "Дождь кончился, и выглянуло солнце."
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Однородные члены и одиночные союзы",
+          "level": "Базовый",
+          "levelId": "basic",
+          "instr": "Расставьте пропущенные запятые.",
+          "items": [
+            "В коробке лежали карандаши фломастеры краски.",
+            "Мы купили яблоки и груши.",
+            "Скоро выглянет солнце и осветит двор.",
+            "Ветер усиливался и дождь стучал по крыше."
+          ],
+          "answers": [
+            "В коробке лежали карандаши, фломастеры, краски.",
+            "Мы купили яблоки и груши.",
+            "Скоро выглянет солнце и осветит двор.",
+            "Ветер усиливался, и дождь стучал по крыше: две грамматические основы."
+          ],
+          "src": "Задание составлено SLOVO по теме «Однородные члены и союзы» сборника Э. Ш. Бенциановой (1974), печатные с. 25–27; примеры созданы заново.",
+          "verbatim": false,
+          "sourceType": "book-derived-original",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "answer-key-checked",
+          "publishable": true
+        },
+        {
+          "kind": "Повторяющиеся, противительные и двойные союзы",
+          "level": "Базовый",
+          "levelId": "basic",
+          "instr": "Вставьте запятые и подчеркните союзы.",
+          "items": [
+            "То солнце появлялось из-за туч то снова скрывалось.",
+            "Ни дождь ни ветер ни холод не остановили путешественников.",
+            "Вечером мы слушали музыку и читали вслух.",
+            "Он не только прочитал рассказ но и подготовил иллюстрации."
+          ],
+          "answers": [
+            "То солнце появлялось из-за туч, то снова скрывалось.",
+            "Ни дождь, ни ветер, ни холод не остановили путешественников.",
+            "Вечером мы слушали музыку и читали вслух.",
+            "Он не только прочитал рассказ, но и подготовил иллюстрации."
+          ],
+          "src": "Задание составлено SLOVO по теме «Повторяющиеся и двойные союзы» сборника Э. Ш. Бенциановой (1974), печатные с. 27–33; примеры созданы заново.",
+          "verbatim": false,
+          "sourceType": "book-derived-original",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "answer-key-checked",
+          "publishable": true
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 2,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      },
+      "references": [
+        {
+          "title": "Союзы и пунктуация при однородных членах",
+          "content": "**Однородные члены** относятся к одному члену предложения, отвечают на один вопрос и выполняют одинаковую синтаксическую функцию.\n**Одиночный союз** соединяет два однородных члена без повторения.\n**Повторяющийся союз** повторяется перед несколькими однородными членами.\n**Двойной союз** имеет две соотнесённые части: не только…, но и…; как…, так и… .",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Однородные члены предложения; печатные с. 25–33.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ],
+      "visuals": [
+        {
+          "title": "Памятка по союзам между однородными членами",
+          "headers": [
+            "Связь",
+            "Примеры союзов",
+            "Пунктуационная подсказка"
+          ],
+          "rows": [
+            [
+              "Без союза",
+              "—",
+              "Между однородными членами ставится запятая."
+            ],
+            [
+              "Одиночный соединительный",
+              "и, да (=и)",
+              "Обычно без запятой."
+            ],
+            [
+              "Одиночный разделительный",
+              "или, либо",
+              "Обычно без запятой."
+            ],
+            [
+              "Противительный",
+              "а, но, да (=но)",
+              "Перед союзом ставится запятая."
+            ],
+            [
+              "Повторяющийся",
+              "и… и; ни… ни; то… то",
+              "Запятые зависят от повторения и структуры ряда."
+            ],
+            [
+              "Двойной",
+              "не только…, но и…",
+              "Запятая перед второй частью союза."
+            ]
+          ],
+          "note": "Не смешивайте однородные члены с частями сложного предложения: сначала проверьте грамматические основы.",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Однородные члены предложения; печатные с. 25–33.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "rules": [
+        {
+          "title": "Частица",
+          "text": "Частица — служебная часть речи, придаёт оттенки значения словам, предложениям и образует формы слов. Разряды: формообразующие (бы, пусть, да), модальные (вопросительные: ли, разве; усилительные: даже, ведь; указательные: вот, вон; отрицательные: не, ни; ограничительные: только, лишь).",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Правописание частиц",
+          "text": "Частицы бы, ли, же пишем раздельно: пришёл бы, прочитал ли. Через дефис: -то, -таки, -ка, -либо, -нибудь, кое-: кто-то, всё-таки, посмотри-ка. Не- и ни-: не пишем слитно, если без не слово не употребляется; ни- с отрицательными местоимениями слитно: никто.",
+          "example": "кто-то, всё-таки",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Не и ни",
+          "text": "Частица не отрицает: не пошёл. Частица ни усиливает отрицание: ни одного, ни за что. В предложении с отрицательным местоимением или наречием глагол имеет не: Никто ничего не видел.",
+          "example": "не пошёл, ни за что, никто ничего не видел",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Разряд частицы",
+          "level": "повышенный",
+          "instr": "Определи разряд частицы.",
+          "items": [
+            "Разве ты не знаешь?",
+            "Даже он пришёл.",
+            "Вот мой дом.",
+            "Только ты знаешь."
+          ],
+          "answers": [
+            "вопросительная (разве)",
+            "усиливающая",
+            "указательная",
+            "ограничительная"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Дефис",
+          "level": "повышенный",
+          "instr": "Раскрой скобки.",
+          "items": [
+            "кто(то)",
+            "всё(таки)",
+            "посмотри(ка)",
+            "что(нибудь)"
+          ],
+          "answers": [
+            "кто-то",
+            "всё-таки",
+            "посмотри-ка",
+            "что-нибудь"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Не или ни",
+          "level": "повышенный",
+          "instr": "Вставь не или ни.",
+          "items": [
+            "..кто не знал",
+            "..где не был",
+            "..одного человека",
+            "..за что"
+          ],
+          "answers": [
+            "никто",
+            "нигде",
+            "ни одного",
+            "ни за что"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Бы, ли, же",
+          "level": "повышенный",
+          "instr": "Раскрой скобки, пиши раздельно.",
+          "items": [
+            "пришёл(бы)",
+            "прочитал(ли)",
+            "так(же)"
+          ],
+          "answers": [
+            "пришёл бы",
+            "прочитал ли",
+            "так же"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 4,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      }
+    },
+    {
+      "n": 16,
+      "rules": [
+        {
+          "title": "Междометие",
+          "text": "Междометие выражает чувства, не называя их: ах, ох, увы, ура, браво. Знаки препинания: после междометия ставим запятую или восклицательный знак. Звукоподражательные слова передают звуки: кукареку, бум, мяу.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Правописание междометий",
+          "text": "Междометия пишутся в соответствии с произношением: ах, ох, эй, ой. Через дефис: ну-ка, ай-ай-ай. Выделяются запятыми или восклицательным знаком: Ах, как красиво! Ох! Как жарко!",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Знаки препинания при междометиях",
+          "text": "Междометие выражает чувство, побуждение или реакцию говорящего. Внутри предложения оно обычно отделяется запятой. Самостоятельное восклицание может завершаться восклицательным знаком.",
+          "example": "Увы, поезд уже ушёл. Ах! Как красиво вокруг!",
+          "src": "Краткая адаптация по разделу «Знаки препинания при междометиях» сборника Э. Ш. Бенциановой (1974), печатные с. 63–64.",
+          "verbatim": false,
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "teacher-ready-adaptation",
+          "publishable": true
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Найди междометия",
+          "level": "базовый",
+          "instr": "Выпиши междометия.",
+          "items": [
+            "Ах, как красиво!",
+            "Ура! Мы победили!",
+            "Ой, я упал.",
+            "Эй, подожди!"
+          ],
+          "answers": [
+            "ах",
+            "ура",
+            "ой",
+            "эй"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Звукоподражания",
+          "level": "базовый",
+          "instr": "Определи звукоподражательные слова.",
+          "items": [
+            "мяу",
+            "гав",
+            "бум",
+            "тик-так"
+          ],
+          "answers": [
+            "кошка",
+            "собака",
+            "звук удара",
+            "часы"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "basic",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Выделяем междометия",
+          "level": "Базовый",
+          "levelId": "basic",
+          "instr": "Расставьте знаки и укажите междометия.",
+          "items": [
+            "Увы поезд уже ушёл.",
+            "Ой как громко хлопнула дверь!",
+            "Ах какая красивая радуга!",
+            "Эй ребята подождите!"
+          ],
+          "answers": [
+            "Увы, поезд уже ушёл.",
+            "Ой, как громко хлопнула дверь!",
+            "Ах, какая красивая радуга!",
+            "Эй, ребята, подождите!"
+          ],
+          "src": "Задание составлено SLOVO по теме «Знаки препинания при междометиях» сборника Э. Ш. Бенциановой (1974), печатные с. 63–64; примеры созданы заново.",
+          "verbatim": false,
+          "sourceType": "book-derived-original",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "answer-key-checked",
+          "publishable": true
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "draft-unverified",
+          "taskCount": 2
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        }
+      },
+      "references": [
+        {
+          "title": "Справочник: междометие",
+          "content": "**Междометие** — особая часть речи, которая выражает чувства, побуждения или речевые реакции, но не называет их.\nВ предложении междометие обычно отделяется запятой. При самостоятельном восклицании знак зависит от интонации.\nНе смешивайте междометие с частицей или звукоподражательным словом: учитывайте значение и функцию в контексте.",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Знаки препинания при междометиях; печатные с. 63–64.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "rules": [
+        {
+          "title": "Грамматическая омонимия",
+          "text": "Грамматические омонимы — слова, одинаково звучащие и пишущиеся, но относящиеся к разным частям речи. Определяем часть речи по контексту: вопросам и роли в предложении.",
+          "example": "три (числительное) и три (глагол: три пол); печь (сущ.) и печь (глагол: печь пироги)",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Омонимичные формы",
+          "text": "Слова, имеющие одинаковую форму в разных падежах: мой, мои... Различаем по контексту.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Вводное слово и член предложения",
+          "text": "Вводные слова выражают отношение говорящего к сообщению и не являются членами предложения; они выделяются запятыми. Похожие слова могут быть членами предложения — тогда они не обособляются как вводные.",
+          "example": "Кажется, поезд задерживается. Мне кажется, что поезд задерживается.",
+          "src": "Краткая адаптация по разделу «Сравнение вводных слов и похожих членов предложения» сборника Э. Ш. Бенциановой (1974), печатные с. 59–60.",
+          "verbatim": false,
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "teacher-ready-adaptation",
+          "publishable": true
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Определи часть речи",
+          "level": "олимпиадный",
+          "instr": "Определи часть речи выделенного слова по контексту.",
+          "items": [
+            "Мама будет печь пироги (печь)",
+            "В печи горит огонь (печи)",
+            "Он прошёл три километра (три)",
+            "Три пол в комнате (три)"
+          ],
+          "answers": [
+            "глагол",
+            "существительное",
+            "числительное",
+            "глагол (повелительное наклонение)"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Различаем вводные слова и члены предложения",
+          "level": "Базовый",
+          "levelId": "basic",
+          "instr": "Расставьте запятые. Объясните синтаксическую роль слова «кажется».",
+          "items": [
+            "Кажется поезд задерживается.",
+            "Мне кажется что поезд задерживается.",
+            "Поезд однако задержался.",
+            "Однако поезд задержался."
+          ],
+          "answers": [
+            "Кажется, поезд задерживается.",
+            "Мне кажется, что поезд задерживается.",
+            "Поезд, однако, задержался.",
+            "Однако поезд задержался."
+          ],
+          "src": "Задание составлено SLOVO по теме «Сравнение вводных слов и похожих членов предложения» сборника Э. Ш. Бенциановой (1974), печатные с. 59–60; примеры созданы заново.",
+          "verbatim": false,
+          "sourceType": "book-derived-original",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "answer-key-checked",
+          "publishable": true
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "ai-draft-unverified",
+          "taskCount": 1
+        }
+      },
+      "analysis": [
+        {
+          "title": "Алгоритм: вводное слово или член предложения?",
+          "steps": [
+            "Прочитайте предложение и определите смысл слова в контексте.",
+            "Проверьте, выражает ли оно отношение говорящего к сообщению (уверенность, предположение, источник, порядок мыслей).",
+            "Попробуйте задать к слову вопрос от другого члена предложения и определить его синтаксическую роль.",
+            "Если слово вводное, оно не является членом предложения и выделяется запятыми.",
+            "Если слово — член предложения, запятые как при вводном слове не ставятся."
+          ],
+          "example": "Кажется, поезд задерживается (предположение). Мне кажется, что поезд задерживается (сказуемое).",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Сравнение вводных слов и похожих членов предложения; печатные с. 59–60.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "rules": [
+        {
+          "title": "Повторение и систематизация",
+          "text": "Части речи делятся на самостоятельные (существительное, прилагательное, числительное, местоимение, глагол, наречие), служебные (предлог, союз, частица) и междометия. Причастие и деепричастие — формы глагола.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Орфографическая проверка",
+          "text": "При письме ищем орфограммы, определяем способ проверки: проверяемые гласные и согласные, непроизносимые согласные, чередование, ь и ъ, слитное и раздельное написание, не и ни, н и нн.",
+          "example": "",
+          "src": "Пересказ ИИ по традиции школьного курса (Розенталь; учебники класса) — сверить с изданием",
+          "verbatim": false,
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "title": "Алгоритм пунктуационного анализа",
+          "text": "Найдите грамматические основы и границы предложений. Затем проверьте, есть ли однородные члены, обособленные обороты, обращения, вводные слова или чужая речь. Каждый знак объясняйте конкретным правилом.",
+          "example": "Птицы, вернувшиеся с юга, кружили над рекой. К счастью, ветер стих.",
+          "src": "Краткая адаптация по разделу «Разделы VII класса и итоговое повторение» сборника Э. Ш. Бенциановой (1974), печатные с. 5–123, 197–221.",
+          "verbatim": false,
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "teacher-ready-adaptation",
+          "publishable": true
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "Определи часть речи",
+          "level": "повышенный",
+          "instr": "Определи часть речи.",
+          "items": [
+            "читающий",
+            "читая",
+            "быстро",
+            "потому что",
+            "даже",
+            "ах"
+          ],
+          "answers": [
+            "причастие",
+            "деепричастие",
+            "наречие",
+            "союз",
+            "частица",
+            "междометие"
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "advanced",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Найди ошибки",
+          "level": "олимпиадный",
+          "instr": "Исправь ошибки.",
+          "items": [
+            "Читая книгу, мне стало скучно.",
+            "Не прочитанная книга лежала на столе.",
+            "Я пошёл, что-бы помочь.",
+            "Он не где не был."
+          ],
+          "answers": [
+            "Читая книгу, я заскучал / Когда я читал книгу, мне стало скучно.",
+            "Непрочитанная книга лежала на столе.",
+            "Я пошёл, чтобы помочь.",
+            "Он нигде не был."
+          ],
+          "src": "Составлено ИИ",
+          "verbatim": false,
+          "levelId": "olympiad",
+          "sourceType": "ai-assisted-author-draft",
+          "verificationStatus": "unverified",
+          "publishable": false
+        },
+        {
+          "kind": "Комплексная пунктуационная тренировка",
+          "level": "Базовый",
+          "levelId": "basic",
+          "instr": "Расставьте знаки. Назовите правило для каждого случая.",
+          "items": [
+            "К счастью поезд пришёл вовремя.",
+            "Птицы вернувшиеся с юга кружили над рекой.",
+            "Закрыв окно Марина вернулась к столу.",
+            "Ребята не забывайте закрывать окна!"
+          ],
+          "answers": [
+            "К счастью, поезд пришёл вовремя.",
+            "Птицы, вернувшиеся с юга, кружили над рекой.",
+            "Закрыв окно, Марина вернулась к столу.",
+            "Ребята, не забывайте закрывать окна!"
+          ],
+          "src": "Задание составлено SLOVO по теме «Вводные слова, обособленные члены и повторение» сборника Э. Ш. Бенциановой (1974), печатные с. 56–123, 197–221; примеры созданы заново.",
+          "verbatim": false,
+          "sourceType": "book-derived-original",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "answer-key-checked",
+          "publishable": true
+        },
+        {
+          "kind": "Смешанный разбор",
+          "level": "Базовый",
+          "levelId": "basic",
+          "instr": "Вставьте знаки и укажите, какие конструкции осложняют предложения.",
+          "items": [
+            "Учитель сказал Откройте тетради и запишите число.",
+            "Лес освещённый луной казался серебряным.",
+            "На полке стояли книги журналы и альбомы.",
+            "Ветер стих и на небе появились звёзды."
+          ],
+          "answers": [
+            "Учитель сказал: «Откройте тетради и запишите число».",
+            "Лес, освещённый луной, казался серебряным.",
+            "На полке стояли книги, журналы и альбомы.",
+            "Ветер стих, и на небе появились звёзды: две грамматические основы."
+          ],
+          "src": "Задание составлено SLOVO по теме «Повторение пунктуации VII класса» сборника Э. Ш. Бенциановой (1974), печатные с. 25–123, 197–221; примеры созданы заново.",
+          "verbatim": false,
+          "sourceType": "book-derived-original",
+          "sourceId": "bentsianova-1974-classroom-adaptation",
+          "verificationStatus": "answer-key-checked",
+          "publishable": true
+        }
+      ],
+      "levelCoverage": {
+        "basic": {
+          "required": true,
+          "status": "not-populated",
+          "taskCount": 0
+        },
+        "advanced": {
+          "required": true,
+          "status": "legacy-raised-draft-unverified",
+          "taskCount": 1,
+          "legacyLabel": "повышенный"
+        },
+        "olympiad": {
+          "required": true,
+          "status": "ai-draft-unverified",
+          "taskCount": 1
+        }
+      },
+      "references": [
+        {
+          "title": "Методическая памятка: виды диктантов в сборнике",
+          "content": "Во вступлении автор описывает предупредительный, комментированный, подготовленный, объяснительный, диктант «Проверяю себя», диктант по памяти, диктант с грамматическим заданием, выборочный, творческий, свободный и контрольный форматы.\n**Предупредительный** — пунктуацию объясняют до записи.\n**Комментированный** — объяснение идёт во время записи.\n**Выборочный** — записывают только конструкции заданного типа.\n**Творческий** — при записи преобразуют исходную конструкцию.\n**Свободный** — текст после чтения записывают не дословно.\n**Контрольный** — проверяют усвоение материала.",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Предисловие «От автора»; печатные с. 3–4.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ],
+      "analysis": [
+        {
+          "title": "Алгоритм пунктуационного разбора простого предложения",
+          "steps": [
+            "Найдите грамматическую основу.",
+            "Определите, есть ли однородные члены и обобщающие слова.",
+            "Найдите обращения, вводные слова, междометия и слова-предложения.",
+            "Проверьте наличие причастных и деепричастных оборотов, приложений и уточняющих членов.",
+            "Объясните каждый знак препинания по конкретному правилу."
+          ],
+          "example": "Друзья, к счастью, поезд, задержавшийся на станции, уже подошёл. В предложении есть обращение, вводное слово и обособленное определение.",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Разделы VII класса и повторение; печатные с. 25–123, 197–221.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ],
+      "visuals": [
+        {
+          "title": "Карта пунктуационных тем VII класса сборника",
+          "headers": [
+            "Раздел книги",
+            "Что повторить или отработать"
+          ],
+          "rows": [
+            [
+              "Простое предложение",
+              "Конец предложения; тире между главными членами; неполные предложения; приложение."
+            ],
+            [
+              "Однородные члены",
+              "Бессоюзная и союзная связь; союзы; обобщающие слова; двоеточие и тире."
+            ],
+            [
+              "Вводные конструкции и обращения",
+              "Обращения; вводные слова и предложения; междометия; да и нет."
+            ],
+            [
+              "Обособленные члены",
+              "Определения; приложения; обстоятельства; уточняющие конструкции."
+            ],
+            [
+              "Прямая речь",
+              "Слова автора; прямая речь; диалог; прямая и косвенная речь."
+            ],
+            [
+              "Повторение",
+              "Связные тексты для комплексной пунктуационной практики."
+            ]
+          ],
+          "note": "Разделы и печатные страницы см. в карточке источника; номера страниц — печатная пагинация.",
+          "src": "Э. Ш. Бенцианова. «Сборник диктантов по пунктуации». М.: Просвещение, 1974. Оглавление VII класса и раздел «Повторение пройденного»; печатные с. 5–123, 197–221.",
+          "sourceType": "book-adaptation",
+          "sourceId": "bentsianova-1974-classroom-reference-pack",
+          "reviewStatus": "approved"
+        }
+      ]
+    }
+  ],
+  "olympiad": {
+    "intro": "Олимпиадный уровень 7–8 классов: сложные случаи орфографии, знаки, омонимия, паронимы.",
+    "status": "Задания составлены ИИ по образцу олимпиадных. Реальные олимпиадные тексты и ответы — по ссылкам ниже (откройте файлы; их дословный перенос возможен после загрузки вами файлов).",
+    "tasks": [
+      {
+        "kind": "Н и НН в разных словах",
+        "level": "олимпиадный",
+        "instr": "Какое слово подойдёт: ветреный или ветряной?",
+        "items": [
+          "... день (с сильным ветром)",
+          "... мельница"
+        ],
+        "answers": [
+          "ветреный",
+          "ветряная"
+        ],
+        "src": "Составлено ИИ",
+        "verbatim": false,
+        "sourceType": "ai-assisted-author-draft",
+        "verificationStatus": "unverified",
+        "publishable": false,
+        "levelId": "olympiad"
+      },
+      {
+        "kind": "Слитно или раздельно",
+        "level": "олимпиадный",
+        "instr": "Выбери форму.",
+        "items": [
+          "(в)течение недели",
+          "(в)течении реки",
+          "(в)следствие дождя"
+        ],
+        "answers": [
+          "в течение недели (предлог)",
+          "в течении реки (сущ.)",
+          "вследствие дождя"
+        ],
+        "src": "Составлено ИИ",
+        "verbatim": false,
+        "sourceType": "ai-assisted-author-draft",
+        "verificationStatus": "unverified",
+        "publishable": false,
+        "levelId": "olympiad"
+      },
+      {
+        "kind": "Знаки меняют смысл",
+        "level": "олимпиадный",
+        "instr": "Поставь запятую двумя способами и объясни смысл.",
+        "items": [
+          "Казнить нельзя помиловать"
+        ],
+        "answers": [
+          "Казнить, нельзя помиловать / Казнить нельзя, помиловать"
+        ],
+        "src": "Составлено ИИ",
+        "verbatim": false,
+        "sourceType": "ai-assisted-author-draft",
+        "verificationStatus": "unverified",
+        "publishable": false,
+        "levelId": "olympiad"
+      },
+      {
+        "kind": "Тире",
+        "level": "олимпиадный",
+        "instr": "Поставь тире и объясни.",
+        "items": [
+          "Кто не рискует тот не пьёт шампанского"
+        ],
+        "answers": [
+          "Кто не рискует — тот не пьёт шампанского (БСП, противопоставление)"
+        ],
+        "src": "Составлено ИИ",
+        "verbatim": false,
+        "sourceType": "ai-assisted-author-draft",
+        "verificationStatus": "unverified",
+        "publishable": false,
+        "levelId": "olympiad"
+      },
+      {
+        "kind": "Омонимичные формы",
+        "level": "олимпиадный",
+        "instr": "Определи часть речи слова «стали».",
+        "items": [
+          "Стали мы идти домой.",
+          "Из стали делают ножи."
+        ],
+        "answers": [
+          "глагол",
+          "существительное"
+        ],
+        "src": "Составлено ИИ",
+        "verbatim": false,
+        "sourceType": "ai-assisted-author-draft",
+        "verificationStatus": "unverified",
+        "publishable": false,
+        "levelId": "olympiad"
+      },
+      {
+        "kind": "Паронимы",
+        "level": "олимпиадный",
+        "instr": "Выбери слово.",
+        "items": [
+          "... метод лечения",
+          "... костюм"
+        ],
+        "answers": [
+          "эффективный",
+          "эффектный"
+        ],
+        "src": "Составлено ИИ",
+        "verbatim": false,
+        "sourceType": "ai-assisted-author-draft",
+        "verificationStatus": "unverified",
+        "publishable": false,
+        "levelId": "olympiad"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Всероссийская олимпиада школьников по русскому языку: задания и ответы школьного и муниципального этапов",
+        "url": "https://tasks.olimpiada.ru/",
+        "grades": "5–11"
+      },
+      {
+        "title": "Муниципальный этап ВсОШ, 10–11 классы, Республика Коми 2025/26 — задания",
+        "url": "https://tasks.olimpiada.ru/upload/files/tasks/80/2025/tasks-russ-10-11-mun-komi-25-26.pdf",
+        "grades": "10–11"
+      },
+      {
+        "title": "Муниципальный этап ВсОШ, 10–11 классы, Республика Коми 2025/26 — ответы",
+        "url": "https://tasks.olimpiada.ru/upload/files/tasks/80/2025/ans-russ-10-11-mun-komi-25-26.pdf",
+        "grades": "10–11"
+      },
+      {
+        "title": "Муниципальный этап ВсОШ, 11 класс, Свердловская область 2023/24",
+        "url": "https://tasks.olimpiada.ru/upload/files/tasks/80/2023/tasks-russ-11-mun-sverd-23-24.pdf",
+        "grades": "11"
+      },
+      {
+        "title": "Муниципальный этап ВсОШ, 10–11 классы, Кострома 2024/25",
+        "url": "https://tasks.olimpiada.ru/upload/files/tasks/80/2024/tasks-russ-10-11-mun-kostroma-24-25.pdf",
+        "grades": "10–11"
+      },
+      {
+        "title": "Лингвистическая олимпиада НИУ ВШЭ: задания для 3–4 классов",
+        "url": "https://hse.ru/data/2021/10/19/1466279266/Olimpiada_3-4_%D0%BA%D0%BB%D0%B0%D1%81%D1%81.pdf",
+        "grades": "3–4"
+      },
+      {
+        "title": "Методические рекомендации ВсОШ по русскому языку (школьный и муниципальный этапы, 2020/21)",
+        "url": "https://www.olympmo.ru/news_img/20202021/mun/metod_rec/Метод рекомендации_ШиМЭ_ВсОШ 2020-21_русский язык.pdf",
+        "grades": "5–11"
+      }
+    ],
+    "trackRequired": true,
+    "contentStatus": "ai-authored-draft-unverified",
+    "aiDraftTaskCount": 6,
+    "verifiedPublishedTaskCount": 0,
+    "publishableTaskCount": 0,
+    "taskPolicy": "Существующие задания помечены как ИИ-черновики; они не считаются заданиями из реальных олимпиад и не допускаются к публикации до проверки источника, содержания и ключей.",
+    "embeddedTopicDraftTaskCount": 3
+  },
+  "learningLevels": {
+    "policyFile": "content/materials/learning-levels.json",
+    "requiredTrackIds": [
+      "basic",
+      "advanced",
+      "olympiad"
+    ],
+    "labels": {
+      "basic": "Базовый",
+      "advanced": "Усложнённый",
+      "olympiad": "Олимпиадный"
+    },
+    "advancedRequired": true,
+    "advancedPerTopicRequired": true,
+    "basic": {
+      "status": "present-as-draft",
+      "taskCount": 2
+    },
+    "advanced": {
+      "status": "partially-populated-draft",
+      "taskCount": 41,
+      "populatedTopicSlots": 16,
+      "totalTopicSlots": 18,
+      "legacyLabel": "повышенный"
+    },
+    "olympiad": {
+      "required": true,
+      "status": "separate-ai-draft-bank-unverified",
+      "separateAiDraftTaskCount": 6,
+      "embeddedAiDraftTaskCount": 3,
+      "verifiedPublishedTaskCount": 0
+    }
+  },
+  "advanced": {
+    "required": true,
+    "label": "Усложнённый уровень",
+    "status": "partially-populated-draft",
+    "perTopicRequired": true,
+    "legacyLabel": "повышенный",
+    "taskCount": 41,
+    "populatedTopicSlots": 16,
+    "totalTopicSlots": 18,
+    "topicCoverage": [
+      {
+        "topicNumber": 1,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 2,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 3,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 4,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 5,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 6,
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 7,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 8,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 9,
+        "taskCount": 6,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 10,
+        "taskCount": 4,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 11,
+        "taskCount": 6,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 12,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 13,
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 14,
+        "taskCount": 2,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 15,
+        "taskCount": 4,
+        "status": "legacy-raised-draft-unverified"
+      },
+      {
+        "topicNumber": 16,
+        "taskCount": 0,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 17,
+        "taskCount": 0,
+        "status": "not-populated"
+      },
+      {
+        "topicNumber": 18,
+        "taskCount": 1,
+        "status": "legacy-raised-draft-unverified"
+      }
+    ]
+  }
+}
