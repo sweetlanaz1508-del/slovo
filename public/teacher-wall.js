@@ -2,10 +2,11 @@
 // Хранятся только в этом браузере (как тема оформления).
 const KEY = 'slovo-teacher-wall';
 const IMG = 'slovo-teacher-wall-img';
-export const TEACHER_WALLS = { plain: 'Без обоев', dawn: 'Рассвет', sea: 'Море', forest: 'Лес', lilac: 'Сирень', sand: 'Песок', paper: 'Бумага', night: 'Ночь' };
+// Готовые обои убраны по просьбе репетитора: оставлен чистый фон («Без обоев») и свои обои-фото.
+export const TEACHER_WALLS = { plain: 'Без обоев' };
 const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
 const set = (k, v) => { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch { /* приватный режим */ } };
-export function currentWall() { return get(KEY) || 'plain'; }
+export function currentWall() { const w = get(KEY) || 'plain'; return (w === 'custom' && get(IMG)) ? 'custom' : 'plain'; }
 export function applyWall(name = currentWall()) {
   const root = document.documentElement;
   root.setAttribute('data-twall', name);
