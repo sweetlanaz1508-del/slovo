@@ -115,7 +115,9 @@ test('если комплекта для класса нет, диагности
 test('ученик не получает ключей', () => {
   const s = d.createSession(st.id, {});
   const v = JSON.stringify(d.studentView(s.token));
-  for (const bad of ['"key"', 'expected', 'teacherNote', 'rubric']) assert.ok(!v.includes(bad), bad);
+  for (const bad of ['"key"', 'expected', 'teacherNote', 'rubric', 'teacher_rubric', 'competencyRefs', 'competencyMappingStatus', 'evidenceTypes']) {
+    assert.ok(!v.includes(bad), bad);
+  }
 });
 
 test('автопроверка и итог', () => {
