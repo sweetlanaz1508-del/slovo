@@ -67,6 +67,10 @@ export const BASE_SECTIONS = [
   { id: 'dictionaries_references', title: 'Словари и справочники', hint: 'Орфографические, орфоэпические, толковые и другие справочники' },
   { id: 'analysis_algorithms', title: 'Разборы и алгоритмы', hint: 'Виды разбора, образцы и последовательность действий' },
   { id: 'visual_materials', title: 'Визуальные материалы', hint: 'Схемы, таблицы, карточки, интеллект-карты, коллажи' },
+  { id: 'diagnostics', title: 'Диагностика и контрольные', hint: 'Входные и итоговые тесты, проверочные работы, критерии оценивания' },
+  { id: 'reading', title: 'Чтение', hint: 'Тексты для чтения с вопросами по содержанию и языку' },
+  { id: 'writing_projects', title: 'Письмо и проекты', hint: 'Сочинения, изложения, образцы текстов, планы, мини-проекты' },
+  { id: 'teacher_resources', title: 'Для преподавателя', hint: 'Сценарии занятий, конспекты, памятки по ведению урока' },
 ];
 const IDS = BASE_SECTIONS.map((s) => s.id);
 const EXAMS = { oge: 'ОГЭ', ege: 'ЕГЭ' };
@@ -78,12 +82,22 @@ const PURPOSE = { explain: 'объяснить', practice: 'потрениров
 const KIND = { note: 'Заметка', lesson: 'Конспект занятия', exercise: 'Упражнение', test: 'Тест', link: 'Ссылка', book: 'Книга' };
 const STATUS_FRAGMENT = { approved: 'approved', pending: 'pending', rejected: 'rejected' };
 
+const tagHas = (tags, words) => (tags || []).map((x) => String(x).toLowerCase()).some((t) => words.some((w) => t.includes(w)));
+// Раздел по смыслу материала (без новых полей в базе): тип, роль и теги.
+function sectionByMeaning(base, { kind, role, tags }) {
+  if (kind === 'test' || kind === 'assessment' || role === 'assessment') return 'diagnostics';
+  if (kind === 'lesson' || role === 'methodology') return 'teacher_resources';
+  if (tagHas(tags, ['сочинен', 'изложен', 'эссе', 'проект'])) return 'writing_projects';
+  if (tagHas(tags, ['чтени'])) return 'reading';
+  return base;
+}
+
 const range = (a, b) => (a === b ? `${a}` : `${a}–${b}`);
 
 function fromMaterial(m) {
   return {
     key: `material:${m.id}`, type: 'material', id: m.id,
-    section: '', // раздел базы для личных материалов не задан: для этого нужно новое поле (ждёт согласования)
+    section: sectionByMeaning('', { kind: m.kind, tags: m.tags }), // для остальных личных материалов раздел не задан (нужно новое поле)
     title: m.title, grades: range(m.gradeMin, m.gradeMax), gradeMin: m.gradeMin, gradeMax: m.gradeMax,
     topic: m.topic, purpose: KIND[m.kind] || m.kind,
     source: m.source ? { title: m.source } : null,
@@ -96,7 +110,7 @@ function fromFragment(f) {
   const loc = [f.paragraphRef && `§ ${f.paragraphRef}`, f.exerciseRef && `упр. ${f.exerciseRef}`, f.pageStart && `с. ${f.pageEnd && f.pageEnd !== f.pageStart ? `${f.pageStart}–${f.pageEnd}` : f.pageStart}`].filter(Boolean).join(', ');
   return {
     key: `fragment:${f.id}`, type: 'fragment', id: f.id,
-    section: FRAGMENT_SECTION[f.kind] || '',
+    section: sectionByMeaning(FRAGMENT_SECTION[f.kind] || '', { kind: f.kind, role: f.role, tags: f.tags }),
     title: f.title, grades: range(f.gradeMin, f.gradeMax), gradeMin: f.gradeMin, gradeMax: f.gradeMax,
     topic: f.topic || '', purpose: PURPOSE[f.role] || f.role,
     source: f.source ? { title: f.source.title, authors: f.source.authors, edition: f.source.edition, year: f.source.publicationYear, location: loc } : null,
