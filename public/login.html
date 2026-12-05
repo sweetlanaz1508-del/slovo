@@ -14,7 +14,7 @@
   <div class="login-card">
     <div class="brand-mark big">С</div>
     <h1>Слово</h1>
-    <p class="small">Рабочая среда преподавателя. Введите код доступа, который задан на компьютере.</p>
+    <p class="small">Войдите по персональному логину преподавателя или используйте общий код доступа основного кабинета.</p>
     <form id="login-form" autocomplete="off">
       <div class="field">
         <label for="code">Код доступа</label>
@@ -25,9 +25,24 @@
       <button class="btn primary wide" type="submit" id="go">Войти</button>
       <p class="login-error hidden" id="err"></p>
     </form>
+    <hr />
+    <form id="teacher-login-form" autocomplete="on">
+      <div class="field">
+        <label for="teacher-login">Логин преподавателя</label>
+        <input class="input" id="teacher-login" name="username" type="text"
+               autocomplete="username" placeholder="логин" required />
+      </div>
+      <div class="field">
+        <label for="teacher-password">Пароль</label>
+        <input class="input" id="teacher-password" name="password" type="password"
+               autocomplete="current-password" placeholder="••••••••••" required />
+      </div>
+      <button class="btn primary wide" type="submit" id="teacher-go">Войти в кабинет</button>
+      <p class="login-error hidden" id="teacher-err"></p>
+    </form>
     <p class="small login-note">
-      Код задаётся на компьютере командой <code>node scripts/set-code.mjs</code>.
-      Забыли — задайте новый там же.
+      Персональный вход создаётся на компьютере командой <code>npm run teacher:create</code>.
+      Общий код доступа сохранён для совместимости с основным кабинетом.
     </p>
   </div>
   <script type="module">
@@ -54,6 +69,34 @@
         err.classList.remove('hidden');
         go.disabled = false;
         go.textContent = 'Войти';
+      }
+    });
+
+    const teacherForm = document.getElementById('teacher-login-form');
+    const teacherErr = document.getElementById('teacher-err');
+    const teacherGo = document.getElementById('teacher-go');
+    teacherForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      teacherErr.classList.add('hidden');
+      teacherGo.disabled = true;
+      teacherGo.textContent = 'Проверяю…';
+      try {
+        const res = await fetch('/api/teacher/login', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            login: document.getElementById('teacher-login').value,
+            password: document.getElementById('teacher-password').value,
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || 'Не удалось войти');
+        location.replace('/');
+      } catch (e) {
+        teacherErr.textContent = e.message;
+        teacherErr.classList.remove('hidden');
+        teacherGo.disabled = false;
+        teacherGo.textContent = 'Войти в кабинет';
       }
     });
   </script>
