@@ -56,8 +56,9 @@ async function askSecret(question) {
   });
 }
 
+let db;
 try {
-  openDb();
+  db = openDb();
   const login = (await ask('Логин (3–32 символа, a-z, 0-9, . _ -): ')).trim();
   let fullName = '';
   let subject = 'Русский язык и литература';
@@ -83,4 +84,5 @@ try {
   process.exitCode = 1;
 } finally {
   rl.close();
+  try { db?.close(); } catch { /* Не скрываем исходную ошибку команды. */ }
 }
