@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync } from 'node:fs';
+import { mkdtempSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -14,6 +14,26 @@ const st = createStudent({ fullName: 'Тест Тестович', grade: 3 });
 test('шаблон: 62 базовых и 5 дополнительных баллов', () => {
   const t = d.listTemplates()[0];
   assert.equal(t.max, 62); assert.equal(t.extraMax, 5);
+});
+
+test('компетенции и типы свидетельств диагностик связаны с реестром ID', () => {
+  const registry = JSON.parse(readFileSync(new URL('../content/diagnostics/competencies.json', import.meta.url), 'utf8'));
+  const ids = new Set(registry.competencies.map((item) => item.id));
+  assert.equal(ids.size, registry.competencies.length, 'ID компетенций должны быть уникальны');
+
+  for (const grade of [3, 4, 5, 6]) {
+    const template = JSON.parse(readFileSync(
+      new URL(`../content/diagnostics/ru-${grade}-primary.json`, import.meta.url),
+      'utf8',
+    ));
+    for (const slide of template.slides.filter((item) => !['intro', 'end'].includes(item.kind))) {
+      assert.ok(Array.isArray(slide.competencyRefs) && slide.competencyRefs.length > 0,
+        `${template.id}/${slide.id}: отсутствует competencyRefs`);
+      for (const id of slide.competencyRefs) assert.ok(ids.has(id), `${template.id}/${slide.id}: неизвестная компетенция ${id}`);
+      assert.equal(slide.competencyMappingStatus, 'candidate_needs_teacher_review');
+      assert.ok(Array.isArray(slide.evidenceTypes) && slide.evidenceTypes.length > 0);
+    }
+  }
 });
 
 test('комплект по умолчанию выбирается по классу ученика', () => {
