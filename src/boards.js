@@ -112,7 +112,7 @@ export function listBoards({ studentId, lessonId } = {}) {
     .prepare(
       `SELECT b.*, s.full_name AS student_name,
               (SELECT COUNT(*) FROM json_each(b.data, '$.pages') ) AS page_count
-       FROM boards b LEFT JOIN students s ON s.id = b.student_id
+       FROM boards b LEFT JOIN students s ON s.id = b.student_id AND s.teacher_id = b.teacher_id
        WHERE ${where.join(' AND ')} ORDER BY b.updated_at DESC`,
     )
     .all(...args)
@@ -128,6 +128,20 @@ export function getBoard(boardId) {
 
 export function createBoard(body = {}) {
   const db = getDb();
+  const tid = teacherId();
+  let studentId = body.studentId || null;
+  if (studentId) {
+    const student = db.prepare('SELECT id FROM students WHERE id = ? AND teacher_id = ?').get(studentId, tid);
+    if (!student) throw notFound('Ученик не найден');
+  }
+  if (body.lessonId) {
+    const lesson = db.prepare('SELECT id, student_id FROM lessons WHERE id = ? AND teacher_id = ?').get(body.lessonId, tid);
+    if (!lesson) throw notFound('Занятие не найдено');
+    if (studentId && lesson.student_id && lesson.student_id !== studentId) {
+      throw badRequest('Занятие относится к другому ученику');
+    }
+    if (!studentId) studentId = lesson.student_id || null;
+  }
   const title = String(body.title ?? '').trim() || 'Доска';
   const boardId = id('brd');
   const data = body.data ? normalizeBoard(body.data) : EMPTY;
@@ -136,8 +150,8 @@ export function createBoard(body = {}) {
      VALUES (?, ?, ?, ?, ?, ?, 0, 1, ?, ?)`,
   ).run(
     boardId,
-    teacherId(),
-    body.studentId || null,
+    tid,
+    studentId,
     body.lessonId || null,
     title,
     JSON.stringify(data),
@@ -163,8 +177,8 @@ export function saveBoard(boardId, { data, expectedRevision, title }) {
   if (Buffer.byteLength(serialized) > MAX_BYTES) {
     throw badRequest('Доска слишком большая — удалите лишние объекты');
   }
-  db.prepare('UPDATE boards SET data = ?, title = ?, revision = revision + 1, updated_at = ? WHERE id = ?')
-    .run(serialized, title !== undefined ? String(title).trim() || row.title : row.title, now(), boardId);
+  db.prepare('UPDATE boards SET data = ?, title = ?, revision = revision + 1, updated_at = ? WHERE id = ? AND teacher_id = ?')
+    .run(serialized, title !== undefined ? String(title).trim() || row.title : row.title, now(), boardId, teacherId());
   return { conflict: false, board: getBoard(boardId) };
 }
 
@@ -172,8 +186,8 @@ export function clearBoard(boardId) {
   const db = getDb();
   const row = db.prepare('SELECT * FROM boards WHERE id = ? AND teacher_id = ?').get(boardId, teacherId());
   if (!row) throw notFound('Доска не найдена');
-  db.prepare('UPDATE boards SET data = ?, revision = revision + 1, updated_at = ? WHERE id = ?')
-    .run(JSON.stringify(EMPTY), now(), boardId);
+  db.prepare('UPDATE boards SET data = ?, revision = revision + 1, updated_at = ? WHERE id = ? AND teacher_id = ?')
+    .run(JSON.stringify(EMPTY), now(), boardId, teacherId());
   return getBoard(boardId);
 }
 
@@ -200,11 +214,12 @@ export function studentBoards(studentId) {
   return db
     .prepare(
       `SELECT b.*, l.topic AS lesson_topic, l.starts_at AS lesson_starts_at
-       FROM boards b LEFT JOIN lessons l ON l.id = b.lesson_id
+       FROM boards b LEFT JOIN lessons l ON l.id = b.lesson_id AND l.teacher_id = b.teacher_id
        WHERE b.student_id = ? AND b.published = 1
+         AND b.teacher_id = (SELECT teacher_id FROM students WHERE id = ?)
        ORDER BY b.updated_at DESC`,
     )
-    .all(studentId)
+    .all(studentId, studentId)
     .map((row) => ({
       ...mapBoard(row, false),
       lessonTopic: row.lesson_topic,
@@ -215,15 +230,15 @@ export function studentBoards(studentId) {
 export function studentBoard(studentId, boardId) {
   const db = getDb();
   const row = db
-    .prepare('SELECT * FROM boards WHERE id = ? AND student_id = ? AND published = 1')
-    .get(boardId, studentId);
+    .prepare('SELECT * FROM boards WHERE id = ? AND student_id = ? AND published = 1 AND teacher_id = (SELECT teacher_id FROM students WHERE id = ?)')
+    .get(boardId, studentId, studentId);
   if (!row) throw notFound('Доска не найдена');
   return mapBoard(row);
 }
 
 export function studentSaveBoard(studentId, boardId, { data, expectedRevision }) {
   const db = getDb();
-  const row = db.prepare('SELECT * FROM boards WHERE id = ? AND student_id = ? AND published = 1').get(boardId, studentId);
+  const row = db.prepare('SELECT * FROM boards WHERE id = ? AND student_id = ? AND published = 1 AND teacher_id = (SELECT teacher_id FROM students WHERE id = ?)').get(boardId, studentId, studentId);
   if (!row) throw notFound('Доска не найдена');
   if (expectedRevision !== undefined && Number(expectedRevision) !== row.revision) {
     return { conflict: true, board: mapBoard(row) };
@@ -231,7 +246,10 @@ export function studentSaveBoard(studentId, boardId, { data, expectedRevision })
   const next = normalizeBoard(data);
   const serialized = JSON.stringify(next);
   if (Buffer.byteLength(serialized) > MAX_BYTES) throw badRequest('Доска слишком большая');
-  db.prepare('UPDATE boards SET data = ?, revision = revision + 1, updated_at = ? WHERE id = ?')
-    .run(serialized, now(), boardId);
-  return { conflict: false, board: mapBoard(db.prepare('SELECT * FROM boards WHERE id = ?').get(boardId)) };
+  db.prepare('UPDATE boards SET data = ?, revision = revision + 1, updated_at = ? WHERE id = ? AND student_id = ? AND teacher_id = (SELECT teacher_id FROM students WHERE id = ?)')
+    .run(serialized, now(), boardId, studentId, studentId);
+  return {
+    conflict: false,
+    board: mapBoard(db.prepare('SELECT * FROM boards WHERE id = ? AND student_id = ? AND teacher_id = (SELECT teacher_id FROM students WHERE id = ?)').get(boardId, studentId, studentId)),
+  };
 }
