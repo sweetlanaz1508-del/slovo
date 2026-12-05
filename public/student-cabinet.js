@@ -95,6 +95,8 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
 
   /* ---------- Оформление ---------- */
   const WALLS = { space: 'Космос', sea: 'Море', mountains: 'Горы', city: 'Город вечером', aurora: 'Северное сияние', garden: 'Сад', candy: 'Конфетти', books: 'Книжный мир', dawn: 'Рассвет', forest: 'Лес', night: 'Ночь', waves: 'Волны', dots: 'Точки', paper: 'Бумага', grid: 'Клетка', plain: 'Без рисунка' };
+  const ACCENTS = { lilac: ['Фиалка', 'linear-gradient(135deg,#9660ff,#6070ff)'], peach: ['Персик', 'linear-gradient(135deg,#ffa06e,#ff6ea0)'], mint: ['Мята', 'linear-gradient(135deg,#78e8b8,#60aaff)'], azure: ['Лазурь', 'linear-gradient(135deg,#18e0d0,#7c5cff)'] };
+  const accent = () => { try { return localStorage.getItem('slovo-accent') || 'lilac'; } catch { return 'lilac'; } };
   const THEMES = { auto: 'Как на устройстве', light: 'Светлая', dark: 'Тёмная' };
 
   function applyPrefs(prefs) {
@@ -102,6 +104,8 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
     const dark = prefs.theme === 'dark' || (prefs.theme === 'auto' && window.matchMedia?.('(prefers-color-scheme: dark)').matches);
     root.setAttribute('data-scheme', dark ? 'dark' : 'light');
     root.setAttribute('data-wall', prefs.wallpaper || 'plain');
+    root.setAttribute('data-accent', accent());
+    root.setAttribute('data-tone', prefs.theme === 'light' ? 'light' : 'dark');
     if (prefs.wallpaper === 'custom' && prefs.image) root.style.setProperty('--wall-img', `url(${prefs.image})`); else root.style.removeProperty('--wall-img');
   }
   async function loadPrefs() {
@@ -115,6 +119,8 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
         <p class="small" style="margin:0 0 12px">Выбери, как выглядит твой кабинет. Выбор сохраняется в твоём аккаунте и будет на любом устройстве.</p>
         <div class="ai-label">Тема</div>
         <div class="topic-chips" role="radiogroup" aria-label="Тема оформления">${Object.entries(THEMES).map(([k, t]) => `<button type="button" role="radio" aria-checked="${p.theme === k}" class="topic-chip ${p.theme === k ? 'on' : ''}" data-theme-pick="${k}">${t}</button>`).join('')}</div>
+        <div class="ai-label" style="margin-top:14px">Цвет</div>
+        <div class="topic-chips acc-chips" role="radiogroup" aria-label="Цвет интерфейса">${Object.entries(ACCENTS).map(([k, [t, c]]) => `<button type="button" role="radio" aria-checked="${accent() === k}" class="topic-chip ${accent() === k ? 'on' : ''}" data-acc="${k}"><i style="background:${c}"></i>${t}</button>`).join('')}</div>
         <div class="ai-label" style="margin-top:14px">Обои</div>
         <div class="own-pic mt"><label class="btn sm" for="own-pic">${p.image ? 'Заменить свою картинку' : 'Загрузить свою картинку'}</label><input id="own-pic" type="file" accept="image/png,image/jpeg,image/webp" hidden>
           ${p.image ? `<img class="own-prev" src="${p.image}" alt="Ваша картинка"><button type="button" class="btn sm ${p.wallpaper === 'custom' ? 'primary' : ''}" id="own-use">${p.wallpaper === 'custom' ? 'Картинка включена' : 'Поставить на фон'}</button><button type="button" class="btn sm" id="own-del">Убрать</button>` : '<span class="small">Фото или рисунок станут фоном кабинета. Видите его только вы.</span>'}</div>
@@ -123,6 +129,7 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
     const save = async (patch) => {
       try { state.prefs = await api('/api/student/prefs', { method: 'PUT', body: patch }); applyPrefs(state.prefs); paintLook(body); } catch (e) { alert(e.message); }
     };
+    body.querySelectorAll('[data-acc]').forEach((b) => { b.onclick = () => { try { localStorage.setItem('slovo-accent', b.dataset.acc); } catch { /* ok */ } document.documentElement.setAttribute('data-accent', b.dataset.acc); paintLook(body); }; });
     body.querySelectorAll('[data-theme-pick]').forEach((b) => { b.onclick = () => save({ theme: b.dataset.themePick }); });
     body.querySelector('#own-pic')?.addEventListener('change', (e) => {
       const file = e.target.files[0]; if (!file) return;
