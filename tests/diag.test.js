@@ -36,6 +36,35 @@ test('компетенции и типы свидетельств диагнос
   }
 });
 
+
+test('связи диагностик с темами учебного плана валидны и пробелы явно объяснены', () => {
+  const crosswalk = JSON.parse(readFileSync(new URL('../content/diagnostics/curriculum-crosswalk.json', import.meta.url), 'utf8'));
+  assert.equal(crosswalk.programmeId, 'ru-rf');
+  for (const grade of [3, 4, 5, 6]) {
+    const curriculum = JSON.parse(readFileSync(
+      new URL(`../content/curriculum/grade-${String(grade).padStart(2, '0')}.json`, import.meta.url), 'utf8',
+    ));
+    const template = JSON.parse(readFileSync(
+      new URL(`../content/diagnostics/ru-${grade}-primary.json`, import.meta.url), 'utf8',
+    ));
+    const gradeMap = crosswalk.grades[String(grade)];
+    assert.equal(gradeMap.templateId, template.id);
+    const slideIds = new Set(template.slides.filter((slide) => !['intro', 'end'].includes(slide.kind)).map((slide) => slide.id));
+    for (const slideId of slideIds) {
+      assert.ok(Object.hasOwn(gradeMap.links, slideId), `grade ${grade}: отсутствует запись для ${slideId}`);
+      const links = gradeMap.links[slideId];
+      if (links.length === 0) {
+        assert.ok(gradeMap.unmapped?.[slideId], `grade ${grade}/${slideId}: пустая связь без объяснения`);
+      }
+      for (const link of links) {
+        assert.ok(curriculum.topics.some((topic) => topic.n === link.topic),
+          `grade ${grade}/${slideId}: неизвестная тема ${link.topic}`);
+        assert.ok(['direct', 'partial'].includes(link.relation));
+        assert.ok(typeof link.why === 'string' && link.why.length > 10);
+      }
+    }
+  }
+});
 test('комплект по умолчанию выбирается по классу ученика', () => {
   const g4 = createStudent({ fullName: 'Автовыбор четвёртого', grade: 4 });
   const session = d.createSession(g4.id, {});
