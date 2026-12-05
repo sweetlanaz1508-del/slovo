@@ -623,6 +623,28 @@ function migrate(conn) {
         updated_at TEXT NOT NULL
       );
     `)],
+    ['0017_teacher_accounts', () => conn.exec(`
+      CREATE TABLE IF NOT EXISTS teacher_accounts (
+        id TEXT PRIMARY KEY,
+        teacher_id TEXT NOT NULL UNIQUE REFERENCES teachers(id) ON DELETE CASCADE,
+        login TEXT NOT NULL UNIQUE COLLATE NOCASE,
+        pass_hash TEXT NOT NULL,
+        salt TEXT NOT NULL,
+        status TEXT NOT NULL DEFAULT 'active',
+        created_at TEXT NOT NULL,
+        last_login_at TEXT
+      );
+      CREATE INDEX IF NOT EXISTS idx_teacher_accounts_login ON teacher_accounts(login);
+      CREATE TABLE IF NOT EXISTS teacher_sessions (
+        id TEXT PRIMARY KEY,
+        teacher_id TEXT NOT NULL REFERENCES teachers(id) ON DELETE CASCADE,
+        token_hash TEXT NOT NULL UNIQUE,
+        expires_at TEXT NOT NULL,
+        created_at TEXT NOT NULL,
+        revoked_at TEXT
+      );
+      CREATE INDEX IF NOT EXISTS idx_teacher_sessions_owner ON teacher_sessions(teacher_id, expires_at);
+    `)],
   ];
 
   for (const [id, run] of migrations) {
