@@ -506,8 +506,8 @@ export function getNote(lessonId) {
 
 function nextLessonOf(db, studentId, afterIso) {
   return db
-    .prepare("SELECT * FROM lessons WHERE student_id = ? AND status = 'planned' AND starts_at > ? ORDER BY starts_at LIMIT 1")
-    .get(studentId, afterIso);
+    .prepare("SELECT * FROM lessons WHERE student_id = ? AND teacher_id = ? AND status = 'planned' AND starts_at > ? ORDER BY starts_at LIMIT 1")
+    .get(studentId, teacherId(), afterIso);
 }
 
 /**
@@ -540,10 +540,10 @@ export function closeLesson(lessonId, body = {}) {
 
   // заметки — единственный источник «памяти» для сводки перед следующим уроком
   if (learned || shaky || nextFocus || homework) {
-    const old = db.prepare('SELECT id FROM lesson_notes WHERE lesson_id = ?').get(lessonId);
+    const old = db.prepare('SELECT id FROM lesson_notes WHERE lesson_id = ? AND teacher_id = ?').get(lessonId, teacherId());
     if (old) {
-      db.prepare('UPDATE lesson_notes SET learned = ?, shaky = ?, next_focus = ?, homework = ?, updated_at = ? WHERE id = ?')
-        .run(learned, shaky, nextFocus, homework, now(), old.id);
+      db.prepare('UPDATE lesson_notes SET learned = ?, shaky = ?, next_focus = ?, homework = ?, updated_at = ? WHERE id = ? AND teacher_id = ?')
+        .run(learned, shaky, nextFocus, homework, now(), old.id, teacherId());
     } else {
       db.prepare('INSERT INTO lesson_notes (id, teacher_id, lesson_id, student_id, learned, shaky, next_focus, homework, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
         .run(id('nte'), teacherId(), lessonId, sid, learned, shaky, nextFocus, homework, now(), now());
@@ -648,7 +648,7 @@ export function prepBrief(studentId, lessonId = null) {
   const s = student(studentId);
   const lesson = lessonId
     ? getLesson(lessonId)
-    : (() => { const r = db.prepare("SELECT id FROM lessons WHERE student_id = ? AND status = 'planned' AND starts_at > ? ORDER BY starts_at LIMIT 1").get(studentId, new Date(Date.now() - 3600e3).toISOString()); return r ? getLesson(r.id) : null; })();
+    : (() => { const r = db.prepare("SELECT id FROM lessons WHERE student_id = ? AND teacher_id = ? AND status = 'planned' AND starts_at > ? ORDER BY starts_at LIMIT 1").get(studentId, teacherId(), new Date(Date.now() - 3600e3).toISOString()); return r ? getLesson(r.id) : null; })();
   const before = lesson ? lesson.startsAt : now();
   const notes = db
     .prepare(
