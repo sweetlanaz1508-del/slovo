@@ -15,6 +15,8 @@ const work = await import('../src/work.js');
 const schedule = await import('../src/schedule.js');
 const boards = await import('../src/boards.js');
 const reviewNotes = await import('../src/reviewNotes.js');
+const library = await import('../src/library.js');
+const base = await import('../src/base.js');
 let db;
 
 after(() => {
@@ -48,6 +50,7 @@ test('диагностика, маршруты и занятия не раскр
     topic: 'Свое занятие',
   });
   const ownMaterial = repo.createMaterial({ title: 'Свой материал', kind: 'exercise', gradeMin: 8, gradeMax: 8 });
+  const ownTopic = library.createTopic({ name: 'Своя тема', gradeMin: 8, gradeMax: 8 });
   const anotherOwnStudent = repo.createStudent({ fullName: 'Второй свой ученик', grade: 8 });
   const anotherOwnLesson = repo.createLesson({
     studentId: anotherOwnStudent.id,
@@ -62,6 +65,8 @@ test('диагностика, маршруты и занятия не раскр
   const foreignStepId = 'stp_foreign_owner_test';
   const foreignLessonId = 'les_foreign_owner_test';
   const foreignMaterialId = 'mat_foreign_owner_test';
+  const foreignTopicId = 'tpc_foreign_owner_test';
+  const foreignSkillId = 'skl_foreign_owner_test';
   const foreignReminderId = 'rem_foreign_link_test';
   const foreignAbsenceId = 'abs_foreign_link_test';
   const timestamp = new Date().toISOString();
@@ -93,6 +98,18 @@ test('диагностика, маршруты и занятия не раскр
     `INSERT INTO materials (id, teacher_id, title, created_at, updated_at)
      VALUES (?, ?, ?, ?, ?)`,
   ).run(foreignMaterialId, foreignTeacherId, 'Чужой материал', timestamp, timestamp);
+  db.prepare(
+    `INSERT INTO topics (id, teacher_id, name, area, grade_min, grade_max, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?)`,
+  ).run(foreignTopicId, foreignTeacherId, 'Чужая тема', '', 7, 7, timestamp);
+  db.prepare(
+    `INSERT INTO skills (id, teacher_id, name, area, created_at)
+     VALUES (?, ?, ?, ?, ?)`,
+  ).run(foreignSkillId, foreignTeacherId, 'Чужой навык', '', timestamp);
+  db.prepare(
+    `INSERT INTO topic_skills (id, teacher_id, topic_id, skill_id, weight, created_at)
+     VALUES (?, ?, ?, ?, ?, ?)`,
+  ).run('tsk_cross_owner_link', ownTeacher.id, ownTopic.id, foreignSkillId, 1, timestamp);
   // Повреждённые/унаследованные связи проверяют, что JOIN не раскрывает чужие имена и темы.
   db.prepare(
     `INSERT INTO reminders (id, teacher_id, lesson_id, due_at, text, kind, created_at)
@@ -114,6 +131,16 @@ test('диагностика, маршруты и занятия не раскр
   assert.equal(repo.listRoutes(ownStudent.id).length, 1);
   assert.equal(repo.addStep(ownRoute.id, { title: 'Ещё свой шаг' }).steps.length, 2);
   assert.equal(repo.updateStep(ownStep.id, { status: 'done' }).progress, 50);
+  assert.deepEqual(base.baseItem('topic', ownTopic.id).skills, [], 'тема не подтягивает навык другого владельца');
+  assertNotFound(
+    () => library.createTopic({ name: 'Тема с чужим родителем', gradeMin: 8, gradeMax: 8, parentId: foreignTopicId }),
+    'нельзя привязать тему к родителю другого преподавателя',
+  );
+  assertNotFound(
+    () => library.updateTopic(ownTopic.id, { parentId: foreignTopicId }),
+    'нельзя перепривязать тему к чужому родителю',
+  );
+  assert.equal(library.updateTopic(ownTopic.id, { name: 'Своя обновлённая тема' }).ok, true);
 
   const ownAssignment = assignments.createAssignment(ownTeacher.id, {
     studentId: ownStudent.id,
