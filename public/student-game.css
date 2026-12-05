@@ -250,3 +250,12 @@ html[data-wall="dawn"] .btn.primary,html[data-wall="dawn"] .w .btn.primary{backg
 html[data-wall="dawn"] .w input,html[data-wall="dawn"] .w textarea,html[data-wall="dawn"] .w select{background:var(--sub-bg);color:var(--t);border:1px solid var(--line)}
 html[data-wall="dawn"] .small{color:var(--mut)}
 html[data-wall="dawn"] .isle h2::before{border:0;position:static;inset:auto;height:8px;width:8px;flex:none;clip-path:none;filter:none;border-radius:2px;opacity:1;margin:0}
+
+/* Нижняя панель: светлая «таблетка» с максимальным контрастом — её невозможно потерять */
+html[data-wall="dawn"][data-tone="dark"]{--dock-bg:#f6f0ff}
+html[data-wall="dawn"] .w-dock{box-shadow:0 0 0 7px rgba(var(--c1),.28),0 0 40px rgba(var(--c1),.55),0 20px 50px rgba(0,0,0,.45);padding:11px}
+html[data-wall="dawn"] .w-dk{color:#2b1f5c;opacity:1}
+html[data-wall="dawn"] .w-dk .w-ic{color:rgb(var(--c2))}
+html[data-wall="dawn"] .w-dk:hover{background:rgba(var(--c1),.16)}
+html[data-wall="dawn"] .w-dk.active{color:#fff;box-shadow:0 8px 22px rgba(var(--c1),.65)}
+html[data-wall="dawn"] .w-dk.active .w-ic{color:#fff}
