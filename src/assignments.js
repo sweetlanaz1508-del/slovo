@@ -157,7 +157,13 @@ function saveFiles(studentId, submissionId, files) {
 
 /** Файл вложения для отдачи; доступ проверяет вызывающий (преподаватель — по владению заданием, ученик — по своему id). */
 export function getSubmissionFile(fileId, { studentId, teacherId } = {}) {
-  const r = getDb().prepare(`SELECT f.*, a.teacher_id AS tid FROM submission_files f JOIN submissions s ON s.id = f.submission_id JOIN assignments a ON a.id = s.assignment_id WHERE f.id = ?`).get(fileId);
+  const r = getDb().prepare(
+    `SELECT f.*, a.teacher_id AS tid
+     FROM submission_files f
+     JOIN submissions s ON s.id = f.submission_id
+     JOIN assignments a ON a.id = s.assignment_id AND a.student_id = s.student_id
+     WHERE f.id = ?`,
+  ).get(fileId);
   if (!r) throw notFound('Файл не найден');
   if (studentId && r.student_id !== studentId) throw notFound('Файл не найден');
   if (teacherId && r.tid !== teacherId) throw notFound('Файл не найден');
@@ -358,8 +364,8 @@ export function listSubmissionsToCheck(teacherId) {
       `SELECT sub.*, s.full_name AS student_name, a.title AS assignment_title, a.max_score
        FROM submissions sub
        JOIN assignments a ON a.id = sub.assignment_id
-       JOIN students s ON s.id = sub.student_id
-       WHERE a.teacher_id = ? AND sub.status = 'submitted'
+       JOIN students s ON s.id = sub.student_id AND s.teacher_id = a.teacher_id
+       WHERE a.teacher_id = ? AND a.student_id = sub.student_id AND sub.status = 'submitted'
        ORDER BY sub.submitted_at`,
     )
     .all(teacherId);
@@ -392,7 +398,9 @@ export function reviewSubmission(teacherId, submissionId, { score, comment, retu
   const row = db
     .prepare(
       `SELECT sub.*, a.teacher_id, a.max_score FROM submissions sub
-       JOIN assignments a ON a.id = sub.assignment_id WHERE sub.id = ?`,
+       JOIN assignments a ON a.id = sub.assignment_id AND a.student_id = sub.student_id
+       JOIN students s ON s.id = sub.student_id AND s.teacher_id = a.teacher_id
+       WHERE sub.id = ?`,
     )
     .get(submissionId);
   if (!row || row.teacher_id !== teacherId) throw notFound('Работа не найдена');
