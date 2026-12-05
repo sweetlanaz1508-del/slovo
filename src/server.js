@@ -502,7 +502,7 @@ const server = createServer(async (req, res) => {
       }
 
       const query = Object.fromEntries(url.searchParams.entries());
-      const body = await readBody(req, pathname === '/api/restore' ? 64 * 1024 * 1024 : /^\\/api\\/student\\/assignments\\/[^/]+\\/submit$/.test(pathname) ? 28 * 1024 * 1024 : 2 * 1024 * 1024);
+      const body = await readBody(req, pathname === '/api/restore' ? 64 * 1024 * 1024 : new RegExp('^/api/student/assignments/[^/]+/submit$').test(pathname) ? 28 * 1024 * 1024 : 2 * 1024 * 1024);
       const handler = () => matched.handler(req, { params: matched.params, query, body, res });
       const result = scopedTeacherId
         ? await runWithTeacherId(scopedTeacherId, handler)
