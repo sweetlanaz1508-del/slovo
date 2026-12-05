@@ -191,7 +191,7 @@ test('скан страницы: только где разрешено, уче�
 
 test('5 класс: 150 баллов, автопроверка, диктант и ключи не уходят ученику', () => {
   const t = d.listTemplates().find((x) => x.id === 'ru-5-primary');
-  assert.equal(t.max, 150);
+  assert.equal(t.max, 131); assert.equal(t.extraMax, 19);
   const g5 = createStudent({ fullName: 'Пятиклассник', grade: 5 });
   const s = d.createSession(g5.id, { template: 'ru-5-primary' });
   d.studentSync(s.token, { answers: {
@@ -257,4 +257,89 @@ test('множественный выбор не засчитывает дубл
   assert.equal(scorePart(exact, ['a', 'a']), 0);
   assert.equal(scorePart(exact, ['a', 'a', 'b']), 0);
   assert.equal(scorePart(exact, ['a']), 0);
+});
+
+test('профиль навыка требует двух независимых диагностических блоков', () => {
+  const slide = (id, extra = false) => ({
+    id, skill: 'Грамматика', extra,
+    parts: [{ id: 'p', type: 'single', max: 1, key: 'yes' }],
+  });
+  const single = d.summarize({ slides: [slide('a')] }, {
+    answers: { 'a.p': 'yes' },
+  });
+  assert.equal(single.bySkill[0].touchedSlides, 1);
+  assert.equal(single.bySkill[0].evidenceCount, 1);
+  assert.equal(single.bySkill[0].level, 'check');
+
+  const repeated = d.summarize({ slides: [slide('a'), slide('b'), slide('c', true)] }, {
+    answers: { 'a.p': 'yes', 'b.p': 'yes', 'c.p': 'no' },
+  });
+  assert.equal(repeated.max, 2);
+  assert.equal(repeated.earned, 2);
+  assert.equal(repeated.extraMax, 1);
+  assert.equal(repeated.extraEarned, 0);
+  assert.equal(repeated.bySkill[0].touchedSlides, 2);
+  assert.equal(repeated.bySkill[0].level, 'stable');
+});
+
+test('частичный балл за порядок рассчитывается пропорционально длине ряда', () => {
+  const part = { type: 'order', max: 2, key: ['a', 'b', 'c', 'd', 'e'] };
+  assert.equal(scorePart(part, ['a', 'b', 'c', 'x', 'y']), 1);
+  assert.equal(scorePart(part, ['a', 'b', 'c', 'd', 'e']), 2);
+  assert.equal(scorePart(part, ['a', 'x', 'y', 'z', 'q']), 0);
+});
+
+test('ученик видит заданные ему вопросы, но не критерии и ожидаемые ответы', () => {
+  const s = d.createSession(st.id, { template: 'ru-3-primary' });
+  const view = d.studentView(s.token);
+  const slide = view.slides.find((item) => item.id === 's3');
+  assert.deepEqual(slide.oral.map((item) => item.q), [
+    'Почему охотник влез на дерево?',
+    'Как медведица купала медвежат?',
+    'Как чувствовали себя медвежата после купания?',
+  ]);
+  const publicSlide = JSON.stringify(slide);
+  assert.ok(!publicSlide.includes('Услышал громкий треск сучьев'));
+  assert.ok(!publicSlide.includes('competencyRefs'));
+  assert.ok(!publicSlide.includes('teacher_rubric'));
+});
+
+test('шаблоны 3–6 классов имеют уникальные ID и корректные ключи выбора', () => {
+  for (const grade of [3, 4, 5, 6]) {
+    const template = JSON.parse(readFileSync(
+      new URL(`../content/diagnostics/ru-${grade}-primary.json`, import.meta.url), 'utf8',
+    ));
+    const slideIds = template.slides.map((slide) => slide.id);
+    assert.equal(new Set(slideIds).size, slideIds.length, `grade ${grade}: повторяется ID слайда`);
+
+    for (const slide of template.slides) {
+      const partIds = (slide.parts ?? []).map((part) => part.id);
+      assert.equal(new Set(partIds).size, partIds.length, `grade ${grade}/${slide.id}: повторяется ID задания`);
+      for (const part of slide.parts ?? []) {
+        assert.ok(Number.isInteger(part.max) && part.max >= 0, `grade ${grade}/${slide.id}/${part.id}: неверный максимум`);
+        if (['single', 'multi'].includes(part.type) && part.options) {
+          const ids = new Set(part.options.map((option) => typeof option === 'string' ? option : option.id));
+          const keys = part.type === 'single' ? [part.key] : part.key;
+          assert.ok(Array.isArray(keys) && keys.every((key) => ids.has(key)),
+            `grade ${grade}/${slide.id}/${part.id}: ключ отсутствует среди вариантов`);
+        }
+        if (part.type === 'select') {
+          for (const row of part.rows ?? []) {
+            const ids = new Set((row.options ?? []).map((option) => typeof option === 'string' ? option : option.id));
+            assert.ok(ids.has(row.key), `grade ${grade}/${slide.id}/${part.id}/${row.id}: ключ отсутствует среди вариантов`);
+          }
+        }
+        if (part.type === 'text') {
+          assert.ok((part.rows ?? []).length > 0);
+          assert.ok(part.rows.every((row) => Array.isArray(row.key) && row.key.length > 0),
+            `grade ${grade}/${slide.id}/${part.id}: у текстового поля нет допустимого ответа`);
+        }
+      }
+      for (const oral of slide.oral ?? []) {
+        assert.ok(typeof oral.q === 'string' && oral.q.length > 0, `grade ${grade}/${slide.id}: пустой критерий`);
+        assert.ok(Number.isInteger(oral.max) && oral.max > 0,
+          `grade ${grade}/${slide.id}/${oral.id}: нулевой критерий нужно хранить как заметку, не как балл`);
+      }
+    }
+  }
 });
