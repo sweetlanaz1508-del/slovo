@@ -137,7 +137,7 @@ test('чужие ключи и неверный токен отклоняютс�
   assert.throws(() => d.studentView('x'.repeat(20)));
 });
 
-test('устные баллы, статус «И», завершение строит запись и маршрут', () => {
+test('устные баллы, статус «И», завершение и отдельное подтверждение маршрута', () => {
   const s = d.createSession(st.id, {});
   d.teacherUpdate(s.id, { eval: { s3: { oral: { q1: 2, q2: 1, q3: 0 }, status: 'С' }, s16: { status: 'И' }, s5: { errors: ['невнимательность', 'выдумка'] } } });
   const g = d.teacherGet(s.id);
@@ -145,9 +145,13 @@ test('устные баллы, статус «И», завершение стр�
   assert.deepEqual(g.state.eval.s5.errors, ['невнимательность']);
   const f = d.finishSession(s.id, {});
   assert.equal(f.session.status, 'finished');
-  assert.ok(f.session.diagnosticId && f.session.routeId);
+  assert.ok(f.session.diagnosticId);
+  assert.equal(f.session.routeId, null, 'маршрут не создаётся при завершении диагностики');
   assert.throws(() => d.teacherUpdate(s.id, { follow: true }));
   assert.ok(d.protocolCsv(s.id).includes('ИТОГО'));
+  const approved = d.createRouteFromDiagnostic(s.id);
+  assert.ok(approved.session.routeId, 'маршрут создаётся после отдельного подтверждающего действия');
+  assert.equal(d.createRouteFromDiagnostic(s.id).session.routeId, approved.session.routeId, 'повторный запрос не создаёт дубликат маршрута');
   const n = getDb().prepare('SELECT COUNT(*) c FROM diagnostics WHERE student_id = ?').get(st.id).c;
   assert.equal(n, 1);
 });
@@ -342,4 +346,12 @@ test('шаблоны 3–6 классов имеют уникальные ID и 
       }
     }
   }
+});
+
+
+test('предварительный маршрут нельзя создать до завершения диагностики', () => {
+  const student = createStudent({ fullName: 'Маршрут до финиша', grade: 3 });
+  const session = d.createSession(student.id, { template: 'ru-3-primary' });
+  assert.throws(() => d.createRouteFromDiagnostic(session.id), /Сначала завершите диагностику/);
+  assert.equal(d.teacherGet(session.id).session.routeId, null);
 });
