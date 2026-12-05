@@ -204,3 +204,49 @@ html[data-wall="dawn"] .w-dk.active .w-ic svg{filter:drop-shadow(0 0 6px rgba(25
   html[data-wall="dawn"] .w-dk .w-ic svg{width:26px;height:26px}
 }
 @media (min-width:701px){html[data-wall="dawn"] .w-dk{white-space:nowrap;min-width:96px}}
+
+/* Занятия (расписание) */
+html[data-wall="dawn"] .ss-seg{background:var(--sub-bg);border:1px solid var(--sub-br)}
+html[data-wall="dawn"] .ss-seg button{color:var(--mut)}
+html[data-wall="dawn"] .ss-seg [aria-selected="true"]{background:linear-gradient(135deg,rgb(var(--c1)),rgb(var(--c2)));color:#fff;box-shadow:0 6px 16px rgba(var(--c1),.45)}
+html[data-wall="dawn"] .ss-nav{background:var(--sub-bg);border:1px solid var(--sub-br);color:var(--t)}
+html[data-wall="dawn"] .ss-bar h2{font-family:var(--f-head);color:var(--t)}
+html[data-wall="dawn"] .ss-day,html[data-wall="dawn"] .ss-cell,html[data-wall="dawn"] .ss-detail,html[data-wall="dawn"] .ss-row,html[data-wall="dawn"] .ss-l{background:linear-gradient(180deg,var(--panel-a),var(--panel-b));border:1px solid var(--line);color:var(--t);box-shadow:var(--shadow);backdrop-filter:blur(12px)}
+html[data-wall="dawn"] .ss-day.empty,html[data-wall="dawn"] .ss-cell.other{background:var(--sub-bg);box-shadow:none;opacity:.7}
+html[data-wall="dawn"] .ss-day.today,html[data-wall="dawn"] .ss-cell.today{border:2px solid rgb(var(--c1));box-shadow:0 0 0 4px rgba(var(--c1),.18),0 10px 28px rgba(var(--c1),.3)}
+html[data-wall="dawn"] .ss-wd,html[data-wall="dawn"] .ss-day h3,html[data-wall="dawn"] .ss-n{color:var(--t)}
+html[data-wall="dawn"] .ss-wd span{color:var(--mut)}
+html[data-wall="dawn"] .ss-what,html[data-wall="dawn"] .ss-when{color:var(--t)}
+html[data-wall="dawn"] .ss-ok,html[data-wall="dawn"] .ss-l.done{color:var(--ok)}
+html[data-wall="dawn"] .ss-day .ss-l,html[data-wall="dawn"] .ss-cell .ss-l{background:rgba(var(--c1),.14);border:1px solid rgba(var(--c1),.45);box-shadow:none}
+html[data-wall="dawn"] .ss-dot{background:rgb(var(--c1));box-shadow:0 0 8px rgba(var(--c1),.8)}
+
+/* Мои темы: дорога из шестигранников */
+html[data-wall="dawn"] .w-chip{background:var(--sub-bg);border:1px solid var(--sub-br);color:var(--t);box-shadow:none;backdrop-filter:blur(10px)}
+html[data-wall="dawn"] .w-chip b{font-family:var(--f-mono);color:var(--ct)}
+html[data-wall="dawn"] .w-chip.on{background:linear-gradient(135deg,rgb(var(--c1)),rgb(var(--c2)));color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(var(--c1),.45)}
+html[data-wall="dawn"] .w-chip.on b{color:#fff}
+html[data-wall="dawn"] .isle{position:relative;background:linear-gradient(180deg,var(--panel-a),var(--panel-b));border:1px solid var(--line);box-shadow:var(--shadow);backdrop-filter:blur(14px);overflow:visible}
+html[data-wall="dawn"] .isle::before{content:"";position:absolute;top:-1px;left:-1px;width:16px;height:16px;border:2px solid rgb(var(--c1));border-right:0;border-bottom:0;border-top-left-radius:22px;filter:drop-shadow(0 0 5px rgba(var(--c1),.55));background:none;opacity:1}
+html[data-wall="dawn"] .isle::after{display:none}
+html[data-wall="dawn"] .isle h2{font-family:var(--f-head);font-size:15px;color:var(--t);display:flex;align-items:center;gap:10px}
+html[data-wall="dawn"] .isle h2::before{content:"";width:8px;height:8px;border-radius:2px;background:rgb(var(--c1));transform:rotate(45deg);box-shadow:0 0 10px rgba(var(--c1),.7)}
+html[data-wall="dawn"] .stop{color:var(--t);background:none;box-shadow:none;border:0}
+html[data-wall="dawn"] .stop small,html[data-wall="dawn"] .stop .stop-st{color:var(--mut)}
+html[data-wall="dawn"] .stop-dot{width:62px;height:68px;border-radius:0;border:0;box-shadow:none;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:grid;place-items:center;color:#fff;font-size:24px;transition:transform .15s}
+html[data-wall="dawn"] .stop:hover .stop-dot{transform:scale(1.1)}
+html[data-wall="dawn"] .stop.st-done .stop-dot{background:linear-gradient(160deg,#3fe0a8,#2fb4d8)}
+html[data-wall="dawn"] .stop.st-learning .stop-dot{background:linear-gradient(160deg,rgb(var(--c3)),rgb(var(--c1)) 50%,rgb(var(--c2)));width:72px;height:80px}
+html[data-wall="dawn"] .stop.st-learning{filter:drop-shadow(0 6px 16px rgba(var(--c1),.6))}
+html[data-wall="dawn"] .stop.st-review .stop-dot{background:linear-gradient(160deg,#ffd27a,#ff8a50)}
+html[data-wall="dawn"] .stop.st-todo .stop-dot{background:var(--hx-lb);color:var(--hx-lc)}
+html[data-wall="dawn"] .stop.st-todo{opacity:.85}
+
+/* Домашняя работа и общие карточки внутренних страниц */
+html[data-wall="dawn"] .asg,html[data-wall="dawn"] .card,html[data-wall="dawn"] .task,html[data-wall="dawn"] .w-back{color:var(--t)}
+html[data-wall="dawn"] .w-back{background:var(--sub-bg);border:1px solid var(--sub-br);border-radius:12px;padding:8px 14px;cursor:pointer;font:600 14px var(--f-body)}
+html[data-wall="dawn"] .btn,html[data-wall="dawn"] .w .btn{background:var(--sub-bg);color:var(--t);border:1px solid var(--line)}
+html[data-wall="dawn"] .btn.primary,html[data-wall="dawn"] .w .btn.primary{background:linear-gradient(135deg,rgb(var(--c1)),rgb(var(--c2)));color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(var(--c1),.4)}
+html[data-wall="dawn"] .w input,html[data-wall="dawn"] .w textarea,html[data-wall="dawn"] .w select{background:var(--sub-bg);color:var(--t);border:1px solid var(--line)}
+html[data-wall="dawn"] .small{color:var(--mut)}
+html[data-wall="dawn"] .isle h2::before{border:0;position:static;inset:auto;height:8px;width:8px;flex:none;clip-path:none;filter:none;border-radius:2px;opacity:1;margin:0}
