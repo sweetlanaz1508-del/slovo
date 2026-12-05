@@ -3,7 +3,7 @@
 import { lessonTimer } from './lesson-timer.js';
 import { createStudentCabinet } from './student-cabinet.js';
 import { empty as mcEmpty } from './student-mascot.js';
-import { icon, cover } from './student-icons.js';
+import { icon } from './student-icons.js';
 
 const app = document.getElementById('app');
 
@@ -308,13 +308,12 @@ function paintHome(body) {
       </button>
       <div class="pin pin-rule" id="hm-rule" hidden></div>
       <button class="pin pin-home" data-go="tasks" type="button">
-        ${cover(3, 70)}
         <div class="pin-in"><span class="pin-lab">Домашняя работа</span>
         ${open.length ? `<div class="t-num">${open.length}</div><ul class="t-list">${open.slice(0, 3).map((a) => `<li>${esc(a.title)}<small class="${deadlineClass(a.dueAt)}">${dueTxt(a)}</small></li>`).join('')}</ul>`
           : '<div class="pin-empty">Всё сделано. Можно отдыхать.</div>'}</div>
       </button>
       <button class="pin pin-road" data-go="topics" type="button"><span class="pin-lab">Моя дорога</span><div id="hm-road" class="t-road"><small>Загружаем…</small></div></button>
-      <button class="pin pin-stars" data-go="progress" type="button">${cover(8, 60)}<div class="pin-in"><span class="pin-lab">Мои звёзды</span><div id="hm-stars" class="t-stars-in"><small>Считаем…</small></div></div></button>
+      <button class="pin pin-stars" data-go="progress" type="button"><div class="pin-in"><span class="pin-lab">Мои звёзды</span><div id="hm-stars" class="t-stars-in"><small>Считаем…</small></div></div></button>
       <div class="pin pin-notice"><span class="pin-lab">Важное</span><div id="hm-notices"></div></div>
       ${o.payment ? `<div class="pin pin-pay"><span class="pin-lab">Оплата занятий</span>${o.payment.rate ? `<p>Одно занятие: <b>${Number(o.payment.rate).toLocaleString('ru-RU')} ₽</b></p>` : ''}${o.payment.text ? `<p class="small" style="white-space:pre-wrap">${esc(o.payment.text)}</p>` : (o.payment.link || o.payment.qr) ? '' : '<p class="small">Преподаватель подскажет, как удобнее оплатить.</p>'}${o.payment.link ? `<a class="btn sm" href="${esc(o.payment.link)}" target="_blank" rel="noopener noreferrer">Открыть ссылку на оплату</a>` : ''}${o.payment.qr ? `<img src="${o.payment.qr}" alt="QR для оплаты" class="t-qr">` : ''}<p class="small">Платформа деньги не принимает: оплата идёт напрямую преподавателю.</p></div>` : ''}
     </div>`;
@@ -322,7 +321,7 @@ function paintHome(body) {
     const el = body.querySelector('#hm-rule');
     if (!r || !el) return;
     el.hidden = false;
-    el.innerHTML = `${cover(5, 54)}<div class="pin-in"><span class="pin-lab">Правило дня</span><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p>${r.example ? `<p class="pr-ex">${esc(r.example)}</p>` : ''}${r.verified ? '' : '<small class="pr-note">Черновик: преподаватель ещё сверяет с учебником</small>'}</div>`;
+    el.innerHTML = `<div class="pin-in"><span class="pr-glyph" aria-hidden="true">${esc(r.title.trim().charAt(0).toUpperCase())}</span><span class="pin-lab">Правило дня</span><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p>${r.example ? `<p class="pr-ex">${esc(r.example)}</p>` : ''}${r.verified ? '' : '<small class="pr-note">Черновик: преподаватель ещё сверяет с учебником</small>'}</div>`;
   }).catch(() => {});
   cabinet.homeNotices(body.querySelector('#hm-notices'));
   body.querySelectorAll('[data-go]').forEach((b) => {

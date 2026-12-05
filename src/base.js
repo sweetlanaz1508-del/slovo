@@ -118,70 +118,11 @@ function skillsByTopic() {
   return m;
 }
 
-
-const TOPIC_RESOURCE_SECTIONS = {
-  rules: 'theory_rules',
-  exercises: 'exercises',
-  references: 'dictionaries_references',
-  analysis: 'analysis_algorithms',
-  visuals: 'visual_materials',
-};
-const TOPIC_RESOURCE_PURPOSE = {
-  rules: 'теория и правило',
-  exercises: 'упражнение и задание',
-  references: 'справочная карточка',
-  analysis: 'разбор и алгоритм',
-  visuals: 'визуальная схема',
-};
-function topicResourceItems({ grade, q } = {}) {
-  const grades = grade ? [Number(grade)] : Array.from({ length: 11 }, (_, i) => i + 1);
-  const result = [];
-  const nl = String.fromCharCode(10);
-  for (const g of grades) {
-    const d = planDoc(g);
-    const m = d && d.materials;
-    if (!m || !Array.isArray(m.topics)) continue;
-    const titles = new Map((d.topics || []).map((t) => [t.n, t.title]));
-    for (const t of m.topics) {
-      for (const [kind, section] of Object.entries(TOPIC_RESOURCE_SECTIONS)) {
-        const list = t[kind] || [];
-        list.forEach((r, index) => {
-          const id = 'g' + g + '-t' + t.n + '-' + kind + '-' + (index + 1);
-          let content = r.content || '';
-          if (kind === 'rules') content = [r.text || '', r.example ? 'Пример: ' + r.example : ''].filter(Boolean).join(nl + nl);
-          if (kind === 'exercises') content = [
-            r.instr || '',
-            (r.items || []).map((item, i) => (i + 1) + '. ' + item).join(nl),
-            (r.answers || []).length ? 'Ответы:' + nl + r.answers.map((answer, i) => (i + 1) + '. ' + answer).join(nl) : '',
-          ].filter(Boolean).join(nl + nl);
-          if (kind === 'visuals' && r.headers && r.rows) content = [r.headers.join(' | '), ...r.rows.map((row) => row.join(' | ')), r.note || ''].filter(Boolean).join(nl);
-          if (kind === 'analysis' && r.steps) content = [r.steps.map((step, i) => (i + 1) + '. ' + step).join(nl), r.example ? 'Пример: ' + r.example : ''].filter(Boolean).join(nl + nl);
-          if (!content && r.note) content = r.note;
-          const approved = r.manual || r.publishable === true || r.reviewStatus === 'approved' || r.verificationStatus === 'answer-key-checked' || r.verificationStatus === 'teacher-ready-adaptation';
-          result.push({
-            key: 'topicResource:' + id, type: 'topicResource', id, section,
-            title: r.title || r.kind || 'Материал ' + (index + 1), grades: String(g), gradeMin: g, gradeMax: g,
-            topic: titles.has(t.n) ? titles.get(t.n) : 'Тема ' + t.n, purpose: TOPIC_RESOURCE_PURPOSE[kind],
-            source: String(r.sourceId || '').startsWith('bentsianova-1974')
-              ? { title: 'Сборник диктантов по пунктуации', authors: 'Э. Ш. Бенцианова', year: 1974, location: r.src || '' }
-              : { title: r.src || 'Источник не указан' },
-            status: approved ? 'approved' : 'draft', aiAllowed: false,
-            content, resourceKind: kind, instr: r.instr || '', items: r.items || [], answers: r.answers || [],
-            steps: r.steps || [], example: r.example || '', headers: r.headers || [], rows: r.rows || [], note: r.note || '',
-          });
-        });
-      }
-    }
-  }
-  const ql = String(q || '').trim().toLowerCase();
-  return ql ? result.filter((r) => [r.title, r.topic, r.content].some((v) => String(v || '').toLowerCase().includes(ql))) : result;
-}
-
 function allItems({ grade, q } = {}) {
   const mats = listMaterialsFull({ grade, q }).filter((m) => m.status !== 'archived').map(fromMaterial);
   let frs = [];
   try { frs = listMethodicFragments({ grade, q, limit: 500 }).filter((f) => f.reviewStatus !== 'archived').map(fromFragment); } catch { frs = []; }
-  return [...mats, ...frs, ...topicResourceItems({ grade, q })];
+  return [...mats, ...frs];
 }
 
 function topicItems(grade, q) {
@@ -206,6 +147,14 @@ export function baseOverview() {
   }
   counts.curriculum = 0;
   for (let g = 1; g <= 11; g += 1) { const pd = planDoc(g); counts.curriculum += pd && Array.isArray(pd.topics) ? pd.topics.length : 0; }
+  // правила и упражнения из файлов content/materials (пересказ ИИ, помечены в самих материалах)
+  for (let g = 1; g <= 11; g += 1) {
+    const m = materialsDoc(g);
+    for (const t of (m && Array.isArray(m.topics) ? m.topics : [])) {
+      counts.theory_rules += (t.rules || []).length;
+      counts.exercises += (t.exercises || []).length;
+    }
+  }
   return {
     sections: BASE_SECTIONS.map((s) => ({ ...s, count: counts[s.id] })),
     unassigned: items.filter((i) => !i.section).length,
@@ -233,12 +182,6 @@ export function baseCatalog({ section, grade, q, source, topic, purpose, unassig
 }
 
 export function baseItem(type, itemId) {
-  if (type === 'topicResource') {
-    const resource = topicResourceItems().find((x) => x.id === itemId);
-    if (!resource) throw notFound('Материал темы не найден');
-    return resource;
-  }
-
   if (type === 'material') {
     const m = getMaterialFull(itemId); if (!m) throw notFound('Материал не найден');
     return { ...fromMaterial(m), content: m.body, url: m.url, skill: m.skill, tags: m.tags, sourceNote: m.source };
