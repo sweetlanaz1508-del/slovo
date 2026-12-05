@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "recordType": "diagnostic-competency-taxonomy",
+  "subject": "russian",
+  "country": "RU",
+  "gradeRange": [
+    1,
+    11
+  ],
+  "status": "initial_mapping_requires_subject_review",
+  "policy": {
+    "purpose": "Стабильные идентификаторы диагностируемых умений для связи результатов диагностики с индивидуальным маршрутом.",
+    "distinction": "Компетенция — устойчивое диагностируемое действие; тема учебного плана — содержательный контекст. Связь с конкретной темой ФРП не считается подтверждённой только по названию слайда.",
+    "evidenceRule": "Автоматически оцениваемые ответы и учительские наблюдения/рубрики хранятся как разные типы свидетельств; отсутствие ответа не приравнивается к отсутствию умения.",
+    "approval": "Все первичные связи имеют статус candidate_needs_teacher_review до предметного утверждения."
+  },
+  "competencies": [
+    {
+      "id": "reading.fluency",
+      "label": "Чтение вслух",
+      "description": "Точность, беглость, интонация и самокоррекция при чтении.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "reading.comprehension",
+      "label": "Понимание текста",
+      "description": "Извлечение явной информации, выводы и ответы с опорой на текст.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "reading.interpretation",
+      "label": "Интерпретация текста",
+      "description": "Формулирование темы/главной мысли, объяснение названия и интерпретация образов.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "text.structure",
+      "label": "Структура текста",
+      "description": "Планирование, деление на смысловые части, последовательность и композиция.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "writing.reproduction",
+      "label": "Воспроизведение текста",
+      "description": "Изложение и пересказ с сохранением смысла, последовательности и связности.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "writing.argumentation",
+      "label": "Письменное рассуждение",
+      "description": "Формулирование тезиса/ответа, аргументация и вывод.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "writing.functional",
+      "label": "Функциональное письмо",
+      "description": "Создание текстов разных функциональных типов и стилей, оформление документов.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "spelling",
+      "label": "Орфографическая грамотность",
+      "description": "Выбор нормативного написания и объяснение орфограмм.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "morphology",
+      "label": "Морфологический анализ",
+      "description": "Распознавание частей речи, грамматических категорий и форм.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "morphemics",
+      "label": "Морфемный анализ",
+      "description": "Выделение морфем, родственных слов и способов словообразования.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "phonetics",
+      "label": "Фонетический анализ",
+      "description": "Звуковой состав, ударение, слоги, соотношение звуков и букв.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "lexicon",
+      "label": "Лексическая компетенция",
+      "description": "Значения слов, лексические отношения, фразеология и стилистическая окраска.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "syntax",
+      "label": "Синтаксический анализ",
+      "description": "Грамматическая основа, словосочетания, типы и структура предложений.",
+      "status": "candidate_needs_teacher_review"
+    },
+    {
+      "id": "punctuation",
+      "label": "Пунктуационная грамотность",
+      "description": "Постановка и объяснение знаков препинания в изученных конструкциях.",
+      "status": "candidate_needs_teacher_review"
+    }
+  ],
+  "evidenceTypes": [
+    {
+      "id": "auto_response",
+      "label": "Ответ с автоматической проверкой",
+      "requires": "Проверяемый ключ/алгоритм; не используется для открытых ответов."
+    },
+    {
+      "id": "teacher_rubric",
+      "label": "Оценка преподавателя по критериям",
+      "requires": "Критерии и наблюдаемое свидетельство."
+    },
+    {
+      "id": "teacher_observation",
+      "label": "Наблюдение преподавателя",
+      "requires": "Фиксация наблюдаемого действия без автоматического балла."
+    },
+    {
+      "id": "work_sample",
+      "label": "Образец письменной работы",
+      "requires": "Работа ученика и отдельная экспертная оценка."
+    }
+  ],
+  "linkStatuses": [
+    "candidate_needs_teacher_review",
+    "teacher_approved",
+    "rejected"
+  ],
+  "notes": [
+    "Это первая нормализация существующих диагностик 3–6 классов, а не полная карта ФРП.",
+    "Связи с темами учебного плана будут добавлены отдельно после проверки содержания каждой темы и задания.",
+    "Компетенция не должна выводиться только из типа задания; требуется анализ условия, ключа и критерия."
+  ]
+}
