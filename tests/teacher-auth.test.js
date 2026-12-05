@@ -60,6 +60,15 @@ test('персональные входы преподавателей изол�
   assert.deepEqual(firstRows.map((row) => row.id), [firstStudent.id]);
   assert.deepEqual(secondRows.map((row) => row.id), [secondStudent.id]);
 
+  const expectedFirstName = db.prepare('SELECT full_name FROM teachers WHERE id = ?').get(first.teacherId).full_name;
+  const expectedSecondName = db.prepare('SELECT full_name FROM teachers WHERE id = ?').get(second.teacherId).full_name;
+  const [firstDashboard, secondDashboard] = await Promise.all([
+    tenant.runWithTeacherId(first.teacherId, () => repo.dashboard()),
+    tenant.runWithTeacherId(second.teacherId, () => repo.dashboard()),
+  ]);
+  assert.equal(firstDashboard.teacher, expectedFirstName);
+  assert.equal(secondDashboard.teacher, expectedSecondName);
+
   const request = { headers: {}, socket: { remoteAddress: '127.0.0.1' } };
   const login = auth.loginTeacher(request, {
     login: ' TEACHER.ONE ',
