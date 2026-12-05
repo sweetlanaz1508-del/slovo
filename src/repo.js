@@ -1,5 +1,6 @@
 import { openDb, getDb } from './db.js';
 import { HttpError, id, now, parseJson, requireFields, clampInt, badRequest, notFound } from './util.js';
+import { currentTeacherId } from './tenantContext.js';
 
 const TEACHER_NAME = 'Светлана';
 
@@ -39,7 +40,7 @@ export function ensureTeacher() {
 }
 
 export function teacherId() {
-  return ensureTeacher().id;
+  return currentTeacherId() || ensureTeacher().id;
 }
 
 // Любая ссылка на ученика проверяется по владельцу до чтения или изменения связанных данных.
