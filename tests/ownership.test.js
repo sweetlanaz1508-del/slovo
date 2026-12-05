@@ -17,6 +17,7 @@ const boards = await import('../src/boards.js');
 const reviewNotes = await import('../src/reviewNotes.js');
 const library = await import('../src/library.js');
 const base = await import('../src/base.js');
+const intellect = await import('../src/intellect.js');
 let db;
 
 after(() => {
@@ -51,6 +52,7 @@ test('диагностика, маршруты и занятия не раскр
   });
   const ownMaterial = repo.createMaterial({ title: 'Свой материал', kind: 'exercise', gradeMin: 8, gradeMax: 8 });
   const ownTopic = library.createTopic({ name: 'Своя тема', gradeMin: 8, gradeMax: 8 });
+  const ownSkill = library.createSkill({ name: 'Свой навык', area: 'Грамматика' });
   const anotherOwnStudent = repo.createStudent({ fullName: 'Второй свой ученик', grade: 8 });
   const anotherOwnLesson = repo.createLesson({
     studentId: anotherOwnStudent.id,
@@ -110,6 +112,22 @@ test('диагностика, маршруты и занятия не раскр
     `INSERT INTO topic_skills (id, teacher_id, topic_id, skill_id, weight, created_at)
      VALUES (?, ?, ?, ?, ?, ?)`,
   ).run('tsk_cross_owner_link', ownTeacher.id, ownTopic.id, foreignSkillId, 1, timestamp);
+  db.prepare(
+    `INSERT INTO skill_edges (id, teacher_id, from_skill_id, to_skill_id, kind, note, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?)`,
+  ).run('edge_cross_owner_test', ownTeacher.id, foreignSkillId, ownSkill.id, 'prerequisite', '', timestamp);
+  db.prepare(
+    `INSERT INTO topic_edges (id, teacher_id, from_topic_id, to_topic_id, kind, note, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?)`,
+  ).run('topic_edge_cross_owner_test', ownTeacher.id, foreignTopicId, ownTopic.id, 'prerequisite', '', timestamp);
+  db.prepare(
+    `INSERT INTO material_links (id, teacher_id, material_id, skill_id, topic_id, role, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?)`,
+  ).run('material_link_cross_owner_test', ownTeacher.id, ownMaterial.id, foreignSkillId, foreignTopicId, 'explain', timestamp);
+  db.prepare(
+    `INSERT INTO student_skill_state (id, student_id, skill_id, updated_at)
+     VALUES (?, ?, ?, ?)`,
+  ).run('state_cross_owner_test', ownStudent.id, foreignSkillId, timestamp);
   // Повреждённые/унаследованные связи проверяют, что JOIN не раскрывает чужие имена и темы.
   db.prepare(
     `INSERT INTO reminders (id, teacher_id, lesson_id, due_at, text, kind, created_at)
@@ -141,6 +159,24 @@ test('диагностика, маршруты и занятия не раскр
     'нельзя перепривязать тему к чужому родителю',
   );
   assert.equal(library.updateTopic(ownTopic.id, { name: 'Своя обновлённая тема' }).ok, true);
+  assert.equal(intellect.listSkillGraph().edges.some((edge) => edge.id === 'edge_cross_owner_test'), false);
+  assert.equal(intellect.listTopicGraph().edges.some((edge) => edge.id === 'topic_edge_cross_owner_test'), false);
+  assert.equal(intellect.listTopicGraph().topicSkills.some((link) => link.id === 'tsk_cross_owner_link'), false);
+  const foreignMaterialLink = intellect.listMaterialLinks({ materialId: ownMaterial.id })
+    .find((link) => link.id === 'material_link_cross_owner_test');
+  assert.equal(foreignMaterialLink.skill, null);
+  assert.equal(foreignMaterialLink.topic, null);
+  assert.equal(intellect.studentSkillProfile(ownStudent.id).skills.some((skill) => skill.skillId === foreignSkillId), false);
+  assert.throws(
+    () => intellect.buildLessonPlan(ownStudent.id, { lessonId: foreignLessonId }),
+    (error) => error?.status === 404,
+    'сценарий занятия не должен ссылаться на чужое занятие',
+  );
+  assert.throws(
+    () => intellect.buildLessonPlan(ownStudent.id, { lessonId: anotherOwnLesson.id }),
+    (error) => error?.status === 400,
+    'сценарий не должен связывать ученика с уроком другого ученика',
+  );
 
   const ownAssignment = assignments.createAssignment(ownTeacher.id, {
     studentId: ownStudent.id,
