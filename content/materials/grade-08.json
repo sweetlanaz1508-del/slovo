@@ -1,6 +1,6 @@
 {
  "grade": 8,
- "status": "Черновики ИИ без сверки убраны 05.12.2026 (копия в content/_archive/ai-drafts-2026-12-05). Остались только материалы, привязанные к книгам.",
+ "status": "Авторские материалы SLOVO (составлены Claude) ждут проверки преподавателем; черновики ИИ без сверки убраны.",
  "topics": [
   {
    "n": 1,
@@ -119,8 +119,64 @@
   },
   {
    "n": 6,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Виды связи в словосочетании",
+     "text": "В словосочетании есть главное и зависимое слово. Согласование — зависимое слово уподобляется главному в роде, числе, падеже (красный дом). Управление — главное слово требует падежа (читать книгу). Примыкание — зависимое слово неизменяемое (быстро бежать).",
+     "example": "красный дом — согласование; читать книгу — управление; быстро бежать — примыкание",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Связь в словосочетании",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Определи вид связи.",
+     "items": [
+      "красный дом",
+      "читать книгу",
+      "быстро бежать",
+      "в новой школе"
+     ],
+     "answers": [
+      "согласование",
+      "управление",
+      "примыкание",
+      "согласование"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Главное слово",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Назови главное слово.",
+     "items": [
+      "синее небо",
+      "решать задачу",
+      "очень красивый"
+     ],
+     "answers": [
+      "небо",
+      "решать",
+      "красивый"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -164,6 +220,16 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "teacher-ready-adaptation",
      "publishable": true
+    },
+    {
+     "title": "Тире между подлежащим и сказуемым",
+     "text": "Тире ставится, если оба главных члена — существительные в именительном падеже (Москва — столица России), перед это, вот, значит (Книга — это источник знаний), при сказуемом-числительном (Пять умножить на два — десять). Тире не ставится: если подлежащее — личное местоимение (Он учитель), если есть частица не (Москва не столица Англии), если перед сказуемым есть сравнительный союз (Он как лиса).",
+     "example": "Москва — столица России. Он учитель.",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "exercises": [
@@ -214,6 +280,29 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "answer-key-checked",
      "publishable": true
+    },
+    {
+     "kind": "Тире между подлежащим и сказуемым",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Поставь тире, где нужно.",
+     "items": [
+      "Москва_столица России.",
+      "Он_учитель.",
+      "Пять умножить на два_десять.",
+      "Мой брат_не врач."
+     ],
+     "answers": [
+      "Москва — столица России. (два существительных)",
+      "Он учитель. (личное местоимение)",
+      "Пять умножить на два — десять. (числительное)",
+      "Мой брат не врач. (есть не)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -408,6 +497,16 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "teacher-ready-adaptation",
      "publishable": true
+    },
+    {
+     "title": "Грамматическая основа",
+     "text": "Грамматическая основа — подлежащее и сказуемое. Подлежащее отвечает на вопрос кто? что? Сказуемое — что делает? каков?",
+     "example": "Дети играют. Весной тают ручьи.",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "exercises": [
@@ -458,6 +557,27 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "answer-key-checked",
      "publishable": true
+    },
+    {
+     "kind": "Главные члены",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Найди подлежащее и сказуемое.",
+     "items": [
+      "Дети играют.",
+      "Весной тают ручьи.",
+      "Над лесом поднялось солнце."
+     ],
+     "answers": [
+      "дети (подлежащее), играют (сказуемое)",
+      "ручьи (подлежащее), тают (сказуемое)",
+      "солнце (подлежащее), поднялось (сказуемое)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -540,6 +660,16 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "teacher-ready-adaptation",
      "publishable": true
+    },
+    {
+     "title": "Второстепенные члены",
+     "text": "Определение отвечает на вопросы какой? чей? Дополнение — на вопросы косвенных падежей (кого? чему?). Обстоятельство — на вопросы где? когда? как? почему? зачем?",
+     "example": "интересную книгу — определение и дополнение; в саду — обстоятельство места",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "exercises": [
@@ -590,6 +720,31 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "answer-key-checked",
      "publishable": true
+    },
+    {
+     "kind": "Члены предложения",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Разбери предложение: «Мальчик читает интересную книгу в саду».",
+     "items": [
+      "мальчик",
+      "читает",
+      "книгу",
+      "интересную",
+      "в саду"
+     ],
+     "answers": [
+      "подлежащее",
+      "сказуемое",
+      "дополнение",
+      "определение",
+      "обстоятельство места"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -640,8 +795,45 @@
   },
   {
    "n": 11,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Односоставные предложения",
+     "text": "Определённо-личные: сказуемое в 1-м или 2-м лице (Иду домой). Неопределённо-личные: сказуемое во 3-м лице множественного числа без подлежащего (Стучат в дверь). Безличные: действие без деятеля (Светает). Назывные: называют существование предмета (Ночь. Улица. Фонарь.). Обобщённо-личные: действие относится к любому лицу (Любишь кататься — люби и саночки возить).",
+     "example": "Иду домой. Стучат. Светает. Ночь.",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Тип односоставного предложения",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи тип.",
+     "items": [
+      "Иду домой.",
+      "Стучат в дверь.",
+      "Светает.",
+      "Ночь. Улица. Фонарь.",
+      "Любишь кататься — люби и саночки возить."
+     ],
+     "answers": [
+      "определённо-личное",
+      "неопределённо-личное",
+      "безличное",
+      "назывное",
+      "обобщённо-личное"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -685,6 +877,26 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "teacher-ready-adaptation",
      "publishable": true
+    },
+    {
+     "title": "Однородные члены и обобщающее слово",
+     "text": "Однородные члены отвечают на один вопрос и относятся к одному слову. Перед однородными членами после обобщающего слова ставится двоеточие: Я люблю фрукты: яблоки, груши, сливы. Если обобщающее слово стоит после однородных, ставится тире: Яблоки, груши, сливы — все фрукты были спелыми.",
+     "example": "Я люблю фрукты: яблоки, груши, сливы.",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "title": "Запятые при повторяющихся союзах",
+     "text": "При повторяющихся союзах и, или, ни...ни запятая ставится между однородными членами: И дождь, и ветер мешали идти. Между однородными членами, соединёнными одиночным и, запятая не нужна.",
+     "example": "И дождь, и ветер мешали идти.",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "exercises": [
@@ -733,6 +945,25 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "answer-key-checked",
      "publishable": true
+    },
+    {
+     "kind": "Обобщающее слово",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Поставь знаки препинания.",
+     "items": [
+      "Я люблю фрукты яблоки груши сливы.",
+      "Яблоки груши сливы все фрукты были спелыми."
+     ],
+     "answers": [
+      "Я люблю фрукты: яблоки, груши, сливы.",
+      "Яблоки, груши, сливы — все фрукты были спелыми."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -831,6 +1062,16 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "teacher-ready-adaptation",
      "publishable": true
+    },
+    {
+     "title": "Обособление",
+     "text": "Обособляются запятыми причастные обороты после определяемого слова, деепричастные обороты, приложения с зависимыми словами после определяемого слова. Приложение с союзом как в значении «в качестве» не обособляется.",
+     "example": "Мой брат, студент университета, приехал. Он ушёл, не оглядываясь.",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "exercises": [
@@ -881,6 +1122,27 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "answer-key-checked",
      "publishable": true
+    },
+    {
+     "kind": "Запятые при обособлении",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Поставь запятые.",
+     "items": [
+      "Мой брат студент университета приехал.",
+      "Я увидел друга идущего по улице.",
+      "Он ушёл не оглядываясь."
+     ],
+     "answers": [
+      "Мой брат, студент университета, приехал.",
+      "Я увидел друга, идущего по улице.",
+      "Он ушёл, не оглядываясь."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -991,6 +1253,16 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "teacher-ready-adaptation",
      "publishable": true
+    },
+    {
+     "title": "Вводные слова",
+     "text": "Вводные слова (конечно, кажется, к сожалению, по-моему) выражают отношение говорящего к сказанному и выделяются запятыми. Не являются вводными слова вдруг, даже, почти, будто, как будто, словно.",
+     "example": "Конечно, он придёт. Он вдруг замолчал.",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "exercises": [
@@ -1041,6 +1313,29 @@
      "sourceId": "bentsianova-1974-classroom-adaptation",
      "verificationStatus": "answer-key-checked",
      "publishable": true
+    },
+    {
+     "kind": "Вводные слова",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Поставь запятые, где нужно.",
+     "items": [
+      "Он конечно придёт.",
+      "Он вдруг замолчал.",
+      "К сожалению он не пришёл.",
+      "Как будто светлеет."
+     ],
+     "answers": [
+      "Он, конечно, придёт.",
+      "Он вдруг замолчал. (вдруг — не вводное)",
+      "К сожалению, он не пришёл.",
+      "Как будто светлеет. (не вводное)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
