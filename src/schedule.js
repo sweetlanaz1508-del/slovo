@@ -49,8 +49,8 @@ export function createSeries(body) {
       objective: body.objective ?? '',
       notes: body.notes ?? '',
     });
-    db.prepare('UPDATE lessons SET series_id = ?, recurrence = ? WHERE id = ?')
-      .run(seriesId, `weekly:${(body.weekdays || []).join(',')}`, lesson.id);
+    db.prepare('UPDATE lessons SET series_id = ?, recurrence = ? WHERE id = ? AND teacher_id = ?')
+      .run(seriesId, `weekly:${(body.weekdays || []).join(',')}`, lesson.id, teacherId());
     created.push(lesson.id);
     if (body.remindMinutes) {
       createReminder({ lessonId: lesson.id, minutesBefore: body.remindMinutes, text: body.topic || 'Занятие' });
@@ -64,8 +64,8 @@ export function deleteSeries(seriesId) {
   const rows = db.prepare('SELECT id FROM lessons WHERE series_id = ? AND teacher_id = ?').all(seriesId, teacherId());
   if (!rows.length) throw notFound('Серия не найдена');
   for (const row of rows) {
-    db.prepare('DELETE FROM reminders WHERE lesson_id = ?').run(row.id);
-    db.prepare('DELETE FROM lessons WHERE id = ?').run(row.id);
+    db.prepare('DELETE FROM reminders WHERE lesson_id = ? AND teacher_id = ?').run(row.id, teacherId());
+    db.prepare('DELETE FROM lessons WHERE id = ? AND teacher_id = ?').run(row.id, teacherId());
   }
   return { ok: true, removed: rows.length };
 }
@@ -97,8 +97,8 @@ export function moveLesson(lessonId, { startsAt, reason, initiator, force }) {
   const updated = updateLesson(lessonId, { startsAt, status: 'planned' });
   db.prepare('INSERT INTO lesson_changes (id, lesson_id, kind, detail, created_at) VALUES (?, ?, ?, ?, ?)')
     .run(id('chg'), lessonId, 'moved', String(reason ?? '').trim() || `${lesson.startsAt} → ${startsAt}`, now());
-  db.prepare("UPDATE reminders SET due_at = ?, done_at = NULL WHERE lesson_id = ? AND done_at IS NULL")
-    .run(new Date(new Date(startsAt).getTime() - 30 * 60000).toISOString(), lessonId);
+  db.prepare("UPDATE reminders SET due_at = ?, done_at = NULL WHERE lesson_id = ? AND teacher_id = ? AND done_at IS NULL")
+    .run(new Date(new Date(startsAt).getTime() - 30 * 60000).toISOString(), lessonId, teacherId());
   try { hooks.afterLessonChange?.(lesson, 'moved', { reason, initiator, to: startsAt }); } catch (e) { console.error('[slovo] после переноса:', e.message); }
   return updated;
 }
@@ -109,12 +109,13 @@ export function cancelLesson(lessonId, { reason, initiator }) {
   const updated = updateLesson(lessonId, { status: 'cancelled' });
   db.prepare('INSERT INTO lesson_changes (id, lesson_id, kind, detail, created_at) VALUES (?, ?, ?, ?, ?)')
     .run(id('chg'), lessonId, 'cancelled', String(reason ?? '').trim() || lesson.topic || 'без причины', now());
-  db.prepare('UPDATE reminders SET done_at = ? WHERE lesson_id = ? AND done_at IS NULL').run(now(), lessonId);
+  db.prepare('UPDATE reminders SET done_at = ? WHERE lesson_id = ? AND teacher_id = ? AND done_at IS NULL').run(now(), lessonId, teacherId());
   try { hooks.afterLessonChange?.(lesson, 'cancelled', { reason, initiator }); } catch (e) { console.error('[slovo] после отмены:', e.message); }
   return updated;
 }
 
 export function lessonHistory(lessonId) {
+  getLesson(lessonId);
   const db = getDb();
   return db
     .prepare('SELECT * FROM lesson_changes WHERE lesson_id = ? ORDER BY created_at DESC')
@@ -126,9 +127,9 @@ export function lessonHistory(lessonId) {
 
 export function createReminder({ lessonId, minutesBefore, text, dueAt: explicit }) {
   const db = getDb();
+  const lesson = lessonId ? getLesson(lessonId) : null;
   let dueAt = explicit;
-  if (!dueAt && lessonId) {
-    const lesson = getLesson(lessonId);
+  if (!dueAt && lesson) {
     const minutes = clampInt(minutesBefore, 5, 7 * 24 * 60, 30);
     dueAt = new Date(new Date(lesson.startsAt).getTime() - minutes * 60000).toISOString();
   }
@@ -148,8 +149,8 @@ export function listReminders({ pending = true, limit = 50 } = {}) {
     .prepare(
       `SELECT r.*, l.topic AS lesson_topic, l.starts_at AS lesson_starts_at, s.full_name AS student_name
        FROM reminders r
-       LEFT JOIN lessons l ON l.id = r.lesson_id
-       LEFT JOIN students s ON s.id = l.student_id
+       LEFT JOIN lessons l ON l.id = r.lesson_id AND l.teacher_id = r.teacher_id
+       LEFT JOIN students s ON s.id = l.student_id AND s.teacher_id = l.teacher_id
        WHERE ${where.join(' AND ')} ORDER BY r.due_at LIMIT ?`,
     )
     .all(teacherId(), clampInt(limit, 1, 200, 50))
@@ -173,8 +174,8 @@ export function dueReminders(fromIso = new Date(0).toISOString(), toIso = now())
       `SELECT r.*, l.topic AS lesson_topic, l.starts_at AS lesson_starts_at, l.meeting_url,
               s.full_name AS student_name
        FROM reminders r
-       LEFT JOIN lessons l ON l.id = r.lesson_id
-       LEFT JOIN students s ON s.id = l.student_id
+       LEFT JOIN lessons l ON l.id = r.lesson_id AND l.teacher_id = r.teacher_id
+       LEFT JOIN students s ON s.id = l.student_id AND s.teacher_id = l.teacher_id
        WHERE r.teacher_id = ? AND r.done_at IS NULL AND r.due_at >= ? AND r.due_at <= ?
        ORDER BY r.due_at`,
     )
@@ -206,7 +207,7 @@ export function snoozeReminder(reminderId, minutes = 15) {
   const row = db.prepare('SELECT * FROM reminders WHERE id = ? AND teacher_id = ?').get(reminderId, teacherId());
   if (!row) throw notFound('Напоминание не найдено');
   const dueAt = new Date(Date.now() + clampInt(minutes, 1, 24 * 60, 15) * 60000).toISOString();
-  db.prepare('UPDATE reminders SET due_at = ?, done_at = NULL WHERE id = ?').run(dueAt, reminderId);
+  db.prepare('UPDATE reminders SET due_at = ?, done_at = NULL WHERE id = ? AND teacher_id = ?').run(dueAt, reminderId, teacherId());
   return { ok: true, dueAt };
 }
 
