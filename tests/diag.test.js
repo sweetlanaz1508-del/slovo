@@ -65,6 +65,25 @@ test('связи диагностик с темами учебного план�
     }
   }
 });
+
+test('матрица покрытия диагностики охватывает классы 1–11 без ложных комплектов', () => {
+  const coverage = JSON.parse(readFileSync(new URL('../content/diagnostics/grade-coverage.json', import.meta.url), 'utf8'));
+  assert.equal(coverage.programmeId, 'ru-rf');
+  assert.equal(coverage.grades.length, 11);
+  assert.equal(coverage.summary.curriculumTopics, 144);
+  for (const grade of coverage.grades) {
+    const curriculum = JSON.parse(readFileSync(
+      new URL(`../content/curriculum/grade-${String(grade.grade).padStart(2, '0')}.json`, import.meta.url), 'utf8',
+    ));
+    assert.equal(grade.topics, curriculum.topics.length, `grade ${grade.grade}: число тем изменилось — обнови матрицу`);
+    if (grade.template) {
+      assert.equal(grade.template, `ru-${grade.grade}-primary`);
+      assert.ok([3, 4, 5, 6].includes(grade.grade));
+    } else {
+      assert.equal(grade.diagnosticStatus, 'no_template');
+    }
+  }
+});
 test('комплект по умолчанию выбирается по классу ученика', () => {
   const g4 = createStudent({ fullName: 'Автовыбор четвёртого', grade: 4 });
   const session = d.createSession(g4.id, {});
