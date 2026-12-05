@@ -51,7 +51,7 @@ export function ensureDiagSchema() {
 
 const cache = new Map();
 export function listTemplates() {
-  return readdirSync(DIR).filter((f) => f.endsWith('.json')).map((f) => {
+  return readdirSync(DIR).filter((f) => /^ru-\\d+-[a-z0-9-]+\\.json$/i.test(f)).map((f) => {
     const t = loadTemplate(f.replace(/\.json$/, ''));
     return { id: t.id, title: t.title, grade: t.grade, durationMin: t.durationMin, slides: t.slides.length, max: totals(t).base, extraMax: totals(t).extra };
   });
