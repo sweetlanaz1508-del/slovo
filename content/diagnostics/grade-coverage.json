@@ -11,24 +11,30 @@
     "curriculumTopics": 144,
     "gradesWithDiagnosticTemplates": 4,
     "gradesWithoutDiagnosticTemplates": 7,
-    "existingTemplateSlides": 78
+    "existingTemplateSlides": 78,
+    "gradesWithDesignBlueprints": 7,
+    "blueprintTopics": 93
   },
   "grades": [
     {
       "grade": 1,
       "topics": 7,
       "diagnosticStatus": "no_template",
-      "competencyCrosswalk": "not_started",
-      "curriculumTopicCrosswalk": "not_started",
-      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 7
     },
     {
       "grade": 2,
       "topics": 12,
       "diagnosticStatus": "no_template",
-      "competencyCrosswalk": "not_started",
-      "curriculumTopicCrosswalk": "not_started",
-      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 12
     },
     {
       "grade": 3,
@@ -74,41 +80,51 @@
       "grade": 7,
       "topics": 18,
       "diagnosticStatus": "no_template",
-      "competencyCrosswalk": "not_started",
-      "curriculumTopicCrosswalk": "not_started",
-      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 18
     },
     {
       "grade": 8,
       "topics": 15,
       "diagnosticStatus": "no_template",
-      "competencyCrosswalk": "not_started",
-      "curriculumTopicCrosswalk": "not_started",
-      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 15
     },
     {
       "grade": 9,
       "topics": 14,
       "diagnosticStatus": "no_template",
-      "competencyCrosswalk": "not_started",
-      "curriculumTopicCrosswalk": "not_started",
-      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 14
     },
     {
       "grade": 10,
       "topics": 12,
       "diagnosticStatus": "no_template",
-      "competencyCrosswalk": "not_started",
-      "curriculumTopicCrosswalk": "not_started",
-      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 12
     },
     {
       "grade": 11,
       "topics": 15,
       "diagnosticStatus": "no_template",
-      "competencyCrosswalk": "not_started",
-      "curriculumTopicCrosswalk": "not_started",
-      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review"
+      "competencyCrosswalk": "candidate_topic_level_blueprint",
+      "curriculumTopicCrosswalk": "candidate_topic_level_blueprint",
+      "routeReadiness": "not_ready_until_diagnostic_evidence_and_expert_review",
+      "designBlueprint": "candidate_topic_level_map_available",
+      "blueprintTopicCount": 15
     }
   ],
   "rules": [
