@@ -34,13 +34,27 @@ export function createDiagnosticView(ctx) {
           <td>${s.max ? `${s.earned} из ${s.max}` : '—'}</td>
           <td style="text-align:right"><button class="btn sm" data-open="${s.id}">Открыть</button> <button class="btn sm danger" data-del="${s.id}">Удалить</button></td></tr>`).join('')}</tbody></table></div>` : emptyState('Диагностик пока нет. Выберите ученика и нажмите «Начать».')}
       </div>`;
+    const studentSelect = view.querySelector('#dg-st');
+    const templateSelect = view.querySelector('#dg-tpl');
+    const startButton = view.querySelector('#dg-go');
+    function syncTemplates() {
+      const selectedStudent = students.find((student) => student.id === studentSelect.value);
+      const matching = selectedStudent
+        ? templates.filter((template) => Number(template.grade) === Number(selectedStudent.grade))
+        : [];
+      templateSelect.innerHTML = matching.length
+        ? matching.map((template) => `<option value="${template.id}">${esc(template.title)} · ${template.grade} кл. · ${template.durationMin} мин · ${template.max} баллов</option>`).join('')
+        : `<option value="">Для ${selectedStudent ? `${selectedStudent.grade} класса` : 'выбранного класса'} комплект пока не подготовлен</option>`;
+      templateSelect.disabled = !matching.length;
+      startButton.disabled = !matching.length;
+    }
+    studentSelect.addEventListener('change', syncTemplates);
     if (ctx.state.diagStudent) {
-      const sel = view.querySelector('#dg-st'); sel.value = ctx.state.diagStudent;
-      const stu = students.find((x) => x.id === ctx.state.diagStudent);
-      if (stu) { const best = [...templates].sort((x, y) => Math.abs(x.grade - stu.grade) - Math.abs(y.grade - stu.grade))[0]; if (best) view.querySelector('#dg-tpl').value = best.id; }
+      studentSelect.value = ctx.state.diagStudent;
       ctx.state.diagStudent = null;
     }
-    view.querySelector('#dg-go').onclick = async () => {
+    syncTemplates();
+    startButton.onclick = async () => {
       try { const s = await api(`/api/students/${view.querySelector('#dg-st').value}/diag`, { method: 'POST', body: { template: view.querySelector('#dg-tpl').value } }); openSession(s.id); }
       catch (e) { toast(e.message); }
     };
@@ -255,8 +269,8 @@ export function createDiagnosticView(ctx) {
 
   async function finish() {
     try {
-      const g = await api(`/api/diag/sessions/${live.id}/finish`, { method: 'POST', body: { buildRoute: true } });
-      live.g = g; toast('Диагностика сохранена, маршрут создан'); renderReport();
+      const g = await api(`/api/diag/sessions/${live.id}/finish`, { method: 'POST', body: {} });
+      live.g = g; toast('Диагностика сохранена. Проверьте результаты перед созданием маршрута.'); renderReport();
     } catch (e) { toast(e.message); }
   }
 
@@ -272,9 +286,24 @@ export function createDiagnosticView(ctx) {
         const [lv, kind] = LEVEL[x.level];
         return `<div class="dg-skill"><div><b>${esc(x.skill)}</b><div class="small">${x.score} из ${x.max} · диагностических блоков: ${x.touchedSlides}/${x.evidenceCount}${x.statuses.length ? ` · статусы: ${x.statuses.join(' ')}` : ''}</div></div><div class="dg-bar"><i style="width:${x.percent}%"></i></div>${pill(lv, kind)}</div>`;
       }).join('')}</div>
-      <div class="card mt"><h3>Что дальше</h3>${g.session.routeId ? '<p>Предварительный проект маршрута создан по слабым результатам. Каждый шаг требует проверки преподавателем: при одном диагностическом блоке это сигнал для дополнительной проверки, а не подтверждённый пробел.</p>' : '<p>Слабых мест не найдено — маршрут не создавался.</p>'}
-        <p class="small">Повторную диагностику разумно запланировать через 2–3 месяца.</p></div>`;
+      <div class="card mt"><h3>Что дальше</h3>${g.session.routeId
+        ? '<p>Предварительный маршрут создан после вашего подтверждения. Проверьте каждый шаг в карточке ученика до начала работы.</p>'
+        : '<p>Маршрут не создаётся автоматически. Сначала проверьте карту навыков и наблюдения; затем отдельно подтвердите создание предварительных шагов.</p><button class="btn sm primary" id="dg-build-route">Проверить результаты и создать предварительный маршрут</button>'}
+        <p class="small">Один диагностический блок — только сигнал для дополнительной проверки. Повторную диагностику разумно запланировать после обучения и новых свидетельств, а не по фиксированному календарю.</p></div>`;
     view.querySelector('#dg-back').onclick = renderDiagnostic;
+    view.querySelector('#dg-build-route')?.addEventListener('click', async (event) => {
+      const button = event.currentTarget;
+      button.disabled = true;
+      try {
+        const updated = await api(`/api/diag/sessions/${g.session.id}/route`, { method: 'POST', body: {} });
+        live.g = updated;
+        toast(updated.session.routeId ? 'Предварительный маршрут создан. Проверьте его в карточке ученика.' : 'Нет заполненных сигналов, по которым можно предложить маршрут.');
+        renderReport();
+      } catch (error) {
+        button.disabled = false;
+        toast(error.message);
+      }
+    });
   }
 
   return { renderDiagnostic, stop };
