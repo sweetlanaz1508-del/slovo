@@ -191,7 +191,7 @@ test('скан страницы: только где разрешено, уче�
 
 test('5 класс: 150 баллов, автопроверка, диктант и ключи не уходят ученику', () => {
   const t = d.listTemplates().find((x) => x.id === 'ru-5-primary');
-  assert.equal(t.max, 131); assert.equal(t.extraMax, 19);
+  assert.equal(t.max, 150);
   const g5 = createStudent({ fullName: 'Пятиклассник', grade: 5 });
   const s = d.createSession(g5.id, { template: 'ru-5-primary' });
   d.studentSync(s.token, { answers: {
@@ -208,9 +208,9 @@ test('5 класс: 150 баллов, автопроверка, диктант �
   assert.ok(!v.includes('Целевая'), 'критерии видны ученику');
 });
 
-test('6 класс: 150 баллов, ступенчатая оценка, строгое множественное', () => {
+test('6 класс: 131 основных и 19 дополнительных баллов, ступенчатая оценка, строгое множественное', () => {
   const t = d.listTemplates().find((x) => x.id === 'ru-6-primary');
-  assert.equal(t.max, 150);
+  assert.equal(t.max, 131); assert.equal(t.extraMax, 19);
   const g6 = createStudent({ fullName: 'Шестиклассник', grade: 6 });
   const s = d.createSession(g6.id, { template: 'ru-6-primary' });
   d.studentSync(s.token, { answers: {
