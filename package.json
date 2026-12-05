@@ -14,7 +14,8 @@
     "backup": "node scripts/backup.mjs",
     "check:enc": "node scripts/check-encoding.mjs",
     "test:video": "node tests/video-module-live.mjs && node tests/video-client-live.mjs",
-    "test:methodic": "node tests/methodic-sources-live.mjs"
+    "test:methodic": "node tests/methodic-sources-live.mjs",
+    "teacher:create": "node scripts/create-teacher-account.mjs"
   },
   "engines": {
     "node": ">=22"
