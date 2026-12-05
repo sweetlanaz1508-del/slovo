@@ -120,8 +120,11 @@ export function scorePart(part, ans) {
     }
     case 'order': {
       const a = Array.isArray(ans) ? ans : [];
-      if (a.length === part.key.length && a.every((x, i) => x === part.key[i])) return max;
-      return a.filter((x, i) => x === part.key[i]).length >= 3 ? 1 : 0;
+      const correct = a.filter((x, i) => x === part.key[i]).length;
+      if (a.length === part.key.length && correct === part.key.length) return max;
+      // Частичный балл: не менее 60% последовательности на своих местах.
+      const threshold = Math.max(1, Math.ceil(part.key.length * 0.6));
+      return correct >= threshold ? Math.max(1, Math.floor(max / 2)) : 0;
     }
     case 'roles': {
       const m = ans && typeof ans === 'object' ? ans : {};
@@ -182,10 +185,24 @@ export function summarize(t, state) {
     const r = sc[s.id];
     if (!r) continue;
     if (r.status === 'И') { skipped += r.max; continue; }
-    if (s.extra) { extraEarned += r.score; extraMax += r.max; } else { earned += r.score; max += r.max; }
-    const cur = skills.get(s.skill) ?? { skill: s.skill, score: 0, max: 0, statuses: [], touched: false };
+    if (s.extra) {
+      extraEarned += r.score;
+      extraMax += r.max;
+      continue; // Дополнительные задания не меняют профиль основных компетенций.
+    }
+    earned += r.score;
+    max += r.max;
+    if (!s.skill) continue;
+    const cur = skills.get(s.skill) ?? {
+      skill: s.skill, score: 0, max: 0, statuses: [], touched: false,
+      evidenceCount: 0, touchedSlides: 0,
+    };
     cur.touched ||= r.touched;
-    cur.score += r.score; cur.max += r.max; if (r.status) cur.statuses.push(r.status);
+    cur.evidenceCount += 1;
+    if (r.touched) cur.touchedSlides += 1;
+    cur.score += r.score;
+    cur.max += r.max;
+    if (r.status) cur.statuses.push(r.status);
     skills.set(s.skill, cur);
   }
   const areas = new Map();
@@ -198,7 +215,10 @@ export function summarize(t, state) {
   const bySkill = [...skills.values()].map((x) => {
     const percent = x.max ? Math.round((x.score / x.max) * 100) : 0;
     const helped = x.statuses.some((st) => st === 'П' || st === 'Н');
-    const level = !x.max || !x.touched ? 'check' : percent >= 85 && !helped ? 'stable' : percent >= 60 ? 'unstable' : percent >= 25 ? 'forming' : 'none';
+    // Один блок — только предварительный сигнал, а не доказательство устойчивого навыка.
+    const level = !x.max || !x.touched || x.touchedSlides < 2
+      ? 'check'
+      : percent >= 85 && !helped ? 'stable' : percent >= 60 ? 'unstable' : percent >= 25 ? 'forming' : 'none';
     return { ...x, percent, level };
   });
   return { earned, max, percent: max ? Math.round((earned / max) * 100) : 0, extraEarned, extraMax, skippedMax: skipped, bySkill, byArea: [...areas.values()] };
@@ -369,16 +389,33 @@ export function finishSession(sessionId, body = {}) {
   const sum = summarize(t, row.state);
   const LV = { stable: 'устойчиво', unstable: 'нестабильно', forming: 'формируется', none: 'не выявлено', check: 'нужна проверка' };
   const errsBy = new Map();
-  for (const sl of t.slides) for (const er of row.state.eval?.[sl.id]?.errors ?? []) errsBy.set(sl.skill, [...(errsBy.get(sl.skill) ?? []), er]);
+  for (const sl of t.slides) {
+    if (sl.extra || !sl.skill) continue;
+    for (const er of row.state.eval?.[sl.id]?.errors ?? []) {
+      errsBy.set(sl.skill, [...(errsBy.get(sl.skill) ?? []), er]);
+    }
+  }
   const sections = sum.bySkill.filter((x) => x.max > 0).map((x) => ({ skill: x.skill, score: x.percent, comment: `${LV[x.level]} · ${x.score} из ${x.max}${x.statuses.length ? ` · статусы: ${x.statuses.join(' ')}` : ''}${errsBy.has(x.skill) ? ` · ошибки: ${[...new Set(errsBy.get(x.skill))].join(', ')}` : ''}` }));
   const diag = createDiagnostic(row.student_id, { title: t.title, sections, notes: [row.state.notes?.general, row.state.notes?.reading && `Чтение: ${row.state.notes.reading}`].filter(Boolean).join('\n') });
-  const weak = sum.bySkill.filter((x) => x.max > 0 && x.touched && x.percent < 70 && x.skill).sort((a, b) => a.percent - b.percent);
+  const weak = sum.bySkill
+    .filter((x) => x.max > 0 && x.touchedSlides > 0 && x.percent < 70 && x.skill)
+    .sort((a, b) => a.percent - b.percent);
   let routeId = null;
   if (body.buildRoute !== false && weak.length) {
     const route = createRoute(row.student_id, {
-      title: `Маршрут после диагностики · ${t.grade} класс`,
-      goal: 'Закрыть пробелы, найденные на первичной диагностике',
-      steps: weak.map((w) => ({ title: w.skill, description: `${ROUTE_HINTS[w.skill] ?? ''} На диагностике: ${w.percent >= 45 ? 'получается с подсказкой' : 'пока не освоено'}.`.trim(), skill: w.skill })),
+      title: `Предварительный маршрут после диагностики · ${t.grade} класс`,
+      goal: 'Проверить и закрепить предварительные сигналы диагностики; шаги подтверждает преподаватель',
+      steps: weak.map((w) => ({
+        title: `Проверить и закрепить: ${w.skill}`,
+        description: [
+          ROUTE_HINTS[w.skill] ?? 'Подобрать короткое задание по этому навыку и разобрать ход решения.',
+          `На диагностике результат: ${w.percent >= 45 ? 'ниже ожидаемого, местами с поддержкой' : 'низкий по этому блоку'}.`,
+          w.touchedSlides < 2
+            ? 'Это предварительный сигнал по одному диагностическому блоку; подтвердите отдельным заданием, прежде чем считать пробел устойчивым.'
+            : 'Сверьте вывод с работами ученика и наблюдениями преподавателя.',
+        ].join(' '),
+        skill: w.skill,
+      })),
     });
     routeId = route.id;
   }
