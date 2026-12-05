@@ -1,6 +1,7 @@
 ﻿import { randomBytes, scryptSync, timingSafeEqual, createHash } from 'node:crypto';
 import { getDb } from './db.js';
 import { HttpError, badRequest, id, now, notFound } from './util.js';
+import { teacherId } from './repo.js';
 
 // РЈС‡РµРЅРёС‡РµСЃРєРёР№ РґРѕСЃС‚СѓРї.
 // - РЈ РєР°Р¶РґРѕРіРѕ СѓС‡РµРЅРёРєР° РѕС‚РґРµР»СЊРЅС‹Р№ Р»РѕРіРёРЅ Рё РїР°СЂРѕР»СЊ (scrypt-С…РµС€, СЃРѕР»СЊ РЅР° Р·Р°РїРёСЃСЊ).
@@ -35,9 +36,16 @@ export function loginIsValid(login) {
   return /^[a-z0-9._-]{3,32}$/.test(login);
 }
 
-export function getAccountByStudent(studentId) {
-  const db = getDb();
-  const row = db
+function requireOwnedStudent(studentId) {
+  const row = getDb()
+    .prepare('SELECT id FROM students WHERE id = ? AND teacher_id = ?')
+    .get(studentId, teacherId());
+  if (!row) throw notFound('Ученик не найден');
+  return row;
+}
+
+function accountByStudentUnchecked(studentId) {
+  const row = getDb()
     .prepare('SELECT * FROM student_accounts WHERE student_id = ?')
     .get(studentId);
   if (!row) return null;
@@ -49,6 +57,11 @@ export function getAccountByStudent(studentId) {
     createdAt: row.created_at,
     lastLoginAt: row.last_login_at,
   };
+}
+
+export function getAccountByStudent(studentId) {
+  requireOwnedStudent(studentId);
+  return accountByStudentUnchecked(studentId);
 }
 
 export function listAccounts(teacherId) {
@@ -73,6 +86,7 @@ export function listAccounts(teacherId) {
 }
 
 export function setAccount(studentId, { login, password }) {
+  requireOwnedStudent(studentId);
   const db = getDb();
   const cleanLogin = normalizeLogin(login);
   if (!loginIsValid(cleanLogin)) {
@@ -88,7 +102,7 @@ export function setAccount(studentId, { login, password }) {
     throw new HttpError(409, 'Такой логин уже занят');
   }
   const { salt, hash } = hashPassword(password);
-  const existing = getAccountByStudent(studentId);
+  const existing = accountByStudentUnchecked(studentId);
   if (existing) {
     db.prepare('UPDATE student_accounts SET login = ?, pass_hash = ?, salt = ?, status = ? WHERE student_id = ?')
       .run(cleanLogin, hash, salt, 'active', studentId);
@@ -97,10 +111,11 @@ export function setAccount(studentId, { login, password }) {
       'INSERT INTO student_accounts (id, student_id, login, pass_hash, salt, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)',
     ).run(id('acc'), studentId, cleanLogin, hash, salt, 'active', now());
   }
-  return getAccountByStudent(studentId);
+  return accountByStudentUnchecked(studentId);
 }
 
 export function revokeAccount(studentId) {
+  requireOwnedStudent(studentId);
   const db = getDb();
   db.prepare("UPDATE student_accounts SET status = 'revoked' WHERE student_id = ?").run(studentId);
   db.prepare('UPDATE student_sessions SET revoked_at = ? WHERE student_id = ? AND revoked_at IS NULL')
@@ -109,6 +124,7 @@ export function revokeAccount(studentId) {
 }
 
 export function deleteAccount(studentId) {
+  requireOwnedStudent(studentId);
   const db = getDb();
   db.prepare('DELETE FROM student_accounts WHERE student_id = ?').run(studentId);
   db.prepare('DELETE FROM student_sessions WHERE student_id = ?').run(studentId);
@@ -118,9 +134,8 @@ export function deleteAccount(studentId) {
 /* ---------- РџСЂРёРіР»Р°С€РµРЅРёСЏ ---------- */
 
 export function createInvite(studentId) {
+  requireOwnedStudent(studentId);
   const db = getDb();
-  const student = db.prepare('SELECT id FROM students WHERE id = ?').get(studentId);
-  if (!student) throw notFound('Ученик не найден');
   const code = randomBytes(6).toString('hex').toUpperCase().slice(0, 10);
   const salt = randomBytes(16).toString('hex');
   const codeHash = scryptSync(code, salt, 32).toString('hex');
@@ -132,6 +147,7 @@ export function createInvite(studentId) {
 }
 
 export function listInvites(studentId) {
+  requireOwnedStudent(studentId);
   const db = getDb();
   return db
     .prepare('SELECT id, expires_at, used_at, created_at FROM student_invites WHERE student_id = ? ORDER BY created_at DESC')
@@ -171,7 +187,7 @@ export function studentLogin({ login, password, invite }) {
     const inv = consumeInvite(invite);
     if (!inv) throw new HttpError(401, 'Код приглашения недействителен или истёк');
     db.prepare('UPDATE student_invites SET used_at = ? WHERE id = ?').run(now(), inv.id);
-    return { studentId: inv.student_id, needsSetup: !getAccountByStudent(inv.student_id) };
+    return { studentId: inv.student_id, needsSetup: !accountByStudentUnchecked(inv.student_id) };
   }
 
   const clean = normalizeLogin(login);
@@ -238,6 +254,7 @@ export function logoutStudent(req) {
 }
 
 export function listSessions(studentId) {
+  requireOwnedStudent(studentId);
   const db = getDb();
   return db
     .prepare('SELECT id, created_at, expires_at, revoked_at FROM student_sessions WHERE student_id = ? ORDER BY created_at DESC')
@@ -251,6 +268,7 @@ export function listSessions(studentId) {
 }
 
 export function revokeSessions(studentId) {
+  requireOwnedStudent(studentId);
   const db = getDb();
   db.prepare('UPDATE student_sessions SET revoked_at = ? WHERE student_id = ? AND revoked_at IS NULL')
     .run(now(), studentId);
