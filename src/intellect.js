@@ -1,6 +1,7 @@
 import { getDb } from './db.js';
 import { badRequest, clampInt, id, notFound, now, parseJson } from './util.js';
 import { teacherId } from './repo.js';
+import { listBaseItems } from './baseItems.js';
 
 // Интеллектуальный контур: граф методической базы, профиль освоения навыков,
 // история попыток, гипотезы о причинах ошибок и проектирование сценария занятия.
@@ -655,6 +656,27 @@ function materialsForSkill(skillId, role) {
     .map((r) => ({ id: r.id, title: r.title, kind: r.kind, role: r.role }));
 }
 
+const PROFILE_NAME = { weak: 'слабый', mid: 'средний', strong: 'сильный' };
+const LEVEL_FOR = { weak: 'basic', mid: 'mid', strong: 'hard' };
+
+/** Сила ученика по накопленным данным: средний балл освоения умений. Нет данных — «средний». */
+function studentProfile(studentId, forced) {
+  if (PROFILE_NAME[forced]) return { key: forced, why: 'выбран преподавателем' };
+  const r = getDb().prepare('SELECT AVG(mastery) AS m, COUNT(*) AS n FROM student_skill_state WHERE student_id = ?').get(studentId);
+  if (!r || !r.n) return { key: 'mid', why: 'данных об освоении пока нет, принят средний уровень' };
+  const key = r.m < 40 ? 'weak' : r.m >= 70 ? 'strong' : 'mid';
+  return { key, why: `среднее освоение умений ${Math.round(r.m)}%` };
+}
+
+/** Загруженные вручную материалы базы под класс и силу ученика (только опубликованные). */
+function baseMaterials(grade, profileKey, kinds, limit = 3) {
+  const want = LEVEL_FOR[profileKey];
+  const rows = listBaseItems({ grade, profile: profileKey }).filter((x) => x.published && kinds.includes(x.kind));
+  rows.sort((a, b) => (b.difficulty === want) - (a.difficulty === want) || (a.difficulty === '') - (b.difficulty === ''));
+  return rows.filter((x) => !x.difficulty || x.difficulty === want || rows.length <= limit).slice(0, limit)
+    .map((x) => ({ id: x.id, title: x.title || x.kindName, kind: 'base', role: x.kind }));
+}
+
 /**
  * Проектирование сценария: повторение по сроку, разминка на слабом навыке,
  * новая тема, вариативная практика, перенос, рефлексия.
@@ -797,10 +819,51 @@ export function buildLessonPlan(studentId, body = {}) {
     branch: {},
   });
 
+  // Автоподбор по силе ученика и по материалам базы
+  const prof = studentProfile(studentId, body.profile);
+  const addBase = (step, kinds) => {
+    if (step.materials.length) return;
+    const m = baseMaterials(student.grade, prof.key, kinds);
+    if (m.length) { step.materials = m; step.description += ` Из базы: ${m.map((x) => x.title).join('; ')}.`; }
+  };
+  for (const st of steps) {
+    if (st.kind === 'explain') addBase(st, ['rule']);
+    else if (st.kind === 'practice' || st.kind === 'review') addBase(st, ['exercise', 'dictation']);
+    else if (st.kind === 'transfer') addBase(st, ['text', 'dictation', 'exercise']);
+  }
+  if (!steps.some((x) => x.kind === 'explain' || x.kind === 'practice')) {
+    const at = Math.max(0, steps.length - 2);
+    const ex = { position: 0, kind: 'explain', title: 'Объяснение новой темы', minutes: 10, skillIds: [], skills: [], description: 'Объяснить правило на 1–2 примерах и разобрать образец.', materials: [], branch: {} };
+    const pr = { position: 0, kind: 'practice', title: 'Практика с опорой', minutes: 12, skillIds: [], skills: [], description: 'Несколько заданий: сначала с опорой на образец, затем без.', materials: [], branch: {} };
+    addBase(ex, ['rule']); addBase(pr, ['exercise', 'dictation']);
+    steps.splice(at, 0, ...[ex, pr].filter((x) => !skip.has(x.kind)));
+  }
+  if (prof.key === 'weak') {
+    for (const st of steps) {
+      if (st.kind === 'explain') { st.minutes += 3; st.description += ' Слабый профиль: меньше терминов, больше примеров, образец перед заданием.'; }
+      if (st.kind === 'practice') { st.minutes += 3; st.description += ' Давать подсказки и образец, хвалить за каждый верный шаг.'; }
+    }
+  } else if (prof.key === 'strong') {
+    for (const st of steps) {
+      if (st.kind === 'explain') { st.minutes = Math.max(5, st.minutes - 4); st.description += ' Сильный профиль: коротко, пусть ученик сам сформулирует правило.'; }
+    }
+    const ext = { position: 0, kind: 'transfer', title: 'Творческое задание повышенной сложности', minutes: 8, skillIds: [], skills: [], description: 'Мини-проект или текст «со звёздочкой»: ученик сам придумывает примеры или анализирует сложный случай.', materials: [], branch: {} };
+    addBase(ext, ['text', 'exercise']);
+    steps.splice(Math.max(0, steps.length - 1), 0, ext);
+  }
+  // Уложиться в длительность занятия
+  const sum = () => steps.reduce((a, x) => a + x.minutes, 0);
+  if (sum() > duration) {
+    const k = duration / sum();
+    for (const st of steps) st.minutes = Math.max(3, Math.round(st.minutes * k));
+    for (let g = 0; sum() > duration && g < 60; g += 1) { const big = steps.reduce((m, x) => (x.minutes > m.minutes ? x : m), steps[0]); if (big.minutes <= 3) break; big.minutes -= 1; }
+  }
+  steps.forEach((st, i) => { st.position = i; });
+
   const rowId = id('pln');
   db.prepare(
     `INSERT INTO lesson_plans (id, teacher_id, lesson_id, student_id, objective, status, steps, current_step, log, created_at, updated_at)
-     VALUES (?, ?, ?, ?, ?, 'draft', ?, 0, '[]', ?, ?)`,
+     VALUES (?, ?, ?, ?, ?, 'draft', ?, 0, ?, ?, ?)`,
   ).run(
     rowId,
     teacherId(),
@@ -808,6 +871,7 @@ export function buildLessonPlan(studentId, body = {}) {
     studentId,
     objective,
     JSON.stringify(steps),
+    JSON.stringify([{ at: now(), event: `Сценарий собран автоматически: ученик — ${PROFILE_NAME[prof.key]} (${prof.why})` }]),
     now(),
     now(),
   );
