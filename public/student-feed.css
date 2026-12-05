@@ -1,0 +1,68 @@
+/* Кабинет ученика: лента-«пинборд». Постерные карточки, свой цвет у каждой, зерно, крупная типографика. */
+html[data-wall="dawn"] body{background:#ece8e1;background-image:radial-gradient(900px 500px at 12% -10%,#f6e9d3 0,transparent 60%),radial-gradient(800px 500px at 100% 0,#e3e0f2 0,transparent 55%);background-attachment:fixed}
+.wall-prev[data-wall="dawn"]{background:linear-gradient(160deg,#f6e9d3,#e3e0f2)}
+.w{--f-head:"Unbounded","Nunito",system-ui,sans-serif;--f-body:"Manrope","Nunito",system-ui,sans-serif;--f-read:"Literata","Georgia",serif;
+  --c-lesson:#2a2d74;--c-rule:#f5e6b0;--c-home:#cfe0cc;--c-road:#dcd3f2;--c-stars:#f7d2bd;--c-pay:#d3e3f1;--c-note:#fffdf9;
+  font-family:var(--f-body)}
+.w-hello{padding-top:6px}
+.w-hello h1{font-family:var(--f-head);font-weight:600;letter-spacing:-.02em;font-size:clamp(26px,4.2vw,40px);line-height:1.12}
+.w-hello h1::after{display:none}
+.w-hello p{background:none;backdrop-filter:none;padding:0;margin:6px 0 22px;font-size:15px;color:#5d5a6e;display:block}
+
+.pins{columns:3 270px;column-gap:18px}
+.pin{margin:0 0 18px;border-radius:30px;box-shadow:none;border:0;background:var(--c-note);color:#201d33;isolation:isolate;overflow:hidden;position:relative;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.pin::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .35 0 0 0 0 .3 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+button.pin:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 18px 40px rgba(40,30,80,.16)}
+.pin-in{padding:22px 24px 26px}
+.pin:not(:has(.pin-in)){padding:22px 24px 26px}
+.pin-lab{display:inline-block;font:700 12.5px/1 var(--f-body);letter-spacing:.01em;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.55);color:inherit;margin-bottom:16px}
+.pin-empty{font-size:15px;line-height:1.5;opacity:.75}
+
+/* Урок: тёмный постер с мерцающей сеткой цвета */
+.pin-lesson{background:radial-gradient(120% 90% at 100% 0,#7d6cf5 0,transparent 55%),radial-gradient(90% 80% at 0 100%,#26b9aa 0,transparent 60%),var(--c-lesson);color:#fff;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;padding:24px}
+.pin-lesson::after{mix-blend-mode:overlay;opacity:.5}
+.pin-lesson .pin-lab{background:rgba(255,255,255,.18);color:#fff}
+.pin-lesson .t-ring{background:none}
+.pin-lesson .t-when{font:600 24px/1.15 var(--f-head);letter-spacing:-.02em}
+.pin-lesson .t-topic{font:italic 500 19px/1.3 var(--f-read);opacity:.92;margin-top:6px}
+.pin-lesson .t-more{opacity:.8;font-size:13px;margin-top:12px}
+
+/* Правило дня: бумага с гигантской буквой */
+.pin-rule{background:var(--c-rule);min-height:360px}
+.pin-rule .pin-in{position:relative;padding:24px 26px 30px}
+.pin-rule .pin-lab{background:rgba(32,29,51,.08)}
+.pr-glyph{position:absolute;right:-6px;top:-34px;font:700 190px/1 var(--f-head);color:rgba(32,29,51,.07);pointer-events:none;user-select:none}
+.pin-rule h3{font:600 22px/1.2 var(--f-head);letter-spacing:-.02em;margin:0 0 14px;position:relative}
+.pin-rule p{font:400 17px/1.6 var(--f-read);position:relative}
+.pin-rule .pr-ex{font-style:italic;text-decoration:underline wavy rgba(32,29,51,.35);text-underline-offset:6px;text-decoration-thickness:1.5px;margin-top:14px}
+.pin-rule .pr-note{font:500 12px/1.4 var(--f-body);opacity:.6;margin-top:16px}
+
+/* Домашняя работа */
+.pin-home{background:var(--c-home)}
+.pin-home .t-num{font:700 76px/1 var(--f-head);letter-spacing:-.04em;margin:2px 0 12px}
+.pin-home .t-list{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.pin-home .t-list li{background:rgba(255,255,255,.55);border-radius:16px;padding:10px 14px;font-weight:600;font-size:14.5px;display:flex;flex-direction:column;gap:2px}
+.pin-home .t-list small{font-weight:500;opacity:.7}
+
+/* Дорога */
+.pin-road{background:var(--c-road)}
+/* Звёзды */
+.pin-stars{background:var(--c-stars);min-height:210px}
+.pin-stars .pin-in{display:flex;flex-direction:column;height:100%}
+.pin-stars .ts-n,.pin-stars b{font:700 72px/1 var(--f-head);letter-spacing:-.04em;color:#c4542a}
+/* Важное и оплата */
+.pin-notice{background:var(--c-note)}
+.pin-pay{background:var(--c-pay)}
+.pin-pay a{color:#1d4a7a;font-weight:700}
+
+/* Внутренние страницы */
+.pins-2 .sheet{background:var(--c-note);border-radius:30px;padding:24px;box-shadow:none;position:relative}
+.pins-2 .sheet h2{font:600 19px/1.2 var(--f-head);letter-spacing:-.02em;margin:0 0 10px}
+.pins-2 .sheet.jar{background:var(--c-stars)}
+.pins-2 .sheet.jar .stars i{color:#c4542a}
+.stickers .badge{border-radius:20px;background:#faf6ee;border:0;opacity:1}
+.stickers .badge[class*="on"],.stickers .badge.got{background:#fff3c9}
+
+@media (max-width:640px){.pins{columns:1}.pin-lesson{min-height:280px}.pr-glyph{font-size:150px}}
+@media (prefers-reduced-motion:reduce){.pin{transition:none}button.pin:hover{transform:none}}
+.pin-lab{align-self:flex-start;width:auto}.pin-lesson .pin-lab,.pin-stars .pin-lab{align-self:flex-start}
