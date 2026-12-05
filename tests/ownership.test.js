@@ -11,6 +11,8 @@ const { openDb, getDb } = await import('../src/db.js');
 const repo = await import('../src/repo.js');
 const assignments = await import('../src/assignments.js');
 const studentAuth = await import('../src/studentAuth.js');
+const work = await import('../src/work.js');
+const schedule = await import('../src/schedule.js');
 let db;
 
 after(() => {
@@ -44,6 +46,12 @@ test('диагностика, маршруты и занятия не раскр
     topic: 'Свое занятие',
   });
   const ownMaterial = repo.createMaterial({ title: 'Свой материал', kind: 'exercise', gradeMin: 8, gradeMax: 8 });
+  const anotherOwnStudent = repo.createStudent({ fullName: 'Второй свой ученик', grade: 8 });
+  const anotherOwnLesson = repo.createLesson({
+    studentId: anotherOwnStudent.id,
+    startsAt: new Date(Date.now() + 3 * 60 * 60 * 1000).toISOString(),
+    topic: 'Занятие второго ученика',
+  });
 
   const foreignTeacherId = 'tch_foreign_owner_test';
   const foreignStudentId = 'stu_foreign_owner_test';
@@ -52,6 +60,8 @@ test('диагностика, маршруты и занятия не раскр
   const foreignStepId = 'stp_foreign_owner_test';
   const foreignLessonId = 'les_foreign_owner_test';
   const foreignMaterialId = 'mat_foreign_owner_test';
+  const foreignReminderId = 'rem_foreign_link_test';
+  const foreignAbsenceId = 'abs_foreign_link_test';
   const timestamp = new Date().toISOString();
 
   db.prepare(
@@ -81,6 +91,15 @@ test('диагностика, маршруты и занятия не раскр
     `INSERT INTO materials (id, teacher_id, title, created_at, updated_at)
      VALUES (?, ?, ?, ?, ?)`,
   ).run(foreignMaterialId, foreignTeacherId, 'Чужой материал', timestamp, timestamp);
+  // Повреждённые/унаследованные связи проверяют, что JOIN не раскрывает чужие имена и темы.
+  db.prepare(
+    `INSERT INTO reminders (id, teacher_id, lesson_id, due_at, text, kind, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?)`,
+  ).run(foreignReminderId, ownTeacher.id, foreignLessonId, timestamp, 'Тестовая запись', 'lesson', timestamp);
+  db.prepare(
+    `INSERT INTO absences (id, teacher_id, lesson_id, student_id, kind, initiator, reason, makeup, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+  ).run(foreignAbsenceId, ownTeacher.id, foreignLessonId, foreignStudentId, 'missed', 'student', '', 'needed', timestamp);
 
   assert.ok(ownTeacher.id);
   assert.equal(repo.listDiagnostics(ownStudent.id).length, 1);
@@ -104,6 +123,34 @@ test('диагностика, маршруты и занятия не раскр
   assert.ok(studentAuth.createInvite(ownStudent.id).code);
   assert.ok(Array.isArray(studentAuth.listInvites(ownStudent.id)));
   assert.deepEqual(studentAuth.listSessions(ownStudent.id), []);
+  const ownTask = work.createTask({
+    title: 'Своя задача',
+    studentId: ownStudent.id,
+    lessonId: ownLesson.id,
+  });
+  assert.equal(ownTask.studentId, ownStudent.id);
+  assert.equal(ownTask.lessonId, ownLesson.id);
+  assert.throws(
+    () => work.createTask({ title: 'Не та пара', studentId: ownStudent.id, lessonId: anotherOwnLesson.id }),
+    (error) => error?.status === 400,
+    'задача не должна связывать ученика с чужим для него занятием',
+  );
+  assert.throws(
+    () => work.createTask({ title: 'Чужое занятие', studentId: ownStudent.id, lessonId: foreignLessonId }),
+    (error) => error?.status === 404,
+  );
+  assertNotFound(() => work.getNote(foreignLessonId), 'нельзя читать заметку к чужому занятию');
+  assertNotFound(() => schedule.lessonHistory(foreignLessonId), 'нельзя читать историю чужого занятия');
+  assertNotFound(
+    () => schedule.createReminder({ lessonId: foreignLessonId, dueAt: timestamp, text: 'Чужое напоминание' }),
+    'нельзя привязать напоминание к чужому занятию',
+  );
+  const badReminder = schedule.listReminders({ pending: false }).find((item) => item.id === foreignReminderId);
+  assert.equal(badReminder.lessonTopic, null, 'напоминание не подтягивает тему чужого занятия');
+  assert.equal(badReminder.studentName, null, 'напоминание не раскрывает имя чужого ученика');
+  const badAbsence = work.listAbsences().find((item) => item.id === foreignAbsenceId);
+  assert.equal(badAbsence.lessonTopic, '', 'пропуск не подтягивает тему чужого занятия');
+  assert.equal(badAbsence.studentName, null, 'пропуск не раскрывает имя чужого ученика');
 
   assertNotFound(() => repo.listDiagnostics(foreignStudentId), 'нельзя читать диагностику чужого ученика');
   assertNotFound(
