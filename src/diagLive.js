@@ -75,7 +75,7 @@ function totals(t) {
 /** Версия шаблона для ученика: без ключей и ожидаемых ответов. */
 function studentSlides(t) {
   return t.slides.map((s) => {
-    const { teacherNote, rubric, oral, parts, dictation, retellingNote, ...rest } = s;
+    const { teacherNote, rubric, oral, parts, dictation, retellingNote, competencyRefs, competencyMappingStatus, evidenceTypes, ...rest } = s;
     return {
       ...rest,
       oral: (oral ?? []).map((o) => ({ id: o.id, q: o.ask })).filter((o) => o.q),
