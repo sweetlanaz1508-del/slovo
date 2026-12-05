@@ -296,8 +296,8 @@ export function restoreLesson(lessonId) {
 
 function creditOf(db, studentId) {
   const r = db
-    .prepare("SELECT COALESCE(SUM(CASE WHEN kind='in' THEN amount ELSE 0 END),0) AS i, COALESCE(SUM(CASE WHEN kind='apply' THEN amount ELSE 0 END),0) AS a FROM payments WHERE student_id = ?")
-    .get(studentId);
+    .prepare("SELECT COALESCE(SUM(CASE WHEN kind='in' THEN amount ELSE 0 END),0) AS i, COALESCE(SUM(CASE WHEN kind='apply' THEN amount ELSE 0 END),0) AS a FROM payments WHERE student_id = ? AND teacher_id = ?")
+    .get(studentId, teacherId());
   return Math.max(0, r.i - r.a);
 }
 
@@ -307,16 +307,16 @@ const lessonPrice = (l, s) => Number(l.price ?? s.default_rate ?? 0) || 0;
 function allocate(db, studentId, firstLessonId = null) {
   const s = student(studentId);
   const lessons = db
-    .prepare("SELECT * FROM lessons WHERE student_id = ? AND status = 'done' AND paid = 0 ORDER BY starts_at")
-    .all(studentId);
+    .prepare("SELECT * FROM lessons WHERE student_id = ? AND teacher_id = ? AND status = 'done' AND paid = 0 ORDER BY starts_at")
+    .all(studentId, teacherId());
   lessons.sort((a, b) => (a.id === firstLessonId ? -1 : b.id === firstLessonId ? 1 : 0));
   let credit = creditOf(db, studentId);
   for (const l of lessons) {
     const price = lessonPrice(l, s);
-    if (price <= 0) { db.prepare('UPDATE lessons SET paid = 1 WHERE id = ?').run(l.id); continue; }
+    if (price <= 0) { db.prepare('UPDATE lessons SET paid = 1 WHERE id = ? AND teacher_id = ?').run(l.id, teacherId()); continue; }
     if (credit < price) continue;
     credit -= price;
-    db.prepare('UPDATE lessons SET paid = 1 WHERE id = ?').run(l.id);
+    db.prepare('UPDATE lessons SET paid = 1 WHERE id = ? AND teacher_id = ?').run(l.id, teacherId());
     db.prepare("INSERT INTO payments (id, teacher_id, student_id, lesson_id, amount, paid_at, note, created_at, kind) VALUES (?, ?, ?, ?, ?, ?, 'зачтено за урок', ?, 'apply')")
       .run(id('pay'), teacherId(), studentId, l.id, price, now(), now());
   }
@@ -347,9 +347,9 @@ export function addSubscription(body = {}) {
 
 function moneyOf(db, studentId) {
   const s = student(studentId);
-  const done = db.prepare("SELECT * FROM lessons WHERE student_id = ? AND status = 'done' ORDER BY starts_at").all(studentId);
+  const done = db.prepare("SELECT * FROM lessons WHERE student_id = ? AND teacher_id = ? AND status = 'done' ORDER BY starts_at").all(studentId, teacherId());
   const unpaid = done.filter((l) => !l.paid);
-  const subs = db.prepare('SELECT * FROM subscriptions WHERE student_id = ? ORDER BY started_at').all(studentId);
+  const subs = db.prepare('SELECT * FROM subscriptions WHERE student_id = ? AND teacher_id = ? ORDER BY started_at').all(studentId, teacherId());
   let subscription = null;
   if (subs.length) {
     const total = subs.reduce((a, x) => a + x.lessons_total, 0);
@@ -357,7 +357,7 @@ function moneyOf(db, studentId) {
     const used = done.filter((l) => l.starts_at >= since).length;
     subscription = { total, used: Math.min(used, total), remaining: Math.max(0, total - used) };
   }
-  const last = db.prepare("SELECT paid_at FROM payments WHERE student_id = ? AND kind = 'in' ORDER BY paid_at DESC LIMIT 1").get(studentId);
+  const last = db.prepare("SELECT paid_at FROM payments WHERE student_id = ? AND teacher_id = ? AND kind = 'in' ORDER BY paid_at DESC LIMIT 1").get(studentId, teacherId());
   const m0 = new Date(); m0.setDate(1); m0.setHours(0, 0, 0, 0);
   return {
     studentId,
@@ -552,7 +552,7 @@ export function closeLesson(lessonId, body = {}) {
 
   if (sid) {
     // что получилось — закрывает такие же темы в повторении
-    const open = db.prepare("SELECT * FROM review_items WHERE student_id = ? AND status = 'open'").all(sid);
+    const open = db.prepare("SELECT * FROM review_items WHERE student_id = ? AND teacher_id = ? AND status = 'open'").all(sid, teacherId());
     for (const line of toLines(learned)) {
       const hit = open.find((r) => norm(r.title) === norm(line) || (norm(line).length > 4 && norm(r.title).includes(norm(line))));
       if (hit) { reviewResult(hit.id, true); created.resolved.push(hit.title); }
@@ -576,7 +576,7 @@ export function closeLesson(lessonId, body = {}) {
       }));
     }
     // отработка засчитана
-    db.prepare("UPDATE absences SET makeup = 'done', resolved_at = ? WHERE makeup_lesson_id = ?").run(now(), lessonId);
+    db.prepare("UPDATE absences SET makeup = 'done', resolved_at = ? WHERE makeup_lesson_id = ? AND teacher_id = ?").run(now(), lessonId, teacherId());
 
     // деньги
     const s = student(sid);
@@ -601,7 +601,7 @@ export function closeLesson(lessonId, body = {}) {
     }
   }
 
-  db.prepare("UPDATE lesson_plans SET status = 'finished', finished_at = ? WHERE lesson_id = ? AND status != 'finished'").run(now(), lessonId);
+  db.prepare("UPDATE lesson_plans SET status = 'finished', finished_at = ? WHERE lesson_id = ? AND teacher_id = ? AND status != 'finished'").run(now(), lessonId, teacherId());
   return { lesson: getLesson(lessonId), ...created, money: sid ? moneyOf(db, sid) : null };
 }
 
