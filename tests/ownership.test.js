@@ -9,6 +9,8 @@ process.env.SLOVO_DB = join(dir, 'ownership.db');
 
 const { openDb, getDb } = await import('../src/db.js');
 const repo = await import('../src/repo.js');
+const assignments = await import('../src/assignments.js');
+const studentAuth = await import('../src/studentAuth.js');
 let db;
 
 after(() => {
@@ -41,12 +43,15 @@ test('диагностика, маршруты и занятия не раскр
     startsAt: new Date(Date.now() + 60 * 60 * 1000).toISOString(),
     topic: 'Свое занятие',
   });
+  const ownMaterial = repo.createMaterial({ title: 'Свой материал', kind: 'exercise', gradeMin: 8, gradeMax: 8 });
 
   const foreignTeacherId = 'tch_foreign_owner_test';
   const foreignStudentId = 'stu_foreign_owner_test';
   const foreignDiagnosticId = 'dia_foreign_owner_test';
   const foreignRouteId = 'rte_foreign_owner_test';
   const foreignStepId = 'stp_foreign_owner_test';
+  const foreignLessonId = 'les_foreign_owner_test';
+  const foreignMaterialId = 'mat_foreign_owner_test';
   const timestamp = new Date().toISOString();
 
   db.prepare(
@@ -68,6 +73,14 @@ test('диагностика, маршруты и занятия не раскр
     `INSERT INTO route_steps (id, route_id, position, title, description, skill, status, due_at, created_at)
      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
   ).run(foreignStepId, foreignRouteId, 1, 'Чужой шаг', '', '', 'todo', null, timestamp);
+  db.prepare(
+    `INSERT INTO lessons (id, teacher_id, student_id, starts_at, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?)`,
+  ).run(foreignLessonId, foreignTeacherId, foreignStudentId, timestamp, timestamp, timestamp);
+  db.prepare(
+    `INSERT INTO materials (id, teacher_id, title, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?)`,
+  ).run(foreignMaterialId, foreignTeacherId, 'Чужой материал', timestamp, timestamp);
 
   assert.ok(ownTeacher.id);
   assert.equal(repo.listDiagnostics(ownStudent.id).length, 1);
@@ -75,6 +88,22 @@ test('диагностика, маршруты и занятия не раскр
   assert.equal(repo.listRoutes(ownStudent.id).length, 1);
   assert.equal(repo.addStep(ownRoute.id, { title: 'Ещё свой шаг' }).steps.length, 2);
   assert.equal(repo.updateStep(ownStep.id, { status: 'done' }).progress, 50);
+
+  const ownAssignment = assignments.createAssignment(ownTeacher.id, {
+    studentId: ownStudent.id,
+    lessonId: ownLesson.id,
+    materialId: ownMaterial.id,
+    routeStepId: ownStep.id,
+    title: 'Своё задание',
+  });
+  assert.equal(ownAssignment.studentId, ownStudent.id);
+  assert.equal(ownAssignment.studentName, 'Свой ученик');
+  const ownAccount = studentAuth.setAccount(ownStudent.id, { login: 'ownstudent', password: 'Test-Pass-123' });
+  assert.equal(ownAccount.studentId, ownStudent.id);
+  assert.equal(studentAuth.getAccountByStudent(ownStudent.id).login, 'ownstudent');
+  assert.ok(studentAuth.createInvite(ownStudent.id).code);
+  assert.ok(Array.isArray(studentAuth.listInvites(ownStudent.id)));
+  assert.deepEqual(studentAuth.listSessions(ownStudent.id), []);
 
   assertNotFound(() => repo.listDiagnostics(foreignStudentId), 'нельзя читать диагностику чужого ученика');
   assertNotFound(
@@ -114,6 +143,50 @@ test('диагностика, маршруты и занятия не раскр
     () => repo.updateLesson(ownLesson.id, { studentId: foreignStudentId }),
     'нельзя перепривязать занятие к чужому ученику',
   );
+
+  assertNotFound(
+    () => assignments.createAssignment(ownTeacher.id, { studentId: foreignStudentId, title: 'Чужому ученику' }),
+    'нельзя создать задание чужому ученику',
+  );
+  assertNotFound(
+    () => assignments.createAssignment(ownTeacher.id, { studentId: ownStudent.id, lessonId: foreignLessonId, title: 'С чужим занятием' }),
+    'нельзя прикрепить чужое занятие к заданию',
+  );
+  assertNotFound(
+    () => assignments.createAssignment(ownTeacher.id, { studentId: ownStudent.id, materialId: foreignMaterialId, title: 'С чужим материалом' }),
+    'нельзя прикрепить чужой материал к заданию',
+  );
+  assertNotFound(
+    () => assignments.createAssignment(ownTeacher.id, { studentId: ownStudent.id, routeStepId: foreignStepId, title: 'С чужим шагом' }),
+    'нельзя прикрепить чужой шаг маршрута к заданию',
+  );
+  assertNotFound(
+    () => assignments.updateAssignment(ownTeacher.id, ownAssignment.id, { studentId: foreignStudentId }),
+    'нельзя перепривязать задание к чужому ученику',
+  );
+  assertNotFound(
+    () => assignments.updateAssignment(ownTeacher.id, ownAssignment.id, { lessonId: foreignLessonId }),
+    'нельзя перепривязать задание к чужому занятию',
+  );
+  assertNotFound(
+    () => assignments.updateAssignment(ownTeacher.id, ownAssignment.id, { materialId: foreignMaterialId }),
+    'нельзя перепривязать задание к чужому материалу',
+  );
+  assertNotFound(
+    () => assignments.updateAssignment(ownTeacher.id, ownAssignment.id, { routeStepId: foreignStepId }),
+    'нельзя перепривязать задание к чужому шагу маршрута',
+  );
+  assertNotFound(() => studentAuth.getAccountByStudent(foreignStudentId), 'нельзя читать аккаунт чужого ученика');
+  assertNotFound(
+    () => studentAuth.setAccount(foreignStudentId, { login: 'foreignuser', password: 'Test-Pass-123' }),
+    'нельзя создавать аккаунт чужому ученику',
+  );
+  assertNotFound(() => studentAuth.revokeAccount(foreignStudentId), 'нельзя отзывать доступ чужого ученика');
+  assertNotFound(() => studentAuth.deleteAccount(foreignStudentId), 'нельзя удалять аккаунт чужого ученика');
+  assertNotFound(() => studentAuth.createInvite(foreignStudentId), 'нельзя создавать приглашение чужому ученику');
+  assertNotFound(() => studentAuth.listInvites(foreignStudentId), 'нельзя читать приглашения чужого ученика');
+  assertNotFound(() => studentAuth.listSessions(foreignStudentId), 'нельзя читать сессии чужого ученика');
+  assertNotFound(() => studentAuth.revokeSessions(foreignStudentId), 'нельзя отзывать сессии чужого ученика');
 
   assert.equal(db.prepare('SELECT 1 FROM diagnostics WHERE id = ?').get(foreignDiagnosticId) !== undefined, true);
   assert.equal(db.prepare('SELECT 1 FROM learning_routes WHERE id = ?').get(foreignRouteId) !== undefined, true);
