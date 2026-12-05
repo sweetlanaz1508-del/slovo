@@ -355,3 +355,34 @@ test('предварительный маршрут нельзя создать 
   assert.throws(() => d.createRouteFromDiagnostic(session.id), /Сначала завершите диагностику/);
   assert.equal(d.teacherGet(session.id).session.routeId, null);
 });
+
+
+test('проект диагностики закрывает темы классов без шаблонов, не объявляя шаблоны готовыми', () => {
+  const blueprint = JSON.parse(readFileSync(
+    new URL('../content/diagnostics/grade-gap-design-blueprint.json', import.meta.url), 'utf8',
+  ));
+  const registry = JSON.parse(readFileSync(
+    new URL('../content/diagnostics/competencies.json', import.meta.url), 'utf8',
+  ));
+  const ids = new Set(registry.competencies.map((item) => item.id));
+  const expected = { 1: 7, 2: 12, 7: 18, 8: 15, 9: 14, 10: 12, 11: 15 };
+  assert.equal(blueprint.scope.topics, 93);
+  assert.equal(blueprint.scope.currentRealTemplates, 0);
+  for (const [gradeText, count] of Object.entries(expected)) {
+    const grade = Number(gradeText);
+    const plan = blueprint.grades[gradeText];
+    const curriculum = JSON.parse(readFileSync(
+      new URL(`../content/curriculum/grade-${String(grade).padStart(2, '0')}.json`, import.meta.url), 'utf8',
+    ));
+    assert.equal(plan.status, 'design_blueprint_only_no_diagnostic_template');
+    assert.equal(plan.topics.length, count);
+    assert.equal(plan.topicCount, curriculum.topics.length);
+    for (const topic of plan.topics) {
+      assert.ok(curriculum.topics.some((item) => item.n === topic.topicRef && item.title === topic.title));
+      assert.ok(topic.competencyRefs.length > 0);
+      for (const competency of topic.competencyRefs) assert.ok(ids.has(competency), `grade ${grade}/topic ${topic.topicRef}: ${competency}`);
+      assert.ok(topic.evidenceTypes.length > 0);
+      assert.ok(topic.assessmentApproach.length > 20);
+    }
+  }
+});
