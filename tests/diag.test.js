@@ -7,6 +7,7 @@ import { join } from 'node:path';
 process.env.SLOVO_DB = join(mkdtempSync(join(tmpdir(), 'slovo-diag-')), 't.db');
 const { getDb } = await import('../src/db.js');
 const d = await import('../src/diagLive.js');
+const { scorePart } = d;
 const { createStudent } = await import('../src/repo.js');
 
 const st = createStudent({ fullName: 'Тест Тестович', grade: 3 });
@@ -240,4 +241,18 @@ test('журнал действий пишет старт и завершени�
   d.finishSession(s.id, {});
   const actions = d.listAudit(50).map((a) => a.action);
   assert.ok(actions.includes('diag.start') && actions.includes('diag.finish'));
+});
+
+
+test('множественный выбор не засчитывает дубликаты как разные ответы', () => {
+  const partial = { type: 'multi', max: 3, key: ['a', 'b', 'c'] };
+  assert.equal(scorePart(partial, ['a', 'b', 'c']), 3);
+  assert.equal(scorePart(partial, ['a', 'a', 'b', 'c']), 2);
+  assert.equal(scorePart(partial, ['a', 'a']), 0);
+
+  const exact = { type: 'multi', max: 2, key: ['a', 'b'], exact: true };
+  assert.equal(scorePart(exact, ['a', 'b']), 2);
+  assert.equal(scorePart(exact, ['a', 'a']), 0);
+  assert.equal(scorePart(exact, ['a', 'a', 'b']), 0);
+  assert.equal(scorePart(exact, ['a']), 0);
 });
