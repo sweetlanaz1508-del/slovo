@@ -31,6 +31,7 @@ SLOVO 2.0 — развитие существующей рабочей сред�
 - [13. Предложение по схеме диагностики v2](13-DIAGNOSTICS-SCHEMA-PROPOSAL.md)
 - [14. Первичная разметка диагностик компетенциями](14-DIAGNOSTICS-COMPETENCY-MAPPING.md)
 - [15. Сверка диагностик с федеральной программой](15-DIAGNOSTICS-CURRICULUM-CROSSWALK.md)
+- [16. Аудит качества диагностических заданий](16-DIAGNOSTIC-ITEM-QUALITY-AUDIT.md)
 
 ## 3. Архитектурная позиция
 
