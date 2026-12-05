@@ -2,6 +2,7 @@
 import { getDb } from './db.js';
 import { id, now, badRequest, notFound } from './util.js';
 import { issueStudentSession } from './studentAuth.js';
+import { getStudent } from './repo.js';
 
 const AREAS = ['teacher', 'student'];
 const KINDS = ['add', 'remove', 'fix', 'question'];
@@ -29,7 +30,8 @@ export function deleteNote(i) {
 }
 // Вход в кабинет выбранного ученика для просмотра владельцем (ставит cookie ученика в этом браузере)
 export function previewStudent(studentId, res) {
-  if (!getDb().prepare('SELECT 1 FROM students WHERE id=?').get(studentId)) throw notFound('Ученик не найден');
+  // Создавать сессию предпросмотра может только преподаватель, владеющий учеником.
+  getStudent(studentId);
   res.setHeader('set-cookie', issueStudentSession(studentId).cookie);
   return { ok: true };
 }
