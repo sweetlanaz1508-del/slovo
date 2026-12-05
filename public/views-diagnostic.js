@@ -268,11 +268,11 @@ export function createDiagnosticView(ctx) {
         <div><a class="btn sm" href="/api/diag/sessions/${g.session.id}/protocol.csv">Протокол (CSV)</a></div></div>
       <div class="card"><h3>Итог: ${sum.earned} из ${sum.max}</h3><p class="small">Дополнительный блок: ${sum.extraEarned} из ${sum.extraMax}. Темы со статусом «И» в итог не входят.</p></div>
       ${sum.byArea?.length ? `<div class="card mt"><h3>По направлениям</h3>${sum.byArea.map((a) => `<div class="dg-skill"><div><b>${esc(a.area)}</b><div class="small">${a.score} из ${a.max}</div></div><div class="dg-bar"><i style="width:${a.max ? Math.round((a.score / a.max) * 100) : 0}%"></i></div><span class="small">${a.max ? Math.round((a.score / a.max) * 100) : 0}%</span></div>`).join('')}</div>` : ''}
-      <div class="card mt"><h3>Карта навыков</h3>${sum.bySkill.filter((x) => x.skill && x.max).sort((a, b) => a.percent - b.percent).map((x) => {
+      <div class="card mt"><h3>Карта навыков</h3><p class="small">Один диагностический блок — предварительный сигнал. Статус освоения рассчитывается только при наличии не менее двух выполненных блоков по одному навыку.</p>${sum.bySkill.filter((x) => x.skill && x.max).sort((a, b) => a.percent - b.percent).map((x) => {
         const [lv, kind] = LEVEL[x.level];
-        return `<div class="dg-skill"><div><b>${esc(x.skill)}</b><div class="small">${x.score} из ${x.max}${x.statuses.length ? ` · ${x.statuses.join(' ')}` : ''}</div></div><div class="dg-bar"><i style="width:${x.percent}%"></i></div>${pill(lv, kind)}</div>`;
+        return `<div class="dg-skill"><div><b>${esc(x.skill)}</b><div class="small">${x.score} из ${x.max} · диагностических блоков: ${x.touchedSlides}/${x.evidenceCount}${x.statuses.length ? ` · статусы: ${x.statuses.join(' ')}` : ''}</div></div><div class="dg-bar"><i style="width:${x.percent}%"></i></div>${pill(lv, kind)}</div>`;
       }).join('')}</div>
-      <div class="card mt"><h3>Что дальше</h3>${g.session.routeId ? '<p>Черновик маршрута создан из навыков со слабым результатом. Откройте карточку ученика, чтобы проверить его и утвердить.</p>' : '<p>Слабых мест не найдено — маршрут не создавался.</p>'}
+      <div class="card mt"><h3>Что дальше</h3>${g.session.routeId ? '<p>Предварительный проект маршрута создан по слабым результатам. Каждый шаг требует проверки преподавателем: при одном диагностическом блоке это сигнал для дополнительной проверки, а не подтверждённый пробел.</p>' : '<p>Слабых мест не найдено — маршрут не создавался.</p>'}
         <p class="small">Повторную диагностику разумно запланировать через 2–3 месяца.</p></div>`;
     view.querySelector('#dg-back').onclick = renderDiagnostic;
   }
