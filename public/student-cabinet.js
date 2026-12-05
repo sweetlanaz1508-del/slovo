@@ -39,6 +39,7 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
         <h2 style="margin:4px 0 8px">${esc(t.name)}</h2>
         <p style="margin:0 0 6px">${statusPill(t.status)}</p>
         <p class="small" style="margin:0">${esc(t.reason)}</p>
+        ${t.gate ? `<p class="small" style="margin:6px 0 0"><b>${t.pct}%</b> · ${esc(t.gate)}</p>` : ''}
       </div>
       <div class="sheet"><h3 style="margin-top:0">Что нужно уметь</h3>
         <div class="list">${t.skills.map((s) => `<div class="row"><div class="row-main"><div class="row-title">${esc(s.name)}</div></div>${s.level ? pill(s.levelText, s.level === 'sure' ? 'ok' : s.level === 'hint' ? 'warn' : 'danger') : pill(s.levelText, 'muted')}</div>`).join('')}</div>

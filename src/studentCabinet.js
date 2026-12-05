@@ -16,6 +16,8 @@ function teacherTopics(tid, grade) {
 }
 
 const levelOf = (m) => (Number(m) >= 75 ? 'sure' : Number(m) >= 45 ? 'hint' : 'gap');
+// Порог перехода к следующей теме: среднее освоение умений темы не ниже 80%.
+export const GATE = 80;
 const LEVEL_TEXT = { sure: 'делает уверенно', hint: 'получается с подсказкой', gap: 'пока не освоено' };
 export const TOPIC_STATUS = { todo: 'Предстоит изучить', learning: 'Изучаем сейчас', review: 'Нужно повторить', done: 'Освоено' };
 
@@ -61,21 +63,23 @@ function topicState(ctx, topic) {
   const held = on.filter((l) => l.status === 'done' || l.status === 'completed');
   const planned = on.filter((l) => l.status === 'planned' && new Date(l.starts_at) >= new Date(Date.now() - 3600000));
   const due = linked.filter((x) => x.st.due_at && x.st.due_at <= now());
-  const sure = linked.length && linked.every((x) => levelOf(x.st.mastery) === 'sure');
-  if (!linked.length && !held.length && !planned.length) return { status: 'todo', reason: 'Этой темы в занятиях ещё не было.' };
-  if (sure && !due.length) return { status: 'done', reason: 'В заданиях уверенно справляетесь с умениями этой темы.' };
-  if (sure && due.length) return { status: 'review', reason: 'Тема освоена, но пора проверить, что она не забылась.' };
-  if (due.length) return { status: 'review', reason: 'Пора вернуться к теме и закрепить её.' };
-  if (planned.length && !linked.length) return { status: 'learning', reason: 'Тема стоит в ближайшем занятии.' };
-  if (held.length && !linked.length) return { status: 'learning', reason: 'Тема разбиралась на занятии.' };
-  return { status: 'learning', reason: 'Идёт работа: часть умений уже получается, часть — с подсказкой.' };
+  const pct = linked.length ? Math.round(linked.reduce((a, x) => a + x.st.mastery, 0) / linked.length) : null;
+  const sure = linked.length && pct >= GATE && linked.every((x) => x.st.mastery >= 60);
+  const gate = pct == null ? '' : pct >= GATE ? 'Порог 80% пройден.' : `До перехода к следующей теме осталось ${GATE - pct}% (порог ${GATE}%).`;
+  if (!linked.length && !held.length && !planned.length) return { status: 'todo', reason: 'Этой темы в занятиях ещё не было.', pct, gate };
+  if (sure && !due.length) return { status: 'done', reason: 'В заданиях уверенно справляетесь с умениями этой темы.', pct, gate };
+  if (sure && due.length) return { status: 'review', reason: 'Тема освоена, но пора проверить, что она не забылась.', pct, gate };
+  if (due.length) return { status: 'review', reason: 'Пора вернуться к теме и закрепить её.', pct, gate };
+  if (planned.length && !linked.length) return { status: 'learning', reason: 'Тема стоит в ближайшем занятии.', pct, gate };
+  if (held.length && !linked.length) return { status: 'learning', reason: 'Тема разбиралась на занятии.', pct, gate };
+  return { status: 'learning', reason: 'Идёт работа: часть умений уже получается, часть — с подсказкой.', pct, gate };
 }
 
 export function studentTopics(studentId) {
   const ctx = context(studentId);
   const items = gradeTopics(ctx.st.grade, ctx.st.teacher_id).map((t) => {
     const s = topicState(ctx, t);
-    return { key: t.key, name: t.topic, section: t.section, status: s.status, statusText: TOPIC_STATUS[s.status], reason: s.reason };
+    return { key: t.key, name: t.topic, section: t.section, status: s.status, statusText: TOPIC_STATUS[s.status], reason: s.reason, pct: s.pct, gate: s.gate };
   });
   const counts = { todo: 0, learning: 0, review: 0, done: 0 };
   items.forEach((i) => { counts[i.status] += 1; });
@@ -108,7 +112,7 @@ export function studentTopic(studentId, key) {
   const lessons = lessonsOn(ctx, t.topic).map((l) => ({ id: l.id, startsAt: l.starts_at, status: l.status }));
   return {
     key: t.key, name: t.topic, section: t.section, grade: t.grade,
-    status: s.status, statusText: TOPIC_STATUS[s.status], reason: s.reason,
+    status: s.status, statusText: TOPIC_STATUS[s.status], reason: s.reason, pct: s.pct, gate: s.gate,
     skills: t.skills.map((x) => {
       const r = ctx.skills.get(norm(x.name));
       const level = r && r.attempts > 0 ? levelOf(r.mastery) : null;

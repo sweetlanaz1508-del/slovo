@@ -103,8 +103,10 @@ export async function paintGameHome(body, c) {
   const quests = [];
   if (next && new Date(next.startsAt).toDateString() === new Date().toDateString()) quests.push({ t: `Занятие сегодня в ${new Date(next.startsAt).toTimeString().slice(0, 5)}`, done: false, tab: roomOpen ? 'live' : null });
   open.slice(0, 3).forEach((a) => quests.push({ t: `Домашняя работа: ${a.title}`, done: false, tab: 'tasks' }));
+  const reviewQuests = []; // темы, где пришёл срок повторения (подставляются, когда придут данные дороги)
   const drawQuests = (rule) => {
-    const list = rule ? [...quests, { t: `Прочитать правило дня: ${rule.title}`, done: readToday(), rule: true }] : quests;
+    const base = [...quests, ...reviewQuests];
+    const list = rule ? [...base, { t: `Прочитать правило дня: ${rule.title}`, done: readToday(), rule: true }] : base;
     const done = list.filter((q) => q.done).length;
     $('#gm-qcount').textContent = `${done}/${list.length}`;
     $('#gm-qfill').style.width = list.length ? `${(done / list.length) * 100}%` : '0';
@@ -113,13 +115,14 @@ export async function paintGameHome(body, c) {
       b.onclick = () => {
         const q = list[Number(b.dataset.q)];
         if (q.rule) { if (!q.done) { const r = b.getBoundingClientRect(); markRead(); drawQuests(rule); confetti(r.left + 30, r.top + r.height / 2); bubble('Отлично! Правило дня прочитано'); } return; }
-        if (q.tab) go(q.tab);
+        if (q.tab) go(q.tab, q.key);
       };
     });
   };
   drawQuests(null);
   api('/api/student/rule-of-day').then((r) => {
     if (!r) return;
+    window.__gmRule = r;
     drawQuests(r);
     const box = document.createElement('section');
     box.className = 'gm-card gm-rule';
@@ -145,6 +148,8 @@ export async function paintGameHome(body, c) {
     const box = $('#gm-road');
     if (!d.items.length) { box.innerHTML = '<p class="gm-mute">Дорога появится, когда преподаватель откроет темы для твоего класса.</p>'; return; }
     const items = d.items;
+    items.filter((i) => i.status === 'review').slice(0, 2).forEach((i) => reviewQuests.push({ t: `Пора повторить: ${i.name}`, done: false, tab: 'topics', key: i.key }));
+    if (reviewQuests.length) drawQuests(window.__gmRule || null);
     let ci = items.findIndex((i) => i.status === 'learning'); if (ci < 0) ci = items.findIndex((i) => i.status === 'review'); if (ci < 0) ci = items.findIndex((i) => i.status === 'todo'); if (ci < 0) ci = items.length - 1;
     const from = Math.max(0, Math.min(ci - 1, items.length - 6)); const view = items.slice(from, from + 6);
     const W = 300; const step = 118;

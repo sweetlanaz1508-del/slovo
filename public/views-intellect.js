@@ -194,7 +194,7 @@ export function createIntellectView(ctx) {
           (s) => `<div>
             <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline">
               <div class="row-title">${esc(s.skill)}</div>
-              <div class="small">${levelLabel(s.mastery)}${s.isDue ? ' · пора повторить' : ''}</div>
+              <div class="small">${levelLabel(s.mastery)}${s.mastery >= 80 ? ' · порог 80% пройден' : ` · до порога 80%: ${80 - s.mastery}%`}${s.isDue ? ' · пора повторить' : ''}</div>
             </div>
             <div class="progress mt" style="margin:6px 0 4px"><span style="width:${s.mastery}%;background:${s.mastery >= 75 ? 'linear-gradient(90deg,#22a06b,#4ecb8f)' : s.mastery >= 45 ? 'linear-gradient(90deg,#c98a00,#f0b429)' : 'linear-gradient(90deg,#d64545,#ef7a7a)'}"></span></div>
             <div class="row-sub">попыток ${s.attempts} · верно ${s.correct} · серия ${s.streak} · подсказок ${s.hintsUsed}${s.dueAt ? ` · повтор ${fmtShort(s.dueAt)}` : ''}</div>
