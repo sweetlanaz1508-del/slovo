@@ -1,10 +1,21 @@
 {
  "grade": 4,
- "status": "Черновики ИИ без сверки убраны 05.12.2026 (копия в content/_archive/ai-drafts-2026-12-05). Остались только материалы, привязанные к книгам.",
+ "status": "Авторские материалы SLOVO (составлены Claude) ждут проверки преподавателем; черновики ИИ без сверки убраны.",
  "topics": [
   {
    "n": 1,
-   "rules": [],
+   "rules": [
+    {
+     "title": "Как изучать язык",
+     "text": "Язык изучают, наблюдая за словами и предложениями, сравнивая их, подбирая однокоренные слова, обращаясь к словарям: орфографическому, толковому, орфоэпическому, словарю синонимов.",
+     "example": "толковый словарь объясняет значение слова",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -22,11 +33,45 @@
      "status": "not-populated",
      "taskCount": 0
     }
-   }
+   },
+   "exercises": [
+    {
+     "kind": "Выбери словарь",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Какой словарь нужен?",
+     "items": [
+      "узнать значение слова",
+      "проверить написание",
+      "проверить ударение"
+     ],
+     "answers": [
+      "толковый",
+      "орфографический",
+      "орфоэпический"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ]
   },
   {
    "n": 2,
-   "rules": [],
+   "rules": [
+    {
+     "title": "Звуки и буквы",
+     "text": "Звуки мы слышим и произносим, буквы видим и пишем. Гласных звуков 6, гласных букв 10. Согласные парные по звонкости-глухости и твёрдости-мягкости. Буквы е, ё, ю, я могут обозначать два звука: [й′] и гласный (ёлка — [й′ол′ка]).",
+     "example": "ёлка — 4 буквы, 5 звуков; мель — 4 буквы, 3 звука",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -44,11 +89,45 @@
      "status": "not-populated",
      "taskCount": 0
     }
-   }
+   },
+   "exercises": [
+    {
+     "kind": "Звуки и буквы",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Сколько звуков и букв?",
+     "items": [
+      "ёлка",
+      "мель",
+      "ручьи"
+     ],
+     "answers": [
+      "ёлка: 4 буквы, 5 звуков",
+      "мель: 4 буквы, 3 звука",
+      "ручьи: 5 букв, 5 звуков"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ]
   },
   {
    "n": 3,
-   "rules": [],
+   "rules": [
+    {
+     "title": "Орфоэпия",
+     "text": "Орфоэпические нормы — правила произношения и ударения. В слове «что» читается [што], в слове «скучно» — [шн]. Ударение проверяют по словарю: красивее, торты, звонит, портфель.",
+     "example": "торты, звонит, красивее",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -66,7 +145,32 @@
      "status": "not-populated",
      "taskCount": 0
     }
-   }
+   },
+   "exercises": [
+    {
+     "kind": "Ударение",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Поставь ударение.",
+     "items": [
+      "торты",
+      "звонит",
+      "красивее",
+      "портфель"
+     ],
+     "answers": [
+      "тОрты",
+      "звонИт",
+      "красИвее",
+      "портфЕль"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ]
   },
   {
    "n": 4,

@@ -1,6 +1,6 @@
 {
  "grade": 2,
- "status": "Черновики ИИ без сверки убраны 05.12.2026 (копия в content/_archive/ai-drafts-2026-12-05). Остались только материалы, привязанные к книгам.",
+ "status": "Авторские материалы SLOVO (составлены Claude) ждут проверки преподавателем; черновики ИИ без сверки убраны.",
  "topics": [
   {
    "n": 1,
@@ -27,8 +27,43 @@
   },
   {
    "n": 2,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Звонкие и глухие согласные",
+     "text": "Согласные бывают звонкие (б, в, г, д, ж, з) и глухие (п, ф, к, т, ш, с). Парные: б—п, в—ф, г—к, д—т, ж—ш, з—с. На конце слова парный звонкий согласный произносится как глухой: дуб — [дуп].",
+     "example": "дуб, сад, нож",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Звонкий — глухой",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Назови парный звук.",
+     "items": [
+      "б",
+      "д",
+      "з",
+      "к"
+     ],
+     "answers": [
+      "п",
+      "т",
+      "с",
+      "г"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -73,8 +108,45 @@
   },
   {
    "n": 4,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Разделительные ь и ъ",
+     "text": "Разделительный ь пишется перед гласными е, ё, ю, я, и: семья, ручьи. Разделительный ъ пишется после приставки перед е, ё, ю, я: объявление, подъезд.",
+     "example": "семья, ручьи; объяснить, подъезд",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Ь или Ъ",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Вставь ь или ъ.",
+     "items": [
+      "се_мя",
+      "по_езд",
+      "руч_и",
+      "о_явление",
+      "пал_то"
+     ],
+     "answers": [
+      "семья",
+      "подъезд",
+      "ручьи",
+      "объявление",
+      "пальто"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -96,8 +168,43 @@
   },
   {
    "n": 5,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Перенос слов",
+     "text": "Слова переносят по слогам. Нельзя оставлять на строке одну букву и переносить одну букву. Нельзя разрывать буквосочетания: нельзя отрывать ь, й от предшествующей буквы.",
+     "example": "ма-ма, чай-ка, паль-то",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Перенос",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Покажи, как можно перенести слово.",
+     "items": [
+      "машина",
+      "чайка",
+      "пальто",
+      "ёлка"
+     ],
+     "answers": [
+      "ма-шина, маши-на",
+      "чай-ка",
+      "паль-то",
+      "ёл-ка"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -142,8 +249,43 @@
   },
   {
    "n": 7,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Многозначные слова и синонимы",
+     "text": "У слова может быть несколько значений: ручка (дверная, детская). Синонимы — слова, близкие по значению: храбрый — смелый. Антонимы — слова с противоположным значением: добрый — злой.",
+     "example": "храбрый — смелый; добрый — злой",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Антонимы",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Подбери антоним.",
+     "items": [
+      "добрый",
+      "горячий",
+      "день",
+      "большой"
+     ],
+     "answers": [
+      "злой",
+      "холодный",
+      "ночь",
+      "маленький"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -188,8 +330,43 @@
   },
   {
    "n": 9,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Части речи",
+     "text": "Имя существительное — кто? что? Имя прилагательное — какой? Глагол — что делать? что сделать? Предлог — маленькое слово, связывает слова, пишется отдельно от других слов.",
+     "example": "стол, красный, бегать, на",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Часть речи",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Определи часть речи.",
+     "items": [
+      "книга",
+      "интересный",
+      "читать",
+      "под"
+     ],
+     "answers": [
+      "существительное",
+      "прилагательное",
+      "глагол",
+      "предлог"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -211,8 +388,41 @@
   },
   {
    "n": 10,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Виды предложений",
+     "text": "По цели высказывания: повествовательное (точка), вопросительное (?), побудительное. По интонации: восклицательное (!) и невосклицательное.",
+     "example": "Идёт снег. Идёт ли снег? Закрой окно!",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Вид предложения",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Определи вид по цели высказывания.",
+     "items": [
+      "Идёт снег.",
+      "Где ты был?",
+      "Закрой окно."
+     ],
+     "answers": [
+      "повествовательное",
+      "вопросительное",
+      "побудительное"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -234,8 +444,43 @@
   },
   {
    "n": 11,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Жи-ши, ча-ща, чу-щу, чк, чн",
+     "text": "Пиши жи, ши с и; ча, ща с а; чу, щу с у. Сочетания чк, чн, чт пишутся без мягкого знака: дочка, речка, что.",
+     "example": "жизнь, чашка, щука, девочка",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Орфограммы",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Вставь буквы и объясни.",
+     "items": [
+      "ж_знь",
+      "ч_до",
+      "ро_а",
+      "дево_ка"
+     ],
+     "answers": [
+      "жизнь (жи с и)",
+      "чудо (чу с у)",
+      "роща (ща с а)",
+      "девочка (чк без ь)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,

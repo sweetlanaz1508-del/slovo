@@ -1,6 +1,6 @@
 {
  "grade": 1,
- "status": "Черновики ИИ без сверки убраны 05.12.2026 (копия в content/_archive/ai-drafts-2026-12-05). Остались только материалы, привязанные к книгам.",
+ "status": "Авторские материалы SLOVO (составлены Claude) ждут проверки преподавателем; черновики ИИ без сверки убраны.",
  "topics": [
   {
    "n": 1,
@@ -27,8 +27,43 @@
   },
   {
    "n": 2,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Слово называет предмет, признак, действие",
+     "text": "Слова-названия предметов отвечают на вопросы кто? что? (стол, кот). Слова-названия действий — что делать? (бегать). Слова-названия признаков — какой? какая? (красный, большая).",
+     "example": "кот — кто? бегает — что делает? белый — какой?",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Вопрос к слову",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Задай к слову вопрос.",
+     "items": [
+      "стол",
+      "бежит",
+      "красный",
+      "птица"
+     ],
+     "answers": [
+      "что?",
+      "что делает?",
+      "какой?",
+      "кто?"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -50,8 +85,64 @@
   },
   {
    "n": 3,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Гласные и согласные звуки",
+     "text": "Гласные звуки произносятся свободно, голосом: [а], [о], [у], [ы], [и], [э]. Согласные звуки произносятся с преградой. В слове столько слогов, сколько в нём гласных звуков.",
+     "example": "ма-ма — 2 слога; кот — 1 слог",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Слоги",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Раздели слова на слоги и посчитай их.",
+     "items": [
+      "мама",
+      "кот",
+      "собака",
+      "река"
+     ],
+     "answers": [
+      "ма-ма (2)",
+      "кот (1)",
+      "со-ба-ка (3)",
+      "ре-ка (2)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Ударение",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Назови ударный слог (ударная гласная — в верхнем регистре).",
+     "items": [
+      "мама",
+      "река",
+      "кошка"
+     ],
+     "answers": [
+      "мАма",
+      "рекА",
+      "кОшка"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -96,8 +187,78 @@
   },
   {
    "n": 5,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Заглавная буква",
+     "text": "С заглавной буквы пишутся начало предложения, имена, отчества, фамилии людей, клички животных, названия городов, рек, стран.",
+     "example": "Маша, Москва, Волга, Шарик",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "title": "Жи, ши, ча, ща, чу, щу",
+     "text": "Слоги жи, ши пишутся с буквой и. Слоги ча, ща — с буквой а. Слоги чу, щу — с буквой у.",
+     "example": "жизнь, шина, чайка, роща, чудо, щука",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Вставь букву",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Допиши букву.",
+     "items": [
+      "ж_знь",
+      "ч_шка",
+      "щ_ка",
+      "ш_на",
+      "ч_до"
+     ],
+     "answers": [
+      "жизнь (и)",
+      "чашка (а)",
+      "щука (у)",
+      "шина (и)",
+      "чудо (у)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Заглавная буква",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Напиши правильно.",
+     "items": [
+      "маша",
+      "москва",
+      "волга",
+      "шарик"
+     ],
+     "answers": [
+      "Маша",
+      "Москва",
+      "Волга",
+      "Шарик"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -119,8 +280,41 @@
   },
   {
    "n": 6,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Предложение",
+     "text": "Предложение выражает законченную мысль. Первое слово пишется с заглавной буквы, в конце ставится точка, вопросительный или восклицательный знак. Слова в предложении пишутся раздельно.",
+     "example": "Мама мыла раму.",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Составь предложение",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Расставь слова по порядку и запиши предложение.",
+     "items": [
+      "раму мыла мама",
+      "снег идёт",
+      "любит кот молоко"
+     ],
+     "answers": [
+      "Мама мыла раму.",
+      "Идёт снег.",
+      "Кот любит молоко."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,

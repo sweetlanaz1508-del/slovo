@@ -1,6 +1,6 @@
 {
  "grade": 3,
- "status": "Черновики ИИ без сверки убраны 05.12.2026 (копия в content/_archive/ai-drafts-2026-12-05). Остались только материалы, привязанные к книгам.",
+ "status": "Авторские материалы SLOVO (составлены Claude) ждут проверки преподавателем; черновики ИИ без сверки убраны.",
  "topics": [
   {
    "n": 1,
@@ -73,8 +73,39 @@
   },
   {
    "n": 4,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Корень, приставка, суффикс, окончание",
+     "text": "Корень — общая часть родственных слов. Приставка стоит перед корнем, суффикс — после корня. Окончание изменяется. Основа — слово без окончания. Родственные слова — слова с общим корнем: вода, водичка, водный.",
+     "example": "вода, подводный, водичка",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Родственные слова",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Найди лишнее слово.",
+     "items": [
+      "вода, водный, водитель, подводный",
+      "лес, лесник, лестница, лесной"
+     ],
+     "answers": [
+      "водитель",
+      "лестница"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -119,8 +150,66 @@
   },
   {
    "n": 6,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Имя существительное: род, число, падеж",
+     "text": "Существительные бывают мужского (он, мой), женского (она, моя), среднего (оно, моё) рода. Число: один — много. Падежи: И. кто? что? Р. нет кого? чего? Д. дать кому? чему? В. вижу кого? что? Т. доволен кем? чем? П. думаю о ком? о чём?",
+     "example": "стол (м.), книга (ж.), окно (ср.)",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Род существительного",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Определи род.",
+     "items": [
+      "стол",
+      "книга",
+      "окно",
+      "мышь"
+     ],
+     "answers": [
+      "мужской",
+      "женский",
+      "средний",
+      "женский"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Падеж существительного",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи падеж существительного (вопрос).",
+     "items": [
+      "нет книги",
+      "дать брату",
+      "вижу дом",
+      "доволен успехом"
+     ],
+     "answers": [
+      "родительный",
+      "дательный",
+      "винительный",
+      "творительный"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -142,8 +231,43 @@
   },
   {
    "n": 7,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Имя прилагательное",
+     "text": "Прилагательное отвечает на вопрос какой? какая? какое? какие? и зависит от существительного: согласуется с ним в роде, числе и падеже.",
+     "example": "красный дом, красная книга, красное окно",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Согласуй",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Подбери окончание.",
+     "items": [
+      "красн_ дом",
+      "красн_ книга",
+      "красн_ окно",
+      "красн_ цветы"
+     ],
+     "answers": [
+      "красный",
+      "красная",
+      "красное",
+      "красные"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -188,8 +312,43 @@
   },
   {
    "n": 9,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Глагол: время, число",
+     "text": "Глагол отвечает на вопросы что делать? что сделать? и изменяется по временам: настоящее (читаю), прошедшее (читал), будущее (прочитаю, буду читать), по числам и лицам.",
+     "example": "читаю, читал, буду читать",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Время глагола",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Определи время.",
+     "items": [
+      "читаю",
+      "читал",
+      "прочитаю",
+      "буду читать"
+     ],
+     "answers": [
+      "настоящее",
+      "прошедшее",
+      "будущее",
+      "будущее"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -211,8 +370,41 @@
   },
   {
    "n": 10,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Главные и второстепенные члены",
+     "text": "Подлежащее отвечает на вопрос кто? что? Сказуемое — что делает? что делал? Одной чертой подчёркивают подлежащее, двумя — сказуемое. Остальные слова — второстепенные члены.",
+     "example": "Мама мыла раму. (мама — подлежащее, мыла — сказуемое)",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Найди основу",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Найди подлежащее и сказуемое.",
+     "items": [
+      "Мама мыла раму.",
+      "Птицы улетели на юг.",
+      "Идёт снег."
+     ],
+     "answers": [
+      "мама, мыла",
+      "птицы, улетели",
+      "снег, идёт"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -234,8 +426,43 @@
   },
   {
    "n": 11,
-   "rules": [],
-   "exercises": [],
+   "rules": [
+    {
+     "title": "Безударные гласные в корне",
+     "text": "Безударную гласную в корне проверяют подбором однокоренного слова, в котором эта гласная под ударением: вода — воды, трава — травы, лес — леса.",
+     "example": "г_ра — горы → гора",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
+   "exercises": [
+    {
+     "kind": "Проверь гласную",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Вставь букву и напиши проверочное слово.",
+     "items": [
+      "в_да",
+      "тр_ва",
+      "л_са",
+      "з_мля"
+     ],
+     "answers": [
+      "вода — воды",
+      "трава — травы",
+      "леса — лес",
+      "земля — земли"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
