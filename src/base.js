@@ -227,7 +227,43 @@ export function registerBaseRoutes(api) {
   api.get('/api/base/overview', () => baseOverview());
   api.get('/api/base/catalog', (req, { query }) => baseCatalog({ ...query, unassigned: query.unassigned === '1' }));
   api.get('/api/base/item/:type/:id', (req, { params }) => baseItem(params.type, params.id));
+  api.get('/api/base/variant', (req, { query }) => buildVariant(query ?? {}));
   api.get('/api/base/plan/:grade', (req, { params }) => { const d = planDoc(params.grade); if (!d) throw notFound('Тематический план этого класса ещё не передан'); return d; });
   api.get('/api/base/exam/:id', (req, { params }) => { const d = examInfo(params.id); if (!d) throw notFound('Направление не найдено'); return d; });
   api.get('/api/base/topic-set', (req, { query }) => baseTopicSet(query.grade, query.topic));
+}
+
+// ---------- Контрольные варианты: случайная выборка заданий из базы с ключом ----------
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+const OPEN = /сжат|сочинен|рассужд|изложен|текст|план|позици|разбор|памятк/i;
+export function buildVariant(q = {}) {
+  const grade = Number(q.grade);
+  if (!Number.isInteger(grade) || grade < 1 || grade > 11) throw Object.assign(new Error('Укажите класс от 1 до 11'), { status: 400 });
+  const doc = materialsDoc(grade);
+  const topicN = q.topic !== undefined && q.topic !== '' ? Number(q.topic) : null;
+  const level = ['basic', 'advanced', 'olympiad'].includes(q.level) ? q.level : '';
+  const n = Math.min(30, Math.max(3, Number(q.n) || 10));
+  const seed = Number.isFinite(Number(q.seed)) && q.seed !== undefined && q.seed !== '' ? Number(q.seed) : Math.floor(Math.random() * 1e9);
+  const pool = [];
+  for (const t of (doc && doc.topics) || []) {
+    if (topicN !== null && t.n !== topicN) continue;
+    for (const e of t.exercises || []) {
+      if (level && e.levelId !== level) continue;
+      if (!e.levelId || OPEN.test(e.kind) || e.items.length < 3 || e.items.length !== e.answers.length) continue;
+      e.items.forEach((it, i) => { if (String(it).length <= 170 && String(e.answers[i]).length <= 200) pool.push({ kind: e.kind.replace(/\s*\(серия.*$/, ''), instr: e.instr, item: it, answer: e.answers[i], topic: t.n, level: e.levelId }); });
+    }
+  }
+  if (pool.length < 3) throw Object.assign(new Error('Для выбранной темы и уровня в базе пока мало заданий'), { status: 404 });
+  const rand = rng(seed);
+  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  const perInstr = new Map(); const picked = [];
+  for (const x of pool) { if (picked.length >= n) break; const c = perInstr.get(x.instr) || 0; if (c >= 4) continue; perInstr.set(x.instr, c + 1); picked.push(x); }
+  for (const x of pool) { if (picked.length >= n) break; if (!picked.includes(x)) picked.push(x); }
+  picked.sort((a, b) => (a.instr > b.instr ? 1 : a.instr < b.instr ? -1 : 0));
+  return {
+    grade, topic: topicN, level, seed, count: picked.length, poolSize: pool.length,
+    items: picked.map((x, i) => ({ num: i + 1, instr: x.instr, item: x.item, kind: x.kind })),
+    key: picked.map((x, i) => ({ num: i + 1, answer: x.answer })),
+    scoring: 'Каждое верно выполненное задание — 1 балл. Ориентир: «5» — не менее 90%, «4» — 75–89%, «3» — 50–74%. Шкалу можно изменить.',
+  };
 }

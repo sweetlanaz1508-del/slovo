@@ -587,3 +587,10 @@ html[data-theme] #view h1:not(.sg-h){margin-bottom:10px}
 .memo-t tbody tr{cursor:pointer;transition:background .15s}
 .memo-t tbody tr:hover,.memo-t tbody tr:focus-visible,.memo-t tbody tr.on{background:color-mix(in srgb,var(--accent,#7a5af8) 14%,transparent);outline:none}
 @media (prefers-reduced-motion:reduce){.memo-step,.memo-t tbody tr{transition:none}}
+
+.bs-var{margin:8px 0 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bs-var-out{flex-basis:100%}
+.memo-instr{margin:12px 0 4px;font-size:.92rem;color:var(--muted,inherit)}
+.memo-q{margin:4px 0}
+.memo-done p{margin:3px 0}
+.bs-var .input{width:auto;min-width:150px}

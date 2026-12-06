@@ -25,6 +25,22 @@ const memoHtml = (m, esc) => {
   const hasEx = (m.steps || []).some((x) => x.ex);
   return `<section class="memo memo-steps-wrap"><h5>${esc(m.title)}</h5>${m.intro ? `<p class="small">${esc(m.intro)}</p>` : ''}<ol class="memo-steps">${(m.steps || []).map((x, i) => `<li class="memo-step" tabindex="0" role="checkbox" aria-checked="false"><span class="memo-n">${i + 1}</span><div><b>${esc(x.t)}</b><p>${esc(x.d)}</p>${x.ex ? `<p class="memo-ex" hidden><i>Пример:</i> ${esc(x.ex)}</p>` : ''}</div></li>`).join('')}</ol><div class="memo-bar"><span class="small memo-prog">Выполнено 0 из ${(m.steps || []).length}</span>${hasEx ? ' <button class="btn sm" data-memo-ex>Показать примеры</button>' : ''}${m.example ? ' <button class="btn sm" data-memo-all>Готовый разбор</button>' : ''}</div>${m.example ? `<p class="memo-done" hidden><b>Готовый разбор:</b> ${esc(m.example)}</p>` : ''}${m.tip ? `<p class="memo-tip">${esc(m.tip)}</p>` : ''}</section>`;
 };
+const bindVariants = (root, grade, api, esc, toast) => {
+  root.querySelectorAll('.bs-var').forEach((box) => {
+    const out = box.querySelector('.bs-var-out');
+    const run = async () => {
+      const q = `grade=${grade}&topic=${box.dataset.topic}&level=${box.querySelector('[data-var-lv]').value}&n=${box.querySelector('[data-var-n]').value}`;
+      let v; try { v = await api(`/api/base/variant?${q}`); } catch (e) { toast(e.message || 'Не удалось собрать вариант'); return; }
+      let last = ''; v.items.forEach((x) => { /* группы по заданию */ });
+      const body = v.items.map((x) => { const h = x.instr !== last ? `<h6 class="memo-instr">${esc(x.instr)}</h6>` : ''; last = x.instr; return `${h}<p class="memo-q"><b>${x.num}.</b> ${esc(x.item)}</p>`; }).join('');
+      out.innerHTML = `<section class="memo"><h5>Контрольный вариант · ${v.count} заданий <span class="small">(№ ${v.seed})</span></h5><div class="memo-var-body">${body}</div><p class="small">${esc(v.scoring)}</p><div class="memo-bar"><button class="btn sm" data-var-again>Другой вариант</button> <button class="btn sm" data-var-key>Показать ключ</button> <button class="btn sm" data-var-copy>Копировать</button></div><div class="memo-done" hidden>${v.key.map((k) => `<p><b>${k.num}.</b> ${esc(k.answer)}</p>`).join('')}</div></section>`;
+      out.querySelector('[data-var-again]').onclick = run;
+      out.querySelector('[data-var-key]').onclick = (e) => { const d = out.querySelector('.memo-done'); d.hidden = !d.hidden; e.target.textContent = d.hidden ? 'Показать ключ' : 'Скрыть ключ'; };
+      out.querySelector('[data-var-copy]').onclick = async () => { const text = `Контрольный вариант № ${v.seed}\n` + v.items.map((x) => `${x.num}. ${x.item}`).join('\n'); try { await navigator.clipboard.writeText(text); toast('Вариант скопирован'); } catch { toast('Выделите текст и скопируйте вручную'); } };
+    };
+    box.querySelector('[data-var]').onclick = run;
+  });
+};
 const bindMemos = (root) => {
   root.querySelectorAll('.memo-steps-wrap').forEach((box) => {
     const steps = [...box.querySelectorAll('.memo-step')]; const prog = box.querySelector('.memo-prog');
@@ -42,7 +58,7 @@ const topicMaterials = (m, n, esc) => {
   const rules = (t.rules || []).map((r) => `<div class="bs-rule"><h5>${esc(r.title)} ${tag(r.verbatim, r.manual, r.sourceType)}</h5><p>${esc(r.text)}</p>${r.example ? `<p class="small"><i>Примеры:</i> ${esc(r.example)}</p>` : ''}<p class="small">Источник: ${esc(r.src)}</p></div>`).join('');
   const ex = (t.exercises || []).map((e, i) => `<details class="bs-unit bs-ex-i" data-lv="${esc(e.levelId || '')}" data-pf="${esc(e.profile || '')}"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small">${esc(e.level || '')}${e.profile ? ` · для ${{ weak: 'слабого', mid: 'среднего', strong: 'сильного' }[e.profile] || ''}` : ''}</span> ${tag(e.verbatim, e.manual, e.sourceType)}</summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details><p class="small">Источник: ${esc(e.src)}</p></details>`).join('');
   const memos = (t.memos || []).length ? `<details class="bs-unit" open><summary><b>Памятки</b> <span class="small">${t.memos.length}</span></summary>${t.memos.map((x) => memoHtml(x, esc)).join('')}</details>` : '';
-  return `${memos}${rules ? `<details class="bs-unit"><summary><b>Правила</b> <span class="small">${t.rules.length}</span></summary>${rules}</details>` : ''}${ex ? `<details class="bs-unit"><summary><b>Упражнения</b> <span class="small">${t.exercises.length}</span></summary><div class="bs-chips bs-lvf" role="group" aria-label="Уровень и для кого">${[['', 'Все'], ['basic', 'Базовый'], ['advanced', 'Усложнённый'], ['olympiad', 'Олимпиадный']].map(([k, n]) => `<button class="btn sm ${k === '' ? 'primary' : ''}" data-lvf="${k}">${n}</button>`).join('')}<select class="input" data-pff aria-label="Для ученика"><option value="">Для любого ученика</option><option value="weak">Для слабого</option><option value="mid">Для среднего</option><option value="strong">Для сильного</option></select></div>${ex}</details>` : ''}`;
+  return `${memos}${rules ? `<details class="bs-unit"><summary><b>Правила</b> <span class="small">${t.rules.length}</span></summary>${rules}</details>` : ''}${ex ? `<details class="bs-unit"><summary><b>Упражнения</b> <span class="small">${t.exercises.length}</span></summary><div class="bs-var" data-topic="${t.n}"><button class="btn sm primary" data-var>Собрать контрольный вариант</button> <select class="input" data-var-lv aria-label="Уровень варианта"><option value="">Любой уровень</option><option value="basic">Базовый</option><option value="advanced">Усложнённый</option><option value="olympiad">Олимпиадный</option></select> <select class="input" data-var-n aria-label="Число заданий"><option>6</option><option selected>10</option><option>15</option><option>20</option></select><div class="bs-var-out"></div></div><div class="bs-chips bs-lvf" role="group" aria-label="Уровень и для кого">${[['', 'Все'], ['basic', 'Базовый'], ['advanced', 'Усложнённый'], ['olympiad', 'Олимпиадный']].map(([k, n]) => `<button class="btn sm ${k === '' ? 'primary' : ''}" data-lvf="${k}">${n}</button>`).join('')}<select class="input" data-pff aria-label="Для ученика"><option value="">Для любого ученика</option><option value="weak">Для слабого</option><option value="mid">Для среднего</option><option value="strong">Для сильного</option></select></div>${ex}</details>` : ''}`;
 };
 const manualBlock = (m, esc) => {
   const l = (m && m.manual) || [];
@@ -180,6 +196,7 @@ export function createBaseView(ctx) {
       ${(d.commonSources || []).length ? `<h2 class="bs-h">Общий список источников SLOVO для этого класса</h2>${d.commonSources.map((gr) => `<h3 class="bs-sh">${esc(gr.title)}</h3><ul class="bs-src">${gr.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}` : ''}</div>`;
     view.querySelector('#bs-back').onclick = () => renderBase();
     bindMemos(view);
+    bindVariants(view, g, api, esc, toast);
     view.querySelectorAll('.bs-lvf').forEach((box) => {
       const wrap = box.parentElement; let lv = ''; let pf = '';
       const apply = () => {
