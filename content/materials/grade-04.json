@@ -66,6 +66,33 @@
       "Русский язык и способы его изучения",
       "упражнение"
      ]
+    },
+    {
+     "kind": "Исследуем слово",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Узнай по словарю, что значит слово, и составь с ним предложение.",
+     "items": [
+      "чаща",
+      "заря",
+      "лазурь"
+     ],
+     "answers": [
+      "густой лес: В чаще было тихо.",
+      "свет на горизонте: Заря окрасила небо.",
+      "ярко-голубой цвет: Небо цвета лазури."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Русский язык и способы его изучения",
+      "упражнение"
+     ]
     }
    ]
   },
@@ -303,6 +330,61 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Фразеологизмы",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Объясни значение фразеологизма и подбери синоним.",
+     "items": [
+      "бить баклуши",
+      "спустя рукава",
+      "как снег на голову",
+      "водить за нос"
+     ],
+     "answers": [
+      "бездельничать — лениться",
+      "небрежно — кое-как",
+      "неожиданно — вдруг",
+      "обманывать — вводить в заблуждение"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Лексика и фразеология",
+      "упражнение"
+     ]
+    },
+    {
+     "kind": "Антонимы-фразеологизмы",
+     "level": "олимпиадный",
+     "levelId": "olympiad",
+     "instr": "Подбери фразеологизм-антоним.",
+     "items": [
+      "работать засучив рукава (старательно) — …",
+      "бить баклуши (бездельничать) — …"
+     ],
+     "answers": [
+      "работать спустя рукава (небрежно)",
+      "трудиться, не покладая рук (усердно работать)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "4 класс",
+      "Лексика и фразеология",
+      "упражнение",
+      "повышенной сложности"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -483,6 +565,61 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Разбор по составу",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Разбери слова по составу.",
+     "items": [
+      "подснежник",
+      "пришкольный",
+      "учительница",
+      "безветренный"
+     ],
+     "answers": [
+      "под-снеж-ник",
+      "при-школ-ьн-ый",
+      "уч-и-тель-ниц-а",
+      "без-ветр-енн-ый"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Морфемика",
+      "разбор"
+     ]
+    },
+    {
+     "kind": "Найди лишнее",
+     "level": "олимпиадный",
+     "levelId": "olympiad",
+     "instr": "Найди слово с другим корнем.",
+     "items": [
+      "водный, водитель, подводный, водичка",
+      "лесной, лестница, лесник, лесок"
+     ],
+     "answers": [
+      "водитель (вод- / вести)",
+      "лестница"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "4 класс",
+      "Морфемика",
+      "упражнение",
+      "повышенной сложности"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -616,6 +753,35 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Морфологический разбор",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи часть речи и признаки слова: «синему».",
+     "items": [
+      "часть речи",
+      "род",
+      "число",
+      "падеж"
+     ],
+     "answers": [
+      "прилагательное",
+      "мужской/средний",
+      "единственное",
+      "дательный"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Части речи и морфологический разбор",
+      "разбор"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -1140,6 +1306,63 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Согласуй и определи падеж",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Допиши окончания и определи падеж.",
+     "items": [
+      "в тёмн_ лесу",
+      "о красив_ девочке",
+      "к зелён_ лугу",
+      "с синим_ глазами"
+     ],
+     "answers": [
+      "тёмном — предложный",
+      "красивой — предложный",
+      "зелёному — дательный",
+      "синими — творительный"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Имя прилагательное",
+      "упражнение"
+     ]
+    },
+    {
+     "kind": "Краткая форма",
+     "level": "олимпиадный",
+     "levelId": "olympiad",
+     "instr": "Образуй краткую форму.",
+     "items": [
+      "красивый",
+      "добрый",
+      "умный"
+     ],
+     "answers": [
+      "красив",
+      "добр",
+      "умён"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "4 класс",
+      "Имя прилагательное",
+      "упражнение",
+      "повышенной сложности"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -1290,6 +1513,35 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Склонение местоимений",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Поставь местоимение в нужную форму.",
+     "items": [
+      "Дай (я) книгу.",
+      "Это принадлежит (он).",
+      "Говорю о (ты).",
+      "Дом (она) нравится."
+     ],
+     "answers": [
+      "мне",
+      "ему",
+      "о тебе",
+      "ей"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Местоимение",
+      "упражнение"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -1780,6 +2032,35 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Часть речи: слитно или раздельно",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи, к какой части речи относится слово.",
+     "items": [
+      "быстро",
+      "на",
+      "и",
+      "не"
+     ],
+     "answers": [
+      "наречие",
+      "предлог",
+      "союз",
+      "частица"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Другие части речи: наречие, предлог, союз и частица",
+      "упражнение"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -1879,6 +2160,33 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Синтаксический разбор",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Найди основу, однородные члены, запятые: «В саду цвели розы и тюльпаны».",
+     "items": [
+      "основа",
+      "однородные члены",
+      "запятая нужна?"
+     ],
+     "answers": [
+      "розы цвели",
+      "розы и тюльпаны",
+      "нет, одиночный союз и"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Синтаксис и однородные члены",
+      "разбор"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -1934,6 +2242,33 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Простое или сложное",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи, простое или сложное предложение. Посчитай основы.",
+     "items": [
+      "Дождь шёл всю ночь.",
+      "Дождь кончился, и вышло солнце.",
+      "Мы знаем, что весна пришла."
+     ],
+     "answers": [
+      "простое (1 основа)",
+      "сложное (2 основы)",
+      "сложное (2 основы)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Простое и сложное предложение: первое знакомство",
+      "упражнение"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",

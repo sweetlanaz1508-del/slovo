@@ -65,3 +65,19 @@ def tag_all():
                 tg = ['правило'] + base + (['фишка'] if r.get('trick') else [])
                 r['tags'] = [x for i, x in enumerate(tg) if x and x not in tg[:i]]
         json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+def fill(grade, T):
+    """T[n] = ([правила], [упражнения]) — дописывает в тему, не дублируя."""
+    f = f'content/materials/grade-{grade:02d}.json'
+    d = json.load(open(f, encoding='utf-8'))
+    have = {t['n'] for t in d['topics']}
+    for n in T:
+        if n not in have: print('ТЕМЫ НЕТ', grade, n)
+    for t in d['topics']:
+        if t['n'] in T:
+            rules, ex = T[t['n']]
+            sr = {r['title'] for r in t.get('rules', [])}
+            se = {(e['kind'], e['instr']) for e in t.get('exercises', [])}
+            t.setdefault('rules', []).extend(r for r in rules if r['title'] not in sr)
+            t.setdefault('exercises', []).extend(e for e in ex if (e['kind'], e['instr']) not in se)
+    json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
