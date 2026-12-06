@@ -699,20 +699,36 @@ function pickTopic(doc, hint, forcedTopic) {
   return best;
 }
 
-/** Правила, фишки и упражнения из файловой базы под силу ученика (слабый — базовый уровень, сильный — усложнённый и олимпиадный). */
-function fileMaterials(doc, topic, profileKey, role, limit = 3) {
+/** Методическая цепочка занятия: этап урока → этапы заданий базы. */
+const STAGE_FOR = { warmup: ['Повторение'], review: ['Повторение', 'Смешанная практика'], explain: ['Наблюдение'], practice: ['Тренажёр', 'Анализ ошибок'], transfer: ['Применение', 'Творческое', 'Контроль'], reflection: ['Рефлексия'] };
+
+/** Правила, памятки, фишки и упражнения из файловой базы: по этапу занятия и силе ученика. */
+function fileMaterials(doc, topic, profileKey, stepKind, limit = 3) {
   if (!topic) return { items: [], trick: '' };
-  if (role === 'rule') {
+  const g = doc.grade ?? '';
+  const mk = (kind, n, i, title, role) => ({ id: `file:${g}:${n}:${kind}:${i}`, title, kind: 'base', role });
+  const items = []; let trick = '';
+  if (stepKind === 'explain') {
+    const memos = topic.memos || [];
+    memos.slice(0, 1).forEach((m, i) => items.push(mk('m', topic.n, i, `Памятка: ${m.title}`, 'rule')));
     const rules = (topic.rules || []).slice().sort((a, b) => !!b.trick - !!a.trick).slice(0, 2);
-    return { items: rules.map((r, i) => ({ id: `file:${doc.grade ?? ''}:${topic.n}:r:${i}`, title: `Правило: ${r.title}`, kind: 'base', role: 'rule' })), trick: (rules.find((r) => r.trick) || {}).trick || '' };
+    rules.forEach((r, i) => items.push(mk('r', topic.n, i, `Правило: ${r.title}`, 'rule')));
+    trick = (rules.find((r) => r.trick) || {}).trick || '';
   }
+  const stages = STAGE_FOR[stepKind] || ['Тренажёр'];
   const levels = LEVELS_FOR[profileKey] || LEVELS_FOR.mid;
-  let ex = (topic.exercises || []).filter((e) => !e.levelId || levels.includes(e.levelId));
-  if (role === 'review') ex = ex.filter((e) => /повтор|серия|тест/i.test(e.kind) || e.levelId === 'basic');
-  if (role === 'transfer') ex = (topic.exercises || []).filter((e) => ['advanced', 'olympiad'].includes(e.levelId));
-  const seen = new Set(); const out = [];
-  for (const e of ex) { const k = e.kind.replace(/\s*\(серия.*$/, ''); if (seen.has(k)) continue; seen.add(k); out.push(e); if (out.length >= limit) break; }
-  return { items: out.map((e) => ({ id: `file:${doc.grade ?? ''}:${topic.n}:e:${(topic.exercises || []).indexOf(e)}`, title: `${e.kind} · ${LEVEL_RU[e.levelId] || e.level || ''}`, kind: 'base', role: 'exercise' })), trick: '' };
+  const leveled = (e) => !e.levelId || levels.includes(e.levelId) || ['Наблюдение', 'Рефлексия', 'Повторение'].includes(e.stage);
+  const all = (topic.exercises || []);
+  let pool = all.filter((e) => stages.includes(e.stage) && leveled(e));
+  if (!pool.length) pool = all.filter((e) => leveled(e) && (stepKind === 'transfer' ? ['advanced', 'olympiad'].includes(e.levelId) : true));
+  const seen = new Set();
+  for (const e of pool) {
+    if (items.length >= limit) break;
+    const k = e.kind.replace(/\s*\(серия.*$/, '');
+    if (seen.has(k)) continue; seen.add(k);
+    items.push(mk('e', topic.n, all.indexOf(e), `${k} · ${e.stage ? e.stage.toLowerCase() : ''}${e.levelId ? ', ' + (LEVEL_RU[e.levelId] || '') : ''}`, 'exercise'));
+  }
+  return { items: items.slice(0, Math.max(limit, 0)), trick };
 }
 
 /**
@@ -865,9 +881,8 @@ export function buildLessonPlan(studentId, body = {}) {
     if (step.materials.length) return;
     let m = baseMaterials(student.grade, prof.key, kinds);
     let trick = '';
-    if (m.length < 3 && ftopic) {
-      const role = kinds.includes('rule') ? 'rule' : step.kind === 'review' ? 'review' : step.kind === 'transfer' ? 'transfer' : 'exercise';
-      const f = fileMaterials(fdoc, ftopic, prof.key, role, 3 - m.length);
+    if (ftopic) {
+      const f = fileMaterials(fdoc, ftopic, prof.key, step.kind, step.kind === 'explain' ? 3 : 3 - Math.min(m.length, 2));
       m = m.concat(f.items); trick = f.trick;
     }
     if (m.length) {
@@ -876,7 +891,8 @@ export function buildLessonPlan(studentId, body = {}) {
     }
   };
   for (const st of steps) {
-    if (st.kind === 'explain') addBase(st, ['rule']);
+    if (st.kind === 'warmup' || st.kind === 'reflection') addBase(st, []);
+    else if (st.kind === 'explain') addBase(st, ['rule']);
     else if (st.kind === 'practice' || st.kind === 'review') addBase(st, ['exercise', 'dictation']);
     else if (st.kind === 'transfer') addBase(st, ['text', 'dictation', 'exercise']);
   }
