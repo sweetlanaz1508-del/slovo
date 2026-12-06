@@ -82,7 +82,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "3 класс",
+      "Состав слова"
+     ]
     }
    ],
    "exercises": [
@@ -103,7 +108,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "3 класс",
+      "Состав слова",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -159,7 +170,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "3 класс",
+      "Имя существительное"
+     ]
     }
    ],
    "exercises": [
@@ -184,7 +200,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "3 класс",
+      "Имя существительное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Падеж существительного",
@@ -207,7 +229,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "3 класс",
+      "Имя существительное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Повторение: падежи",
@@ -232,7 +260,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "3 класс",
+      "Имя существительное",
+      "повторение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -265,7 +299,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "3 класс",
+      "Имя прилагательное"
+     ]
     }
    ],
    "exercises": [
@@ -290,7 +329,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "3 класс",
+      "Имя прилагательное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Практика: окончания прилагательных",
@@ -311,7 +356,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "3 класс",
+      "Имя прилагательное",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -367,7 +418,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "3 класс",
+      "Глагол"
+     ]
     }
    ],
    "exercises": [
@@ -392,7 +448,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "3 класс",
+      "Глагол",
+      "упражнение"
+     ]
     },
     {
      "kind": "Практика: -тся и -ться",
@@ -415,7 +477,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "3 класс",
+      "Глагол",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -448,7 +516,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "3 класс",
+      "Предложение и его члены"
+     ]
     }
    ],
    "exercises": [
@@ -471,7 +544,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "3 класс",
+      "Предложение и его члены",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -504,7 +583,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "3 класс",
+      "Орфография и пунктуация",
+      "фишка"
+     ],
+     "trick": "Сомневаешься — измени слово или подбери родственное, чтобы гласная стала ударной: вода — воды, трава — травы."
     }
    ],
    "exercises": [
@@ -529,7 +615,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "3 класс",
+      "Орфография и пунктуация",
+      "упражнение"
+     ]
     },
     {
      "kind": "Выборочный диктант",
@@ -554,7 +646,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "3 класс",
+      "Орфография и пунктуация",
+      "диктант"
+     ]
     },
     {
      "kind": "Диктант с пропусками",
@@ -573,7 +671,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "3 класс",
+      "Орфография и пунктуация",
+      "диктант"
+     ]
     },
     {
      "kind": "Практика: подбери проверочное слово",
@@ -596,7 +700,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "3 класс",
+      "Орфография и пунктуация",
+      "практика"
+     ]
     },
     {
      "kind": "Тест",
@@ -617,7 +727,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "3 класс",
+      "Орфография и пунктуация",
+      "тест"
+     ]
     }
    ],
    "levelCoverage": {
@@ -681,7 +797,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "3 класс",
+      "Развитие речи и работа с текстом",
+      "практика",
+      "работа с текстом"
+     ]
     },
     {
      "kind": "Работа с текстом: части и план",
@@ -704,7 +827,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "3 класс",
+      "Развитие речи и работа с текстом",
+      "работа с текстом"
+     ]
     }
    ],
    "levelCoverage": {

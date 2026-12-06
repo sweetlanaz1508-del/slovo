@@ -36,7 +36,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "2 класс",
+      "Звуки речи и их признаки",
+      "фишка"
+     ],
+     "trick": "Проверка: измени слово или подбери родственное — дуб — дубы, сад — сады. Парные: «Боря вдавил за жабу, Пете фыркнул кот, шашки смотри!» (б—п, в—ф, г—к, д—т, ж—ш, з—с)."
     }
    ],
    "exercises": [
@@ -61,7 +68,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "2 класс",
+      "Звуки речи и их признаки",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -117,7 +130,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "2 класс",
+      "Мягкий и твёрдый знаки",
+      "фишка"
+     ],
+     "trick": "Ъ — после приставки на согласную перед е, ё, ю, я: подъезд; ь — в корне: семья, ручьи."
     }
    ],
    "exercises": [
@@ -144,7 +164,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "2 класс",
+      "Мягкий и твёрдый знаки",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -177,7 +203,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "2 класс",
+      "Слог, перенос и работа со словарём"
+     ]
     }
    ],
    "exercises": [
@@ -202,7 +233,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "2 класс",
+      "Слог, перенос и работа со словарём",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -251,7 +288,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "2 класс",
+      "Орфоэпия и ударение",
+      "упражнение"
+     ]
     },
     {
      "kind": "Ударение меняет смысл",
@@ -274,7 +317,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "2 класс",
+      "Орфоэпия и ударение",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -307,7 +356,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "2 класс",
+      "Лексическое значение слова"
+     ]
     }
    ],
    "exercises": [
@@ -332,7 +386,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "2 класс",
+      "Лексическое значение слова",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -388,7 +448,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "2 класс",
+      "Первоначальное знакомство с частями речи"
+     ]
     }
    ],
    "exercises": [
@@ -413,7 +478,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "2 класс",
+      "Первоначальное знакомство с частями речи",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -446,7 +517,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "2 класс",
+      "Предложение и его виды"
+     ]
     }
    ],
    "exercises": [
@@ -469,7 +545,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "2 класс",
+      "Предложение и его виды",
+      "упражнение"
+     ]
     },
     {
      "kind": "Практика: вид предложения",
@@ -490,7 +572,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "2 класс",
+      "Предложение и его виды",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -523,7 +611,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "2 класс",
+      "Орфографическая зоркость и изученные правила",
+      "фишка"
+     ],
+     "trick": "Жи-ши с и, ча-ща с а, чу-щу с у. Сочетания чк, чн, чт — без мягкого знака: дочка, речка, что."
     }
    ],
    "exercises": [
@@ -548,7 +643,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "2 класс",
+      "Орфографическая зоркость и изученные правила",
+      "упражнение"
+     ]
     },
     {
      "kind": "Выборочный диктант",
@@ -575,7 +676,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "2 класс",
+      "Орфографическая зоркость и изученные правила",
+      "диктант"
+     ]
     },
     {
      "kind": "Диктант с пропусками",
@@ -596,7 +703,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "2 класс",
+      "Орфографическая зоркость и изученные правила",
+      "диктант"
+     ]
     },
     {
      "kind": "Тест: выбери верное слово",
@@ -617,7 +730,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "2 класс",
+      "Орфографическая зоркость и изученные правила",
+      "тест"
+     ]
     },
     {
      "kind": "Повторение: проверь парный согласный",
@@ -640,7 +759,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "2 класс",
+      "Орфографическая зоркость и изученные правила",
+      "повторение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -685,7 +810,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "2 класс",
+      "Развитие речи и текст",
+      "работа с текстом"
+     ]
     }
    ],
    "levelCoverage": {

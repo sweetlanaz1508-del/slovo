@@ -82,7 +82,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "11 класс",
+      "Синтаксические нормы согласования и порядок слов",
+      "фишка"
+     ],
+     "trick": "С «большинство», «ряд», «меньшинство» — допустимы обе формы: «Большинство справилось/справились»."
     }
    ],
    "exercises": [
@@ -103,7 +110,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "11 класс",
+      "Синтаксические нормы согласования и порядок слов",
+      "упражнение",
+      "ЕГЭ"
+     ]
     }
    ],
    "levelCoverage": {
@@ -136,7 +150,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "11 класс",
+      "Нормы управления",
+      "фишка"
+     ],
+     "trick": "Пара-ловушка: удивляться чему? (дат.), платить за что? (вин.), оплатить что? (без предлога), рецензия на что? (вин.)."
     }
    ],
    "exercises": [
@@ -161,7 +182,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "11 класс",
+      "Нормы управления",
+      "упражнение",
+      "ЕГЭ"
+     ]
     },
     {
      "kind": "Практика: нормы управления",
@@ -182,7 +210,15 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "11 класс",
+      "Нормы управления",
+      "практика",
+      "ЕГЭ",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -238,7 +274,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "11 класс",
+      "Нормы построения предложений с причастными и деепричастными оборотами"
+     ]
     }
    ],
    "exercises": [
@@ -259,7 +300,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "11 класс",
+      "Нормы построения предложений с причастными и деепричастными оборотами",
+      "редактирование",
+      "ЕГЭ"
+     ]
     }
    ],
    "levelCoverage": {
@@ -302,7 +350,15 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "11 класс",
+      "Нормы построения сложных предложений",
+      "практика",
+      "ЕГЭ",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -345,7 +401,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "11 класс",
+      "Пунктуация как система",
+      "тест",
+      "ЕГЭ"
+     ]
     }
    ],
    "levelCoverage": {
@@ -378,7 +441,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "11 класс",
+      "Пунктуация в простом предложении"
+     ]
     },
     {
      "title": "Тире и двоеточие в простом предложении",
@@ -388,7 +456,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "11 класс",
+      "Пунктуация в простом предложении"
+     ]
     }
    ],
    "exercises": [
@@ -411,7 +484,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "11 класс",
+      "Пунктуация в простом предложении",
+      "упражнение",
+      "ЕГЭ"
+     ]
     },
     {
      "kind": "Выборочный диктант",
@@ -432,7 +512,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "11 класс",
+      "Пунктуация в простом предложении",
+      "диктант"
+     ]
     },
     {
      "kind": "Практика: тире или двоеточие",
@@ -451,7 +537,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "11 класс",
+      "Пунктуация в простом предложении",
+      "практика",
+      "ЕГЭ"
+     ]
     }
    ],
    "levelCoverage": {
@@ -484,7 +577,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "11 класс",
+      "Пунктуация в сложном предложении",
+      "фишка"
+     ],
+     "trick": "Сложное предложение: сколько основ — столько частей; запятая между частями всегда, кроме общего члена и однородных придаточных с одиночным и."
     }
    ],
    "exercises": [
@@ -507,7 +607,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "11 класс",
+      "Пунктуация в сложном предложении",
+      "упражнение",
+      "ЕГЭ"
+     ]
     },
     {
      "kind": "Тест: запятая",
@@ -526,7 +633,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "11 класс",
+      "Пунктуация в сложном предложении",
+      "тест",
+      "ЕГЭ"
+     ]
     }
    ],
    "levelCoverage": {
@@ -559,7 +673,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "11 класс",
+      "Чужая речь и цитирование"
+     ]
     }
    ],
    "exercises": [
@@ -580,7 +699,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "11 класс",
+      "Чужая речь и цитирование",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -675,7 +800,15 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "11 класс",
+      "Комплексная практика",
+      "работа с текстом",
+      "ЕГЭ",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {

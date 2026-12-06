@@ -92,7 +92,15 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "9 класс",
+      "Текст и информационная переработка",
+      "упражнение",
+      "ОГЭ",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -148,7 +156,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "9 класс",
+      "Сложное предложение: общие признаки и классификация"
+     ]
     }
    ],
    "exercises": [
@@ -171,7 +184,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "9 класс",
+      "Сложное предложение: общие признаки и классификация",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -204,7 +223,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "9 класс",
+      "Сложносочинённое предложение (ССП)",
+      "фишка"
+     ],
+     "trick": "Перед и, а, но, да, зато, однако — запятая, если две основы; общий член или одна основа — запятой нет."
     }
    ],
    "exercises": [
@@ -229,7 +255,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "9 класс",
+      "Сложносочинённое предложение (ССП)",
+      "упражнение",
+      "ОГЭ"
+     ]
     },
     {
      "kind": "Практика: ССП или простое",
@@ -248,7 +281,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "9 класс",
+      "Сложносочинённое предложение (ССП)",
+      "практика",
+      "ОГЭ"
+     ]
     }
    ],
    "levelCoverage": {
@@ -281,7 +321,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "9 класс",
+      "Сложноподчинённое предложение (СПП)"
+     ]
     }
    ],
    "exercises": [
@@ -304,7 +349,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "9 класс",
+      "Сложноподчинённое предложение (СПП)",
+      "упражнение"
+     ]
     },
     {
      "kind": "Союз или союзное слово",
@@ -327,7 +378,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "9 класс",
+      "Сложноподчинённое предложение (СПП)",
+      "упражнение",
+      "ОГЭ"
+     ]
     },
     {
      "kind": "Практика: запятые в СПП",
@@ -348,7 +406,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "9 класс",
+      "Сложноподчинённое предложение (СПП)",
+      "практика",
+      "ОГЭ"
+     ]
     }
    ],
    "levelCoverage": {
@@ -381,7 +446,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "9 класс",
+      "Виды придаточных и нормы построения СПП"
+     ]
     },
     {
      "title": "Нормы построения СПП",
@@ -391,7 +461,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "9 класс",
+      "Виды придаточных и нормы построения СПП"
+     ]
     }
    ],
    "exercises": [
@@ -418,7 +493,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "9 класс",
+      "Виды придаточных и нормы построения СПП",
+      "упражнение",
+      "ОГЭ"
+     ]
     },
     {
      "kind": "Тест: придаточная часть",
@@ -439,7 +521,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "9 класс",
+      "Виды придаточных и нормы построения СПП",
+      "тест",
+      "ОГЭ"
+     ]
     }
    ],
    "levelCoverage": {
@@ -472,7 +561,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "9 класс",
+      "СПП с несколькими придаточными"
+     ]
     }
    ],
    "exercises": [
@@ -495,7 +589,15 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "9 класс",
+      "СПП с несколькими придаточными",
+      "упражнение",
+      "ОГЭ",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -528,7 +630,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "9 класс",
+      "Бессоюзное сложное предложение (БСП)",
+      "фишка"
+     ],
+     "trick": "Двоеточие = «потому что/а именно»; тире = «быстро/если/тогда»; запятая = перечисление."
     }
    ],
    "exercises": [
@@ -551,7 +660,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "9 класс",
+      "Бессоюзное сложное предложение (БСП)",
+      "упражнение",
+      "ОГЭ"
+     ]
     },
     {
      "kind": "Выборочный диктант",
@@ -572,7 +688,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "9 класс",
+      "Бессоюзное сложное предложение (БСП)",
+      "диктант"
+     ]
     }
    ],
    "levelCoverage": {
@@ -613,7 +735,15 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "9 класс",
+      "Сложные предложения с разными видами союзной и бессоюзной связи",
+      "практика",
+      "ОГЭ",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -646,7 +776,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "9 класс",
+      "Прямая и косвенная речь, цитирование"
+     ]
     },
     {
      "title": "Цитаты",
@@ -656,7 +791,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "9 класс",
+      "Прямая и косвенная речь, цитирование"
+     ]
     }
    ],
    "exercises": [
@@ -679,7 +819,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "9 класс",
+      "Прямая и косвенная речь, цитирование",
+      "упражнение"
+     ]
     },
     {
      "kind": "Прямая в косвенную",
@@ -698,7 +844,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "9 класс",
+      "Прямая и косвенная речь, цитирование",
+      "упражнение",
+      "ОГЭ"
+     ]
     },
     {
      "kind": "Практика: чужая речь",
@@ -717,7 +870,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "9 класс",
+      "Прямая и косвенная речь, цитирование",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {

@@ -105,7 +105,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "10 класс",
+      "Фонетика и орфоэпия",
+      "фишка"
+     ],
+     "trick": "«Банты, торты, шарфы, цемент, звонит, краны» — ставь ударение на первый/нужный слог по словарю: бАнты, тОрты, шАрфы, цемЕнт, звонИт."
     }
    ],
    "exercises": [
@@ -132,7 +139,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "10 класс",
+      "Фонетика и орфоэпия",
+      "упражнение"
+     ]
     },
     {
      "kind": "Тест: ударение",
@@ -155,7 +168,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "10 класс",
+      "Фонетика и орфоэпия",
+      "тест",
+      "ЕГЭ"
+     ]
     },
     {
      "kind": "Практика: ударение в словах из ЕГЭ",
@@ -180,7 +200,15 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "10 класс",
+      "Фонетика и орфоэпия",
+      "практика",
+      "ЕГЭ",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -213,7 +241,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "10 класс",
+      "Лексикология и фразеология"
+     ]
     }
    ],
    "exercises": [
@@ -238,7 +271,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "10 класс",
+      "Лексикология и фразеология",
+      "упражнение",
+      "ЕГЭ"
+     ]
     },
     {
      "kind": "Повторение: фразеологизмы",
@@ -259,7 +299,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "10 класс",
+      "Лексикология и фразеология",
+      "повторение",
+      "ЕГЭ"
+     ]
     }
    ],
    "levelCoverage": {
@@ -292,7 +339,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "10 класс",
+      "Морфемика и словообразование"
+     ]
     }
    ],
    "exercises": [
@@ -317,7 +369,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "10 класс",
+      "Морфемика и словообразование",
+      "упражнение",
+      "ЕГЭ"
+     ]
     }
    ],
    "levelCoverage": {
@@ -366,7 +425,15 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "10 класс",
+      "Морфология и морфологические нормы",
+      "практика",
+      "ЕГЭ",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -399,7 +466,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "10 класс",
+      "Орфография",
+      "фишка"
+     ],
+     "trick": "Чередования: ЛАГ — перед Г, ЛОЖ — перед Ж; РАСТ/РАЩ — перед СТ/Щ, РОС — перед С; КАС — перед суффиксом -а- (касаться), КОС — перед -ну- (коснуться)."
     }
    ],
    "exercises": [
@@ -426,7 +500,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "10 класс",
+      "Орфография",
+      "упражнение",
+      "ЕГЭ"
+     ]
     },
     {
      "kind": "Пре- и при-",
@@ -451,7 +532,15 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "10 класс",
+      "Орфография",
+      "упражнение",
+      "ЕГЭ",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Диктант с пропусками",
@@ -476,7 +565,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "10 класс",
+      "Орфография",
+      "диктант",
+      "ЕГЭ"
+     ]
     },
     {
      "kind": "Практика: найди ошибку",
@@ -499,7 +595,16 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "10 класс",
+      "Орфография",
+      "практика",
+      "редактирование",
+      "ЕГЭ",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -588,7 +693,15 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "10 класс",
+      "Текст и информационно-смысловая переработка",
+      "работа с текстом",
+      "ЕГЭ",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {

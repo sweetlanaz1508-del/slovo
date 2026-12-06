@@ -71,7 +71,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "5 класс",
+      "Текст",
+      "упражнение"
+     ]
     },
     {
      "kind": "Тема и основная мысль",
@@ -90,7 +96,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Текст",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -146,7 +158,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Фонетика, графика и орфоэпия",
+      "фишка"
+     ],
+     "trick": "Сомневаешься в согласной на конце — измени слово: морОз — морозы, дуб — дубы."
     },
     {
      "title": "Ударение",
@@ -156,7 +175,12 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Фонетика, графика и орфоэпия"
+     ]
     }
    ],
    "exercises": [
@@ -183,7 +207,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "база",
+      "5 класс",
+      "Фонетика, графика и орфоэпия",
+      "упражнение"
+     ]
     },
     {
      "kind": "Поставь ударение",
@@ -210,7 +240,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Фонетика, графика и орфоэпия",
+      "упражнение"
+     ]
     },
     {
      "kind": "Ударение меняет смысл",
@@ -233,7 +269,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "олимпиада",
+      "5 класс",
+      "Фонетика, графика и орфоэпия",
+      "упражнение",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Тест: ударение",
@@ -256,7 +299,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Фонетика, графика и орфоэпия",
+      "тест"
+     ]
     },
     {
      "kind": "Практика: звуки и буквы",
@@ -279,7 +328,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Фонетика, графика и орфоэпия",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -312,7 +367,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Орфография",
+      "фишка"
+     ],
+     "trick": "Сомневаешься — измени слово или подбери родственное, чтобы гласная стала ударной: вода — воды, трава — травы."
     },
     {
      "title": "Непроизносимые согласные в корне",
@@ -322,7 +384,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Орфография",
+      "фишка"
+     ],
+     "trick": "Подбери слово, где согласная слышна: звезда — звёзды, честный — честь, солнце — солнышко (есть исключения: словарь)."
     },
     {
      "title": "Разделительные ъ и ь",
@@ -332,7 +401,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Орфография",
+      "фишка"
+     ],
+     "trick": "Ъ — после приставки на согласную перед е, ё, ю, я: подъезд; ь — в корне: семья, ручьи."
     },
     {
      "title": "Сочетания жи—ши, ча—ща, чу—щу",
@@ -342,7 +418,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Орфография",
+      "фишка"
+     ],
+     "trick": "Три пары: жи–ши → и, ча–ща → а, чу–щу → у."
     }
    ],
    "exercises": [
@@ -371,7 +454,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "база",
+      "5 класс",
+      "Орфография",
+      "упражнение"
+     ]
     },
     {
      "kind": "Непроизносимые согласные",
@@ -398,7 +487,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Орфография",
+      "упражнение"
+     ]
     },
     {
      "kind": "Ъ или ь",
@@ -425,7 +520,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "база",
+      "5 класс",
+      "Орфография",
+      "упражнение"
+     ]
     },
     {
      "kind": "Слова-исключения",
@@ -444,7 +545,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "олимпиада",
+      "5 класс",
+      "Орфография",
+      "упражнение",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Выборочный диктант",
@@ -469,7 +577,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "5 класс",
+      "Орфография",
+      "диктант"
+     ]
     },
     {
      "kind": "Диктант с пропусками",
@@ -492,7 +606,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Орфография",
+      "диктант"
+     ]
     }
    ],
    "levelCoverage": {
@@ -525,7 +645,12 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Лексикология и фразеология"
+     ]
     },
     {
      "title": "Синонимы, антонимы, омонимы",
@@ -535,7 +660,12 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Лексикология и фразеология"
+     ]
     },
     {
      "title": "Фразеологизмы",
@@ -545,7 +675,12 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Лексикология и фразеология"
+     ]
     }
    ],
    "exercises": [
@@ -570,7 +705,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "база",
+      "5 класс",
+      "Лексикология и фразеология",
+      "упражнение"
+     ]
     },
     {
      "kind": "Омонимы",
@@ -591,7 +732,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Лексикология и фразеология",
+      "упражнение"
+     ]
     },
     {
      "kind": "Фразеологизмы",
@@ -616,7 +763,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "олимпиада",
+      "5 класс",
+      "Лексикология и фразеология",
+      "упражнение",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -649,7 +803,12 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Морфемика и орфография"
+     ]
     },
     {
      "title": "Приставки на з и с",
@@ -659,7 +818,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Морфемика и орфография",
+      "фишка"
+     ],
+     "trick": "С — перед глухой, З — перед звонкой и гласной: «Если дальше глухой — пиши с». Приставки без-, воз-, из-, раз-, роз-, через- меняют з на с перед глухим: бессильный, рассказ, исчезнуть."
     },
     {
      "title": "Приставки пре- и при-",
@@ -669,7 +835,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Морфемика и орфография",
+      "фишка"
+     ],
+     "trick": "ПРЕ- = «очень» или «пере-»; ПРИ- = приближение, присоединение, неполное действие."
     }
    ],
    "exercises": [
@@ -694,7 +867,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "база",
+      "5 класс",
+      "Морфемика и орфография",
+      "упражнение"
+     ]
     },
     {
      "kind": "Приставки з и с",
@@ -723,7 +902,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Морфемика и орфография",
+      "упражнение"
+     ]
     },
     {
      "kind": "Пре- или при-",
@@ -750,7 +935,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "олимпиада",
+      "5 класс",
+      "Морфемика и орфография",
+      "упражнение",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -806,7 +998,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Имя существительное",
+      "фишка"
+     ],
+     "trick": "Склонение определяй по начальной форме: 1-е — а, я (мама, земля); 2-е — муж. без окончания и ср. на о, е (стол, окно); 3-е — женский на ь (мышь)."
     },
     {
      "title": "Безударные падежные окончания существительных",
@@ -816,7 +1015,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Имя существительное",
+      "фишка"
+     ],
+     "trick": "Определи склонение, потом падеж; для проверки подставь слово того же склонения с ударным окончанием: в земле́ — в реке́."
     },
     {
      "title": "Мягкий знак после шипящих на конце существительных",
@@ -826,7 +1032,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Имя существительное",
+      "фишка"
+     ],
+     "trick": "Ночь, мышь, рожь — женский род (ь есть); нож, ключ, мяч — мужской (ь нет)."
     }
    ],
    "exercises": [
@@ -857,7 +1070,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "база",
+      "5 класс",
+      "Имя существительное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Безударные окончания",
@@ -884,7 +1103,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Имя существительное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Мягкий знак на конце",
@@ -911,7 +1136,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "база",
+      "5 класс",
+      "Имя существительное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Тест: склонение",
@@ -934,7 +1165,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Имя существительное",
+      "тест"
+     ]
     }
    ],
    "levelCoverage": {
@@ -967,7 +1204,12 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Имя прилагательное"
+     ]
     },
     {
      "title": "Безударные окончания прилагательных",
@@ -977,7 +1219,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Имя прилагательное",
+      "фишка"
+     ],
+     "trick": "Безударное окончание проверяй вопросом: красн_й → какой? красный; красн_я → какая? красная."
     }
    ],
    "exercises": [
@@ -1002,7 +1251,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "база",
+      "5 класс",
+      "Имя прилагательное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Окончания прилагательных",
@@ -1025,7 +1280,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Имя прилагательное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Образуй прилагательные",
@@ -1048,7 +1309,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "олимпиада",
+      "5 класс",
+      "Имя прилагательное",
+      "упражнение",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Практика: окончания прилагательных",
@@ -1071,7 +1339,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Имя прилагательное",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -1104,7 +1378,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Глагол",
+      "фишка"
+     ],
+     "trick": "«Не» с глаголами пиши раздельно: не читал, не знаю. Исключения — глаголы, не употребляющиеся без «не»: ненавидеть, негодовать."
     },
     {
      "title": "-ТСЯ и -ТЬСЯ в глаголах",
@@ -1114,7 +1395,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Глагол",
+      "фишка"
+     ],
+     "trick": "Задай вопрос: что делает? — -ТСЯ (мягкого знака в вопросе нет); что делать? — -ТЬСЯ (в вопросе есть ь)."
     },
     {
      "title": "Спряжение глаголов",
@@ -1124,7 +1412,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Глагол",
+      "фишка"
+     ],
+     "trick": "II спряжение: все на -ить (кроме брить, стелить) и 11 исключений: «Гнать, держать, смотреть и видеть, дышать, слышать, обидеть, вертеть, ненавидеть, терпеть и зависеть»."
     },
     {
      "title": "Мягкий знак во 2-м лице",
@@ -1134,7 +1429,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Глагол",
+      "фишка"
+     ],
+     "trick": "Во 2-м лице ед. числа (ты) после ш всегда ь: читаешь, пишешь, смотришь."
     }
    ],
    "exercises": [
@@ -1159,7 +1461,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "база",
+      "5 класс",
+      "Глагол",
+      "упражнение"
+     ]
     },
     {
      "kind": "Спряжение",
@@ -1186,7 +1494,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Глагол",
+      "упражнение"
+     ]
     },
     {
      "kind": "Слитно или раздельно",
@@ -1211,7 +1525,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "олимпиада",
+      "5 класс",
+      "Глагол",
+      "упражнение",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Практика: спряжение",
@@ -1234,7 +1555,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Глагол",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -1267,7 +1594,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Синтаксис, культура речи и пунктуация",
+      "фишка"
+     ],
+     "trick": "Однородные члены отвечают на один вопрос и относятся к одному слову. Запятая — перед а, но, зато; не нужна при одиночном и."
     },
     {
      "title": "Обращение",
@@ -1277,7 +1611,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Синтаксис, культура речи и пунктуация",
+      "фишка"
+     ],
+     "trick": "Обращение — «к кому говорим»: всегда выделяется запятыми (или ! при сильном чувстве): Мама, иди сюда!"
     },
     {
      "title": "Сложное предложение",
@@ -1287,7 +1628,12 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Синтаксис, культура речи и пунктуация"
+     ]
     },
     {
      "title": "Прямая речь",
@@ -1297,7 +1643,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "правило",
+      "5 класс",
+      "Синтаксис, культура речи и пунктуация",
+      "фишка"
+     ],
+     "trick": "Схема «П», — а. Слова автора после прямой речи: перед тире запятая, ? или !, точки нет; тире ставится дважды."
     }
    ],
    "exercises": [
@@ -1322,7 +1675,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "база",
+      "5 класс",
+      "Синтаксис, культура речи и пунктуация",
+      "упражнение"
+     ]
     },
     {
      "kind": "Грамматическая основа",
@@ -1343,7 +1702,13 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "усложнённый",
+      "5 класс",
+      "Синтаксис, культура речи и пунктуация",
+      "упражнение"
+     ]
     },
     {
      "kind": "Прямая речь",
@@ -1364,7 +1729,14 @@
      "verbatim": false,
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
-     "publishable": true
+     "publishable": true,
+     "tags": [
+      "олимпиада",
+      "5 класс",
+      "Синтаксис, культура речи и пунктуация",
+      "упражнение",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {

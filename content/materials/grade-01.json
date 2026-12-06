@@ -25,7 +25,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Речь и общение",
+      "работа с текстом"
+     ]
     }
    ],
    "levelCoverage": {
@@ -58,7 +64,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "1 класс",
+      "Слово и его значение"
+     ]
     }
    ],
    "exercises": [
@@ -83,7 +94,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Слово и его значение",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -116,7 +133,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "1 класс",
+      "Звуки речи, слог и ударение",
+      "фишка"
+     ],
+     "trick": "Сколько гласных — столько слогов. Хлопни в ладоши на каждый гласный — получишь слоги."
     }
    ],
    "exercises": [
@@ -141,7 +165,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Звуки речи, слог и ударение",
+      "упражнение"
+     ]
     },
     {
      "kind": "Ударение",
@@ -162,7 +192,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Звуки речи, слог и ударение",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -218,7 +254,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "1 класс",
+      "Письмо и начальная орфография",
+      "фишка"
+     ],
+     "trick": "Заглавная — для имён и «адресов»: Маша, Шарик, Москва, Волга. Названия животных-кличек тоже с заглавной."
     },
     {
      "title": "Жи, ши, ча, ща, чу, щу",
@@ -228,7 +271,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "1 класс",
+      "Письмо и начальная орфография",
+      "фишка"
+     ],
+     "trick": "Жи-ши пиши с буквой и: «жираф и ёж»; ча-ща — с а, чу-щу — с у: «чайка, щука — на а и у»."
     }
    ],
    "exercises": [
@@ -255,7 +305,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Письмо и начальная орфография",
+      "упражнение"
+     ]
     },
     {
      "kind": "Заглавная буква",
@@ -278,7 +334,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Письмо и начальная орфография",
+      "упражнение"
+     ]
     },
     {
      "kind": "Списывание с заданием",
@@ -299,7 +361,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Письмо и начальная орфография",
+      "списывание"
+     ]
     },
     {
      "kind": "Диктант: запиши по памяти",
@@ -318,7 +386,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Письмо и начальная орфография",
+      "диктант"
+     ]
     },
     {
      "kind": "Найди ошибку",
@@ -341,7 +415,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "1 класс",
+      "Письмо и начальная орфография",
+      "редактирование"
+     ]
     },
     {
      "kind": "Повторение: слоги и ударение",
@@ -362,7 +442,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Письмо и начальная орфография",
+      "повторение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -395,7 +481,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "1 класс",
+      "Предложение и простое построение высказывания"
+     ]
     }
    ],
    "exercises": [
@@ -418,7 +509,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Предложение и простое построение высказывания",
+      "упражнение"
+     ]
     },
     {
      "kind": "Практика: порядок слов",
@@ -439,7 +536,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Предложение и простое построение высказывания",
+      "практика"
+     ]
     },
     {
      "kind": "Знак в конце",
@@ -460,7 +563,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "1 класс",
+      "Предложение и простое построение высказывания",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {

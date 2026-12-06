@@ -36,7 +36,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Текст и информационная переработка"
+     ]
     },
     {
      "title": "Типы речи",
@@ -46,7 +51,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Текст и информационная переработка"
+     ]
     }
    ],
    "exercises": [
@@ -69,7 +79,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "6 класс",
+      "Текст и информационная переработка",
+      "упражнение"
+     ]
     },
     {
      "kind": "Сжатие текста",
@@ -88,7 +104,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Текст и информационная переработка",
+      "работа с текстом"
+     ]
     },
     {
      "kind": "Составь простой план",
@@ -109,7 +131,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "6 класс",
+      "Текст и информационная переработка",
+      "работа с текстом"
+     ]
     }
    ],
    "levelCoverage": {
@@ -142,7 +170,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Описание и функциональные стили"
+     ]
     },
     {
      "title": "Описание предмета",
@@ -152,7 +185,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Описание и функциональные стили"
+     ]
     }
    ],
    "exercises": [
@@ -175,7 +213,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Описание и функциональные стили",
+      "упражнение"
+     ]
     },
     {
      "kind": "Описание: что описывать",
@@ -196,7 +240,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Описание и функциональные стили",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -229,7 +279,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Лексикология и культура речи"
+     ]
     },
     {
      "title": "Паронимы",
@@ -239,7 +294,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Лексикология и культура речи"
+     ]
     }
    ],
    "exercises": [
@@ -266,7 +326,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Лексикология и культура речи",
+      "упражнение"
+     ]
     },
     {
      "kind": "Паронимы",
@@ -289,7 +355,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "6 класс",
+      "Лексикология и культура речи",
+      "упражнение",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -322,7 +395,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Морфемика, словообразование и орфография"
+     ]
     },
     {
      "title": "Чередующиеся гласные в корне",
@@ -332,7 +410,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Морфемика, словообразование и орфография"
+     ]
     },
     {
      "title": "Соединительные гласные в сложных словах",
@@ -342,7 +425,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Морфемика, словообразование и орфография"
+     ]
     }
    ],
    "exercises": [
@@ -369,7 +457,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "6 класс",
+      "Морфемика, словообразование и орфография",
+      "упражнение"
+     ]
     },
     {
      "kind": "Чередующиеся корни",
@@ -400,7 +494,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Морфемика, словообразование и орфография",
+      "упражнение"
+     ]
     },
     {
      "kind": "Слова-исключения",
@@ -419,7 +519,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "6 класс",
+      "Морфемика, словообразование и орфография",
+      "упражнение",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Соединительные гласные",
@@ -446,7 +553,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Морфемика, словообразование и орфография",
+      "упражнение"
+     ]
     },
     {
      "kind": "Диктант с пропусками",
@@ -469,7 +582,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Морфемика, словообразование и орфография",
+      "диктант"
+     ]
     }
    ],
    "levelCoverage": {
@@ -502,7 +621,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Имя существительное"
+     ]
     },
     {
      "title": "Не с существительными",
@@ -512,7 +636,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Имя существительное",
+      "фишка"
+     ],
+     "trick": "Слитно, если без «не» слова нет (неряха) или заменяется синонимом (неправда — ложь); раздельно при противопоставлении «а»: не друг, а враг."
     }
    ],
    "exercises": [
@@ -539,7 +670,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Имя существительное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Не с существительными",
@@ -562,7 +699,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "6 класс",
+      "Имя существительное",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -595,7 +738,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Имя прилагательное"
+     ]
     },
     {
      "title": "Н и НН в суффиксах прилагательных",
@@ -605,7 +753,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Имя прилагательное",
+      "фишка"
+     ],
+     "trick": "НН: в суффиксах -онн-, -енн- (станционный, соломенный). Одно Н: в суффиксах -ан-, -ян-, -ин- (кожаный, серебряный). Исключения с нн: стеклянный, оловянный, деревянный."
     }
    ],
    "exercises": [
@@ -630,7 +785,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "6 класс",
+      "Имя прилагательное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Н и НН",
@@ -657,7 +818,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Имя прилагательное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Практика: н и нн",
@@ -682,7 +849,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Имя прилагательное",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -715,7 +888,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Имя числительное"
+     ]
     },
     {
      "title": "Склонение количественных числительных",
@@ -725,7 +903,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Имя числительное"
+     ]
     }
    ],
    "exercises": [
@@ -754,7 +937,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "6 класс",
+      "Имя числительное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Склонение числительных",
@@ -777,7 +966,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Имя числительное",
+      "упражнение"
+     ]
     },
     {
      "kind": "Тест: числительные",
@@ -798,7 +993,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Имя числительное",
+      "тест"
+     ]
     }
    ],
    "levelCoverage": {
@@ -831,7 +1032,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Местоимение"
+     ]
     },
     {
      "title": "Отрицательные местоимения",
@@ -841,7 +1047,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Местоимение",
+      "фишка"
+     ],
+     "trick": "Под ударением — НЕ (некого, некуда), без ударения — НИ (никого, никуда)."
     },
     {
      "title": "Неопределённые местоимения",
@@ -851,7 +1064,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Местоимение"
+     ]
     }
    ],
    "exercises": [
@@ -876,7 +1094,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "6 класс",
+      "Местоимение",
+      "упражнение"
+     ]
     },
     {
      "kind": "Не и ни в местоимениях",
@@ -899,7 +1123,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Местоимение",
+      "упражнение"
+     ]
     },
     {
      "kind": "-то или -нибудь",
@@ -918,7 +1148,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "6 класс",
+      "Местоимение",
+      "упражнение",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Практика: не и ни с местоимениями",
@@ -941,7 +1178,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Местоимение",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -974,7 +1217,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Глагол"
+     ]
     },
     {
      "title": "Суффиксы -ова-/-ева- и -ыва-/-ива-",
@@ -984,7 +1232,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Глагол"
+     ]
     },
     {
      "title": "Наклонения глагола",
@@ -994,7 +1247,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Глагол"
+     ]
     },
     {
      "title": "Ь в повелительном наклонении",
@@ -1004,7 +1262,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "6 класс",
+      "Глагол"
+     ]
     }
    ],
    "exercises": [
@@ -1029,7 +1292,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "6 класс",
+      "Глагол",
+      "упражнение"
+     ]
     },
     {
      "kind": "-ова- или -ыва-",
@@ -1052,7 +1321,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Глагол",
+      "упражнение"
+     ]
     },
     {
      "kind": "Наклонение",
@@ -1073,7 +1348,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Глагол",
+      "упражнение"
+     ]
     },
     {
      "kind": "Ь в повелительном",
@@ -1096,7 +1377,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "6 класс",
+      "Глагол",
+      "упражнение"
+     ]
     },
     {
      "kind": "Практика: вид и время",
@@ -1119,7 +1406,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Глагол",
+      "практика"
+     ]
     },
     {
      "kind": "Практика: -тся и -ться",
@@ -1142,7 +1435,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "6 класс",
+      "Глагол",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {

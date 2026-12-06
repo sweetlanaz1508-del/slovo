@@ -128,7 +128,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "8 класс",
+      "Словосочетание и способы подчинительной связи"
+     ]
     }
    ],
    "exercises": [
@@ -153,7 +158,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "8 класс",
+      "Словосочетание и способы подчинительной связи",
+      "упражнение"
+     ]
     },
     {
      "kind": "Главное слово",
@@ -174,7 +185,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "8 класс",
+      "Словосочетание и способы подчинительной связи",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -229,7 +246,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "8 класс",
+      "Предложение: виды и грамматическое строение",
+      "фишка"
+     ],
+     "trick": "Тире ставим «между двумя существительными в И.п.»: Москва — столица. Нет тире: он учитель, не знаю: Москва не столица."
     }
    ],
    "exercises": [
@@ -302,7 +326,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "8 класс",
+      "Предложение: виды и грамматическое строение",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -506,7 +536,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "8 класс",
+      "Двусоставное предложение: главные члены"
+     ]
     }
    ],
    "exercises": [
@@ -577,7 +612,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "8 класс",
+      "Двусоставное предложение: главные члены",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -669,7 +710,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "8 класс",
+      "Второстепенные члены предложения"
+     ]
     }
    ],
    "exercises": [
@@ -744,7 +790,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "8 класс",
+      "Второстепенные члены предложения",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -804,7 +856,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "8 класс",
+      "Односоставные предложения"
+     ]
     }
    ],
    "exercises": [
@@ -831,7 +888,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "8 класс",
+      "Односоставные предложения",
+      "упражнение"
+     ]
     },
     {
      "kind": "Повторение: типы",
@@ -854,7 +917,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "8 класс",
+      "Односоставные предложения",
+      "повторение",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -909,7 +979,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "8 класс",
+      "Однородные члены предложения"
+     ]
     },
     {
      "title": "Запятые при повторяющихся союзах",
@@ -919,7 +994,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "8 класс",
+      "Однородные члены предложения"
+     ]
     }
    ],
    "exercises": [
@@ -986,7 +1066,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "8 класс",
+      "Однородные члены предложения",
+      "упражнение"
+     ]
     },
     {
      "kind": "Диктант с пропусками",
@@ -1007,7 +1093,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "8 класс",
+      "Однородные члены предложения",
+      "диктант"
+     ]
     },
     {
      "kind": "Практика: запятые при однородных",
@@ -1026,7 +1118,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "8 класс",
+      "Однородные члены предложения",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -1134,7 +1232,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "8 класс",
+      "Обособленные и уточняющие члены"
+     ]
     }
    ],
    "exercises": [
@@ -1205,7 +1308,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "8 класс",
+      "Обособленные и уточняющие члены",
+      "упражнение"
+     ]
     },
     {
      "kind": "Практика: обособление",
@@ -1226,7 +1335,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "8 класс",
+      "Обособленные и уточняющие члены",
+      "практика",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Работа с текстом: связь предложений",
@@ -1245,7 +1361,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "8 класс",
+      "Обособленные и уточняющие члены",
+      "работа с текстом"
+     ]
     }
    ],
    "levelCoverage": {
@@ -1365,7 +1487,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "8 класс",
+      "Обращения, вводные и вставные конструкции, междометия"
+     ]
     }
    ],
    "exercises": [
@@ -1438,7 +1565,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "8 класс",
+      "Обращения, вводные и вставные конструкции, междометия",
+      "упражнение"
+     ]
     },
     {
      "kind": "Практика: найди вводные слова",
@@ -1459,7 +1592,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "8 класс",
+      "Обращения, вводные и вставные конструкции, междометия",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {

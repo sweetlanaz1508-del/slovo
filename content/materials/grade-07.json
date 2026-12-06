@@ -105,7 +105,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Рассуждение как функционально-смысловой тип речи"
+     ]
     }
    ],
    "exercises": [
@@ -128,7 +133,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "7 класс",
+      "Рассуждение как функционально-смысловой тип речи",
+      "работа с текстом"
+     ]
     },
     {
      "kind": "Рассуждение: достройка",
@@ -147,7 +158,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Рассуждение как функционально-смысловой тип речи",
+      "работа с текстом"
+     ]
     }
    ],
    "levelCoverage": {
@@ -271,7 +288,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Причастие"
+     ]
     },
     {
      "title": "Причастный оборот и знаки препинания",
@@ -281,7 +303,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Причастие",
+      "фишка"
+     ],
+     "trick": "Причастный оборот ПОСЛЕ определяемого слова — в запятых; ПЕРЕД — запятых нет."
     },
     {
      "title": "Н и НН в причастиях и отглагольных прилагательных",
@@ -291,7 +320,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Причастие",
+      "фишка"
+     ],
+     "trick": "НН, если есть: приставка (кроме не-), зависимое слово, суффикс -ова-/-ева-, совершенный вид; в остальных случаях Н: жареный, но жаренный в масле."
     }
    ],
    "exercises": [
@@ -366,7 +402,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "7 класс",
+      "Причастие",
+      "упражнение"
+     ]
     },
     {
      "kind": "Н и НН",
@@ -391,7 +433,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Причастие",
+      "упражнение"
+     ]
     },
     {
      "kind": "Запятые при причастном обороте",
@@ -412,7 +460,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "7 класс",
+      "Причастие",
+      "упражнение",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Выборочный диктант",
@@ -437,7 +492,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "7 класс",
+      "Причастие",
+      "диктант"
+     ]
     },
     {
      "kind": "Диктант с пропусками",
@@ -458,7 +519,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Причастие",
+      "диктант"
+     ]
     },
     {
      "kind": "Редактирование",
@@ -477,7 +544,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Причастие",
+      "редактирование"
+     ]
     },
     {
      "kind": "Повторение: суффиксы",
@@ -500,7 +573,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "7 класс",
+      "Причастие",
+      "повторение",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Практика: н и нн",
@@ -523,7 +603,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Причастие",
+      "практика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -615,7 +701,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Деепричастие"
+     ]
     },
     {
      "title": "Деепричастный оборот и подлежащее",
@@ -625,7 +716,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Деепричастие",
+      "фишка"
+     ],
+     "trick": "Деепричастие = добавочное действие того же лица: нельзя «Читая книгу, у меня заболела голова» — деятель разный."
     }
    ],
    "exercises": [
@@ -698,7 +796,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "7 класс",
+      "Деепричастие",
+      "упражнение"
+     ]
     },
     {
      "kind": "Запятые при деепричастиях",
@@ -719,7 +823,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Деепричастие",
+      "упражнение"
+     ]
     },
     {
      "kind": "Исправь ошибку",
@@ -738,7 +848,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "7 класс",
+      "Деепричастие",
+      "редактирование",
+      "повышенной сложности"
+     ]
     }
    ],
    "levelCoverage": {
@@ -798,7 +915,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Наречие"
+     ]
     },
     {
      "title": "Не с наречиями на -о, -е",
@@ -808,7 +930,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Наречие",
+      "фишка"
+     ],
+     "trick": "Слитно, если слово заменяется синонимом без не (невесело = грустно); раздельно при противопоставлении «а»: не весело, а грустно."
     },
     {
      "title": "Мягкий знак на конце наречий",
@@ -818,7 +947,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Наречие",
+      "фишка"
+     ],
+     "trick": "После шипящих в наречиях ь пишется (вскачь, настежь, навзничь), кроме уж, замуж, невтерпёж: «Уж замуж невтерпёж»."
     }
    ],
    "exercises": [
@@ -843,7 +979,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "7 класс",
+      "Наречие",
+      "упражнение"
+     ]
     },
     {
      "kind": "Не с наречиями",
@@ -866,7 +1008,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Наречие",
+      "упражнение"
+     ]
     },
     {
      "kind": "Ь на конце наречий",
@@ -891,7 +1039,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "олимпиада",
+      "7 класс",
+      "Наречие",
+      "упражнение",
+      "повышенной сложности"
+     ]
     },
     {
      "kind": "Выборочный диктант",
@@ -916,7 +1071,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "7 класс",
+      "Наречие",
+      "диктант"
+     ]
     },
     {
      "kind": "Тест: н и нн в наречиях",
@@ -937,7 +1098,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Наречие",
+      "тест"
+     ]
     }
    ],
    "levelCoverage": {
@@ -970,7 +1137,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Слова категории состояния"
+     ]
     }
    ],
    "exercises": [
@@ -995,7 +1167,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "7 класс",
+      "Слова категории состояния",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -1028,7 +1206,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Служебные части речи. Предлог"
+     ]
     }
    ],
    "exercises": [
@@ -1053,7 +1236,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Служебные части речи. Предлог",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -1108,7 +1297,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Союз"
+     ]
     },
     {
      "title": "Слитное и раздельное написание союзов",
@@ -1118,7 +1312,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Союз"
+     ]
     }
    ],
    "exercises": [
@@ -1191,7 +1390,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Союз",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -1281,7 +1486,14 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Частица",
+      "фишка"
+     ],
+     "trick": "НЕ — отрицает (не знаю), НИ — усиливает отрицание (ни одного, ни за что) и стоит в «ни... ни»."
     }
    ],
    "exercises": [
@@ -1304,7 +1516,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "7 класс",
+      "Частица",
+      "упражнение"
+     ]
     },
     {
      "kind": "Тест: не или ни",
@@ -1327,7 +1545,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Частица",
+      "тест"
+     ]
     }
    ],
    "levelCoverage": {
@@ -1371,7 +1595,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Междометия и звукоподражательные слова"
+     ]
     }
    ],
    "exercises": [
@@ -1418,7 +1647,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "7 класс",
+      "Междометия и звукоподражательные слова",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {
@@ -1472,7 +1707,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "7 класс",
+      "Грамматическая омонимия"
+     ]
     }
    ],
    "exercises": [
@@ -1521,7 +1761,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "7 класс",
+      "Грамматическая омонимия",
+      "упражнение"
+     ]
     }
    ],
    "levelCoverage": {

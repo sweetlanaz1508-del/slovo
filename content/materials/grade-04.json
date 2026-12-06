@@ -13,7 +13,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "4 класс",
+      "Русский язык и способы его изучения"
+     ]
     }
    ],
    "levelCoverage": {
@@ -54,7 +59,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "4 класс",
+      "Русский язык и способы его изучения",
+      "упражнение"
+     ]
     }
    ]
   },
@@ -69,7 +80,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "4 класс",
+      "Фонетика и графика"
+     ]
     }
    ],
    "levelCoverage": {
@@ -110,7 +126,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Фонетика и графика",
+      "упражнение"
+     ]
     }
    ]
   },
@@ -125,7 +147,12 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "правило",
+      "4 класс",
+      "Орфоэпия"
+     ]
     }
    ],
    "levelCoverage": {
@@ -168,7 +195,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "4 класс",
+      "Орфоэпия",
+      "упражнение"
+     ]
     },
     {
      "kind": "Тест: ударение",
@@ -189,7 +222,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Орфоэпия",
+      "тест"
+     ]
     }
    ]
   },
@@ -825,7 +864,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Имя существительное",
+      "повторение"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -1527,7 +1572,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Глагол",
+      "практика"
+     ]
     },
     {
      "kind": "Практика: -тся и -ться",
@@ -1550,7 +1601,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Глагол",
+      "практика"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -2062,7 +2119,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "база",
+      "4 класс",
+      "Орфография и пунктуация",
+      "диктант"
+     ]
     },
     {
      "kind": "Диктант с пропусками",
@@ -2083,7 +2146,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Орфография и пунктуация",
+      "диктант"
+     ]
     },
     {
      "kind": "Редактирование",
@@ -2102,7 +2171,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Орфография и пунктуация",
+      "редактирование"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -2212,7 +2287,13 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "tags": [
+      "усложнённый",
+      "4 класс",
+      "Развитие речи и работа с информацией",
+      "работа с текстом"
+     ]
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
