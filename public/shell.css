@@ -562,3 +562,28 @@ html[data-theme] #view h1:not(.sg-h){margin-bottom:10px}
 .rv-bar .input{width:auto;min-width:200px}
 .bs-trick{margin:6px 0;padding:8px 12px;border-left:3px solid var(--accent,#7a5af8);background:color-mix(in srgb,var(--accent,#7a5af8) 10%,transparent);border-radius:6px}
 .bs-tags .pill{margin:0 4px 4px 0}
+
+.memo{margin:12px 0;padding:14px 16px;border:1px solid var(--line,rgba(120,130,150,.25));border-radius:14px;background:color-mix(in srgb,var(--accent,#7a5af8) 6%,var(--card,transparent))}
+.memo h5{margin:0 0 6px;font-size:1.02rem}
+.memo-steps{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}
+.memo-step{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:12px;border:1px solid var(--line,rgba(120,130,150,.25));cursor:pointer;transition:background .15s,border-color .15s}
+.memo-step:hover,.memo-step:focus-visible{border-color:var(--accent,#7a5af8);outline:none}
+.memo-step p{margin:2px 0 0}
+.memo-n{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:color-mix(in srgb,var(--accent,#7a5af8) 18%,transparent);color:var(--accent,#7a5af8)}
+.memo-step.done{background:color-mix(in srgb,#2fb36d 14%,transparent);border-color:#2fb36d}
+.memo-step.done .memo-n{background:#2fb36d;color:#fff}
+.memo-step.done b{text-decoration:line-through;text-decoration-thickness:1px}
+.memo-ex{color:var(--muted,inherit);font-size:.92rem}
+.memo-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.memo-done{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,#2fb36d 12%,transparent)}
+.memo-tip{margin:10px 0 0;padding:8px 12px;border-left:3px solid var(--accent,#7a5af8);border-radius:6px;background:color-mix(in srgb,var(--accent,#7a5af8) 10%,transparent)}
+.memo-tip::before{content:"Запомни: ";font-weight:700}
+.memo-scroll{overflow-x:auto}
+.memo-t{border-collapse:separate;border-spacing:0;width:100%;min-width:420px}
+.memo-t th{text-align:left;padding:8px 10px;font-size:.85rem;background:color-mix(in srgb,var(--accent,#7a5af8) 16%,transparent)}
+.memo-t th:first-child{border-radius:10px 0 0 0}.memo-t th:last-child{border-radius:0 10px 0 0}
+.memo-t td{padding:8px 10px;border-bottom:1px solid var(--line,rgba(120,130,150,.2));vertical-align:top}
+.memo-k{font-weight:700;white-space:nowrap}
+.memo-t tbody tr{cursor:pointer;transition:background .15s}
+.memo-t tbody tr:hover,.memo-t tbody tr:focus-visible,.memo-t tbody tr.on{background:color-mix(in srgb,var(--accent,#7a5af8) 14%,transparent);outline:none}
+@media (prefers-reduced-motion:reduce){.memo-step,.memo-t tbody tr{transition:none}}
