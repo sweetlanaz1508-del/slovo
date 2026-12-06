@@ -94,6 +94,11 @@ def run(ds, grade, topic, kinds, out):
         data = D.SEP[:]
         for k, ch in enumerate(chunks(data, 4), 1):
             if 'fill' in kinds: series('Разделительные ь и ъ', k, 'basic', 'Вставь ь или ъ.', [w for w, a in ch], [w.replace('_', a) for w, a in ch], grade, topic, out)
+    elif ds.startswith('pairs:'):
+        name, instr, lvl, size, entries = D.PAIRS[ds[6:]]
+        data = entries[:]; rnd.shuffle(data)
+        for k, ch in enumerate(chunks(data, size), 1):
+            series(name, k, lvl, instr, [a for a, b in ch], [b for a, b in ch], grade, topic, out)
     elif ds.startswith('punct:'):
         data = D.PUNCT[ds[6:]][:]; rnd.shuffle(data)
         for k, ch in enumerate(chunks(data, 4), 1):
@@ -101,6 +106,22 @@ def run(ds, grade, topic, kinds, out):
             if grade >= 8 and len(ch) >= 4:
                 series('Практика: найди границы частей', k, 'olympiad', 'Поставь знаки и объясни, почему здесь нужна запятая (или нет).', [a for a, b in ch], [b for a, b in ch], grade, topic, out)
 
+SPEC2 = [
+ ('pairs:paronyms', [(6, 4, []), (10, 6, [])]),
+ ('pairs:phras', [(4, 4, []), (5, 7, []), (10, 6, [])]),
+ ('pairs:syn', [(2, 7, []), (3, 3, []), (5, 7, [])]),
+ ('pairs:ant', [(2, 7, []), (3, 3, []), (5, 7, [])]),
+ ('pairs:union', [(7, 14, [])]),
+ ('pairs:gender', [(3, 6, []), (5, 10, []), (10, 8, [])]),
+ ('pairs:decl', [(4, 7, []), (5, 10, [])]),
+ ('pairs:case', [(3, 6, []), (5, 10, []), (6, 6, [])]),
+ ('pairs:dict', [(2, 11, []), (3, 11, []), (4, 14, [])]),
+ ('pairs:base', [(3, 10, []), (8, 9, [])]),
+ ('pairs:onecomp', [(8, 11, [])]),
+ ('pairs:subcl', [(9, 9, [])]),
+ ('pairs:partic', [(7, 9, [])]),
+ ('pairs:gerund', [(7, 10, [])]),
+]
 SPEC = [
  ('vowel', [(2, 11, ['fill', 'choose']), (3, 11, ['fill', 'choose', 'error', 'select']), (4, 14, ['fill', 'error', 'select']), (5, 6, ['fill', 'choose', 'error', 'select'])]),
  ('paired', [(2, 2, ['fill', 'choose']), (2, 11, ['fill', 'error']), (3, 11, ['fill', 'choose', 'error']), (3, 2, ['fill', 'choose']), (5, 5, ['fill', 'choose', 'error']), (5, 6, ['fill', 'error'])]),
@@ -125,7 +146,7 @@ SPEC = [
  ('punct:речь', [(5, 13, []), (9, 13, []), (11, 12, [])]),
 ]
 if __name__ == '__main__':
-    res = build(SPEC)
+    res = build(SPEC + SPEC2)
     by = {}
     for (g, t), exs in res.items(): by.setdefault(g, {})[t] = exs
     n = 0

@@ -1,6 +1,7 @@
 import { getDb } from './db.js';
 import { badRequest, clampInt, id, notFound, now, parseJson } from './util.js';
 import { teacherId } from './repo.js';
+import { materialsDoc } from './base.js';
 import { listBaseItems } from './baseItems.js';
 
 // Интеллектуальный контур: граф методической базы, профиль освоения навыков,
@@ -677,6 +678,43 @@ function baseMaterials(grade, profileKey, kinds, limit = 3) {
     .map((x) => ({ id: x.id, title: x.title || x.kindName, kind: 'base', role: x.kind }));
 }
 
+
+const LEVELS_FOR = { weak: ['basic'], mid: ['basic', 'advanced'], strong: ['advanced', 'olympiad'] };
+const LEVEL_RU = { basic: 'базовый', advanced: 'усложнённый', olympiad: 'олимпиадный' };
+const stems = (t) => String(t || '').toLowerCase().replace(/[^а-яё\s]/g, ' ').split(/\s+/).filter((w) => w.length >= 5).map((w) => w.slice(0, 5));
+
+/** Тема файловой базы под цель занятия: по номеру из запроса или по совпадению слов цели/умений с названием темы и правил. */
+function pickTopic(doc, hint, forcedTopic) {
+  if (!doc || !doc.topics) return null;
+  if (forcedTopic != null) return doc.topics.find((t) => t.n === Number(forcedTopic)) || null;
+  const hs = new Set(stems(hint));
+  if (!hs.size) return null;
+  let best = null; let bestScore = 0;
+  for (const t of doc.topics) {
+    if (!(t.rules || []).length && !(t.exercises || []).length) continue;
+    const words = stems([t.title, ...(t.rules || []).map((r) => r.title)].join(' '));
+    const score = words.filter((w) => hs.has(w)).length;
+    if (score > bestScore) { best = t; bestScore = score; }
+  }
+  return best;
+}
+
+/** Правила, фишки и упражнения из файловой базы под силу ученика (слабый — базовый уровень, сильный — усложнённый и олимпиадный). */
+function fileMaterials(doc, topic, profileKey, role, limit = 3) {
+  if (!topic) return { items: [], trick: '' };
+  if (role === 'rule') {
+    const rules = (topic.rules || []).slice().sort((a, b) => !!b.trick - !!a.trick).slice(0, 2);
+    return { items: rules.map((r, i) => ({ id: `file:${doc.grade ?? ''}:${topic.n}:r:${i}`, title: `Правило: ${r.title}`, kind: 'base', role: 'rule' })), trick: (rules.find((r) => r.trick) || {}).trick || '' };
+  }
+  const levels = LEVELS_FOR[profileKey] || LEVELS_FOR.mid;
+  let ex = (topic.exercises || []).filter((e) => !e.levelId || levels.includes(e.levelId));
+  if (role === 'review') ex = ex.filter((e) => /повтор|серия|тест/i.test(e.kind) || e.levelId === 'basic');
+  if (role === 'transfer') ex = (topic.exercises || []).filter((e) => ['advanced', 'olympiad'].includes(e.levelId));
+  const seen = new Set(); const out = [];
+  for (const e of ex) { const k = e.kind.replace(/\s*\(серия.*$/, ''); if (seen.has(k)) continue; seen.add(k); out.push(e); if (out.length >= limit) break; }
+  return { items: out.map((e) => ({ id: `file:${doc.grade ?? ''}:${topic.n}:e:${(topic.exercises || []).indexOf(e)}`, title: `${e.kind} · ${LEVEL_RU[e.levelId] || e.level || ''}`, kind: 'base', role: 'exercise' })), trick: '' };
+}
+
 /**
  * Проектирование сценария: повторение по сроку, разминка на слабом навыке,
  * новая тема, вариативная практика, перенос, рефлексия.
@@ -821,10 +859,21 @@ export function buildLessonPlan(studentId, body = {}) {
 
   // Автоподбор по силе ученика и по материалам базы
   const prof = studentProfile(studentId, body.profile);
+  let fdoc = null; let ftopic = null;
+  try { fdoc = materialsDoc(student.grade); if (fdoc) fdoc.grade = student.grade; ftopic = pickTopic(fdoc, [objective, ...focus.map((f) => f.skill)].join(' '), body.topic); } catch { fdoc = null; ftopic = null; }
   const addBase = (step, kinds) => {
     if (step.materials.length) return;
-    const m = baseMaterials(student.grade, prof.key, kinds);
-    if (m.length) { step.materials = m; step.description += ` Из базы: ${m.map((x) => x.title).join('; ')}.`; }
+    let m = baseMaterials(student.grade, prof.key, kinds);
+    let trick = '';
+    if (m.length < 3 && ftopic) {
+      const role = kinds.includes('rule') ? 'rule' : step.kind === 'review' ? 'review' : step.kind === 'transfer' ? 'transfer' : 'exercise';
+      const f = fileMaterials(fdoc, ftopic, prof.key, role, 3 - m.length);
+      m = m.concat(f.items); trick = f.trick;
+    }
+    if (m.length) {
+      step.materials = m; step.description += ` Из базы: ${m.map((x) => x.title).join('; ')}.`;
+      if (trick) step.description += ` Фишка для запоминания: ${trick}`;
+    }
   };
   for (const st of steps) {
     if (st.kind === 'explain') addBase(st, ['rule']);
