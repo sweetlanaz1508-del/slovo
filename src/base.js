@@ -36,8 +36,8 @@ export function materialsDoc(grade) {
     const lines = m.body.split('\n').map((x) => x.trim()).filter(Boolean);
     const t = m.topic != null ? d.topics.find((x) => x.n === m.topic) : null;
     const rec = m.kind === 'rule'
-      ? { title: m.title || 'Правило', text: m.body, example: m.example, src: m.src || 'загружено вручную', manual: true, verbatim: true }
-      : { kind: m.kindName + (m.title ? `: ${m.title}` : ''), level: '', instr: m.instr, items: m.kind === 'exercise' ? lines : [m.body], answers: m.answers ? m.answers.split('\n').map((x) => x.trim()).filter(Boolean) : [], src: m.src || 'загружено вручную', manual: true, verbatim: true };
+      ? { title: m.title || 'Правило', text: m.body, example: m.example, src: m.src || 'загружено вручную', manual: true, verbatim: true, levelId: m.difficulty === 'hard' ? 'olympiad' : m.difficulty === 'mid' ? 'advanced' : m.difficulty === 'basic' ? 'basic' : '', profile: m.profile || '' }
+      : { kind: m.kindName + (m.title ? `: ${m.title}` : ''), level: '', levelId: m.difficulty === 'hard' ? 'olympiad' : m.difficulty === 'mid' ? 'advanced' : m.difficulty === 'basic' ? 'basic' : '', profile: m.profile || '', instr: m.instr, items: m.kind === 'exercise' ? lines : [m.body], answers: m.answers ? m.answers.split('\n').map((x) => x.trim()).filter(Boolean) : [], src: m.src || 'загружено вручную', manual: true, verbatim: true };
     if (!t) { d.manual.push({ ...rec, isRule: m.kind === 'rule' }); continue; }
     if (m.kind === 'rule') (t.rules = t.rules || []).push(rec); else (t.exercises = t.exercises || []).push(rec);
   }

@@ -23,10 +23,10 @@ const examDemo = (d, esc) => {
 const topicMaterials = (m, n, esc) => {
   const t = m && (m.topics || []).find((x) => x.n === n);
   if (!t) return '';
-  const tag = (v, m) => (m ? '<span class="small">· загружено вручную</span>' : v ? '<span class="small">· дословно из источника</span>' : '<span class="small bs-draft">· пересказ ИИ, не проверено</span>');
-  const rules = (t.rules || []).map((r) => `<div class="bs-rule"><h5>${esc(r.title)} ${tag(r.verbatim, r.manual)}</h5><p>${esc(r.text)}</p>${r.example ? `<p class="small"><i>Примеры:</i> ${esc(r.example)}</p>` : ''}<p class="small">Источник: ${esc(r.src)}</p></div>`).join('');
-  const ex = (t.exercises || []).map((e, i) => `<details class="bs-unit"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small">${esc(e.level || '')}</span> ${tag(e.verbatim, e.manual)}</summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details><p class="small">Источник: ${esc(e.src)}</p></details>`).join('');
-  return `${rules ? `<details class="bs-unit"><summary><b>Правила</b> <span class="small">${t.rules.length}</span></summary>${rules}</details>` : ''}${ex ? `<details class="bs-unit"><summary><b>Упражнения</b> <span class="small">${t.exercises.length}</span></summary>${ex}</details>` : ''}`;
+  const tag = (v, m, o) => (o === 'slovo-original' ? '<span class="small">· авторское SLOVO, ждёт проверки преподавателем</span>' : m ? '<span class="small">· загружено вручную</span>' : v ? '<span class="small">· дословно из источника</span>' : '<span class="small bs-draft">· пересказ ИИ, не проверено</span>');
+  const rules = (t.rules || []).map((r) => `<div class="bs-rule"><h5>${esc(r.title)} ${tag(r.verbatim, r.manual, r.sourceType)}</h5><p>${esc(r.text)}</p>${r.example ? `<p class="small"><i>Примеры:</i> ${esc(r.example)}</p>` : ''}<p class="small">Источник: ${esc(r.src)}</p></div>`).join('');
+  const ex = (t.exercises || []).map((e, i) => `<details class="bs-unit bs-ex-i" data-lv="${esc(e.levelId || '')}" data-pf="${esc(e.profile || '')}"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small">${esc(e.level || '')}${e.profile ? ` · для ${{ weak: 'слабого', mid: 'среднего', strong: 'сильного' }[e.profile] || ''}` : ''}</span> ${tag(e.verbatim, e.manual, e.sourceType)}</summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details><p class="small">Источник: ${esc(e.src)}</p></details>`).join('');
+  return `${rules ? `<details class="bs-unit"><summary><b>Правила</b> <span class="small">${t.rules.length}</span></summary>${rules}</details>` : ''}${ex ? `<details class="bs-unit"><summary><b>Упражнения</b> <span class="small">${t.exercises.length}</span></summary><div class="bs-chips bs-lvf" role="group" aria-label="Уровень и для кого">${[['', 'Все'], ['basic', 'Базовый'], ['advanced', 'Усложнённый'], ['olympiad', 'Олимпиадный']].map(([k, n]) => `<button class="btn sm ${k === '' ? 'primary' : ''}" data-lvf="${k}">${n}</button>`).join('')}<select class="input" data-pff aria-label="Для ученика"><option value="">Для любого ученика</option><option value="weak">Для слабого</option><option value="mid">Для среднего</option><option value="strong">Для сильного</option></select></div>${ex}</details>` : ''}`;
 };
 const manualBlock = (m, esc) => {
   const l = (m && m.manual) || [];
@@ -163,6 +163,15 @@ export function createBaseView(ctx) {
       ${src ? `<h2 class="bs-h">Источники для наполнения (из плана класса)</h2><ul class="bs-src">${src}</ul>` : ''}
       ${(d.commonSources || []).length ? `<h2 class="bs-h">Общий список источников SLOVO для этого класса</h2>${d.commonSources.map((gr) => `<h3 class="bs-sh">${esc(gr.title)}</h3><ul class="bs-src">${gr.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}` : ''}</div>`;
     view.querySelector('#bs-back').onclick = () => renderBase();
+    view.querySelectorAll('.bs-lvf').forEach((box) => {
+      const wrap = box.parentElement; let lv = ''; let pf = '';
+      const apply = () => {
+        wrap.querySelectorAll('.bs-ex-i').forEach((it) => { it.hidden = !((!lv || it.dataset.lv === lv) && (!pf || !it.dataset.pf || it.dataset.pf === pf)); });
+        box.querySelectorAll('[data-lvf]').forEach((b) => b.classList.toggle('primary', b.dataset.lvf === lv));
+      };
+      box.querySelectorAll('[data-lvf]').forEach((b) => { b.onclick = () => { lv = b.dataset.lvf; apply(); }; });
+      const sel = box.querySelector('[data-pff]'); if (sel) sel.onchange = () => { pf = sel.value; apply(); };
+    });
   }
 
   async function renderSection(id, ov) {
