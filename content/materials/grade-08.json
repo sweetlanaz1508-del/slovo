@@ -1227,6 +1227,25 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Работа с текстом: связь предложений",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи способ связи предложений: цепная или параллельная.",
+     "items": [
+      "Мы вошли в дом. В доме было тепло. Тепло шло от печи.",
+      "Утром взошло солнце. Днём стало жарко. Вечером опустился туман."
+     ],
+     "answers": [
+      "цепная (повтор слова из предыдущего предложения)",
+      "параллельная (одинаковое построение)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {

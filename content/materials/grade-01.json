@@ -5,7 +5,29 @@
   {
    "n": 1,
    "rules": [],
-   "exercises": [],
+   "exercises": [
+    {
+     "kind": "Работа с текстом: слушай и отвечай",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Прослушай короткий текст и ответь на вопросы. Текст: «Кот сидел на окне и смотрел на снег. Он ждал, когда придёт Маша».",
+     "items": [
+      "Кто сидел на окне?",
+      "На что смотрел кот?",
+      "Кого он ждал?"
+     ],
+     "answers": [
+      "кот",
+      "на снег",
+      "Машу"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,

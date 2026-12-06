@@ -129,6 +129,25 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Рассуждение: достройка",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Допиши рассуждение по схеме «тезис — аргумент — вывод»: «Книги нужны человеку, потому что…».",
+     "items": [
+      "Аргумент",
+      "Вывод"
+     ],
+     "answers": [
+      "они расширяют кругозор и учат думать",
+      "Значит, чтение помогает человеку расти"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
