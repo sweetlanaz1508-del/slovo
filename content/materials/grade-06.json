@@ -597,6 +597,31 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Практика: н и нн",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Допиши н или нн и объясни.",
+     "items": [
+      "стекля_ый стакан",
+      "деревя_ый дом",
+      "серебря_ая ложка",
+      "кожа_ый ремень",
+      "ветре_ый день"
+     ],
+     "answers": [
+      "стеклянный (нн, исключение)",
+      "деревянный (нн, исключение)",
+      "серебряная (н)",
+      "кожаный (н)",
+      "ветреный (н)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -833,6 +858,29 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Практика: не и ни с местоимениями",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Выбери не или ни.",
+     "items": [
+      "(Не/ни)кто не пришёл.",
+      "(Не/ни)куда идти.",
+      "(Не/ни)что не помогло.",
+      "(Не/ни)кого дома."
+     ],
+     "answers": [
+      "никто (отрицательное с ни)",
+      "некуда (с не: нет другого места, ударение на не)",
+      "ничто (отрицательное с ни)",
+      "некого (с не: нет никого, ударение на не)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -1005,6 +1053,29 @@
       "совершенный",
       "несовершенный",
       "совершенный"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Практика: -тся и -ться",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Вставь -тся или -ться.",
+     "items": [
+      "Он купа_ в речке.",
+      "Он любит купа_.",
+      "Он умыва_ по утрам.",
+      "Пора умыва_."
+     ],
+     "answers": [
+      "купается (что делает?)",
+      "купаться (что делать?)",
+      "умывается (что делает?)",
+      "умываться (что делать?)"
      ],
      "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
      "sourceType": "slovo-original",

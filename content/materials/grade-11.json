@@ -284,7 +284,27 @@
   {
    "n": 8,
    "rules": [],
-   "exercises": [],
+   "exercises": [
+    {
+     "kind": "Практика: нормы построения",
+     "level": "олимпиадный",
+     "levelId": "olympiad",
+     "instr": "Исправь ошибку.",
+     "items": [
+      "Он сказал, что он придёт и что он поможет мне.",
+      "Те, кто хочет, они могут остаться."
+     ],
+     "answers": [
+      "Он сказал, что придёт и поможет мне.",
+      "Те, кто хочет, могут остаться."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,
@@ -307,7 +327,27 @@
   {
    "n": 9,
    "rules": [],
-   "exercises": [],
+   "exercises": [
+    {
+     "kind": "Тест: пунктуация",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Поставь знаки.",
+     "items": [
+      "Не только умён но и добр.",
+      "Он ушёл не оглядываясь."
+     ],
+     "answers": [
+      "Не только умён, но и добр.",
+      "Он ушёл, не оглядываясь."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,

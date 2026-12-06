@@ -156,6 +156,31 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Практика: ударение в словах из ЕГЭ",
+     "level": "олимпиадный",
+     "levelId": "olympiad",
+     "instr": "Поставь ударение.",
+     "items": [
+      "средства",
+      "щавель",
+      "облегчить",
+      "банты",
+      "вероисповедание"
+     ],
+     "answers": [
+      "срЕдства",
+      "щавЕль",
+      "облегчИть",
+      "бАнты",
+      "вероисповЕдание"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -317,7 +342,33 @@
   {
    "n": 8,
    "rules": [],
-   "exercises": [],
+   "exercises": [
+    {
+     "kind": "Практика: н и нн",
+     "level": "олимпиадный",
+     "levelId": "olympiad",
+     "instr": "Допиши н или нн.",
+     "items": [
+      "ветре_ый",
+      "ране_ый",
+      "стеклян_ый",
+      "масля_ый",
+      "кожа_ый"
+     ],
+     "answers": [
+      "ветреный",
+      "раненый",
+      "стеклянный",
+      "масляный",
+      "кожаный"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,

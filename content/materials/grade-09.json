@@ -308,6 +308,27 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Практика: запятые в СПП",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Расставь запятые.",
+     "items": [
+      "Мы остались дома потому что шёл дождь.",
+      "Когда наступила весна всё расцвело.",
+      "Я не знаю куда он пошёл."
+     ],
+     "answers": [
+      "Мы остались дома, потому что шёл дождь.",
+      "Когда наступила весна, всё расцвело.",
+      "Я не знаю, куда он пошёл."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -556,7 +577,25 @@
   {
    "n": 12,
    "rules": [],
-   "exercises": [],
+   "exercises": [
+    {
+     "kind": "Практика: разные виды связи",
+     "level": "олимпиадный",
+     "levelId": "olympiad",
+     "instr": "Определи виды связи между частями.",
+     "items": [
+      "Я пришёл, потому что ты позвал, и мы пошли гулять."
+     ],
+     "answers": [
+      "потому что — подчинение; и — сочинение (СПП с сочинением)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,

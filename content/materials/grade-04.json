@@ -169,6 +169,27 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Тест: ударение",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Выбери слово с верным ударением.",
+     "items": [
+      "торты / тортЫ",
+      "звонИт / звОнит",
+      "красивее / красивЕе"
+     ],
+     "answers": [
+      "тОрты",
+      "звонИт",
+      "красИвее"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ]
   },
@@ -1501,6 +1522,29 @@
       "II спряжение (исключение)",
       "II спряжение",
       "II спряжение (исключение)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Практика: -тся и -ться",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Вставь -тся или -ться и объясни.",
+     "items": [
+      "Он будет учи_.",
+      "Он учи_ в школе.",
+      "Пора собира_.",
+      "Урожай собира_ осенью."
+     ],
+     "answers": [
+      "учиться (что делать?)",
+      "учится (что делает?)",
+      "собираться (что делать?)",
+      "собирается (что делает?)"
      ],
      "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
      "sourceType": "slovo-original",

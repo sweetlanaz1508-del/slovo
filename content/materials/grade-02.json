@@ -227,7 +227,56 @@
   {
    "n": 6,
    "rules": [],
-   "exercises": [],
+   "exercises": [
+    {
+     "kind": "Ударение: найди ударный слог",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Поставь ударение (ударный слог — заглавными).",
+     "items": [
+      "река",
+      "кошка",
+      "зима",
+      "молоко",
+      "школа"
+     ],
+     "answers": [
+      "рекА",
+      "кОшка",
+      "зимА",
+      "молокО",
+      "шкОла"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Ударение меняет смысл",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Прочитай слова с разным ударением и объясни: зАмок — замОк, мУка — мукА.",
+     "items": [
+      "зАмок",
+      "замОк",
+      "мУка",
+      "мукА"
+     ],
+     "answers": [
+      "дом-крепость",
+      "то, что запирает дверь",
+      "боль, страдание",
+      "продукт из зерна"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,

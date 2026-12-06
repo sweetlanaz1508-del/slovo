@@ -193,6 +193,52 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true
+    },
+    {
+     "kind": "Тест: ударение",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Выбери слово с верным ударением.",
+     "items": [
+      "дОговор / договОр",
+      "тОрты / тортЫ",
+      "звонИт / звОнит",
+      "квартАл / квАртал"
+     ],
+     "answers": [
+      "договОр",
+      "тОрты",
+      "звонИт",
+      "квартАл"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Практика: звуки и буквы",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Сколько букв и звуков?",
+     "items": [
+      "яма",
+      "ель",
+      "подъезд",
+      "дождь"
+     ],
+     "answers": [
+      "3 буквы, 4 звука ([й′ама])",
+      "3 буквы, 3 звука ([й′эл′])",
+      "7 букв, 7 звуков ([падй′эст])",
+      "5 букв, 4 звука ([дошт′])"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -962,6 +1008,29 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true
+    },
+    {
+     "kind": "Практика: окончания прилагательных",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Допиши безударное окончание.",
+     "items": [
+      "о красн_й заре",
+      "в тёпл_м доме",
+      "из дальн_го края",
+      "у синь_й реки"
+     ],
+     "answers": [
+      "о красной заре (предложный, ж.р.)",
+      "в тёплом доме (предложный, м.р.)",
+      "из дальнего края (родительный, м.р.)",
+      "у синей реки (родительный, ж.р.)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
