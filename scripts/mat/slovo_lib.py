@@ -19,3 +19,17 @@ def apply(grade, T):
     d['status'] = 'Авторские материалы SLOVO (составлены Claude) ждут проверки преподавателем; черновики ИИ без сверки убраны.'
     json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f, 'правил', sum(len(x.get('rules', [])) for x in d['topics']), 'упражнений', sum(len(x.get('exercises', [])) for x in d['topics']))
+
+def add(grade, T):
+    """Добавляет упражнения к темам, не трогая уже имеющиеся (повторный запуск не плодит дубли)."""
+    f = f'content/materials/grade-{grade:02d}.json'
+    d = json.load(open(f, encoding='utf-8'))
+    have = {t['n'] for t in d['topics']}
+    for n in T:
+        if n not in have: print('ТЕМЫ НЕТ', grade, n)
+    for t in d['topics']:
+        if t['n'] in T:
+            seen = {(e['kind'], e['instr']) for e in t.get('exercises', [])}
+            t.setdefault('exercises', []).extend(e for e in T[t['n']] if (e['kind'], e['instr']) not in seen)
+    json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(f, 'упражнений', sum(len(x.get('exercises', [])) for x in d['topics']))

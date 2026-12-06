@@ -162,6 +162,27 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Практика: нормы управления",
+     "level": "олимпиадный",
+     "levelId": "olympiad",
+     "instr": "Выбери верную форму.",
+     "items": [
+      "Успех (благодаря помощи/благодаря помощь)",
+      "согласно (приказа/приказу)",
+      "вопреки (прогнозам/прогнозов)"
+     ],
+     "answers": [
+      "благодаря помощи",
+      "согласно приказу",
+      "вопреки прогнозам"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -351,6 +372,46 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Выборочный диктант",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Выпиши предложения с однородными членами.",
+     "items": [
+      "Мы видели поля, леса и реки.",
+      "Наступила зима.",
+      "Он пришёл усталый, но довольный."
+     ],
+     "answers": [
+      "выписать",
+      "не выписывать",
+      "выписать"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Практика: тире или двоеточие",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Поставь знак.",
+     "items": [
+      "Я увидел всё поля леса реки.",
+      "Поля леса реки всё это Родина."
+     ],
+     "answers": [
+      "Я увидел всё: поля, леса, реки.",
+      "Поля, леса, реки — всё это Родина."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -401,6 +462,25 @@
       "Я знаю, что ты придёшь и что поможешь.",
       "Взошло солнце, и туман рассеялся.",
       "Я понял: надо торопиться."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Тест: запятая",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Поставь запятые.",
+     "items": [
+      "Я знаю что он придёт.",
+      "Когда он пришёл все обрадовались."
+     ],
+     "answers": [
+      "Я знаю, что он придёт.",
+      "Когда он пришёл, все обрадовались."
      ],
      "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
      "sourceType": "slovo-original",

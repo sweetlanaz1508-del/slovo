@@ -210,6 +210,25 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Практика: ССП или простое",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи, где запятая нужна.",
+     "items": [
+      "Мы пошли в лес и собрали грибы.",
+      "Мы пошли в лес, и день был чудесный."
+     ],
+     "answers": [
+      "одно предложение с однородными сказуемыми — запятая не нужна",
+      "ССП с двумя основами — запятая нужна"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -359,6 +378,27 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Тест: придаточная часть",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи вид придаточной части.",
+     "items": [
+      "Когда пришла весна, всё ожило.",
+      "Книга, которую я читал, интересная.",
+      "Он сказал, что придёт."
+     ],
+     "answers": [
+      "времени",
+      "определительная",
+      "изъяснительная"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -471,6 +511,27 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Выборочный диктант",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Выпиши бессоюзные предложения.",
+     "items": [
+      "Взошло солнце, туман рассеялся.",
+      "Я знаю, что ты придёшь.",
+      "Я понял: надо торопиться."
+     ],
+     "answers": [
+      "выписать",
+      "не выписывать (есть союз что)",
+      "выписать"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -573,6 +634,25 @@
      "answers": [
       "Он сказал, что придёт завтра.",
       "Мама спросила, сделал ли я уроки."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Практика: чужая речь",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Расставь знаки.",
+     "items": [
+      "Он сказал я приду.",
+      "Пойдём гулять сказал он."
+     ],
+     "answers": [
+      "Он сказал: «Я приду».",
+      "«Пойдём гулять», — сказал он."
      ],
      "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
      "sourceType": "slovo-original",

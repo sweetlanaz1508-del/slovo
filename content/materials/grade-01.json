@@ -257,6 +257,90 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Списывание с заданием",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Спиши и подчеркни буквосочетания жи, ши, ча, ща, чу, щу.",
+     "items": [
+      "Шило и жук.",
+      "Чайка и щука.",
+      "Чудо-юдо."
+     ],
+     "answers": [
+      "Шило и жук. (подчеркнуть ши)",
+      "Чайка и щука. (ча, щу)",
+      "Чудо-юдо. (чу)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Диктант: запиши по памяти",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Прочитай, запомни, закрой и запиши с заглавной буквы и точкой.",
+     "items": [
+      "маша и шарик",
+      "саша живёт в москве"
+     ],
+     "answers": [
+      "Маша и Шарик.",
+      "Саша живёт в Москве."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Найди ошибку",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Найди и исправь ошибку.",
+     "items": [
+      "жызнь",
+      "чяйка",
+      "щюка",
+      "шына"
+     ],
+     "answers": [
+      "жизнь",
+      "чайка",
+      "щука",
+      "шина"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Повторение: слоги и ударение",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Раздели на слоги (ударный слог — заглавными).",
+     "items": [
+      "мама",
+      "зима",
+      "школа"
+     ],
+     "answers": [
+      "мА-ма",
+      "зи-мА",
+      "шкО-ла"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -307,6 +391,48 @@
       "Мама мыла раму.",
       "Идёт снег.",
       "Кот любит молоко."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Практика: порядок слов",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Составь предложение из слов.",
+     "items": [
+      "зимой, снег, идёт",
+      "пишет, Маша, письмо",
+      "в, живёт, лесу, медведь"
+     ],
+     "answers": [
+      "Зимой идёт снег.",
+      "Маша пишет письмо.",
+      "Медведь живёт в лесу."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Знак в конце",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Поставь знак в конце предложения.",
+     "items": [
+      "Где живёт ёж",
+      "Ура, каникулы",
+      "Мама читает книгу"
+     ],
+     "answers": [
+      "Где живёт ёж?",
+      "Ура, каникулы!",
+      "Мама читает книгу."
      ],
      "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
      "sourceType": "slovo-original",

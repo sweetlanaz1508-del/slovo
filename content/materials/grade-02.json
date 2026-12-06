@@ -421,6 +421,27 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Практика: вид предложения",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Поставь знак в конце и назови вид предложения.",
+     "items": [
+      "Какая сегодня погода",
+      "Закрой окно",
+      "Наступила осень"
+     ],
+     "answers": [
+      "? — вопросительное",
+      ". или ! — побудительное",
+      ". — повествовательное"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -473,6 +494,98 @@
       "чудо (чу с у)",
       "роща (ща с а)",
       "девочка (чк без ь)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Выборочный диктант",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Выпиши только слова с сочетаниями жи, ши, ча, ща, чу, щу.",
+     "items": [
+      "машина",
+      "жираф",
+      "чайник",
+      "щука",
+      "стол",
+      "шило"
+     ],
+     "answers": [
+      "выписать",
+      "выписать",
+      "выписать",
+      "выписать",
+      "не выписывать",
+      "выписать"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Диктант с пропусками",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Допиши пропущенные буквы.",
+     "items": [
+      "На оп_шке жили гри_ы.",
+      "Ч_до-юдо рыба кит.",
+      "Дево_ка пила ча_."
+     ],
+     "answers": [
+      "На опушке жили грибы.",
+      "Чудо-юдо рыба кит.",
+      "Девочка пила чай."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Тест: выбери верное слово",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Выбери верное написание.",
+     "items": [
+      "жызнь / жизнь",
+      "чяйка / чайка",
+      "щюка / щука"
+     ],
+     "answers": [
+      "жизнь",
+      "чайка",
+      "щука"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Повторение: проверь парный согласный",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Допиши букву на конце слова, подобрав проверочное слово.",
+     "items": [
+      "гри_ (грибы)",
+      "моро_ (морозы)",
+      "сне_ (снега)",
+      "ду_ (дубы)"
+     ],
+     "answers": [
+      "гриб",
+      "мороз",
+      "снег",
+      "дуб"
      ],
      "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
      "sourceType": "slovo-original",

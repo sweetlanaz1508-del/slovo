@@ -780,6 +780,31 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Повторение: склонение",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи склонение.",
+     "items": [
+      "мама",
+      "стол",
+      "окно",
+      "земля",
+      "мышь"
+     ],
+     "answers": [
+      "1-е",
+      "2-е",
+      "2-е",
+      "1-е",
+      "3-е"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -1457,6 +1482,31 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Практика: спряжение",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи спряжение глагола.",
+     "items": [
+      "писать",
+      "смотреть",
+      "гнать",
+      "видеть",
+      "дышать"
+     ],
+     "answers": [
+      "I спряжение",
+      "II спряжение",
+      "II спряжение (исключение)",
+      "II спряжение",
+      "II спряжение (исключение)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
@@ -1944,6 +1994,71 @@
      "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",
      "publishable": true,
      "adaptationNote": "Перенос по скану книги; длинные литературные фрагменты сокращены, сохранены учебная цель и опорные слова."
+    },
+    {
+     "kind": "Выборочный диктант",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Выпиши слова с непроизносимыми согласными.",
+     "items": [
+      "солнце",
+      "вкусный",
+      "гриб",
+      "чудесный",
+      "стол"
+     ],
+     "answers": [
+      "выписать",
+      "выписать",
+      "не выписывать",
+      "выписать",
+      "не выписывать"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Диктант с пропусками",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Допиши и объясни.",
+     "items": [
+      "чу_ный день",
+      "праз_ник",
+      "шес_надцать"
+     ],
+     "answers": [
+      "чудный день",
+      "праздник",
+      "шестнадцать"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Редактирование",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Исправь ошибки.",
+     "items": [
+      "Мальчик читял интересную книгу.",
+      "На стале лежали яблаки."
+     ],
+     "answers": [
+      "Мальчик читал интересную книгу.",
+      "На столе лежали яблоки."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "sourceId": "ushakov-shchepetova-redozubov-spelling-exercises-grade-4-1952",

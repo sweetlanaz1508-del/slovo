@@ -358,6 +358,54 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true
+    },
+    {
+     "kind": "Выборочный диктант",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Выпиши слова с чередующимися гласными в корне.",
+     "items": [
+      "собирать",
+      "стол",
+      "коснуться",
+      "гора",
+      "расти"
+     ],
+     "answers": [
+      "выписать",
+      "не выписывать",
+      "выписать",
+      "не выписывать",
+      "выписать"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Диктант с пропусками",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Допиши буквы и объясни выбор.",
+     "items": [
+      "разб_рать",
+      "выр_сла",
+      "пол_жить",
+      "к_снуться"
+     ],
+     "answers": [
+      "разбирать (-бир-/-бер-: есть суффикс -а-)",
+      "выросла (-рос- перед буквой с)",
+      "положить (-лож- перед ж)",
+      "коснуться (-кос- перед суффиксом -ну-)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -777,6 +825,29 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true
+    },
+    {
+     "kind": "Тест: склонение",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Выбери верное склонение.",
+     "items": [
+      "дом",
+      "земля",
+      "мышь",
+      "окно"
+     ],
+     "answers": [
+      "2-е",
+      "1-е",
+      "3-е",
+      "2-е"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -1031,6 +1102,29 @@
      "sourceType": "slovo-original",
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true
+    },
+    {
+     "kind": "Практика: спряжение",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи спряжение.",
+     "items": [
+      "читать",
+      "видеть",
+      "гнать",
+      "терпеть"
+     ],
+     "answers": [
+      "I",
+      "II",
+      "II (исключение)",
+      "II"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {

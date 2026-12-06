@@ -208,6 +208,31 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Повторение: падежи",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи падеж выделенного слова (первое слово).",
+     "items": [
+      "Нет ДРУГА.",
+      "Дал ДРУГУ.",
+      "Вижу ДРУГА.",
+      "Горжусь ДРУГОМ.",
+      "Думаю о ДРУГЕ."
+     ],
+     "answers": [
+      "родительный",
+      "дательный",
+      "винительный",
+      "творительный",
+      "предложный"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -461,6 +486,94 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Выборочный диктант",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Выпиши слова с проверяемой безударной гласной в корне.",
+     "items": [
+      "вода",
+      "река",
+      "трава",
+      "стол",
+      "горы"
+     ],
+     "answers": [
+      "выписать (воды)",
+      "выписать (реки)",
+      "выписать (травы)",
+      "не выписывать (нет безударной гласной)",
+      "выписать (гора)"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Диктант с пропусками",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Вставь буквы и подчеркни проверяемые.",
+     "items": [
+      "Н_ высоких г_рах р_сла тр_вы.",
+      "В л_су ж_вёт л_са."
+     ],
+     "answers": [
+      "На высоких горах росла трава.",
+      "В лесу живёт лиса."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Практика: подбери проверочное слово",
+     "level": "базовый",
+     "levelId": "basic",
+     "instr": "Подбери проверочное слово.",
+     "items": [
+      "сл_ва",
+      "зв_зда",
+      "п_ла",
+      "д_рога"
+     ],
+     "answers": [
+      "слова — слово",
+      "звёзды — звезда",
+      "поле — поля",
+      "дороги — дорога"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Тест",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Найди слово с ошибкой.",
+     "items": [
+      "вада, сосны, зима",
+      "лес, трава, зэмля",
+      "река, дом, сынок"
+     ],
+     "answers": [
+      "вада (вода)",
+      "зэмля (земля)",
+      "сынок написано верно — ошибки нет"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -508,7 +621,25 @@
   {
    "n": 13,
    "rules": [],
-   "exercises": [],
+   "exercises": [
+    {
+     "kind": "Практика: восстанови текст",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Расставь предложения в нужном порядке.",
+     "items": [
+      "1) Мы пошли в лес. 2) Утром светило солнце. 3) В лесу было много грибов."
+     ],
+     "answers": [
+      "2, 1, 3: Утром светило солнце. Мы пошли в лес. В лесу было много грибов."
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    }
+   ],
    "levelCoverage": {
     "basic": {
      "required": true,

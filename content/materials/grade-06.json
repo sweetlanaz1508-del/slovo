@@ -386,6 +386,29 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Диктант с пропусками",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Допиши буквы и объясни.",
+     "items": [
+      "пр_красный",
+      "пр_школьный",
+      "пр_увеличить",
+      "пр_близиться"
+     ],
+     "answers": [
+      "прекрасный",
+      "пришкольный",
+      "преувеличить",
+      "приблизиться"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -669,6 +692,27 @@
      "verificationStatus": "author-draft-needs-teacher-check",
      "publishable": true,
      "verbatim": false
+    },
+    {
+     "kind": "Тест: числительные",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Выбери верную форму.",
+     "items": [
+      "У меня (пятьсот/пятисот) рублей: именительный",
+      "Нет (пятьсот/пятисот) рублей: родительный",
+      "Я доволен (шестью/шестию) книгами"
+     ],
+     "answers": [
+      "пятьсот",
+      "пятисот",
+      "шестью"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
     }
    ],
    "levelCoverage": {
@@ -938,6 +982,29 @@
       "встань",
       "отрежь",
       "стой"
+     ],
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "sourceType": "slovo-original",
+     "verificationStatus": "author-draft-needs-teacher-check",
+     "publishable": true,
+     "verbatim": false
+    },
+    {
+     "kind": "Практика: вид и время",
+     "level": "усложнённый",
+     "levelId": "advanced",
+     "instr": "Определи вид глагола.",
+     "items": [
+      "читать",
+      "прочитать",
+      "писать",
+      "написать"
+     ],
+     "answers": [
+      "несовершенный",
+      "совершенный",
+      "несовершенный",
+      "совершенный"
      ],
      "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
      "sourceType": "slovo-original",
