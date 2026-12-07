@@ -29,10 +29,11 @@ export function expectedText(item) {
 }
 const list = a => a.join('; ');
 
-export function buildReport(bank, recs, order, answers, reviews) {
+export function buildReport(bank, recs, registry, order, answers, reviews) {
   const rev = Object.fromEntries(reviews.map(r => [r.item_id, r]));
   const ans = Object.fromEntries(answers.map(a => [a.item_id, JSON.parse(a.answer_json)]));
-  const base = bank.items.filter(i => i.tier === 'base'), ext = bank.items.filter(i => i.tier === 'extended');
+  const adm = order.goal === 'admission';
+  const base = bank.items.filter(i => i.tier === 'base' && (i.module !== 'admission' || adm)), ext = bank.items.filter(i => i.tier === 'extended');
   const rowOf = i => { const r = rev[i.id]; return { item: i, score: r ? r.score : 0, max: r ? r.max : 1, help: r ? r.help_code : '?', r }; };
 
   const areas = bank.spec.map(sp => {
@@ -78,8 +79,27 @@ export function buildReport(bank, recs, order, answers, reviews) {
     text: a.gaps.length ? `${a.gaps.length} ${a.gaps.length === 1 ? 'навык' : 'навыка'} требует внимания: ${list(a.gaps.map(g => g.skill))}.` : 'Закрепить область в целом.',
   }));
 
+  const sel = JSON.parse(order.schools || '[]');
+  const readiness = !adm ? null : sel.map(id => {
+    const sc = registry.schools.find(x => x.id === id); if (!sc) return null;
+    const reqs = sc.requirements.map(q => {
+      const rows = q.items.map(id2 => bank.items.find(i => i.id === id2)).filter(Boolean).map(rowOf);
+      const scored = rows.filter(x => x.help !== '?');
+      const max = scored.reduce((s, x) => s + x.max, 0), got = scored.reduce((s, x) => s + x.score, 0);
+      const f = max ? got / max : null;
+      const state = f === null ? 'not-checked' : f >= 0.8 ? 'ok' : f >= 0.5 ? 'unstable' : 'gap';
+      const todo = rows.filter(x => x.help !== '?' && x.score < x.max);
+      return { text: q.text, state, items: scored.length, of: rows.length, advice: todo.map(x => ({ skill: recs.items[x.item.id]?.gap || x.item.skillName, do: recs.items[x.item.id]?.do || '' })) };
+    });
+    const known = reqs.filter(q => q.state !== 'not-checked');
+    return { id: sc.id, name: sc.name, entry: sc.entry, level: sc.level, checkedAt: sc.checkedAt, source: sc.source, format: sc.format, scoring: sc.scoring,
+      notTested: sc.notTested, requirements: reqs,
+      counts: { ok: reqs.filter(q => q.state === 'ok').length, unstable: reqs.filter(q => q.state === 'unstable').length, gap: reqs.filter(q => q.state === 'gap').length, notChecked: reqs.filter(q => q.state === 'not-checked').length, total: reqs.length },
+      hasRequirements: sc.requirements.length > 0, checkedReqs: known.length };
+  }).filter(Boolean);
+
   return {
-    code: bank.code, version: bank.version, status: bank.status, label: order.label,
+    goal: order.goal, readiness, code: bank.code, version: bank.version, status: bank.status, label: order.label,
     reviewedAt: order.reviewed_at || order.submitted_at, conditions: order.conditions || '', adultNote: order.adult_note || '',
     summary: order.expert_summary || auto.join(' '), summaryByExpert: !!order.expert_summary,
     recommendations: order.recommendations || '',

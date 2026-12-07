@@ -70,7 +70,8 @@ export const STATUS = {
 // Рабочие критерии (проект, требуют утверждения экспертом до пилота):
 //  • проверенные задания — те, у которых код помощи не «?»;
 //  • нет проверенных → «не проверено»; меньше 3 → «недостаточно данных»;
-//  • доля баллов ≥ 0,8 и все коды С/У → «самостоятельно»; ≥ 0,8, но есть П → «с поддержкой»;
+//  • доля баллов ≥ 0,8 и не больше одного неверного задания → «самостоятельно»; с кодом П → «с поддержкой»;
+//  • ≥ 0,8, но неверных заданий два и более → «нестабильно» (чтобы высокий общий балл не скрывал пробелы);
 //  • 0,5–0,79 → «нестабильно»; < 0,5 → «не продемонстрировано».
 export function areaStatus(rows) {
   const scored = rows.filter(r => r.help !== '?');
@@ -79,7 +80,9 @@ export function areaStatus(rows) {
   const max = scored.reduce((s, r) => s + r.max, 0);
   const got = scored.reduce((s, r) => s + (r.help === 'Н' ? 0 : r.score), 0);
   const f = max ? got / max : 0;
-  if (f >= 0.8) return scored.some(r => r.help === 'П') ? STATUS.support : STATUS.indep;
+  const wrong = scored.filter(r => r.help === 'Н' || r.score < r.max).length;
+  if (f >= 0.8 && wrong <= 1) return scored.some(r => r.help === 'П') ? STATUS.support : STATUS.indep;
+  if (f >= 0.8) return STATUS.unstable;
   if (f >= 0.5) return STATUS.unstable;
   return STATUS.notShown;
 }

@@ -6,6 +6,7 @@ const bank = JSON.parse(readFileSync(new URL('../content/ru-4-5.json', import.me
 const by = id => bank.items.find(i => i.id === id);
 
 test('в базовой части нет заданий без автопроверки', () => { assert.ok(bank.items.filter(i => i.tier === 'base').every(i => i.autoCheck)); assert.ok(bank.spec.every(s => s.auto >= 3), 'в каждой области не меньше 3 автозаданий'); });
+test('требования школ ссылаются на существующие задания', () => { const reg = JSON.parse(readFileSync(new URL('../content/schools.json', import.meta.url), 'utf8')); for (const sc of reg.schools) for (const q of sc.requirements) for (const id of q.items) assert.ok(bank.items.some(i => i.id === id), id); });
 test('верные ответы дают максимум по всем автоматическим заданиям', () => {
   for (const i of bank.items.filter(x => x.autoCheck)) {
     const k = i.key; const kind = inputKind(i);
@@ -42,6 +43,9 @@ test('статусы области', () => {
   assert.equal(areaStatus([r(1,1,'С'), r(1,1,'С'), r(1,1,'У')]), STATUS.indep);
   assert.equal(areaStatus([r(1,1,'С'), r(1,1,'П'), r(1,1,'С')]), STATUS.support);
   assert.equal(areaStatus([r(1,1,'С'), r(0,1,'С'), r(1,1,'С')]), STATUS.unstable);
+  const nine = Array.from({ length: 10 }, (_, i) => r(i < 2 ? 0 : 1, 1, 'С'));
+  assert.equal(areaStatus(nine), STATUS.unstable, 'высокая доля, но два пробела');
+  assert.equal(areaStatus(Array.from({ length: 10 }, (_, i) => r(i < 1 ? 0 : 1, 1, 'С'))), STATUS.indep);
   assert.equal(areaStatus([r(0,1,'Н'), r(0,1,'С'), r(1,1,'С')]), STATUS.notShown);
   assert.equal(areaStatus([r(1,1,'С'), r(1,1,'С'), r(1,1,'?')]), STATUS.noData);
   assert.equal(areaStatus([r(0,1,'?'), r(0,1,'?')]), STATUS.notChecked);

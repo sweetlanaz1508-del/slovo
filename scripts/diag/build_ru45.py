@@ -17,7 +17,7 @@ items = []
 def add(area, n, skill, action, fmt, instr, stem=None, options=None, key=None, auto=True, rubric=None,
         errors=None, minutes=1, note=None, learned="тема 1–4 класса; если не изучали — отметить «?»"):
     items.append(dict(
-        id=f"RU45-{area}-{n:02d}", version="0.2", area=area, skill=f"RU45-{dict((a,c) for a,_,c in AREAS)[area]}-{skill[0]}",
+        id=f"RU45-{area}-{n:02d}", version="0.3", area=area, skill=f"RU45-{dict((a,c) for a,_,c in AREAS)[area]}-{skill[0]}",
         skillName=skill[1], action=ACTIONS[action], format=fmt, prerequisites=learned,
         instruction=instr, stem=stem, options=options, key=key, autoCheck=auto, rubric=rubric,
         typicalErrors=errors or [], partialCredit=("по числу верных подпунктов" if fmt in ("fill","multi","order") else None),
@@ -162,23 +162,44 @@ add("F",7,("7","Исправление слов с ошибками"),"edit","fi
 add("F",8,("8","Поиск предложений с ошибкой"),"edit","multi","Отметь все предложения, в которых есть ошибка (в написании или в знаках препинания).",
     None,opts("Вечером мы пили чай с вареньем.","Саша купил хлеб молоко и сыр.","Над озером летали утки.","Я люблю читать книги про жывотных."),["Б","Г"],errors=["пропускает ошибку в знаках препинания"],minutes=2)
 
+
+# ---- Модуль «для поступления» (v0.3): требования лицея 1533 из официального документа школы
+def adm(*a, **k):
+    add(*a, **k); items[-1]['module'] = 'admission'
+adm("C",8,("8","Окончания глаголов (спряжение)"),"apply","fill","Вставь окончание глагола.",
+    "он пиш_, они смотр_, ты чита_, мы вид_",None,["ет","ят","ешь","им"],errors=["путает окончания I и II спряжения"],minutes=2)
+adm("C",9,("9","НЕ с глаголами"),"choose","choice","Выбери строку, где НЕ с глаголами везде пишется раздельно.",
+    None,opts("не знал, не видел, не слышал","негодовать, ненавидеть, недоумевать","не любил, ненавидел","не пошёл, негодовал"),"А",errors=["не отличает глаголы, которые без «не» не употребляются"],minutes=1)
+adm("C",10,("10","-ТСЯ и -ТЬСЯ в глаголах"),"apply","fill","Впиши окончание: тся или ться.",
+    "Саша учи___ в пятом классе / Саше нравится учи___ / Дети собираю___ в поход / Пора собира___ в поход",None,["тся","ться","тся","ться"],errors=["не ставит вопрос «что делает?» или «что делать?»"],minutes=2)
+adm("C",11,("11","Мягкий знак после шипящих на конце существительных"),"rec","multi","Отметь слова, в которых на конце нужен мягкий знак.",
+    None,opts("мыш…","луч…","ноч…","сторож…"),["А","В"],errors=["ставит ь после шипящих во всех словах"],minutes=2)
+adm("C",12,("12","Сочетания ЧК, ЧН, ЧТ, ЩН"),"choose","choice","Выбери слово, написанное верно.",
+    None,opts("конешно","скушно","ночьной","скучно"),"Г",errors=["пишет слова-исключения по произношению"],minutes=1)
+adm("C",13,("13","Заглавные буквы в именах собственных"),"choose","multi","Отметь предложения, в которых заглавные буквы написаны правильно.",
+    None,opts("Мы поехали в москву.","Река Волга впадает в Каспийское море.","Кот васька спит на диване.","Улица Тверская очень длинная."),["Б","Г"],errors=["пишет названия с маленькой буквы"],minutes=2)
+adm("C",14,("14","Непроверяемые (словарные) слова"),"apply","fill","Вставь пропущенную букву.",
+    "ф_нарь, ул_ца, т_релка, г_ризонт",None,["о","и","а","о"],errors=["пишет по слуху"],minutes=2)
+adm("C",15,("15","Окончания существительных"),"apply","fill","Вставь окончание существительного.",
+    "в тетрад_, у мам_, на берёз_, к лошад_",None,["и","ы","е","и"],errors=["не определяет склонение"],minutes=2)
+
 for i in items: i['tier']='base' if i['autoCheck'] else 'extended'
-items.sort(key=lambda i:(i['tier']!='base', i['area'], i['id']))
+items.sort(key=lambda i:(i['tier']!='base', i.get('module')=='admission', i['area'], i['id']))
 SPEC = []
 for a,name,code in AREAS:
-    its=[i for i in items if i["area"]==a and i['tier']=='base']
+    its=[i for i in items if i["area"]==a and i['tier']=='base' and i.get('module')!='admission']
     SPEC.append(dict(area=a,name=name,code=f"RU45-{code}",items=len(its),
         auto=sum(1 for i in its if i["autoCheck"]),open=sum(1 for i in its if not i["autoCheck"]),
         minutes=sum(i["minutes"] for i in its),
         actions=sorted({i["action"] for i in its})))
 
 doc = dict(
-  code="SL-RU-45-DIAG", version="0.2", status="author-draft-needs-expert-check",
+  code="SL-RU-45-DIAG", version="0.3", status="author-draft-needs-expert-check",
   disclaimer="Не стандартизированный и не психометрически валидированный тест. Результат — описание выполненных заданий и наблюдаемых способов решения.",
   text=dict(id="RU45-TEXT-01", title=None, body=TEXT, source="slovo-original"),
   helpCodes={"С":"самостоятельно","У":"после нейтрального уточнения инструкции","П":"после содержательной подсказки","Н":"не получилось","?":"не проверено / тема не изучалась"},
   skillStatuses=["демонстрирует самостоятельно","демонстрирует с незначительной поддержкой","пока нестабильно","не продемонстрировано в этой процедуре","недостаточно данных","не проверено / не изучалось"],
-  spec=SPEC, items=items, tiers={'base':'автоматическая проверка, базовый отчёт','extended':'письменные задания, разбор педагогом (дополнительная услуга)'})
+  spec=SPEC, items=items, modules={'admission':'модуль для поступления: дополнительные навыки из требований школ (проверяется автоматически)'}, tiers={'base':'автоматическая проверка, базовый отчёт','extended':'письменные задания, разбор педагогом (дополнительная услуга)'})
 out=os.path.join(os.path.dirname(__file__),"..","..","content","diagnostics","ru-4-5-v0.1.json")
 with open(out,"w",encoding="utf-8") as f: json.dump(doc,f,ensure_ascii=False,indent=1)
 print(len(items),"items; base minutes",sum(s["minutes"] for s in SPEC), "ext", sum(i["minutes"] for i in items if i["tier"]=="extended")); [print(s) for s in SPEC]

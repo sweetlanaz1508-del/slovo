@@ -80,3 +80,43 @@ test('весь путь: заказ → согласие → ответы → п
   assert.equal((await j('/api/admin/orders/' + id, 'DELETE')).status, 200);
   assert.equal((await j('/api/c/' + o.token)).status, 404);
 });
+
+test('режим «готовность к школе»: модуль заданий и отчёт по школе', async () => {
+  await j('/api/admin/login', 'POST', { code: 'test-code' });
+  const { body: { id } } = await j('/api/admin/orders', 'POST', { label: 'Школа', goal: 'admission', schools: ['lit1533', 'sch57', 'nope', 'kurch', 'sch67'] });
+  const { body: { orders, schools } } = await j('/api/admin/orders');
+  assert.ok(schools.some(s => s.id === 'lit1533' && s.level === 'official'));
+  const o = orders.find(x => x.id === id);
+  assert.deepEqual(JSON.parse(o.schools), ['lit1533', 'sch57', 'kurch'], 'не более трёх, лишнее отброшено');
+  const c = await j('/api/c/' + o.token);
+  assert.equal(c.body.goal, 'admission');
+  assert.equal(c.body.items.filter(i => i.module === 'admission').length, 8);
+  // обычный заказ не получает модуль
+  const { body: { id: id2 } } = await j('/api/admin/orders', 'POST', { label: 'Пробелы' });
+  const o2 = (await j('/api/admin/orders')).body.orders.find(x => x.id === id2);
+  assert.equal((await j('/api/c/' + o2.token)).body.items.filter(i => i.module === 'admission').length, 0);
+
+  await j('/api/c/' + o.token + '/consent', 'POST', { agree: true });
+  const wrong = new Set(['RU45-C-09', 'RU45-C-10']);
+  for (const it of bank.items.filter(i => i.autoCheck)) {
+    let v = it.key;
+    if (wrong.has(it.id)) v = it.format === 'choice' ? 'Б' : it.key.map(() => 'x');
+    await j('/api/c/' + o.token + '/answer', 'POST', { itemId: it.id, v });
+  }
+  assert.equal((await j('/api/c/' + o.token + '/submit', 'POST', {})).status, 200);
+  const rep = (await j('/api/r/' + o.report_token)).body;
+  assert.equal(rep.goal, 'admission');
+  assert.equal(rep.readiness.length, 3);
+  const l = rep.readiness.find(x => x.id === 'lit1533');
+  assert.equal(l.counts.total, 11);
+  assert.equal(l.counts.ok, 9);
+  assert.equal(l.counts.gap, 2);
+  assert.ok(l.requirements.find(q => q.text.startsWith('Раздельное написание НЕ')).advice.length > 0);
+  const s57 = rep.readiness.find(x => x.id === 'sch57');
+  assert.equal(s57.hasRequirements, false);
+  assert.equal(s57.level, 'secondary');
+  // отчёт «пробелы» без модуля не содержит блока готовности
+  const o2c = await j('/api/c/' + o2.token + '/consent', 'POST', { agree: true });
+  await j('/api/c/' + o2.token + '/submit', 'POST', {});
+  assert.equal((await j('/api/r/' + o2.report_token)).body.readiness, null);
+});

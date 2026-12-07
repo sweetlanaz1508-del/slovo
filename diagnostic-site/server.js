@@ -14,6 +14,7 @@ const DB_FILE = process.env.DIAG_DB || path.join(ROOT, 'data', 'diag.db');
 fs.mkdirSync(path.dirname(DB_FILE), { recursive: true });
 const bank = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'ru-4-5.json'), 'utf8'));
 const itemById = Object.fromEntries(bank.items.map(i => [i.id, i]));
+const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'schools.json'), 'utf8'));
 const recs = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'recs-ru45.json'), 'utf8'));
 
 // ---- код доступа владельца (только у неё): из переменной окружения или файла data/admin-code.txt
@@ -43,6 +44,9 @@ CREATE TABLE IF NOT EXISTS reviews(
   source TEXT NOT NULL, levels_json TEXT, error_type TEXT DEFAULT '', comment TEXT DEFAULT '', updated_at TEXT NOT NULL,
   PRIMARY KEY(order_id,item_id));
 `);
+for (const [col, def] of [['goal', "TEXT NOT NULL DEFAULT 'gaps'"], ['schools', "TEXT NOT NULL DEFAULT '[]'"]]) {
+  if (!db.prepare('PRAGMA table_info(orders)').all().some(c => c.name === col)) db.exec(`ALTER TABLE orders ADD COLUMN ${col} ${def}`);
+}
 const now = () => new Date().toISOString();
 const tok = () => crypto.randomBytes(12).toString('base64url');
 
@@ -62,7 +66,7 @@ const orderByReport = t => db.prepare('SELECT * FROM orders WHERE report_token=?
 
 function childItem(i) {
   const kind = inputKind(i);
-  const v = { id: i.id, tier: i.tier, area: i.area, format: i.format, kind, instruction: kind === 'order' ? i.instruction.replace(/\s*Запиши номера\./, '') : i.instruction, stem: i.stem, minutes: i.minutes };
+  const v = { id: i.id, tier: i.tier, module: i.module || null, area: i.area, format: i.format, kind, instruction: kind === 'order' ? i.instruction.replace(/\s*Запиши номера\./, '') : i.instruction, stem: i.stem, minutes: i.minutes };
   if (i.options) v.options = i.options;
   if (kind === 'fill') {
     v.parts = partsOf(i);
@@ -74,7 +78,7 @@ function childItem(i) {
   if (kind === 'order') v.statements = statementsOf(i);
   return v;
 }
-const childItems = () => bank.items.map(childItem);
+const childItems = o => bank.items.filter(i => i.module !== 'admission' || o.goal === 'admission').map(childItem);
 
 // пересчёт автоматических оценок (не трогает оценки, выставленные экспертом вручную)
 function autoGrade(orderId) {
@@ -102,7 +106,7 @@ async function api(req, res, url) {
     const o = orderByToken(g[1]); if (!o) return send(res, 404, { error: 'Ссылка не найдена' });
     const answers = Object.fromEntries(db.prepare('SELECT item_id,answer_json FROM answers WHERE order_id=?').all(o.id).map(a => [a.item_id, JSON.parse(a.answer_json)]));
     return send(res, 200, {
-      status: o.status, consent: !!o.consent_at, answers, items: childItems(), text: bank.text.body,
+      status: o.status, consent: !!o.consent_at, answers, items: childItems(o), goal: o.goal, text: bank.text.body,
       disclaimer: bank.disclaimer, areas: bank.spec.map(s => ({ area: s.area, name: s.name })),
     });
   }
@@ -138,7 +142,7 @@ async function api(req, res, url) {
   // --- публичный отчёт по отдельной ссылке
   if ((g = p.match(/^\/api\/r\/([\w-]+)$/)) && m === 'GET') {
     const o = orderByReport(g[1]); if (!o || o.status !== 'report_ready') return send(res, 404, { error: 'Отчёт не найден или ещё не готов' });
-    const rep = buildReport(bank, recs, o, db.prepare('SELECT * FROM answers WHERE order_id=?').all(o.id), db.prepare('SELECT * FROM reviews WHERE order_id=?').all(o.id));
+    const rep = buildReport(bank, recs, registry, o, db.prepare('SELECT * FROM answers WHERE order_id=?').all(o.id), db.prepare('SELECT * FROM reviews WHERE order_id=?').all(o.id));
     return send(res, 200, rep);
   }
   // --- владелец
@@ -150,15 +154,18 @@ async function api(req, res, url) {
   if (p.startsWith('/api/admin/')) {
     if (!isAdmin(req)) return send(res, 401, { error: 'Нужен вход' });
     if (p === '/api/admin/orders' && m === 'GET') {
-      const rows = db.prepare('SELECT id,token,report_token,label,status,created_at,consent_at,submitted_at,reviewed_at,published_at FROM orders ORDER BY id DESC').all();
+      const rows = db.prepare('SELECT id,token,report_token,label,goal,schools,status,created_at,consent_at,submitted_at,reviewed_at,published_at FROM orders ORDER BY id DESC').all();
       const pend = db.prepare(`SELECT r.order_id AS id, COUNT(*) AS n FROM reviews r JOIN answers a ON a.order_id=r.order_id AND a.item_id=r.item_id WHERE r.source='pending' AND a.answer_json NOT LIKE '%"skip"%' GROUP BY r.order_id`).all();
       const pm = Object.fromEntries(pend.map(x => [x.id, x.n])); rows.forEach(r => r.ext_pending = pm[r.id] || 0);
-      return send(res, 200, { orders: rows });
+      return send(res, 200, { orders: rows, schools: registry.schools.map(x => ({ id: x.id, name: x.name, level: x.level })) });
     }
     if (p === '/api/admin/orders' && m === 'POST') {
       const b = await readBody(req);
-      const r = db.prepare('INSERT INTO orders(token,report_token,label,created_at,tool_version) VALUES(?,?,?,?,?)')
-        .run(tok(), tok(), String(b.label || '').slice(0, 60), now(), bank.code + ' v' + bank.version);
+      const goal = b.goal === 'admission' ? 'admission' : 'gaps';
+      const ids = new Set(registry.schools.map(x => x.id));
+      const schools = goal === 'admission' ? (Array.isArray(b.schools) ? b.schools.filter(x => ids.has(x)).slice(0, 3) : []) : [];
+      const r = db.prepare('INSERT INTO orders(token,report_token,label,created_at,tool_version,goal,schools) VALUES(?,?,?,?,?,?,?)')
+        .run(tok(), tok(), String(b.label || '').slice(0, 60), now(), bank.code + ' v' + bank.version, goal, JSON.stringify(schools));
       return send(res, 200, { id: Number(r.lastInsertRowid) });
     }
     if ((g = p.match(/^\/api\/admin\/orders\/(\d+)$/)) && m === 'GET') {

@@ -17,16 +17,23 @@ function login(msg) {
   document.getElementById('go').onclick = go; document.getElementById('c').onkeydown = e => e.key === 'Enter' && go();
 }
 async function list() {
-  const { orders } = await api('/orders');
+  const { orders, schools } = await api('/orders');
   app.innerHTML = `<h1>Заказы</h1>
-  <div class="card"><div class="row"><input type="text" id="lb" maxlength="60" placeholder="Метка заказа без ФИО ребёнка, например «Заказ 1, 4 «Б»»" style="flex:1 1 280px" aria-label="Метка"><button class="btn pri" id="new">Создать заказ и ссылку</button></div>
+  <div class="card"><div class="row"><input type="text" id="lb" maxlength="60" placeholder="Метка заказа без ФИО ребёнка, например «Заказ 1, 4 «Б»»" style="flex:1 1 280px" aria-label="Метка">
+  <select id="gl" style="width:auto;flex:0 1 260px" aria-label="Тип отчёта"><option value="gaps">Карта пробелов</option><option value="admission">Готовность к школе</option></select></div>
+  <div id="sc" hidden style="margin-top:12px"><p class="sm mu" style="margin:0 0 6px">Выберите до трёх школ. Школы без официальных требований помечены: отчёт честно напишет, что требования не подтверждены.</p>
+  <div class="opts" style="grid-template-columns:repeat(auto-fill,minmax(250px,1fr))">${(schools || []).map(s => `<label class="chk" style="margin:2px 0"><input type="checkbox" value="${s.id}"><span>${esc(s.name)} ${s.level === 'official' ? '<span class="pill ok">официально</span>' : '<span class="pill mu">не подтверждено</span>'}</span></label>`).join('')}</div></div>
+  <div class="row" style="margin-top:12px"><button class="btn pri" id="new">Создать заказ и ссылку</button></div>
   <p class="mu sm" style="margin:10px 0 0">Метка нужна только вам. Не пишите в ней фамилии и школу.</p></div>
-  ${orders.length ? orders.map(o => { const s = ST[o.status] || [o.status, 'mu']; return `<div class="card"><div class="row"><b>${esc(o.label || 'Заказ ' + o.id)}</b><span class="pill ${s[1]}">${s[0]}</span>${ST_EXT(o.ext_pending)}<span class="sp"></span><span class="mu sm">${fmt(o.created_at)}</span></div>
+  ${orders.length ? orders.map(o => { const s = ST[o.status] || [o.status, 'mu']; return `<div class="card"><div class="row"><b>${esc(o.label || 'Заказ ' + o.id)}</b>${o.goal === 'admission' ? '<span class="pill warn">готовность к школе</span>' : ''}<span class="pill ${s[1]}">${s[0]}</span>${ST_EXT(o.ext_pending)}<span class="sp"></span><span class="mu sm">${fmt(o.created_at)}</span></div>
    <div class="row" style="margin-top:12px"><button class="btn" data-copy="${location.origin}/d/${o.token}">Скопировать ссылку для ребёнка</button>
    ${o.status === 'report_ready' ? `<button class="btn" data-copy="${location.origin}/r/${o.report_token}">Скопировать ссылку на отчёт</button>` : ''}
    <button class="btn pri" data-open="${o.id}">${o.ext_pending ? 'Разобрать письменные' : 'Открыть'}</button>
    <button class="btn" data-del="${o.id}" aria-label="Удалить заказ">Удалить</button></div></div>`; }).join('') : '<p class="mu">Заказов пока нет. Создайте первый и отправьте родителю ссылку.</p>'}`;
-  document.getElementById('new').onclick = async () => { await api('/orders', 'POST', { label: document.getElementById('lb').value }); list(); };
+  const gl = document.getElementById('gl'), sc = document.getElementById('sc');
+  gl.onchange = () => { sc.hidden = gl.value !== 'admission'; };
+  sc.addEventListener('change', e => { const on = [...sc.querySelectorAll('input:checked')]; if (on.length > 3) { e.target.checked = false; } });
+  document.getElementById('new').onclick = async () => { await api('/orders', 'POST', { label: document.getElementById('lb').value, goal: gl.value, schools: [...sc.querySelectorAll('input:checked')].map(i => i.value) }); list(); };
   app.querySelectorAll('[data-copy]').forEach(b => b.onclick = () => copy(b.dataset.copy, b));
   app.querySelectorAll('[data-open]').forEach(b => b.onclick = () => order(b.dataset.open));
   app.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { if (b.dataset.arm) { api('/orders/' + b.dataset.del, 'DELETE').then(list); } else { b.dataset.arm = 1; b.textContent = 'Точно удалить все ответы?'; setTimeout(() => { b.dataset.arm = ''; b.textContent = 'Удалить'; }, 4000); } });
