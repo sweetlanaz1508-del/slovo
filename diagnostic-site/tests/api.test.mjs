@@ -1,0 +1,71 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { mkdtempSync, readFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+
+const bank = JSON.parse(readFileSync(new URL('../content/ru-4-5.json', import.meta.url), 'utf8'));
+const PORT = 3960 + Math.floor(Math.random() * 30), B = `http://localhost:${PORT}`;
+const dir = mkdtempSync(path.join(tmpdir(), 'diag-'));
+let proc, cookie = '';
+const j = async (u, m = 'GET', b, h = {}) => {
+  const r = await fetch(B + u, { method: m, headers: { 'Content-Type': 'application/json', cookie, ...h }, body: b ? JSON.stringify(b) : undefined });
+  const sc = r.headers.get('set-cookie'); if (sc) cookie = sc.split(';')[0];
+  return { status: r.status, body: await r.json().catch(() => null) };
+};
+test.before(async () => {
+  proc = spawn('node', ['server.js'], { cwd: new URL('..', import.meta.url).pathname, env: { ...process.env, PORT, DIAG_DB: path.join(dir, 't.db'), DIAG_ADMIN_CODE: 'test-code' } });
+  await new Promise(r => proc.stdout.on('data', d => String(d).includes('Код входа') && r()));
+});
+test.after(() => proc.kill());
+
+test('весь путь: заказ → согласие → ответы → проверка → отчёт', async () => {
+  assert.equal((await j('/api/admin/orders')).status, 401);
+  assert.equal((await j('/api/admin/login', 'POST', { code: 'x' })).status, 401);
+  assert.equal((await j('/api/admin/login', 'POST', { code: 'test-code' })).status, 200);
+  const { body: { id } } = await j('/api/admin/orders', 'POST', { label: 'Тест' });
+  const { body: { orders } } = await j('/api/admin/orders');
+  const o = orders.find(x => x.id === id);
+
+  const c = await j('/api/c/' + o.token);
+  assert.equal(c.body.consent, false);
+  assert.ok(!JSON.stringify(c.body.items).includes('"key"'), 'ключи не должны уходить ребёнку');
+  assert.ok(!JSON.stringify(c.body.items).includes('rubric'));
+  assert.equal((await j('/api/c/' + o.token + '/answer', 'POST', { itemId: 'RU45-A-01', v: 'Б' })).status, 403);
+  assert.equal((await j('/api/c/' + o.token + '/consent', 'POST', {})).status, 400);
+  assert.equal((await j('/api/c/' + o.token + '/consent', 'POST', { agree: true, conditions: 'после обеда' })).status, 200);
+
+  for (const it of bank.items) {
+    if (it.area === 'D') { await j('/api/c/' + o.token + '/answer', 'POST', { itemId: it.id, skip: true }); continue; }
+    const v = it.autoCheck ? it.key : 'Тестовый развёрнутый ответ ребёнка.';
+    const r = await j('/api/c/' + o.token + '/answer', 'POST', { itemId: it.id, v, timeSec: 5 });
+    assert.equal(r.status, 200, it.id);
+  }
+  assert.equal((await j('/api/c/' + o.token + '/submit', 'POST', {})).status, 200);
+  assert.equal((await j('/api/c/' + o.token + '/answer', 'POST', { itemId: 'RU45-A-01', v: 'А' })).status, 409);
+
+  const d = await j('/api/admin/orders/' + id);
+  assert.equal(d.body.reviews['RU45-A-01'].score, 1);
+  assert.equal(d.body.reviews['RU45-D-01'].help_code, '?');
+  assert.equal(d.body.reviews['RU45-F-03'].source, 'pending');
+
+  assert.equal((await j(`/api/admin/orders/${id}/finalize`, 'POST', { publish: true })).status, 409, 'нельзя публиковать без оценки открытых');
+  // оценка открытых по рубрике
+  for (const it of bank.items.filter(i => !i.autoCheck)) {
+    const r = await j(`/api/admin/orders/${id}/review`, 'POST', { itemId: it.id, helpCode: 'С', levels: it.rubric.map(c => Math.max(...Object.keys(c.levels).map(Number))), errorType: '', comment: '' });
+    assert.equal(r.body.score, r.body.max, it.id);
+  }
+  assert.equal((await j(`/api/admin/orders/${id}/review`, 'POST', { itemId: 'RU45-A-01', helpCode: 'Z' })).status, 400);
+  assert.equal((await j('/api/r/' + o.report_token)).status, 404, 'отчёт закрыт до публикации');
+  assert.equal((await j(`/api/admin/orders/${id}/finalize`, 'POST', { summary: 'Итог', recommendations: 'Закрепить', publish: true })).status, 200);
+  const rep = await j('/api/r/' + o.report_token);
+  assert.equal(rep.status, 200);
+  const st = Object.fromEntries(rep.body.areas.map(a => [a.area, a.status]));
+  assert.equal(st.A, 'демонстрирует самостоятельно');
+  assert.equal(st.D, 'не проверено / не изучалось');
+  assert.ok(rep.body.notChecked.some(x => x.includes('Морфология')));
+  assert.ok(rep.body.limits.length >= 4);
+  assert.equal((await j('/api/admin/orders/' + id, 'DELETE')).status, 200);
+  assert.equal((await j('/api/c/' + o.token)).status, 404);
+});

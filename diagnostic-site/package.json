@@ -1,0 +1,9 @@
+{
+  "name": "slovo-diagnostika",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SLOVO: диагностика русского языка 4→5 (отдельный сайт)",
+  "scripts": { "start": "node server.js", "test": "node --test tests/score.test.mjs tests/api.test.mjs" },
+  "engines": { "node": ">=22.5" }
+}
