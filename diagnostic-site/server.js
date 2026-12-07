@@ -14,6 +14,7 @@ const DB_FILE = process.env.DIAG_DB || path.join(ROOT, 'data', 'diag.db');
 fs.mkdirSync(path.dirname(DB_FILE), { recursive: true });
 const bank = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'ru-4-5.json'), 'utf8'));
 const itemById = Object.fromEntries(bank.items.map(i => [i.id, i]));
+const recs = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'recs-ru45.json'), 'utf8'));
 
 // ---- код доступа владельца (только у неё): из переменной окружения или файла data/admin-code.txt
 let ADMIN_CODE = process.env.DIAG_ADMIN_CODE;
@@ -61,7 +62,7 @@ const orderByReport = t => db.prepare('SELECT * FROM orders WHERE report_token=?
 
 function childItem(i) {
   const kind = inputKind(i);
-  const v = { id: i.id, area: i.area, format: i.format, kind, instruction: kind === 'order' ? i.instruction.replace(/\s*Запиши номера\./, '') : i.instruction, stem: i.stem, minutes: i.minutes };
+  const v = { id: i.id, tier: i.tier, area: i.area, format: i.format, kind, instruction: kind === 'order' ? i.instruction.replace(/\s*Запиши номера\./, '') : i.instruction, stem: i.stem, minutes: i.minutes };
   if (i.options) v.options = i.options;
   if (kind === 'fill') {
     v.parts = partsOf(i);
@@ -130,14 +131,14 @@ async function api(req, res, url) {
   if ((g = p.match(/^\/api\/c\/([\w-]+)\/submit$/)) && m === 'POST') {
     const o = orderByToken(g[1]); if (!o) return send(res, 404, { error: 'Ссылка не найдена' });
     if (!['in_progress', 'consented'].includes(o.status)) return send(res, 409, { error: 'Нельзя отправить в этом состоянии' });
-    db.prepare(`UPDATE orders SET status='submitted', submitted_at=? WHERE id=?`).run(now(), o.id);
     autoGrade(o.id);
+    db.prepare(`UPDATE orders SET status='report_ready', submitted_at=?, published_at=? WHERE id=?`).run(now(), now(), o.id);
     return send(res, 200, { ok: true });
   }
   // --- публичный отчёт по отдельной ссылке
   if ((g = p.match(/^\/api\/r\/([\w-]+)$/)) && m === 'GET') {
     const o = orderByReport(g[1]); if (!o || o.status !== 'report_ready') return send(res, 404, { error: 'Отчёт не найден или ещё не готов' });
-    const rep = buildReport(bank, o, db.prepare('SELECT * FROM answers WHERE order_id=?').all(o.id), db.prepare('SELECT * FROM reviews WHERE order_id=?').all(o.id));
+    const rep = buildReport(bank, recs, o, db.prepare('SELECT * FROM answers WHERE order_id=?').all(o.id), db.prepare('SELECT * FROM reviews WHERE order_id=?').all(o.id));
     return send(res, 200, rep);
   }
   // --- владелец
@@ -150,6 +151,8 @@ async function api(req, res, url) {
     if (!isAdmin(req)) return send(res, 401, { error: 'Нужен вход' });
     if (p === '/api/admin/orders' && m === 'GET') {
       const rows = db.prepare('SELECT id,token,report_token,label,status,created_at,consent_at,submitted_at,reviewed_at,published_at FROM orders ORDER BY id DESC').all();
+      const pend = db.prepare(`SELECT r.order_id AS id, COUNT(*) AS n FROM reviews r JOIN answers a ON a.order_id=r.order_id AND a.item_id=r.item_id WHERE r.source='pending' AND a.answer_json NOT LIKE '%"skip"%' GROUP BY r.order_id`).all();
+      const pm = Object.fromEntries(pend.map(x => [x.id, x.n])); rows.forEach(r => r.ext_pending = pm[r.id] || 0);
       return send(res, 200, { orders: rows });
     }
     if (p === '/api/admin/orders' && m === 'POST') {
@@ -180,11 +183,7 @@ async function api(req, res, url) {
     }
     if ((g = p.match(/^\/api\/admin\/orders\/(\d+)\/finalize$/)) && m === 'POST') {
       const b = await readBody(req);
-      if (b.publish) {
-        const todo = db.prepare(`SELECT r.item_id FROM reviews r JOIN answers a ON a.order_id=r.order_id AND a.item_id=r.item_id WHERE r.order_id=? AND r.source='pending' AND a.answer_json NOT LIKE '%"skip"%'`).all(g[1]).map(x => x.item_id);
-        if (todo.length) return send(res, 409, { error: 'Не оценены открытые ответы: ' + todo.join(', ') });
-      }
-      db.prepare(`UPDATE orders SET expert_summary=?, recommendations=?, reviewed_at=?, status=CASE WHEN ?=1 THEN 'report_ready' ELSE 'reviewed' END, published_at=CASE WHEN ?=1 THEN ? ELSE published_at END WHERE id=?`)
+      db.prepare(`UPDATE orders SET expert_summary=?, recommendations=?, reviewed_at=?, status=CASE WHEN ?=1 THEN 'report_ready' WHEN status='report_ready' THEN 'report_ready' ELSE 'reviewed' END, published_at=CASE WHEN ?=1 THEN ? ELSE published_at END WHERE id=?`)
         .run(String(b.summary || '').slice(0, 4000), String(b.recommendations || '').slice(0, 4000), now(), b.publish ? 1 : 0, b.publish ? 1 : 0, now(), g[1]);
       return send(res, 200, { ok: true });
     }

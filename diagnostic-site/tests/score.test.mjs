@@ -5,6 +5,7 @@ import { autoScore, areaStatus, inputKind, maxOf, STATUS, partsOf, statementsOf 
 const bank = JSON.parse(readFileSync(new URL('../content/ru-4-5.json', import.meta.url), 'utf8'));
 const by = id => bank.items.find(i => i.id === id);
 
+test('в базовой части нет заданий без автопроверки', () => { assert.ok(bank.items.filter(i => i.tier === 'base').every(i => i.autoCheck)); assert.ok(bank.spec.every(s => s.auto >= 3), 'в каждой области не меньше 3 автозаданий'); });
 test('верные ответы дают максимум по всем автоматическим заданиям', () => {
   for (const i of bank.items.filter(x => x.autoCheck)) {
     const k = i.key; const kind = inputKind(i);

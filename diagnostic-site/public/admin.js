@@ -6,6 +6,7 @@ const api = async (u, m = 'GET', b) => {
   return r.json();
 };
 const ST = { new: ['создан', 'mu'], consented: ['согласие получено', 'mu'], in_progress: ['проходит', 'warn'], submitted: ['ждёт проверки', 'bad'], reviewed: ['проверен', 'ok'], report_ready: ['отчёт готов', 'ok'] };
+const ST_EXT = n => n ? `<span class="pill bad">письменных ждут разбора: ${n}</span>` : '';
 const fmt = d => d ? new Date(d).toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';
 const copy = (t, b) => navigator.clipboard.writeText(t).then(() => { const o = b.textContent; b.textContent = 'Скопировано'; setTimeout(() => b.textContent = o, 1400); }, () => prompt('Скопируйте ссылку', t));
 
@@ -20,10 +21,10 @@ async function list() {
   app.innerHTML = `<h1>Заказы</h1>
   <div class="card"><div class="row"><input type="text" id="lb" maxlength="60" placeholder="Метка заказа без ФИО ребёнка, например «Заказ 1, 4 «Б»»" style="flex:1 1 280px" aria-label="Метка"><button class="btn pri" id="new">Создать заказ и ссылку</button></div>
   <p class="mu sm" style="margin:10px 0 0">Метка нужна только вам. Не пишите в ней фамилии и школу.</p></div>
-  ${orders.length ? orders.map(o => { const s = ST[o.status] || [o.status, 'mu']; return `<div class="card"><div class="row"><b>${esc(o.label || 'Заказ ' + o.id)}</b><span class="pill ${s[1]}">${s[0]}</span><span class="sp"></span><span class="mu sm">${fmt(o.created_at)}</span></div>
+  ${orders.length ? orders.map(o => { const s = ST[o.status] || [o.status, 'mu']; return `<div class="card"><div class="row"><b>${esc(o.label || 'Заказ ' + o.id)}</b><span class="pill ${s[1]}">${s[0]}</span>${ST_EXT(o.ext_pending)}<span class="sp"></span><span class="mu sm">${fmt(o.created_at)}</span></div>
    <div class="row" style="margin-top:12px"><button class="btn" data-copy="${location.origin}/d/${o.token}">Скопировать ссылку для ребёнка</button>
    ${o.status === 'report_ready' ? `<button class="btn" data-copy="${location.origin}/r/${o.report_token}">Скопировать ссылку на отчёт</button>` : ''}
-   <button class="btn pri" data-open="${o.id}">${['submitted', 'reviewed', 'report_ready'].includes(o.status) ? 'Проверять' : 'Открыть'}</button>
+   <button class="btn pri" data-open="${o.id}">${o.ext_pending ? 'Разобрать письменные' : 'Открыть'}</button>
    <button class="btn" data-del="${o.id}" aria-label="Удалить заказ">Удалить</button></div></div>`; }).join('') : '<p class="mu">Заказов пока нет. Создайте первый и отправьте родителю ссылку.</p>'}`;
   document.getElementById('new').onclick = async () => { await api('/orders', 'POST', { label: document.getElementById('lb').value }); list(); };
   app.querySelectorAll('[data-copy]').forEach(b => b.onclick = () => copy(b.dataset.copy, b));
@@ -55,14 +56,14 @@ async function order(id) {
   let h = `<p><button class="btn" id="back">← К заказам</button></p><h1>${esc(o.label || 'Заказ ' + o.id)}</h1>
   <div class="row" style="margin-bottom:14px"><span class="pill ${(ST[o.status] || [0, 'mu'])[1]}">${(ST[o.status] || [o.status])[0]}</span><span class="mu sm">отправлено: ${fmt(o.submitted_at) || 'ещё нет'}</span></div>
   ${o.conditions ? `<div class="card"><b>Условия (со слов взрослого):</b> ${esc(o.conditions)}</div>` : ''}
-  ${ready ? '' : '<div class="card hl">Ребёнок ещё не отправил работу. Проверять можно после отправки, но уже сохранённые ответы видно ниже.</div>'}
+  ${ready ? '<div class="card">Базовый отчёт сформировался автоматически при отправке. Письменные задания (помечены «доп. услуга») оцениваете вы по рубрике: после «Обновить отчёт» они появятся у родителя.</div>' : '<div class="card hl">Ребёнок ещё не отправил работу. Уже сохранённые ответы видно ниже.</div>'}
   <div class="card sm"><b>Коды помощи:</b> ${Object.entries(D.helpCodes).map(([k, v]) => `<b>${k}</b> — ${esc(v)}`).join('; ')}. Если вы подсказывали по содержанию, ставьте П.</div>`;
   for (const sp of D.spec) {
     h += `<h2>${esc(sp.name)}</h2>`;
     for (const it of D.items.filter(i => i.area === sp.area)) {
       const a = D.answers[it.id], r = rev[it.id], lv = r?.levels_json ? JSON.parse(r.levels_json) : [];
       const help = r?.help_code || (a ? (a.skip ? '?' : 'С') : '?');
-      h += `<div class="card" data-item="${it.id}"><div class="row"><b>${it.id}</b><span class="mu">${esc(it.skillName)} · ${esc(it.action)}</span><span class="sp"></span>${a?.timeSec ? `<span class="mu sm">${a.timeSec} с</span>` : ''}${r ? `<span class="pill ${r.source === 'expert' ? 'ok' : 'mu'}">${r.source === 'expert' ? 'оценено вами' : r.source === 'auto' ? 'авто' : 'ждёт оценки'}</span>` : ''}</div>
+      h += `<div class="card" data-item="${it.id}"><div class="row"><b>${it.id}</b><span class="mu">${esc(it.skillName)} · ${esc(it.action)}</span>${it.tier === 'extended' ? '<span class="pill warn">письменное, доп. услуга</span>' : ''}<span class="sp"></span>${a?.timeSec ? `<span class="mu sm">${a.timeSec} с</span>` : ''}${r ? `<span class="pill ${r.source === 'expert' ? 'ok' : 'mu'}">${r.source === 'expert' ? 'оценено вами' : r.source === 'auto' ? 'авто' : 'ждёт оценки'}</span>` : ''}</div>
       <p style="margin:8px 0 2px"><b>${esc(it.instruction)}</b></p>${it.stem ? `<p class="mu" style="margin:0 0 8px">${esc(it.stem)}</p>` : ''}
       <div class="ev"><div class="mu sm">Ответ ребёнка</div><div>${ansText(it, a)}</div>${keyText(it) ? `<div class="mu sm" style="margin-top:8px">Ключ</div><div>${esc(keyText(it))}</div>` : ''}</div>`;
       if (!it.autoCheck) {
@@ -78,7 +79,7 @@ async function order(id) {
   }
   h += `<h2>Заключение для родителя</h2><div class="card"><label class="sm mu" for="sm">Краткое заключение: что проверяли, что показал ребёнок, что нельзя заключить. Без диагнозов и ярлыков.</label>
   <textarea id="sm">${esc(o.expert_summary)}</textarea><p></p><label class="sm mu" for="rc">Рекомендации: что закрепить в ближайший период.</label><textarea id="rc">${esc(o.recommendations)}</textarea>
-  <div class="row" style="margin-top:14px"><button class="btn" id="fz">Сохранить как проверенное</button><button class="btn pri" id="pb">Опубликовать отчёт</button><span id="fm" class="mu sm"></span></div>
+  <div class="row" style="margin-top:14px"><button class="btn" id="fz">Сохранить как проверенное</button><button class="btn pri" id="pb">Обновить отчёт для родителя</button><span id="fm" class="mu sm"></span></div>
   ${o.status === 'report_ready' ? `<p class="sm">Отчёт: <a href="/r/${o.report_report || ''}" id="rl"></a><button class="btn" id="rcp" style="margin-left:8px">Скопировать ссылку на отчёт</button></p>` : ''}</div>`;
   app.innerHTML = h;
   document.getElementById('back').onclick = list;

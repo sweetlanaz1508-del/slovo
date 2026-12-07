@@ -39,33 +39,44 @@ test('весь путь: заказ → согласие → ответы → п
   for (const it of bank.items) {
     if (it.area === 'D') { await j('/api/c/' + o.token + '/answer', 'POST', { itemId: it.id, skip: true }); continue; }
     const v = it.autoCheck ? it.key : 'Тестовый развёрнутый ответ ребёнка.';
+    if (!it.autoCheck && it.id !== 'RU45-F-03' && it.id !== 'RU45-A-06') continue;
     const r = await j('/api/c/' + o.token + '/answer', 'POST', { itemId: it.id, v, timeSec: 5 });
     assert.equal(r.status, 200, it.id);
   }
   assert.equal((await j('/api/c/' + o.token + '/submit', 'POST', {})).status, 200);
   assert.equal((await j('/api/c/' + o.token + '/answer', 'POST', { itemId: 'RU45-A-01', v: 'А' })).status, 409);
 
+  // отчёт готов сразу и автоматически, без участия владельца
+  const rep0 = await j('/api/r/' + o.report_token);
+  assert.equal(rep0.status, 200);
+  const st0 = Object.fromEntries(rep0.body.areas.map(a => [a.area, a.status]));
+  assert.equal(st0.A, 'демонстрирует самостоятельно');
+  assert.equal(st0.D, 'не проверено / не изучалось');
+  assert.ok(rep0.body.notChecked.some(x => x.includes('Морфология')));
+  assert.ok(rep0.body.summary.includes('автоматически'));
+  assert.equal(rep0.body.anyAnswered, true);
+  assert.ok(rep0.body.extended.some(e => e.state === 'waiting') && rep0.body.extended.some(e => e.state === 'not-done'));
+  assert.ok(rep0.body.limits.length >= 4);
+  const list = (await j('/api/admin/orders')).body.orders.find(x => x.id === id);
+  assert.ok(list.ext_pending > 0, 'письменные ждут разбора');
+
   const d = await j('/api/admin/orders/' + id);
   assert.equal(d.body.reviews['RU45-A-01'].score, 1);
   assert.equal(d.body.reviews['RU45-D-01'].help_code, '?');
   assert.equal(d.body.reviews['RU45-F-03'].source, 'pending');
 
-  assert.equal((await j(`/api/admin/orders/${id}/finalize`, 'POST', { publish: true })).status, 409, 'нельзя публиковать без оценки открытых');
-  // оценка открытых по рубрике
+  // платная услуга: оценка письменных по рубрике и обновление отчёта
   for (const it of bank.items.filter(i => !i.autoCheck)) {
-    const r = await j(`/api/admin/orders/${id}/review`, 'POST', { itemId: it.id, helpCode: 'С', levels: it.rubric.map(c => Math.max(...Object.keys(c.levels).map(Number))), errorType: '', comment: '' });
+    const r = await j(`/api/admin/orders/${id}/review`, 'POST', { itemId: it.id, helpCode: 'С', levels: it.rubric.map(c => Math.max(...Object.keys(c.levels).map(Number))), errorType: '', comment: 'хорошо' });
     assert.equal(r.body.score, r.body.max, it.id);
   }
   assert.equal((await j(`/api/admin/orders/${id}/review`, 'POST', { itemId: 'RU45-A-01', helpCode: 'Z' })).status, 400);
-  assert.equal((await j('/api/r/' + o.report_token)).status, 404, 'отчёт закрыт до публикации');
-  assert.equal((await j(`/api/admin/orders/${id}/finalize`, 'POST', { summary: 'Итог', recommendations: 'Закрепить', publish: true })).status, 200);
+  assert.equal((await j(`/api/admin/orders/${id}/finalize`, 'POST', { summary: 'Итог эксперта', recommendations: 'Закрепить', publish: false })).status, 200);
   const rep = await j('/api/r/' + o.report_token);
-  assert.equal(rep.status, 200);
-  const st = Object.fromEntries(rep.body.areas.map(a => [a.area, a.status]));
-  assert.equal(st.A, 'демонстрирует самостоятельно');
-  assert.equal(st.D, 'не проверено / не изучалось');
-  assert.ok(rep.body.notChecked.some(x => x.includes('Морфология')));
-  assert.ok(rep.body.limits.length >= 4);
+  assert.equal(rep.status, 200, 'повторное сохранение не должно прятать отчёт');
+  assert.equal(rep.body.summary, 'Итог эксперта');
+  assert.ok(rep.body.extended.some(e => e.state === 'reviewed'));
+  assert.ok(rep.body.areas.every(a => Array.isArray(a.gaps)));
   assert.equal((await j('/api/admin/orders/' + id, 'DELETE')).status, 200);
   assert.equal((await j('/api/c/' + o.token)).status, 404);
 });

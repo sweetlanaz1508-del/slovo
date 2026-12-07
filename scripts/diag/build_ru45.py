@@ -17,7 +17,7 @@ items = []
 def add(area, n, skill, action, fmt, instr, stem=None, options=None, key=None, auto=True, rubric=None,
         errors=None, minutes=1, note=None, learned="тема 1–4 класса; если не изучали — отметить «?»"):
     items.append(dict(
-        id=f"RU45-{area}-{n:02d}", version="0.1", area=area, skill=f"RU45-{dict((a,c) for a,_,c in AREAS)[area]}-{skill[0]}",
+        id=f"RU45-{area}-{n:02d}", version="0.2", area=area, skill=f"RU45-{dict((a,c) for a,_,c in AREAS)[area]}-{skill[0]}",
         skillName=skill[1], action=ACTIONS[action], format=fmt, prerequisites=learned,
         instruction=instr, stem=stem, options=options, key=key, autoCheck=auto, rubric=rubric,
         typicalErrors=errors or [], partialCredit=("по числу верных подпунктов" if fmt in ("fill","multi","order") else None),
@@ -147,21 +147,38 @@ add("F",4,("4","Самопроверка и объяснение исправл�
             dict(criterion="Объяснил исправление",levels={"2":"ссылается на правило или смысл","1":"говорит «так лучше»","0":"нет объяснения"})],
     errors=["«всё правильно» без проверки"],minutes=4)
 
+
+# ---- Добавлено для полностью автоматического базового отчёта (v0.2)
+add("B",5,("5","Выделить окончание"),"rec","choice","Выбери слово, в котором есть окончание -ами.",
+    None,opts("садами","садик","садовый","садить"),"А",errors=["путает окончание и суффикс"],minutes=1)
+add("B",6,("6","Выделить корень"),"apply","fill","Запиши корень слова.",
+    "лесной, подводный, садовый, берёзка",None,["лес","вод","сад","берёз"],errors=["включает суффикс в корень"],minutes=2)
+add("F",5,("5","Обнаружение ошибки в написании"),"rec","choice","Выбери строку, где все слова написаны правильно.",
+    None,opts("Мы ходили в лис за грибами.","Мы ходили в лес за грибами.","Мы ходили в лес за грыбами.","Мы хадили в лес за грибами."),"Б",errors=["не замечает ошибку в безударной гласной"],minutes=1)
+add("F",6,("6","Редактирование: повторы слов"),"edit","choice","Прочитай три предложения: «Мальчик пошёл в лес. Мальчик увидел ёжика. Мальчик взял ёжика домой». Выбери вариант, где нет лишних повторов и сохранён смысл.",
+    None,opts("Мальчик пошёл в лес. Мальчик увидел ёжика. Мальчик взял ёжика домой.","Мальчик пошёл в лес и увидел ёжика. Он взял ёжика домой.","Мальчик пошёл в лес. Мальчик увидел ёжика. Он взял ёжика.","Пошёл в лес мальчик увидел ёжика взял домой."),"Б",errors=["считает короткий текст без точек лучшим"],minutes=2)
+add("F",7,("7","Исправление слов с ошибками"),"edit","fill","Исправь ошибку и запиши слово правильно.",
+    "жывотное / многа / чясы / сабака",None,["животное","много","часы","собака"],errors=["исправляет только часть ошибок"],minutes=3)
+add("F",8,("8","Поиск предложений с ошибкой"),"edit","multi","Отметь все предложения, в которых есть ошибка (в написании или в знаках препинания).",
+    None,opts("Вечером мы пили чай с вареньем.","Саша купил хлеб молоко и сыр.","Над озером летали утки.","Я люблю читать книги про жывотных."),["Б","Г"],errors=["пропускает ошибку в знаках препинания"],minutes=2)
+
+for i in items: i['tier']='base' if i['autoCheck'] else 'extended'
+items.sort(key=lambda i:(i['tier']!='base', i['area'], i['id']))
 SPEC = []
 for a,name,code in AREAS:
-    its=[i for i in items if i["area"]==a]
+    its=[i for i in items if i["area"]==a and i['tier']=='base']
     SPEC.append(dict(area=a,name=name,code=f"RU45-{code}",items=len(its),
         auto=sum(1 for i in its if i["autoCheck"]),open=sum(1 for i in its if not i["autoCheck"]),
         minutes=sum(i["minutes"] for i in its),
         actions=sorted({i["action"] for i in its})))
 
 doc = dict(
-  code="SL-RU-45-DIAG", version="0.1", status="author-draft-needs-expert-check",
+  code="SL-RU-45-DIAG", version="0.2", status="author-draft-needs-expert-check",
   disclaimer="Не стандартизированный и не психометрически валидированный тест. Результат — описание выполненных заданий и наблюдаемых способов решения.",
   text=dict(id="RU45-TEXT-01", title=None, body=TEXT, source="slovo-original"),
   helpCodes={"С":"самостоятельно","У":"после нейтрального уточнения инструкции","П":"после содержательной подсказки","Н":"не получилось","?":"не проверено / тема не изучалась"},
   skillStatuses=["демонстрирует самостоятельно","демонстрирует с незначительной поддержкой","пока нестабильно","не продемонстрировано в этой процедуре","недостаточно данных","не проверено / не изучалось"],
-  spec=SPEC, items=items)
+  spec=SPEC, items=items, tiers={'base':'автоматическая проверка, базовый отчёт','extended':'письменные задания, разбор педагогом (дополнительная услуга)'})
 out=os.path.join(os.path.dirname(__file__),"..","..","content","diagnostics","ru-4-5-v0.1.json")
 with open(out,"w",encoding="utf-8") as f: json.dump(doc,f,ensure_ascii=False,indent=1)
-print(len(items),"items; minutes",sum(s["minutes"] for s in SPEC)); [print(s) for s in SPEC]
+print(len(items),"items; base minutes",sum(s["minutes"] for s in SPEC), "ext", sum(i["minutes"] for i in items if i["tier"]=="extended")); [print(s) for s in SPEC]

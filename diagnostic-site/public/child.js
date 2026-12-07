@@ -2,7 +2,8 @@ const token = location.pathname.split('/').pop();
 const app = document.getElementById('app');
 let S = null, idx = 0, cur = {}, t0 = Date.now();
 const FIRST2 = 'RU45-D-01'; // с этого задания начинается вторая часть
-const partOf = it => (it.area <= 'C' ? 1 : 2);
+const partOf = it => (it.tier === 'extended' ? 3 : it.area <= 'C' ? 1 : 2);
+const baseN = () => S.items.filter(i => i.tier === 'base').length;
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const post = (u, b) => fetch('/api/c/' + token + u, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) }).then(r => r.json());
 
@@ -12,9 +13,11 @@ async function load() {
   S = await r.json();
   if (['submitted', 'reviewed', 'report_ready'].includes(S.status)) return done();
   if (!S.consent) return consent();
-  idx = Math.max(0, S.items.findIndex(i => !S.answers[i.id]));
+  const fu = S.items.findIndex(i => !S.answers[i.id]);
+  if (fu === -1) return finish();
+  idx = fu;
   if (idx === 0 && !Object.keys(S.answers).length) return intro();
-  if (S.items.every(i => S.answers[i.id])) return finish();
+  if (S.items[idx].tier === 'extended' && !S.items.some(i => i.tier === 'extended' && S.answers[i.id])) return extOffer();
   if (S.items[idx].id === FIRST2 && idx > 0) return part2Intro();
   show();
 }
@@ -42,7 +45,7 @@ function intro() {
   <div class="card"><p>Это не контрольная и не оценка. Мы смотрим, как ты читаешь, пишешь и думаешь о словах. Здесь можно ошибаться, переспрашивать и делать перерыв.</p>
   <p>Заданий немного, они разные: где-то нужно выбрать ответ, где-то вставить букву, где-то написать несколько слов.</p>
   <p>Если ты ещё не проходил такую тему, нажми «Мы это ещё не проходили». Это нормально.</p>
-  <p><b>Работа в двух частях.</b> Первая — около 30 минут, вторая — около 35. Лучше делать их в разные дни или с большим перерывом.</p><p class="mu sm">Остановиться можно в любой момент и вернуться по той же ссылке, ответы сохраняются сами.</p></div>
+  <p><b>Работа в двух частях.</b> Каждая занимает около 25 минут. Лучше делать их в разные дни или с большим перерывом. После них будет необязательная письменная часть.</p><p class="mu sm">Остановиться можно в любой момент и вернуться по той же ссылке, ответы сохраняются сами.</p></div>
   <button class="btn pri" id="st">Начать</button>`;
   document.getElementById('st').onclick = () => { idx = 0; show(); };
 }
@@ -50,8 +53,8 @@ function show() {
   const it = S.items[idx], total = S.items.length, area = S.areas.find(a => a.area === it.area);
   cur = { v: S.answers[it.id]?.v ?? null };
   t0 = Date.now();
-  let h = `<div class="prog"><b style="width:${Math.round(idx / total * 100)}%"></b></div>
-  <div class="meta"><span>Часть ${partOf(it)} из 2 · ${esc(area.name)}</span><span>${idx + 1} из ${total}</span></div>`;
+  let h = `<div class="prog"><b style="width:${Math.round((it.tier === 'extended' ? (idx - baseN()) / (total - baseN()) : idx / baseN()) * 100)}%"></b></div>
+  <div class="meta"><span>${it.tier === 'extended' ? 'Письменная часть, по желанию' : 'Часть ' + partOf(it) + ' из 2 · ' + esc(area.name)}</span><span>${it.tier === 'extended' ? idx + 1 - baseN() + ' из ' + (total - baseN()) : idx + 1 + ' из ' + baseN()}</span></div>`;
   if (it.area === 'A') h += `<div class="text">${esc(S.text)}</div>`;
   h += `<p class="mu">${esc(it.instruction)}</p>`;
   h += body(it);
@@ -114,6 +117,7 @@ async function save(it, skip) {
     const next = S.items[idx + 1];
     idx++;
     if (next.id === FIRST2) return breakScreen();
+    if (it.tier === 'base' && next.tier === 'extended') return extOffer();
     show();
   } else finish();
 }
@@ -122,6 +126,15 @@ function breakScreen() {
   <p class="mu sm">Если силы ещё есть и взрослый согласен, можно продолжить сразу, но сначала сделайте перерыв хотя бы на 15 минут.</p></div>
   <div class="row"><button class="btn pri" id="l">Закончить на сегодня</button><button class="btn" id="c">Продолжить сразу</button></div>`;
   document.getElementById('c').onclick = part2Intro; document.getElementById('l').onclick = pause;
+}
+function extOffer() {
+  const n = S.items.filter(i => i.tier === 'extended').length;
+  app.innerHTML = `<h1>Основная часть готова</h1><div class="card"><p>Молодец! Это были все задания для карты навыков. Отчёт для взрослого будет готов сразу после отправки.</p>
+  <p><b>Письменная часть (по желанию).</b> ${n} заданий, где нужно написать несколько слов или предложений: заглавие, разбор слова, короткий текст, исправление ошибок. Они не влияют на карту навыков. Педагог может разобрать эти работы отдельно: это дополнительная услуга.</p>
+  <p class="mu sm">Примерно 25–30 минут. Можно сделать позже по той же ссылке, пока вы не нажали «Отправить».</p></div>
+  <div class="row"><button class="btn pri" id="sd">Отправить и получить отчёт</button><button class="btn" id="ex">Выполнить письменную часть</button></div>`;
+  document.getElementById('sd').onclick = finish;
+  document.getElementById('ex').onclick = () => { idx = S.items.findIndex(i => i.tier === 'extended' && !S.answers[i.id]); if (idx < 0) idx = S.items.findIndex(i => i.tier === 'extended'); show(); };
 }
 function part2Intro() {
   app.innerHTML = `<h1>Вторая часть</h1><div class="card"><p>Здесь будут задания про части речи, предложения и твой собственный текст. Это тоже не контрольная.</p><p>Если тема ещё не проходилась, нажимай «Мы это ещё не проходили».</p></div><button class="btn pri" id="s2">Начать</button>`;
@@ -134,9 +147,9 @@ function finish() {
   app.innerHTML = `<h1>Последнее: подумай</h1><div class="card"><p>Что показалось самым лёгким? Где пришлось подумать дольше всего? Что хотелось бы потренировать ещё раз? Можно сказать вслух взрослому.</p>
   <p class="mu">Эта работа помогает увидеть, как ты читаешь, понимаешь текст и работаешь со словами. Это не проверка ума, характера или твоей ценности.</p></div>
   <button class="btn pri" id="sb">Отправить работу</button><div id="e"></div>`;
-  document.getElementById('sb').onclick = async () => { const r = await post('/submit', {}); if (r.ok) { S.status = 'submitted'; done(); } else document.getElementById('e').innerHTML = '<div class="err">' + esc(r.error || 'Не получилось отправить, попробуйте ещё раз') + '</div>'; };
+  document.getElementById('sb').onclick = async () => { const r = await post('/submit', {}); if (r.ok) { S.status = 'report_ready'; done(); } else document.getElementById('e').innerHTML = '<div class="err">' + esc(r.error || 'Не получилось отправить, попробуйте ещё раз') + '</div>'; };
 }
 function done() {
-  app.innerHTML = `<h1>Работа отправлена</h1><div class="card"><p>Спасибо! Педагог проверит работу и подготовит отчёт для взрослого. Закрыть страницу можно.</p></div>`;
+  app.innerHTML = `<h1>Работа отправлена</h1><div class="card"><p>Спасибо! Отчёт для взрослого готов. Родитель найдёт его по ссылке, которую прислал педагог. Закрыть страницу можно.</p></div>`;
 }
 load();
