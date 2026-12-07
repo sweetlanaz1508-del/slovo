@@ -1,6 +1,8 @@
 const token = location.pathname.split('/').pop();
 const app = document.getElementById('app');
 let S = null, idx = 0, cur = {}, t0 = Date.now();
+const FIRST2 = 'RU45-D-01'; // с этого задания начинается вторая часть
+const partOf = it => (it.area <= 'C' ? 1 : 2);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const post = (u, b) => fetch('/api/c/' + token + u, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) }).then(r => r.json());
 
@@ -13,6 +15,7 @@ async function load() {
   idx = Math.max(0, S.items.findIndex(i => !S.answers[i.id]));
   if (idx === 0 && !Object.keys(S.answers).length) return intro();
   if (S.items.every(i => S.answers[i.id])) return finish();
+  if (S.items[idx].id === FIRST2 && idx > 0) return part2Intro();
   show();
 }
 function consent() {
@@ -39,7 +42,7 @@ function intro() {
   <div class="card"><p>Это не контрольная и не оценка. Мы смотрим, как ты читаешь, пишешь и думаешь о словах. Здесь можно ошибаться, переспрашивать и делать перерыв.</p>
   <p>Заданий немного, они разные: где-то нужно выбрать ответ, где-то вставить букву, где-то написать несколько слов.</p>
   <p>Если ты ещё не проходил такую тему, нажми «Мы это ещё не проходили». Это нормально.</p>
-  <p class="mu sm">Всего примерно 60 минут. Можно остановиться в любой момент и вернуться по той же ссылке, ответы сохраняются сами.</p></div>
+  <p><b>Работа в двух частях.</b> Первая — около 30 минут, вторая — около 35. Лучше делать их в разные дни или с большим перерывом.</p><p class="mu sm">Остановиться можно в любой момент и вернуться по той же ссылке, ответы сохраняются сами.</p></div>
   <button class="btn pri" id="st">Начать</button>`;
   document.getElementById('st').onclick = () => { idx = 0; show(); };
 }
@@ -48,7 +51,7 @@ function show() {
   cur = { v: S.answers[it.id]?.v ?? null };
   t0 = Date.now();
   let h = `<div class="prog"><b style="width:${Math.round(idx / total * 100)}%"></b></div>
-  <div class="meta"><span>${esc(area.name)}</span><span>${idx + 1} из ${total}</span></div>`;
+  <div class="meta"><span>Часть ${partOf(it)} из 2 · ${esc(area.name)}</span><span>${idx + 1} из ${total}</span></div>`;
   if (it.area === 'A') h += `<div class="text">${esc(S.text)}</div>`;
   h += `<p class="mu">${esc(it.instruction)}</p>`;
   h += body(it);
@@ -110,14 +113,19 @@ async function save(it, skip) {
   if (idx < S.items.length - 1) {
     const next = S.items[idx + 1];
     idx++;
-    if (it.area === 'C' && next.area === 'D') return breakScreen();
+    if (next.id === FIRST2) return breakScreen();
     show();
   } else finish();
 }
 function breakScreen() {
-  app.innerHTML = `<h1>Отличная работа</h1><div class="card"><p>Ты прошёл больше половины. Самое время встать, размяться и выпить воды.</p><p class="mu">Можно продолжить сразу или вернуться позже по той же ссылке.</p></div>
-  <div class="row"><button class="btn pri" id="c">Продолжить</button><button class="btn" id="l">Вернусь позже</button></div>`;
-  document.getElementById('c').onclick = show; document.getElementById('l').onclick = pause;
+  app.innerHTML = `<h1>Первая часть готова</h1><div class="card"><p>Ты закончил первую часть. Молодец! Всё сохранено.</p><p>Вторую часть лучше сделать позже: сегодня вечером или в другой день. Откроешь ту же ссылку, и мы продолжим.</p>
+  <p class="mu sm">Если силы ещё есть и взрослый согласен, можно продолжить сразу, но сначала сделайте перерыв хотя бы на 15 минут.</p></div>
+  <div class="row"><button class="btn pri" id="l">Закончить на сегодня</button><button class="btn" id="c">Продолжить сразу</button></div>`;
+  document.getElementById('c').onclick = part2Intro; document.getElementById('l').onclick = pause;
+}
+function part2Intro() {
+  app.innerHTML = `<h1>Вторая часть</h1><div class="card"><p>Здесь будут задания про части речи, предложения и твой собственный текст. Это тоже не контрольная.</p><p>Если тема ещё не проходилась, нажимай «Мы это ещё не проходили».</p></div><button class="btn pri" id="s2">Начать</button>`;
+  document.getElementById('s2').onclick = show;
 }
 function pause() {
   app.innerHTML = `<h1>Перерыв</h1><div class="card"><p>Всё, что ты сделал, сохранено. Когда будешь готов, открой ту же ссылку, и мы продолжим с того же места.</p></div>`;
