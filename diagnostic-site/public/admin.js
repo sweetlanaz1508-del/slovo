@@ -45,6 +45,12 @@ function ansText(it, a) {
   if (it.format === 'choice') return esc(v + '. ' + ((it.options.find(o => o.id === v) || {}).text || ''));
   if (it.format === 'multi') return esc((v || []).join(', '));
   if (Array.isArray(v)) return esc(v.join(' · '));
+  if (v && typeof v === 'object' && ('ink' in v || 'audio' in v || 'text' in v)) {
+    const safe = x => /^data:(image|audio)\/[\w.+-]+(;codecs=[\w.,-]+)?;base64,[A-Za-z0-9+/=]+$/.test(x || '');
+    return (v.text ? `<div>${esc(v.text).replace(/\n/g, '<br>')}</div>` : '') +
+      (v.audio && safe(v.audio) ? `<div class="sm mu" style="margin-top:6px">Голосовая запись${v.audioSecs ? ' (' + v.audioSecs + ' с)' : ''}</div><audio controls src="${v.audio}" style="max-width:100%"></audio>` : '') +
+      (v.ink && safe(v.ink) ? `<div class="sm mu" style="margin-top:6px">Запись от руки</div><img src="${v.ink}" alt="Ответ от руки" style="max-width:100%;border:1px solid var(--ln);border-radius:12px;background:#fff">` : '');
+  }
   if (v && typeof v === 'object') return esc(Object.entries(v).map(([k, x]) => k + ': ' + x).join('; '));
   return esc(v).replace(/\n/g, '<br>');
 }

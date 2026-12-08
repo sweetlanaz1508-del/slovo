@@ -1,6 +1,6 @@
 {
  "code": "SL-RU-45-DIAG",
- "version": "0.3",
+ "version": "0.4",
  "status": "author-draft-needs-expert-check",
  "disclaimer": "Не стандартизированный и не психометрически валидированный тест. Результат — описание выполненных заданий и наблюдаемых способов решения.",
  "text": {
@@ -111,7 +111,7 @@
  "items": [
   {
    "id": "RU45-A-01",
-   "version": "0.3",
+   "version": "0.4",
    "area": "A",
    "skill": "RU45-TXT-1",
    "skillName": "Найти явно заданную информацию",
@@ -156,7 +156,7 @@
   },
   {
    "id": "RU45-A-02",
-   "version": "0.3",
+   "version": "0.4",
    "area": "A",
    "skill": "RU45-TXT-2",
    "skillName": "Установить последовательность событий",
@@ -185,11 +185,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "sort"
   },
   {
    "id": "RU45-A-03",
-   "version": "0.3",
+   "version": "0.4",
    "area": "A",
    "skill": "RU45-TXT-3",
    "skillName": "Значение слова в контексте",
@@ -234,7 +235,7 @@
   },
   {
    "id": "RU45-A-04",
-   "version": "0.3",
+   "version": "0.4",
    "area": "A",
    "skill": "RU45-TXT-4",
    "skillName": "Вывод по тексту",
@@ -279,7 +280,7 @@
   },
   {
    "id": "RU45-A-05",
-   "version": "0.3",
+   "version": "0.4",
    "area": "A",
    "skill": "RU45-TXT-5",
    "skillName": "Главная мысль",
@@ -324,7 +325,7 @@
   },
   {
    "id": "RU45-B-01",
-   "version": "0.3",
+   "version": "0.4",
    "area": "B",
    "skill": "RU45-MOR-1",
    "skillName": "Однокоренные слова",
@@ -371,7 +372,7 @@
   },
   {
    "id": "RU45-B-02",
-   "version": "0.3",
+   "version": "0.4",
    "area": "B",
    "skill": "RU45-MOR-2",
    "skillName": "Распознать приставку",
@@ -416,7 +417,7 @@
   },
   {
    "id": "RU45-B-05",
-   "version": "0.3",
+   "version": "0.4",
    "area": "B",
    "skill": "RU45-MOR-5",
    "skillName": "Выделить окончание",
@@ -461,7 +462,7 @@
   },
   {
    "id": "RU45-B-06",
-   "version": "0.3",
+   "version": "0.4",
    "area": "B",
    "skill": "RU45-MOR-6",
    "skillName": "Выделить корень",
@@ -490,11 +491,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "root"
   },
   {
    "id": "RU45-C-01",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-1",
    "skillName": "Безударная гласная в корне",
@@ -523,11 +525,20 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "gaps",
+   "tray": [
+    "а",
+    "о",
+    "е",
+    "и",
+    "я",
+    "ы"
+   ]
   },
   {
    "id": "RU45-C-02",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-2",
    "skillName": "Парная согласная",
@@ -556,11 +567,22 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "gaps",
+   "tray": [
+    "б",
+    "п",
+    "з",
+    "с",
+    "д",
+    "т",
+    "г",
+    "к"
+   ]
   },
   {
    "id": "RU45-C-03",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-3",
    "skillName": "Непроизносимая согласная",
@@ -609,7 +631,7 @@
   },
   {
    "id": "RU45-C-04",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-4",
    "skillName": "Разделительные Ъ и Ь",
@@ -638,11 +660,16 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "gaps",
+   "tray": [
+    "ъ",
+    "ь"
+   ]
   },
   {
    "id": "RU45-C-05",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-5",
    "skillName": "Приставка и предлог",
@@ -687,7 +714,7 @@
   },
   {
    "id": "RU45-C-06",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-6",
    "skillName": "Сочетания жи–ши, ча–ща, чу–щу",
@@ -716,11 +743,20 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "gaps",
+   "tray": [
+    "и",
+    "ы",
+    "у",
+    "ю",
+    "а",
+    "я"
+   ]
   },
   {
    "id": "RU45-D-01",
-   "version": "0.3",
+   "version": "0.4",
    "area": "D",
    "skill": "RU45-GRM-1",
    "skillName": "Определение части речи",
@@ -749,11 +785,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "classify"
   },
   {
    "id": "RU45-D-02",
-   "version": "0.3",
+   "version": "0.4",
    "area": "D",
    "skill": "RU45-GRM-2",
    "skillName": "Род существительных",
@@ -798,7 +835,7 @@
   },
   {
    "id": "RU45-D-03",
-   "version": "0.3",
+   "version": "0.4",
    "area": "D",
    "skill": "RU45-GRM-3",
    "skillName": "Падеж",
@@ -843,7 +880,7 @@
   },
   {
    "id": "RU45-D-04",
-   "version": "0.3",
+   "version": "0.4",
    "area": "D",
    "skill": "RU45-GRM-4",
    "skillName": "Время глагола",
@@ -888,7 +925,7 @@
   },
   {
    "id": "RU45-D-05",
-   "version": "0.3",
+   "version": "0.4",
    "area": "D",
    "skill": "RU45-GRM-5",
    "skillName": "Окончания прилагательных",
@@ -917,11 +954,22 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "gaps",
+   "tray": [
+    "ый",
+    "ий",
+    "ая",
+    "яя",
+    "ое",
+    "ее",
+    "ые",
+    "ие"
+   ]
   },
   {
    "id": "RU45-E-01",
-   "version": "0.3",
+   "version": "0.4",
    "area": "E",
    "skill": "RU45-SYN-1",
    "skillName": "Границы предложений",
@@ -966,7 +1014,7 @@
   },
   {
    "id": "RU45-E-02",
-   "version": "0.3",
+   "version": "0.4",
    "area": "E",
    "skill": "RU45-SYN-2",
    "skillName": "Предложения по цели высказывания",
@@ -994,11 +1042,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "classify"
   },
   {
    "id": "RU45-E-03",
-   "version": "0.3",
+   "version": "0.4",
    "area": "E",
    "skill": "RU45-SYN-3",
    "skillName": "Главные члены предложения",
@@ -1025,11 +1074,14 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "roles",
+   "sentence": "Над лесом поднялось яркое солнце.",
+   "hint": "Выбери «подлежащее» или «сказуемое» и нажми на нужное слово."
   },
   {
    "id": "RU45-E-04",
-   "version": "0.3",
+   "version": "0.4",
    "area": "E",
    "skill": "RU45-SYN-4",
    "skillName": "Однородные члены и запятые",
@@ -1054,11 +1106,14 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "commas",
+   "sentence": "В корзине лежали яблоки груши и сливы.",
+   "hint": "Нажимай между словами, чтобы поставить или убрать запятую."
   },
   {
    "id": "RU45-E-05",
-   "version": "0.3",
+   "version": "0.4",
    "area": "E",
    "skill": "RU45-SYN-5",
    "skillName": "Связность и последовательность",
@@ -1087,11 +1142,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "sort"
   },
   {
    "id": "RU45-F-05",
-   "version": "0.3",
+   "version": "0.4",
    "area": "F",
    "skill": "RU45-WRT-5",
    "skillName": "Обнаружение ошибки в написании",
@@ -1136,7 +1192,7 @@
   },
   {
    "id": "RU45-F-06",
-   "version": "0.3",
+   "version": "0.4",
    "area": "F",
    "skill": "RU45-WRT-6",
    "skillName": "Редактирование: повторы слов",
@@ -1181,7 +1237,7 @@
   },
   {
    "id": "RU45-F-07",
-   "version": "0.3",
+   "version": "0.4",
    "area": "F",
    "skill": "RU45-WRT-7",
    "skillName": "Исправление слов с ошибками",
@@ -1210,11 +1266,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "base"
+   "tier": "base",
+   "ui": "fixword"
   },
   {
    "id": "RU45-F-08",
-   "version": "0.3",
+   "version": "0.4",
    "area": "F",
    "skill": "RU45-WRT-8",
    "skillName": "Поиск предложений с ошибкой",
@@ -1262,7 +1319,7 @@
   },
   {
    "id": "RU45-C-08",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-8",
    "skillName": "Окончания глаголов (спряжение)",
@@ -1292,11 +1349,24 @@
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
    "module": "admission",
-   "tier": "base"
+   "tier": "base",
+   "ui": "gaps",
+   "tray": [
+    "ет",
+    "ит",
+    "ят",
+    "ат",
+    "ешь",
+    "ишь",
+    "ем",
+    "им",
+    "ут",
+    "ют"
+   ]
   },
   {
    "id": "RU45-C-09",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-9",
    "skillName": "НЕ с глаголами",
@@ -1342,7 +1412,7 @@
   },
   {
    "id": "RU45-C-10",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-10",
    "skillName": "-ТСЯ и -ТЬСЯ в глаголах",
@@ -1372,11 +1442,16 @@
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
    "module": "admission",
-   "tier": "base"
+   "tier": "base",
+   "ui": "gaps",
+   "tray": [
+    "тся",
+    "ться"
+   ]
   },
   {
    "id": "RU45-C-11",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-11",
    "skillName": "Мягкий знак после шипящих на конце существительных",
@@ -1425,7 +1500,7 @@
   },
   {
    "id": "RU45-C-12",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-12",
    "skillName": "Сочетания ЧК, ЧН, ЧТ, ЩН",
@@ -1471,7 +1546,7 @@
   },
   {
    "id": "RU45-C-13",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-13",
    "skillName": "Заглавные буквы в именах собственных",
@@ -1520,7 +1595,7 @@
   },
   {
    "id": "RU45-C-14",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-14",
    "skillName": "Непроверяемые (словарные) слова",
@@ -1550,11 +1625,19 @@
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
    "module": "admission",
-   "tier": "base"
+   "tier": "base",
+   "ui": "gaps",
+   "tray": [
+    "а",
+    "о",
+    "е",
+    "и",
+    "я"
+   ]
   },
   {
    "id": "RU45-C-15",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-15",
    "skillName": "Окончания существительных",
@@ -1584,11 +1667,20 @@
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
    "module": "admission",
-   "tier": "base"
+   "tier": "base",
+   "ui": "gaps",
+   "tray": [
+    "а",
+    "е",
+    "и",
+    "ы",
+    "у",
+    "ю"
+   ]
   },
   {
    "id": "RU45-A-06",
-   "version": "0.3",
+   "version": "0.4",
    "area": "A",
    "skill": "RU45-TXT-6",
    "skillName": "Заглавие и объяснение выбора",
@@ -1630,11 +1722,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "extended"
+   "tier": "extended",
+   "ui": "write"
   },
   {
    "id": "RU45-B-03",
-   "version": "0.3",
+   "version": "0.4",
    "area": "B",
    "skill": "RU45-MOR-3",
    "skillName": "Разбор слова по составу",
@@ -1693,11 +1786,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "extended"
+   "tier": "extended",
+   "ui": "write"
   },
   {
    "id": "RU45-B-04",
-   "version": "0.3",
+   "version": "0.4",
    "area": "B",
    "skill": "RU45-MOR-4",
    "skillName": "Подбор однокоренных слов",
@@ -1739,11 +1833,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": "допустимые ответы — примерный список; сложные случаи решает эксперт",
-   "tier": "extended"
+   "tier": "extended",
+   "ui": "write"
   },
   {
    "id": "RU45-C-07",
-   "version": "0.3",
+   "version": "0.4",
    "area": "C",
    "skill": "RU45-ORF-7",
    "skillName": "Объяснение выбора буквы",
@@ -1790,11 +1885,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "extended"
+   "tier": "extended",
+   "ui": "write"
   },
   {
    "id": "RU45-F-01",
-   "version": "0.3",
+   "version": "0.4",
    "area": "F",
    "skill": "RU45-WRT-1",
    "skillName": "Обнаружение и исправление ошибок",
@@ -1844,11 +1940,13 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "extended"
+   "tier": "extended",
+   "ui": "fixtext",
+   "hint": "Исправь ошибки прямо в тексте."
   },
   {
    "id": "RU45-F-02",
-   "version": "0.3",
+   "version": "0.4",
    "area": "F",
    "skill": "RU45-WRT-2",
    "skillName": "Редактирование: повторы",
@@ -1895,11 +1993,13 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "extended"
+   "tier": "extended",
+   "ui": "fixtext",
+   "hint": "Перепиши текст прямо здесь, меняя слова."
   },
   {
    "id": "RU45-F-03",
-   "version": "0.3",
+   "version": "0.4",
    "area": "F",
    "skill": "RU45-WRT-3",
    "skillName": "Самостоятельный короткий текст",
@@ -1956,11 +2056,12 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "extended"
+   "tier": "extended",
+   "ui": "write"
   },
   {
    "id": "RU45-F-04",
-   "version": "0.3",
+   "version": "0.4",
    "area": "F",
    "skill": "RU45-WRT-4",
    "skillName": "Самопроверка и объяснение исправления",
@@ -2001,7 +2102,8 @@
    "rights": "авторский текст SLOVO",
    "reviewStatus": "author-draft-needs-expert-check",
    "note": null,
-   "tier": "extended"
+   "tier": "extended",
+   "ui": "write"
   }
  ],
  "modules": {

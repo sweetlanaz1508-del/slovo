@@ -17,7 +17,7 @@ items = []
 def add(area, n, skill, action, fmt, instr, stem=None, options=None, key=None, auto=True, rubric=None,
         errors=None, minutes=1, note=None, learned="тема 1–4 класса; если не изучали — отметить «?»"):
     items.append(dict(
-        id=f"RU45-{area}-{n:02d}", version="0.3", area=area, skill=f"RU45-{dict((a,c) for a,_,c in AREAS)[area]}-{skill[0]}",
+        id=f"RU45-{area}-{n:02d}", version="0.4", area=area, skill=f"RU45-{dict((a,c) for a,_,c in AREAS)[area]}-{skill[0]}",
         skillName=skill[1], action=ACTIONS[action], format=fmt, prerequisites=learned,
         instruction=instr, stem=stem, options=options, key=key, autoCheck=auto, rubric=rubric,
         typicalErrors=errors or [], partialCredit=("по числу верных подпунктов" if fmt in ("fill","multi","order") else None),
@@ -185,6 +185,33 @@ adm("C",15,("15","Окончания существительных"),"apply","f
 
 for i in items: i['tier']='base' if i['autoCheck'] else 'extended'
 items.sort(key=lambda i:(i['tier']!='base', i.get('module')=='admission', i['area'], i['id']))
+# --- как задание показывается ребёнку (интерактивные формы; ключи и баллы не меняются)
+V=['а','о','е','и','я','ы']
+UI={
+ 'RU45-A-02':dict(ui='sort'),'RU45-E-05':dict(ui='sort'),
+ 'RU45-C-01':dict(ui='gaps',tray=['а','о','е','и','я','ы']),
+ 'RU45-C-02':dict(ui='gaps',tray=['б','п','з','с','д','т','г','к']),
+ 'RU45-C-04':dict(ui='gaps',tray=['ъ','ь']),
+ 'RU45-C-06':dict(ui='gaps',tray=['и','ы','у','ю','а','я']),
+ 'RU45-C-14':dict(ui='gaps',tray=['а','о','е','и','я']),
+ 'RU45-C-15':dict(ui='gaps',tray=['а','е','и','ы','у','ю']),
+ 'RU45-D-05':dict(ui='gaps',tray=['ый','ий','ая','яя','ое','ее','ые','ие']),
+ 'RU45-C-08':dict(ui='gaps',tray=['ет','ит','ят','ат','ешь','ишь','ем','им','ут','ют']),
+ 'RU45-C-10':dict(ui='gaps',tray=['тся','ться']),
+ 'RU45-D-01':dict(ui='classify'),'RU45-E-02':dict(ui='classify'),
+ 'RU45-B-06':dict(ui='root'),
+ 'RU45-F-07':dict(ui='fixword'),
+ 'RU45-E-04':dict(ui='commas',sentence='В корзине лежали яблоки груши и сливы.',hint='Нажимай между словами, чтобы поставить или убрать запятую.'),
+ 'RU45-E-03':dict(ui='roles',sentence='Над лесом поднялось яркое солнце.',hint='Выбери «подлежащее» или «сказуемое» и нажми на нужное слово.'),
+ 'RU45-F-01':dict(ui='fixtext',hint='Исправь ошибки прямо в тексте.'),
+ 'RU45-F-02':dict(ui='fixtext',hint='Перепиши текст прямо здесь, меняя слова.'),
+}
+for i in items:
+    if i['id'] in UI: i.update(UI[i['id']])
+    elif not i['autoCheck']: i['ui']='write'
+    if i.get('ui')=='fixtext' and not i.get('stem'): raise SystemExit('fixtext needs stem '+i['id'])
+for k in UI:
+    assert any(i['id']==k for i in items), k
 SPEC = []
 for a,name,code in AREAS:
     its=[i for i in items if i["area"]==a and i['tier']=='base' and i.get('module')!='admission']
@@ -194,7 +221,7 @@ for a,name,code in AREAS:
         actions=sorted({i["action"] for i in its})))
 
 doc = dict(
-  code="SL-RU-45-DIAG", version="0.3", status="author-draft-needs-expert-check",
+  code="SL-RU-45-DIAG", version="0.4", status="author-draft-needs-expert-check",
   disclaimer="Не стандартизированный и не психометрически валидированный тест. Результат — описание выполненных заданий и наблюдаемых способов решения.",
   text=dict(id="RU45-TEXT-01", title=None, body=TEXT, source="slovo-original"),
   helpCodes={"С":"самостоятельно","У":"после нейтрального уточнения инструкции","П":"после содержательной подсказки","Н":"не получилось","?":"не проверено / тема не изучалась"},

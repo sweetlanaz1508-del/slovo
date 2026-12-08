@@ -15,6 +15,7 @@ export function answerText(item, ans) {
   if (item.format === 'choice') return (item.options.find(o => o.id === v) || {}).text || String(v);
   if (item.format === 'multi') return (v || []).map(id => (item.options.find(o => o.id === id) || {}).text || id).join('; ');
   if (Array.isArray(v)) return v.join(', ');
+  if (v && typeof v === 'object' && ('ink' in v || 'audio' in v || 'text' in v)) return [v.text, v.audio ? '[голосовая запись]' : '', v.ink ? '[запись от руки]' : ''].filter(Boolean).join(' ');
   if (v && typeof v === 'object') return Object.entries(v).map(([k, x]) => `${k}: ${x}`).join('; ');
   return String(v ?? '');
 }

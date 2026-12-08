@@ -120,3 +120,22 @@ test('режим «готовность к школе»: модуль задан
   await j('/api/c/' + o2.token + '/submit', 'POST', {});
   assert.equal((await j('/api/r/' + o2.report_token)).body.readiness, null);
 });
+
+test('письменный ответ с рисунком и голосом принимается, чужие данные — нет', async () => {
+  await j('/api/admin/login', 'POST', { code: 'test-code' });
+  const { body: { id } } = await j('/api/admin/orders', 'POST', { label: 'Медиа' });
+  const o = (await j('/api/admin/orders')).body.orders.find(x => x.id === id);
+  await j('/api/c/' + o.token + '/consent', 'POST', { agree: true });
+  const png = 'data:image/png;base64,iVBORw0KGgo=', aud = 'data:audio/webm;codecs=opus;base64,GkXfo59ChoEB';
+  const a = u => j('/api/c/' + o.token + '/answer', 'POST', u);
+  assert.equal((await a({ itemId: 'RU45-F-03', v: { text: 'ок', ink: png, audio: aud, audioSecs: 12 } })).status, 200);
+  assert.equal((await a({ itemId: 'RU45-F-03', v: { text: '', ink: 'javascript:alert(1)' } })).status, 400);
+  assert.equal((await a({ itemId: 'RU45-F-03', v: { audio: 'data:text/html;base64,AAAA' } })).status, 400);
+  assert.equal((await a({ itemId: 'RU45-C-01', v: { ink: png } })).status, 400);
+  const c = await j('/api/c/' + o.token);
+  assert.equal(c.body.answers['RU45-F-03'].v.ink, png);
+  const it = Object.fromEntries(c.body.items.map(i => [i.id, i]));
+  assert.equal(it['RU45-C-01'].ui, 'gaps'); assert.ok(it['RU45-C-01'].tray.length >= 5);
+  assert.equal(it['RU45-F-07'].choices, undefined, 'правильные слова не должны быть в подсказках');
+  assert.deepEqual(it['RU45-D-01'].choices.slice().sort(), ['глагол', 'местоимение', 'прилагательное', 'существительное']);
+});

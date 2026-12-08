@@ -57,7 +57,7 @@ const send = (res, code, body, type = 'application/json; charset=utf-8', extra =
   res.end(type.startsWith('application/json') ? JSON.stringify(body) : body);
 };
 const readBody = req => new Promise((ok, no) => {
-  let s = ''; req.on('data', c => { s += c; if (s.length > 200000) { no(new Error('too big')); req.destroy(); } });
+  let s = ''; req.on('data', c => { s += c; if (s.length > 6500000) { no(new Error('too big')); req.destroy(); } });
   req.on('end', () => { try { ok(s ? JSON.parse(s) : {}); } catch { no(new Error('bad json')); } });
 });
 const isAdmin = req => (req.headers.cookie || '').split(/;\s*/).includes('da=' + sessionToken());
@@ -68,10 +68,14 @@ function childItem(i) {
   const kind = inputKind(i);
   const v = { id: i.id, tier: i.tier, module: i.module || null, area: i.area, format: i.format, kind, instruction: kind === 'order' ? i.instruction.replace(/\s*Запиши номера\./, '') : i.instruction, stem: i.stem, minutes: i.minutes };
   if (i.options) v.options = i.options;
+  v.ui = i.ui || null;
+  if (i.tray) v.tray = i.tray;
+  if (i.sentence) v.sentence = i.sentence;
+  if (i.hint) v.hint = i.hint;
   if (kind === 'fill') {
     v.parts = partsOf(i);
     const keys = i.key;
-    if (keys.every(k => k.length > 3)) v.choices = [...new Set(keys)];
+    if (i.ui === 'classify') v.choices = [...new Set(keys)];      // категории для перетаскивания
     else v.maxlen = Math.max(...keys.map(k => k.length));
   }
   if (kind === 'fields') v.parts = partsOf(i);
@@ -124,7 +128,17 @@ async function api(req, res, url) {
     if (['submitted', 'reviewed', 'report_ready'].includes(o.status)) return send(res, 409, { error: 'Работа уже отправлена' });
     const b = await readBody(req);
     if (!itemById[b.itemId]) return send(res, 400, { error: 'Нет такого задания' });
-    const ans = b.skip ? { skip: true } : { v: b.v };
+    const item = itemById[b.itemId];
+    let v = b.v;
+    if (v && typeof v === 'object' && !Array.isArray(v) && ('ink' in v || 'audio' in v || 'text' in v) && !item.autoCheck) {
+      // письменные задания: текст, рисунок с доски (png) и голосовая запись (webm/ogg/mp4) — только по проверенным типам и размерам
+      const okImg = x => typeof x === 'string' && /^data:image\/(png|jpeg);base64,[A-Za-z0-9+/=]+$/.test(x) && x.length < 1500000;
+      const okAud = x => typeof x === 'string' && /^data:audio\/(webm|ogg|mp4|mpeg|x-m4a|aac)(;codecs=[\w.,-]+)?;base64,[A-Za-z0-9+/=]+$/.test(x) && x.length < 4500000;
+      v = { text: String(v.text || '').slice(0, 4000) };
+      if (b.v.ink) { if (!okImg(b.v.ink)) return send(res, 400, { error: 'Рисунок не принят' }); v.ink = b.v.ink; }
+      if (b.v.audio) { if (!okAud(b.v.audio)) return send(res, 400, { error: 'Запись не принята' }); v.audio = b.v.audio; v.audioSecs = Math.min(Number(b.v.audioSecs) || 0, 300); }
+    } else if (v && typeof v === 'object' && !Array.isArray(v) && ('ink' in v || 'audio' in v)) return send(res, 400, { error: 'Для этого задания нужен обычный ответ' });
+    const ans = b.skip ? { skip: true } : { v };
     const prev = db.prepare('SELECT time_sec FROM answers WHERE order_id=? AND item_id=?').get(o.id, b.itemId);
     db.prepare(`INSERT INTO answers(order_id,item_id,answer_json,time_sec,updated_at) VALUES(?,?,?,?,?)
       ON CONFLICT(order_id,item_id) DO UPDATE SET answer_json=excluded.answer_json,time_sec=answers.time_sec+excluded.time_sec,updated_at=excluded.updated_at`)

@@ -28,7 +28,7 @@ function consent() {
   app.innerHTML = `<h1>Для взрослого</h1>
   <div class="card"><p><b>Что это.</b> Короткая диагностика русского языка для ребёнка, который заканчивает 4 класс. Это не контрольная и не экзамен: мы смотрим, какие умения ребёнок показывает сейчас и что стоит закрепить перед 5 классом.</p>
   <p><b>Чего это не делает.</b> Это не стандартизированный тест. Он не сравнивает ребёнка с нормой, не предсказывает отметки и ничего не говорит о способностях, внимании или характере.</p>
-  <p><b>Какие данные мы собираем.</b> Только ответы на задания и время, которое ушло на каждое. Имя, фамилию, школу и контакты ребёнка вводить не нужно, не пишите их и в ответах. Ответы видит только педагог, который проверяет работу.</p></div>
+  <p><b>Какие данные мы собираем.</b> Только ответы на задания и время, которое ушло на каждое. Если ребёнок решит ответить голосом или написать от руки на экране, сохранится запись голоса или рисунок. Это необязательно; их видит только педагог. Имя, фамилию, школу и контакты ребёнка вводить не нужно, не пишите их и в ответах. Ответы видит только педагог, который проверяет работу.</p></div>
   <div class="card"><h3>Как помогать</h3>
   <p>Можно: прочитать инструкцию вслух, предложить сделать перерыв, поддержать словами «попробуй, как думаешь».</p>
   <p>Нельзя: подсказывать ответ, правило или проверочное слово, говорить «подумай ещё, там ошибка». Если подсказка всё же была, отметьте это в поле ниже. Это честно и не страшно.</p>
@@ -54,12 +54,12 @@ function intro() {
 }
 function show() {
   const it = S.items[idx], total = S.items.length, area = S.areas.find(a => a.area === it.area);
-  cur = { v: S.answers[it.id]?.v ?? null };
+  cur = { v: S.answers[it.id]?.v ?? null, collect: null };
   t0 = Date.now();
   let h = `<div class="prog"><b style="width:${Math.round((it.tier === 'extended' ? (idx - baseN()) / (total - baseN()) : idx / baseN()) * 100)}%"></b></div>
   <div class="meta"><span>${it.tier === 'extended' ? 'Письменная часть, по желанию' : 'Часть ' + partOf(it) + ' из ' + nParts() + ' · ' + (it.module === 'admission' ? 'для поступления' : esc(area.name))}</span><span>${it.tier === 'extended' ? idx + 1 - baseN() + ' из ' + (total - baseN()) : idx + 1 + ' из ' + baseN()}</span></div>`;
   if (it.area === 'A') h += `<div class="text">${esc(S.text)}</div>`;
-  h += `<p class="mu">${esc(it.instruction)}</p>`;
+  h += `<p class="mu">${esc(it.ui === 'commas' ? 'Поставь запятые в предложении.' : it.instruction)}</p>`;
   h += body(it);
   h += `<div id="e"></div><div class="row" style="margin-top:20px">
    ${idx > 0 ? '<button class="btn" id="bk">Назад</button>' : ''}<span class="sp"></span>
@@ -70,6 +70,7 @@ function show() {
 }
 function body(it) {
   const prev = cur.v;
+  if (it.ui && W[it.ui]) return W[it.ui].html(it, prev);
   switch (it.kind) {
     case 'choice': return (it.stem ? `<div class="stem">${esc(it.stem)}</div>` : '') + `<div class="opts" role="radiogroup">${it.options.map(o => `<label class="opt ${prev === o.id ? 'sel' : ''}"><input type="radio" name="o" value="${o.id}" ${prev === o.id ? 'checked' : ''}><b>${o.id}</b><span>${esc(o.text)}</span></label>`).join('')}</div>`;
     case 'multi': return `<p class="hint">Можно выбрать несколько ответов.</p><div class="opts">${it.options.map(o => `<label class="opt ${(prev || []).includes(o.id) ? 'sel' : ''}"><input type="checkbox" name="o" value="${o.id}" ${(prev || []).includes(o.id) ? 'checked' : ''}><b>${o.id}</b><span>${esc(o.text)}</span></label>`).join('')}</div>`;
@@ -85,6 +86,8 @@ function body(it) {
 }
 function bind(it) {
   const q = s => app.querySelector(s), qa = s => [...app.querySelectorAll(s)];
+  if (it.ui && W[it.ui]) W[it.ui].bind(it, cur, app);
+  else {
   if (it.kind === 'choice') qa('input[name=o]').forEach(i => i.onchange = () => { cur.v = i.value; qa('.opt').forEach(o => o.classList.toggle('sel', o.contains(i) && i.checked)); });
   if (it.kind === 'multi') qa('input[name=o]').forEach(i => i.onchange = () => { cur.v = qa('input[name=o]:checked').map(x => x.value); i.closest('.opt').classList.toggle('sel', i.checked); });
   if (it.kind === 'fill') qa('[data-i]').forEach(i => i.oninput = () => { cur.v = qa('[data-i]').map(x => x.value.trim()); });
@@ -94,6 +97,7 @@ function bind(it) {
     cur.v = Array.isArray(cur.v) ? cur.v : [];
     const tap = el => { const n = el.dataset.n, p = cur.v.indexOf(n); if (p >= 0) cur.v.splice(p, 1); else cur.v.push(n); qa('.ord .opt').forEach(o => { const k = cur.v.indexOf(o.dataset.n); o.classList.toggle('sel', k >= 0); o.querySelector('b').textContent = k >= 0 ? k + 1 : ''; }); };
     qa('.ord .opt').forEach(o => { o.onclick = e => { e.preventDefault(); tap(o); }; o.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(o); } }; });
+  }
   }
   q('#nx').onclick = () => save(it, false);
   q('#sk').onclick = () => save(it, true);
@@ -107,6 +111,7 @@ function empty(v, it) {
   return !String(v).trim();
 }
 async function persist(it, skip, silent) {
+  if (!skip && cur.collect) cur.collect();
   const timeSec = Math.round((Date.now() - t0) / 1000); t0 = Date.now();
   if (!skip && empty(cur.v, it)) { if (silent) return; }
   if (!skip && empty(cur.v, it)) return;
@@ -114,6 +119,7 @@ async function persist(it, skip, silent) {
   if (r.ok) S.answers[it.id] = skip ? { skip: true } : { v: cur.v };
 }
 async function save(it, skip) {
+  if (!skip && cur.collect) cur.collect();
   if (!skip && empty(cur.v, it)) { document.getElementById('e').innerHTML = '<div class="err">Сначала ответь на задание. Если тему ещё не проходили, нажми «Мы это ещё не проходили».</div>'; return; }
   await persist(it, skip, false);
   if (idx < S.items.length - 1) {
@@ -125,6 +131,15 @@ async function save(it, skip) {
     show();
   } else finish();
 }
+function extOffer() {
+  const n = S.items.filter(i => i.tier === 'extended').length;
+  app.innerHTML = `<h1>Основная часть готова</h1><div class="card"><p>Ты сделал все основные задания. Молодец!</p>
+  <p><b>Письменная часть по желанию.</b> Ещё ${n} заданий: объяснить, написать, исправить текст. Ответ можно напечатать, сказать голосом или написать от руки на экране. Это необязательно.</p>
+  <p class="mu sm">Эти задания проверяет педагог лично, это отдельная услуга. Если письменную часть пропустить, отчёт всё равно будет готов.</p></div>
+  <div class="row"><button class="btn pri" id="ey">Сделать письменную часть</button><button class="btn" id="en">Отправить без неё</button></div>`;
+  document.getElementById('ey').onclick = show;
+  document.getElementById('en').onclick = () => { idx = S.items.length; finish(); };
+};
 function breakScreen(done, next) {
   app.innerHTML = `<h1>Часть ${done} готова</h1><div class="card"><p>Ты закончил часть ${done}. Молодец! Всё сохранено.</p><p>Следующую часть лучше сделать позже: сегодня вечером или в другой день. Откроешь ту же ссылку, и мы продолжим.</p>
   <p class="mu sm">Если силы ещё есть и взрослый согласен, можно продолжить сразу, но сначала сделайте перерыв хотя бы на 15 минут.</p></div>
