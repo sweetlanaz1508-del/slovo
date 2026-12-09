@@ -187,7 +187,8 @@ export function createBaseView(ctx) {
       <div><h4>Уметь</h4>${t.canList ? list(t.canList) : `<p>${esc(t.can || 'в документе не указано')}</p>`}</div></div>${topicMaterials(d.materials, t.n, esc)}</article>`).join('');
     const src = (d.sources || []).map((x) => `<li>${esc(x.replace(/\*\*/g, ''))}</li>`).join('');
     view.innerHTML = `<div class="bs"><div class="page-head"><div><button class="btn sm" id="bs-back">← ${g} класс</button><h1 class="page-title" style="margin-top:8px">Тематическое планирование · ${g} класс</h1>
-      <p class="page-sub">Тем: ${d.topics.length}. Без часов и дат: темп и порядок определяет преподаватель.</p></div><div><button class="btn primary" id="bs-open">Открыть темы ученикам ${g} класса</button><p class="small" style="max-width:260px;margin:6px 0 0">Темы появятся в разделе «Мои темы» у учеников этого класса.</p></div></div>
+      <p class="page-sub">Тем: ${d.topics.length}. Без часов и дат: темп и порядок определяет преподаватель.</p></div><div><button class="btn primary" id="bs-open">Открыть темы ученикам ${g} класса</button><p class="small" style="max-width:260px;margin:6px 0 0">Темы появятся в разделе «Мои темы» у учеников этого класса.</p>
+        <label class="small" style="display:block;max-width:260px;margin-top:8px"><input type="checkbox" id="bs-drafts"> Показывать ученикам материалы, которые я ещё не проверила</label></div></div>
       <p class="small bs-note">Основа: ${esc(d.normative.title)}${d.normative.url ? ` · <a href="${esc(d.normative.url)}" target="_blank" rel="noopener">документ</a>` : ''}. Тексты тем перенесены из ваших документов без изменений.</p>
       ${d.boundary ? `<div class="card bs-boundary"><b>Граница класса.</b> ${esc(d.boundary)}</div>` : ''}
       <div class="bs-topics">${topics}</div>${olympBlock(d.materials && d.materials.olympiad, esc)}${manualBlock(d.materials, esc)}
@@ -198,6 +199,9 @@ export function createBaseView(ctx) {
     view.querySelector('#bs-open').onclick = async () => {
       try { const r = await api(`/api/base/plan/${g}/open-topics`, { method: 'POST', body: {} }); toast(r.added ? `Открыто тем: ${r.added}. Всего у учеников ${g} класса: ${r.total}` : `Темы уже открыты (${r.total})`); } catch (e) { toast(e.message || 'Не удалось открыть темы'); }
     };
+    const dr = view.querySelector('#bs-drafts');
+    api('/api/base/practice-visibility').then((r) => { dr.checked = Boolean(r.showDrafts); }).catch(() => {});
+    dr.onchange = async () => { try { await api('/api/base/practice-visibility', { method: 'PUT', body: { showDrafts: dr.checked } }); toast(dr.checked ? 'Ученики видят и непроверенные материалы' : 'Ученики видят только проверенные материалы'); } catch (e) { toast(e.message || 'Не получилось'); dr.checked = !dr.checked; } };
     bindMemos(view);
     bindVariants(view, g, api, esc, toast);
     view.querySelectorAll('.bs-lvf').forEach((box) => {

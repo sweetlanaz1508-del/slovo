@@ -1,6 +1,7 @@
 import { getDb } from './db.js';
 import { badRequest, notFound, now } from './util.js';
 import { requireStudent } from './studentRoutes.js';
+import { practiceFor, checkAnswer, verdict } from './practice.js';
 
 // Кабинет ученика: «Мои темы», страница темы, прогресс, оформление.
 // Всё считается только по данным самого ученика. Проценты и сравнения с другими не показываются.
@@ -235,6 +236,9 @@ export function studentNotices(studentId) {
 export function registerStudentCabinetRoutes(api) {
   api.get('/api/student/topics', (req) => studentTopics(requireStudent(req)));
   api.get('/api/student/topics/:key', (req, { params }) => studentTopic(requireStudent(req), params.key));
+  api.get('/api/student/topics/:key/practice', (req, { params }) => practiceFor(requireStudent(req), params.key));
+  api.post('/api/student/topics/:key/practice/check', (req, { params, body }) => checkAnswer(requireStudent(req), params.key, body ?? {}));
+  api.post('/api/student/topics/:key/practice/verdict', (req, { params, body }) => verdict(requireStudent(req), params.key, body ?? {}));
   api.get('/api/student/progress', (req) => studentProgress(requireStudent(req)));
   api.get('/api/student/prefs', (req) => getPrefs(requireStudent(req)));
   api.put('/api/student/prefs', (req, { body }) => setPrefs(requireStudent(req), body ?? {}));

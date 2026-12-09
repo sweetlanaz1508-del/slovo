@@ -10,7 +10,7 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
   const STOP_ICON = { todo: '○', learning: '▶', review: '↻', done: '✓' };
   async function paintTopics(body) {
     if (state.topicKey) return paintTopic(body, state.topicKey);
-    body.innerHTML = '<div class="sheet"><p class="small">Загружаем дорогу…</p></div>';
+    body.innerHTML = '<div class="sheet"><p class="small">Загружаем темы…</p></div>';
     let d;
     try { d = await api('/api/student/topics'); } catch (e) { body.innerHTML = `<div class="sheet"><p class="small">${esc(e.message)}</p></div>`; return; }
     const filter = state.topicFilter || 'all';
@@ -27,13 +27,56 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
     body.querySelectorAll('[data-topic]').forEach((b) => { b.onclick = () => { state.topicKey = b.dataset.topic; paintTopics(body); window.scrollTo(0, 0); }; });
   }
 
+  /* ---------- Правила и тренировка из учебной базы ---------- */
+  async function paintPractice(box, key) {
+    let d;
+    try { d = await api(`/api/student/topics/${encodeURIComponent(key)}/practice`); } catch (e) { box.innerHTML = `<h3 style="margin-top:0">Правила и тренировка</h3><p class="small" style="margin:0">${esc(e.message)}</p>`; return; }
+    if (!d.rules.length && !d.exercises.length) { box.innerHTML = '<h3 style="margin-top:0">Правила и тренировка</h3><p class="small" style="margin:0">По этой теме тренировки пока нет. Задания даст преподаватель.</p>'; return; }
+    const draft = (x) => x.draft ? ' <span class="pill muted">черновик</span>' : '';
+    const rules = d.rules.map((r) => `<details class="row" style="display:block"><summary class="row-title" style="cursor:pointer">${esc(r.title)}${draft(r)}</summary><div class="step-text" style="white-space:pre-wrap;margin-top:8px">${esc(r.text)}</div>${r.example ? `<p class="small" style="margin:8px 0 0"><b>Пример:</b> ${esc(r.example)}</p>` : ''}${r.trick ? `<p class="small" style="margin:6px 0 0"><b>Как запомнить:</b> ${esc(r.trick)}</p>` : ''}</details>`).join('');
+    const exs = d.exercises.map((e) => `<details class="row" style="display:block"><summary class="row-title" style="cursor:pointer">${esc(e.instr)}${draft(e)}</summary>
+      <div class="list" style="margin-top:8px">${e.items.map((it) => `<div class="pr-item" data-ex="${e.ex}" data-i="${it.i}" data-mode="${it.mode}" style="padding:8px 0;border-top:1px solid var(--line,#ddd)">
+        <div style="margin-bottom:6px">${it.i + 1}. ${esc(it.text)}</div>
+        <div class="pr-ask" style="display:flex;gap:8px;flex-wrap:wrap"><input class="pr-in" type="text" maxlength="500" placeholder="${it.mode === 'stress' ? 'Напиши слово, ударную букву сделай заглавной' : 'Твой ответ'}" style="flex:1;min-width:160px"><button type="button" class="btn sm pr-go">Проверить</button></div>
+        <div class="pr-res small" style="margin-top:6px" aria-live="polite"></div></div>`).join('')}</div></details>`).join('');
+    box.innerHTML = `<h3 style="margin-top:0">Правила и тренировка</h3>
+      ${rules ? `<div class="small" style="margin:0 0 6px">Правила</div><div class="list">${rules}</div>` : ''}
+      ${exs ? `<div class="small" style="margin:14px 0 6px">Упражнения</div><div class="list">${exs}</div>` : ''}
+      ${d.hiddenDrafts ? '<p class="small" style="margin:10px 0 0">Часть материалов появится после проверки преподавателем.</p>' : ''}`;
+    box.querySelectorAll('.pr-item').forEach((row) => {
+      const res = row.querySelector('.pr-res'); const input = row.querySelector('.pr-in'); const go = row.querySelector('.pr-go');
+      const t0 = Date.now();
+      const base = `/api/student/topics/${encodeURIComponent(key)}/practice`;
+      const payload = (extra = {}) => ({ ex: Number(row.dataset.ex), i: Number(row.dataset.i), answer: input.value, seconds: Math.round((Date.now() - t0) / 1000), ...extra });
+      const done = (html) => { res.innerHTML = html; };
+      const sendVerdict = async (v) => {
+        try { await api(`${base}/verdict`, { method: 'POST', body: payload({ verdict: v }) }); done(v === 'right' ? '✓ Записано: верно.' : v === 'partly' ? 'Записано: частично. Повтори позже.' : 'Записано: нужно повторить. Так бывает, это нормально.'); input.disabled = true; go.disabled = true; }
+        catch (e) { done(esc(e.message)); }
+      };
+      go.onclick = async () => {
+        try {
+          const r = await api(`${base}/check`, { method: 'POST', body: payload() });
+          if (r.mode === 'self') {
+            done(`<div><b>Образец для сверки:</b> ${esc(r.key)}</div><div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap"><button type="button" class="btn sm" data-v="right">Совпало</button><button type="button" class="btn sm" data-v="partly">Частично</button><button type="button" class="btn sm" data-v="wrong">Не совпало</button></div>`);
+            res.querySelectorAll('[data-v]').forEach((b) => { b.onclick = () => sendVerdict(b.dataset.v); });
+          } else if (r.correct) { done('✓ Верно!'); input.disabled = true; go.disabled = true; }
+          else {
+            done(`Пока не так. Правильно: <b>${esc(r.key)}</b>. <button type="button" class="btn sm" data-v="wrong">Понятно, пойду дальше</button> <button type="button" class="btn sm" data-v="right">Я написал правильно, другой вариант</button>`);
+            res.querySelectorAll('[data-v]').forEach((b) => { b.onclick = () => sendVerdict(b.dataset.v); });
+          }
+        } catch (e) { done(esc(e.message)); }
+      };
+      input.onkeydown = (ev) => { if (ev.key === 'Enter') go.click(); };
+    });
+  }
+
   /* ---------- Страница темы ---------- */
   async function paintTopic(body, key) {
     body.innerHTML = '<div class="sheet"><p class="small">Открываем тему…</p></div>';
     let t;
     try { t = await api(`/api/student/topics/${encodeURIComponent(key)}`); } catch (e) { state.topicKey = null; body.innerHTML = `<div class="sheet"><p class="small">${esc(e.message)}</p></div>`; return; }
     body.innerHTML = `
-      <button type="button" class="w-back" id="tp-back">← К дороге</button>
+      <button type="button" class="w-back" id="tp-back">← Ко всем темам</button>
       <div class="sheet">
         <div class="small">${esc(t.section)} · ${t.grade} класс</div>
         <h2 style="margin:4px 0 8px">${esc(t.name)}</h2>
@@ -47,11 +90,13 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
       <div class="sheet"><h3 style="margin-top:0">Объяснения и материалы</h3>
         ${t.materials.length ? `<div class="list">${t.materials.map((m) => `<details class="row" style="display:block"><summary class="row-title" style="cursor:pointer">${esc(m.title)}</summary>${m.body ? `<div class="step-text" style="white-space:pre-wrap;margin-top:8px">${esc(m.body)}</div>` : ''}${m.url ? `<p style="margin:8px 0 0"><a class="btn sm" href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">Открыть</a></p>` : ''}</details>`).join('')}</div>` : '<p class="small" style="margin:0">Преподаватель пока не открыл материалы по этой теме. Объяснение будет на занятии.</p>'}
       </div>
+      <div class="sheet" id="tp-practice"><h3 style="margin-top:0">Правила и тренировка</h3><p class="small" style="margin:0">Загружаем…</p></div>
       <div class="sheet"><h3 style="margin-top:0">Упражнения и задания</h3>
         ${t.assignments.length ? `<div class="list">${t.assignments.map((a) => `<div class="row" data-task="${a.id}" style="cursor:pointer"><div class="row-main"><div class="row-title">${esc(a.title)}</div><div class="row-sub">${a.dueAt ? `срок ${esc(fmtDateTime(a.dueAt))}` : 'без срока'}</div></div>${pill(a.status === 'returned' ? 'на доработку' : a.status === 'checked' ? 'проверено' : a.status === 'submitted' ? 'сдано' : 'к выполнению', a.status === 'checked' ? 'ok' : a.status === 'returned' ? 'danger' : '')}</div>`).join('')}</div>` : '<p class="small" style="margin:0">Заданий по этой теме пока нет.</p>'}
       </div>
       ${t.lessons.length ? `<div class="sheet"><h3 style="margin-top:0">Занятия по теме</h3><div class="list">${t.lessons.map((l) => `<div class="row"><div class="row-main"><div class="row-title">${esc(fmtDateTime(l.startsAt))}</div></div>${pill(l.status === 'done' ? 'проведено' : 'впереди', l.status === 'done' ? 'ok' : '')}</div>`).join('')}</div></div>` : ''}`;
     body.querySelector('#tp-back').onclick = () => { state.topicKey = null; paintTopics(body); };
+    paintPractice(body.querySelector('#tp-practice'), key);
     body.querySelectorAll('[data-task]').forEach((el) => { el.onclick = () => { state.tab = 'tasks'; state.assignment = el.dataset.task; repaint(); }; });
   }
 
@@ -89,7 +134,7 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
     try {
       const d = await api('/api/student/topics');
       const cur = d.items.find((i) => i.status === 'learning') || d.items.find((i) => i.status === 'review') || d.items.find((i) => i.status === 'todo');
-      if (!d.items.length) { box.innerHTML = `<div class="tr-empty">${mcEmpty('Дорога скоро появится','Преподаватель откроет карту тем.')}</div>`; return; }
+      if (!d.items.length) { box.innerHTML = `<div class="tr-empty">${mcEmpty('Темы скоро появятся','Преподаватель откроет список тем.')}</div>`; return; }
       box.innerHTML = `<div class="tr-dots">${d.items.slice(0, 12).map((i) => `<i class="st-${i.status}"></i>`).join('')}</div>${cur ? `<div class="tr-now"><small>${cur.status === 'review' ? 'Пора повторить' : cur.status === 'learning' ? 'Изучаем сейчас' : 'Дальше'}</small><b>${esc(cur.name)}</b></div>` : '<div class="tr-now"><b>Все темы пройдены</b></div>'}`;
     } catch { box.innerHTML = ''; }
   }

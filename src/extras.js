@@ -39,6 +39,7 @@ import {
   studentCallInfo, studentCallStatus, studentCancel, studentRing,
 } from './calls.js';
 import { curriculumPreview, loadCurriculum, openGradeTopics } from './curriculum.js';
+import { getShowDrafts, setShowDrafts } from './practice.js';
 import { METHOD_FRAMES, aiStatus, analyzeStudent, copilot, designLessonDraft } from './aiBridge.js';
 import { importMethodicSourcePackageToDb, previewMethodicSourcePackageInDb } from './methodicImportDb.js';
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -112,6 +113,8 @@ export function registerExtraRoutes(api) {
   registerReportRoutes(api);
   api.get('/api/methodic/curriculum', () => curriculumPreview());
   api.post('/api/methodic/curriculum/load', () => loadCurriculum());
+  api.get('/api/base/practice-visibility', () => ({ showDrafts: getShowDrafts() }));
+  api.put('/api/base/practice-visibility', (req, { body }) => setShowDrafts(Boolean(body?.showDrafts)));
   api.post('/api/base/plan/:grade/open-topics', (req, { params }) => openGradeTopics(params.grade));
   /* --- Звонок ученика без регистрации --- */
   api.get('/api/students/:id/call-link', (req, { params }) => getCallLink(params.id));

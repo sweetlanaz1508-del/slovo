@@ -627,6 +627,8 @@ function migrate(conn) {
       ALTER TABLE base_items ADD COLUMN profile TEXT NOT NULL DEFAULT '';
       ALTER TABLE base_items ADD COLUMN difficulty TEXT NOT NULL DEFAULT '';
     `)],
+    // Показывать ли ученикам материалы базы, которые преподаватель ещё не проверила (по умолчанию да, пока она тестирует на себе).
+    ['0018_practice_drafts', () => conn.exec("ALTER TABLE teachers ADD COLUMN show_drafts INTEGER NOT NULL DEFAULT 1")],
   ];
 
   for (const [id, run] of migrations) {
