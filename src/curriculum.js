@@ -1,8 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { getDb } from './db.js';
-import { id, now } from './util.js';
+import { id, now, badRequest } from './util.js';
 import { teacherId } from './repo.js';
+import { planDoc } from './base.js';
 
 // Каркас тем 4–11 по русскому языку. Это только названия тем и привязка к умениям:
 // объяснения и упражнения сюда не входят и берутся лишь из проверенных фрагментов («Методика»).
@@ -55,4 +56,29 @@ export function loadCurriculum() {
     db.exec('COMMIT');
   } catch (e) { try { db.exec('ROLLBACK'); } catch { /* исходная ошибка важнее */ } throw e; }
   return { ok: true, topicsAdded: topics, skillsAdded: skills, linksAdded: links };
+}
+
+// Открыть ученикам темы класса из тематического плана (content/curriculum/grade-NN.json).
+// Повторный вызов ничего не дублирует. Часов и дат нет: порядок и темп остаются за преподавателем.
+export function openGradeTopics(grade) {
+  const g = Number(grade);
+  const doc = planDoc(g);
+  if (!doc || !Array.isArray(doc.topics) || !doc.topics.length) throw badRequest('Для этого класса нет тематического плана');
+  const db = getDb(); const tid = teacherId();
+  let added = 0;
+  db.exec('BEGIN');
+  try {
+    for (const t of doc.topics) {
+      const name = String(t.title || '').trim();
+      if (!name) continue;
+      const has = db.prepare('SELECT id FROM topics WHERE teacher_id = ? AND name = ? AND grade_min = ?').get(tid, name, g);
+      if (has) continue;
+      db.prepare('INSERT INTO topics (id, teacher_id, name, area, grade_min, grade_max, parent_id, created_at) VALUES (?, ?, ?, ?, ?, ?, NULL, ?)')
+        .run(id('tpc'), tid, name, `Тематический план, ${g} класс`, g, g, now());
+      added += 1;
+    }
+    db.exec('COMMIT');
+  } catch (e) { try { db.exec('ROLLBACK'); } catch { /* важнее исходная ошибка */ } throw e; }
+  const total = db.prepare('SELECT COUNT(*) AS c FROM topics WHERE teacher_id = ? AND grade_min <= ? AND grade_max >= ?').get(tid, g, g).c;
+  return { ok: true, added, total };
 }

@@ -10,7 +10,7 @@ import { requireStudent } from './studentRoutes.js';
 // Собственного списка тем здесь нет: пока преподаватель не добавил или не загрузил утверждённое планирование, список пуст.
 function teacherTopics(tid, grade) {
   const db = getDb();
-  const rows = db.prepare('SELECT id, name, area, grade_min FROM topics WHERE teacher_id = ? AND grade_min <= ? AND grade_max >= ? ORDER BY area, name').all(tid, grade, grade);
+  const rows = db.prepare('SELECT id, name, area, grade_min FROM topics WHERE teacher_id = ? AND grade_min <= ? AND grade_max >= ? ORDER BY area, rowid').all(tid, grade, grade);
   const sk = db.prepare('SELECT sk.name AS name, sk.area AS area FROM topic_skills ts JOIN skills sk ON sk.id = ts.skill_id WHERE ts.topic_id = ?');
   return rows.map((r) => ({ key: r.id, grade, section: r.area || 'Без раздела', topic: r.name, skills: sk.all(r.id) }));
 }

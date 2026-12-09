@@ -187,7 +187,7 @@ export function createBaseView(ctx) {
       <div><h4>Уметь</h4>${t.canList ? list(t.canList) : `<p>${esc(t.can || 'в документе не указано')}</p>`}</div></div>${topicMaterials(d.materials, t.n, esc)}</article>`).join('');
     const src = (d.sources || []).map((x) => `<li>${esc(x.replace(/\*\*/g, ''))}</li>`).join('');
     view.innerHTML = `<div class="bs"><div class="page-head"><div><button class="btn sm" id="bs-back">← ${g} класс</button><h1 class="page-title" style="margin-top:8px">Тематическое планирование · ${g} класс</h1>
-      <p class="page-sub">Тем: ${d.topics.length}. Без часов и дат: темп и порядок определяет преподаватель.</p></div></div>
+      <p class="page-sub">Тем: ${d.topics.length}. Без часов и дат: темп и порядок определяет преподаватель.</p></div><div><button class="btn primary" id="bs-open">Открыть темы ученикам ${g} класса</button><p class="small" style="max-width:260px;margin:6px 0 0">Темы появятся в разделе «Мои темы» у учеников этого класса.</p></div></div>
       <p class="small bs-note">Основа: ${esc(d.normative.title)}${d.normative.url ? ` · <a href="${esc(d.normative.url)}" target="_blank" rel="noopener">документ</a>` : ''}. Тексты тем перенесены из ваших документов без изменений.</p>
       ${d.boundary ? `<div class="card bs-boundary"><b>Граница класса.</b> ${esc(d.boundary)}</div>` : ''}
       <div class="bs-topics">${topics}</div>${olympBlock(d.materials && d.materials.olympiad, esc)}${manualBlock(d.materials, esc)}
@@ -195,6 +195,9 @@ export function createBaseView(ctx) {
       ${src ? `<h2 class="bs-h">Источники для наполнения (из плана класса)</h2><ul class="bs-src">${src}</ul>` : ''}
       ${(d.commonSources || []).length ? `<h2 class="bs-h">Общий список источников SLOVO для этого класса</h2>${d.commonSources.map((gr) => `<h3 class="bs-sh">${esc(gr.title)}</h3><ul class="bs-src">${gr.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}` : ''}</div>`;
     view.querySelector('#bs-back').onclick = () => renderBase();
+    view.querySelector('#bs-open').onclick = async () => {
+      try { const r = await api(`/api/base/plan/${g}/open-topics`, { method: 'POST', body: {} }); toast(r.added ? `Открыто тем: ${r.added}. Всего у учеников ${g} класса: ${r.total}` : `Темы уже открыты (${r.total})`); } catch (e) { toast(e.message || 'Не удалось открыть темы'); }
+    };
     bindMemos(view);
     bindVariants(view, g, api, esc, toast);
     view.querySelectorAll('.bs-lvf').forEach((box) => {

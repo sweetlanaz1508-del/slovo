@@ -38,7 +38,7 @@ import {
   answerCall, dismissCall, ensureCallSchema, getCallLink, listRinging, saveCallLink,
   studentCallInfo, studentCallStatus, studentCancel, studentRing,
 } from './calls.js';
-import { curriculumPreview, loadCurriculum } from './curriculum.js';
+import { curriculumPreview, loadCurriculum, openGradeTopics } from './curriculum.js';
 import { METHOD_FRAMES, aiStatus, analyzeStudent, copilot, designLessonDraft } from './aiBridge.js';
 import { importMethodicSourcePackageToDb, previewMethodicSourcePackageInDb } from './methodicImportDb.js';
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -112,6 +112,7 @@ export function registerExtraRoutes(api) {
   registerReportRoutes(api);
   api.get('/api/methodic/curriculum', () => curriculumPreview());
   api.post('/api/methodic/curriculum/load', () => loadCurriculum());
+  api.post('/api/base/plan/:grade/open-topics', (req, { params }) => openGradeTopics(params.grade));
   /* --- Звонок ученика без регистрации --- */
   api.get('/api/students/:id/call-link', (req, { params }) => getCallLink(params.id));
   api.put('/api/students/:id/call-link', (req, { params, body }) => saveCallLink(params.id, body ?? {}));

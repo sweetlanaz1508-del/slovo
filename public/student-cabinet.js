@@ -6,7 +6,7 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
   const STATUS_PILL = { todo: ['Предстоит', 'muted', '○'], learning: ['Изучаем сейчас', 'warn', '▶'], review: ['Повторить', 'danger', '↻'], done: ['Освоено', 'ok', '✓'] };
   const statusPill = (s) => { const [t, k, i] = STATUS_PILL[s] || STATUS_PILL.todo; return `<span class="pill ${k}"><span aria-hidden="true">${i}</span> ${t}</span>`; };
 
-  /* ---------- Мои темы: дорога ---------- */
+  /* ---------- Мои темы ---------- */
   const STOP_ICON = { todo: '○', learning: '▶', review: '↻', done: '✓' };
   async function paintTopics(body) {
     if (state.topicKey) return paintTopic(body, state.topicKey);
@@ -17,12 +17,12 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
     const chips = [['all', 'Все', d.items.length], ['learning', 'Изучаем сейчас', d.counts.learning], ['review', 'Повторить', d.counts.review], ['todo', 'Впереди', d.counts.todo], ['done', 'Освоено', d.counts.done]];
     const list = d.items.filter((i) => filter === 'all' || i.status === filter);
     body.innerHTML = `
-      <section class="w-hello"><h1>Моя дорога</h1><p>${esc(d.subject)}, ${d.grade} класс. Каждая остановка — тема. Нажми на любую, чтобы открыть её.</p></section>
+      <section class="w-hello"><h1>Мои темы</h1><p>${esc(d.subject)}, ${d.grade} класс. Нажми на тему, чтобы открыть её.</p></section>
       <div class="w-chips" role="group" aria-label="Показать темы">${chips.map(([k, t, n]) => `<button type="button" class="w-chip ${filter === k ? 'on' : ''}" data-f="${k}" aria-pressed="${filter === k}">${t} <b>${n}</b></button>`).join('')}</div>
       ${d.items.length ? d.sections.map((sec, si) => {
         const items = list.filter((i) => i.section === sec);
         return items.length ? `<section class="isle isle-${si % 5}"><h2>${esc(sec)}</h2><div class="road">${items.map((i) => `<button type="button" class="stop st-${i.status}" data-topic="${i.key}"><span class="stop-dot" aria-hidden="true">${STOP_ICON[i.status] || '○'}</span><span class="stop-name">${esc(i.name)}</span><span class="stop-st">${(STATUS_PILL[i.status] || STATUS_PILL.todo)[0]}</span></button>`).join('')}</div></section>` : '';
-      }).join('') || `<div class="sheet">${mcEmpty('В этой группе пока пусто','Выбери другую вкладку выше.')}</div>` : `<div class="sheet">${mcEmpty('Твоя дорога скоро появится','Как только преподаватель откроет карту тем для твоего класса, здесь будут остановки.', 'sleep')}</div>`}`;
+      }).join('') || `<div class="sheet">${mcEmpty('В этой группе пока пусто','Выбери другую вкладку выше.')}</div>` : `<div class="sheet">${mcEmpty('Темы пока не открыты','Когда преподаватель откроет темы твоего класса, они появятся здесь.', 'sleep')}</div>`}`;
     body.querySelectorAll('[data-f]').forEach((b) => { b.onclick = () => { state.topicFilter = b.dataset.f; paintTopics(body); }; });
     body.querySelectorAll('[data-topic]').forEach((b) => { b.onclick = () => { state.topicKey = b.dataset.topic; paintTopics(body); window.scrollTo(0, 0); }; });
   }

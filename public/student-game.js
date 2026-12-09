@@ -72,7 +72,7 @@ export async function paintGameHome(body, c) {
 
     <div class="gm-cols">
       <section class="gm-card gm-path">
-        <h3>Дорога знаний</h3>
+        <h3>Мои темы</h3>
         <div id="gm-road" class="gm-road"><small class="gm-mute">Загружаем…</small></div>
       </section>
 
@@ -146,7 +146,7 @@ export async function paintGameHome(body, c) {
   // Дорога: настоящие темы ученика; текущая подсвечена, закрытые — с замком
   api('/api/student/topics').then((d) => {
     const box = $('#gm-road');
-    if (!d.items.length) { box.innerHTML = '<p class="gm-mute">Дорога появится, когда преподаватель откроет темы для твоего класса.</p>'; return; }
+    if (!d.items.length) { box.innerHTML = '<p class="gm-mute">Темы появятся, когда преподаватель их откроет.</p>'; return; }
     const items = d.items;
     items.filter((i) => i.status === 'review').slice(0, 2).forEach((i) => reviewQuests.push({ t: `Пора повторить: ${i.name}`, done: false, tab: 'topics', key: i.key }));
     if (reviewQuests.length) drawQuests(window.__gmRule || null);
