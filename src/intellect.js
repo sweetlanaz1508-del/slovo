@@ -711,9 +711,9 @@ function fileMaterials(doc, topic, profileKey, stepKind, limit = 3) {
   if (stepKind === 'explain') {
     const memos = topic.memos || [];
     memos.slice(0, 1).forEach((m, i) => items.push(mk('m', topic.n, i, `Памятка: ${m.title}`, 'rule')));
-    const rules = (topic.rules || []).slice().sort((a, b) => !!b.trick - !!a.trick).slice(0, 2);
-    rules.forEach((r, i) => items.push(mk('r', topic.n, i, `Правило: ${r.title}`, 'rule')));
-    trick = (rules.find((r) => r.trick) || {}).trick || '';
+    const rules = (topic.rules || []).map((r, idx) => ({ r, idx })).sort((a, b) => !!b.r.trick - !!a.r.trick).slice(0, 2);
+    rules.forEach(({ r, idx }) => items.push(mk('r', topic.n, idx, `Правило: ${r.title}`, 'rule')));
+    trick = (rules.map((x) => x.r).find((r) => r.trick) || {}).trick || '';
   }
   const stages = STAGE_FOR[stepKind] || ['Тренажёр'];
   const levels = LEVELS_FOR[profileKey] || LEVELS_FOR.mid;

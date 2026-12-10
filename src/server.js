@@ -68,6 +68,7 @@ import {
 import { openDb } from './db.js';
 import { adminOverview } from './admin.js';
 import { listNotes, createNote, updateNote, deleteNote, previewStudent } from './reviewNotes.js';
+import { lessonSlides, lessonCheck } from './lessonPlayer.js';
 import { editorTopic, editorSummary, editorSave, editorDelete, editorMove } from './baseEdit.js';
 import { listBaseItems, createBaseItem, createBaseItemsBulk, updateBaseItem, deleteBaseItem } from './baseItems.js';
 import { clearCookie, hasCode, isAuthorized, isLoopback, setCode, tryLogin } from './auth.js';
@@ -269,6 +270,8 @@ api.get('/api/students/:id/next-steps', (req, { params }) => nextSteps(params.id
 /* --- Сценарии занятий --- */
 api.get('/api/plans', (req, { query }) => listPlans({ studentId: query.studentId, status: query.status }));
 api.post('/api/students/:id/plans', (req, { params, body }) => buildLessonPlan(params.id, body ?? {}));
+api.get('/api/plans/:id/lesson', (req, { params }) => lessonSlides(params.id));
+api.post('/api/lesson/check', (req, { body }) => lessonCheck(body ?? {}));
 api.get('/api/plans/:id', (req, { params }) => getPlan(params.id));
 api.patch('/api/plans/:id', (req, { params, body }) => updatePlan(params.id, body ?? {}));
 api.post('/api/plans/:id/revise', (req, { params, body }) => reviseLessonPlan(params.id, body?.request));

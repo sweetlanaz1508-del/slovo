@@ -53,7 +53,7 @@ const strict = (s) => norm(s).replace(/[«»"“”„]/g, '').replace(/\s+[–�
 const strictKeys = (k) => String(k).split(/\s\/\s/).map((x) => x.replace(/\s*\(.*$/, '')).map(strict).filter(Boolean);
 
 // Режим проверки пункта: stress (поставь ударение), auto (короткий ответ), self (развёрнутый: ученик сверяет сам).
-function modeOf(item, key) {
+export function modeOf(item, key) {
   const k = String(key ?? '').trim();
   if (!k) return 'self';
   if (/^[а-яё]*[А-ЯЁ][а-яё]*$/.test(k) && norm(k) === norm(item).trim()) return 'stress';
@@ -115,4 +115,11 @@ export function verdict(studentId, topicKey, body = {}) {
   if (!v) throw badRequest('Нужна отметка: верно, неверно или частично');
   const r = record(studentId, t, v === 'right', body.answer, Number(body.seconds) || 0, v === 'partly' ? 'частично' : 'сверил сам');
   return { ok: true, key, state: r.state };
+}
+
+// Сверка ответа с ключом без записи попытки (для урока у преподавателя).
+export function matchAnswer(key, answer) {
+  const a = String(answer ?? '');
+  if (!a.trim()) return false;
+  return hasPunct(key) ? strictKeys(key).includes(strict(a)) : splitKey(key).includes(clean(a));
 }

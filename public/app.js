@@ -19,6 +19,7 @@ import { createBaseView } from './views-base.js';
 import { createSettingsView } from './views-settings.js';
 import { createAdminView } from './views-admin.js';
 import { createBaseEditView } from './views-base-edit.js';
+import { createLessonPlayer } from './lesson-player.js';
 
 const state = {
   route: 'lessons',
@@ -1547,6 +1548,7 @@ const scheduleViews = createScheduleViews(viewContext);
 const assignmentsView = createAssignmentsView(viewContext);
 const boardsView = createBoardsView(viewContext);
 const backupsView = createBackupsView(viewContext);
+viewContext.lessonPlayer = createLessonPlayer(viewContext);
 const intellectView = createIntellectView(viewContext);
 const aiView = createAiView(viewContext);
 viewContext.aiView = aiView;

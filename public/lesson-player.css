@@ -1,0 +1,32 @@
+body.lp-open{overflow:hidden}
+.lp{position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;background:var(--bg,#f4f6fb);color:var(--ink,#141a2a);padding-top:env(safe-area-inset-top,0)}
+.lp-top{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.lp-prog{flex:1;display:flex;gap:4px;min-width:0}.lp-prog i{flex:1;height:5px;border-radius:3px;background:var(--line,#dfe3ec)}.lp-prog i.done{background:var(--accent,#ff4b2b);opacity:.45}.lp-prog i.now{background:var(--accent,#ff4b2b)}
+.lp-pos{font-size:13px;color:var(--muted,#6b7385);white-space:nowrap}
+.lp-stage{flex:1;overflow:auto;padding:8px 16px 24px;display:flex;justify-content:center}
+.lp-hero,.lp-body{width:100%;max-width:980px;margin:auto 0}
+.lp-hero h1{font-size:clamp(28px,5vw,52px);line-height:1.1;margin:6px 0 14px;text-wrap:balance}
+.lp-body h2{font-size:clamp(24px,3.6vw,38px);margin:8px 0 12px;text-wrap:balance}.lp-body h3{margin:0 0 8px;font-size:15px;color:var(--muted,#6b7385)}
+.lp-kicker{font-size:14px;color:var(--muted,#6b7385);margin:0}
+.lp-lead{font-size:clamp(17px,2.2vw,22px);line-height:1.5;margin:0 0 14px}.lp-big{font-size:clamp(20px,3vw,30px)}
+.lp-note{font-size:14px;color:var(--muted,#6b7385);margin:8px 0}
+.lp-tag{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:var(--card,#fff);border:1px solid var(--line,#dfe3ec);font-size:13px;color:var(--muted,#6b7385)}
+.lp-route{list-style:none;margin:18px 0 0;padding:0;display:flex;gap:8px;flex-wrap:wrap}
+.lp-route li{flex:1 1 calc(var(--w)*9px);min-width:130px;display:flex;flex-direction:column;gap:3px;padding:12px;border-radius:14px;background:var(--card,#fff);border:1px solid var(--line,#dfe3ec)}
+.lp-route li span{font-size:12px;color:var(--muted,#6b7385)}
+.lp-cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:start}
+.lp-rule{margin:0;padding-left:22px;font-size:clamp(18px,2.2vw,24px);line-height:1.5}.lp-rule li{margin-bottom:10px}
+.lp-chips{display:flex;flex-wrap:wrap;gap:8px}.lp-chip{padding:8px 14px;border-radius:12px;background:color-mix(in srgb,var(--accent,#ff4b2b) 12%,var(--card,#fff));font-size:clamp(17px,2vw,22px);font-weight:600}
+.lp-trick{display:flex;gap:12px;margin-top:18px;padding:14px;border-radius:14px;background:var(--card,#fff);border:1px dashed var(--accent,#ff4b2b)}.lp-trick p{margin:4px 0 0}
+.lp-scroll{overflow-x:auto}.lp-table{border-collapse:collapse;width:100%;font-size:clamp(16px,2vw,22px)}.lp-table th,.lp-table td{border:1px solid var(--line,#dfe3ec);padding:10px 14px;text-align:left}.lp-table th{background:var(--card,#fff)}
+.lp-steps{font-size:clamp(17px,2.1vw,22px);line-height:1.5}.lp-ex{display:block;color:var(--muted,#6b7385);font-size:.85em}.lp-tip{font-size:16px}
+.lp-items{display:flex;flex-direction:column;gap:10px}.lp-item{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 12px;border-radius:14px;background:var(--card,#fff);border:1px solid var(--line,#dfe3ec)}
+.lp-item.ok{border-color:#2f9e6b;background:color-mix(in srgb,#2f9e6b 10%,var(--card,#fff))}.lp-item.bad{border-color:#d4483b;background:color-mix(in srgb,#d4483b 8%,var(--card,#fff))}
+.lp-n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--line,#dfe3ec);font-size:13px;font-weight:700}
+.lp-t{flex:1 1 220px;font-size:clamp(17px,2vw,21px)}.lp-in{flex:1 1 160px;max-width:320px}.lp-res{font-size:14px;font-weight:600}
+.lp-key{font-weight:700}.lp-score{font-size:15px;font-weight:700;margin-top:12px}
+.lp-chart{display:flex;flex-direction:column;gap:10px;margin-top:8px}.lp-bar{display:grid;grid-template-columns:minmax(120px,240px) 1fr 90px;gap:10px;align-items:center}
+.lp-bn{font-size:15px;overflow-wrap:anywhere}.lp-bt{height:16px;border-radius:8px;background:var(--line,#dfe3ec);overflow:hidden}.lp-bt i{display:block;height:100%;border-radius:8px}
+.lp-bt .ok{background:#2f9e6b}.lp-bt .mid{background:#e0a31c}.lp-bt .low{background:#d4483b}.lp-bv{font-size:14px;font-weight:700}
+.lp-nav{display:flex;justify-content:space-between;gap:12px;padding:10px 16px calc(12px + env(safe-area-inset-bottom,0))}
+@media (max-width:760px){.lp-cols{grid-template-columns:1fr}.lp-bar{grid-template-columns:1fr 70px}.lp-bar .lp-bn{grid-column:1/-1}}

@@ -325,6 +325,7 @@ export function createIntellectView(ctx) {
         </div>
         <div class="toolbar" style="margin:0">
           ${plan.status === 'draft' ? '<button class="btn primary" id="pl-approve">Утвердить</button>' : pill(plan.status === 'finished' ? 'завершён' : 'утверждён', 'ok')}
+          <button class="btn primary" id="pl-play">Открыть урок</button>
           ${plan.status !== 'finished' ? '<button class="btn" id="pl-edit">Править сценарий</button>' : ''}
           <button class="btn danger" id="pl-del">Удалить</button>
         </div>
@@ -342,6 +343,7 @@ export function createIntellectView(ctx) {
         renderPlan(res);
       };
     }
+    view.querySelector('#pl-play').onclick = () => ctx.lessonPlayer.open(plan.id);
     const ed = view.querySelector('#pl-edit'); if (ed) ed.onclick = () => renderPlanEdit(plan);
     view.querySelector('#pl-del').onclick = async () => {
       if (!confirm('Удалить сценарий?')) return;
