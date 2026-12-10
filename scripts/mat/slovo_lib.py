@@ -1,8 +1,8 @@
 # Общие функции для авторских материалов SLOVO (составлены Claude). Используют скрипты author_gNN.py
 import json
-SRC = 'Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем'
+SRC = 'Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»'
 LV = {'basic': 'базовый', 'advanced': 'усложнённый', 'olympiad': 'олимпиадный'}
-META = {'sourceType': 'slovo-original', 'verificationStatus': 'author-draft-needs-teacher-check', 'publishable': True, 'verbatim': False}
+META = {'sourceType': 'slovo-original', 'verificationStatus': 'in-base', 'publishable': True, 'verbatim': False}
 def R(title, text, example='', trick=''):
     r = {'title': title, 'text': text, 'example': example, 'src': SRC, **META}
     if trick: r['trick'] = trick

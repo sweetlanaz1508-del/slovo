@@ -18,6 +18,7 @@ import { createMainView } from './views-main.js';
 import { createBaseView } from './views-base.js';
 import { createSettingsView } from './views-settings.js';
 import { createAdminView } from './views-admin.js';
+import { createBaseEditView } from './views-base-edit.js';
 
 const state = {
   route: 'lessons',
@@ -1557,6 +1558,8 @@ const homeView = createHomeView(viewContext);
 viewContext.home = homeView;
 const signalView = createSignalView(viewContext);
 const mainView = createMainView(viewContext);
+const baseEditView = createBaseEditView(viewContext);
+viewContext.baseEdit = baseEditView;
 const baseView = createBaseView(viewContext);
 const settingsView = createSettingsView(viewContext);
 const adminView = createAdminView(viewContext);

@@ -2,7 +2,7 @@
 # Тексты авторские. Идемпотентно: правила — по названию, упражнения — по kind+instr.
 import json, sys
 F = 'content/materials/grade-06.json'
-SRC = 'Авторское SLOVO (составлено Claude 10.12.2026) по структуре тем пособия М. А. Бондаренко к учебнику Баранова, Ладыженской, Тростенцовой; нормы — Лопатин, «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем'
+SRC = 'Авторское SLOVO (составлено Claude 10.12.2026) по структуре тем пособия М. А. Бондаренко к учебнику Баранова, Ладыженской, Тростенцовой; нормы — Лопатин, «Правила русской орфографии и пунктуации»'
 d = json.load(open(F, encoding='utf-8'))
 SEC = {3: 'Описание и функциональные стили', 4: 'Лексикология и культура речи', 5: 'Морфемика, словообразование и орфография', 8: 'Имя числительное', 10: 'Глагол'}
 
@@ -10,7 +10,7 @@ def rule(n, title, text, example, trick=''):
     t = d['topics'][n - 1]
     if any(r['title'] == title for r in t['rules']): return
     r = {'title': title, 'text': text, 'example': example, 'src': SRC, 'sourceType': 'slovo-original',
-         'verificationStatus': 'author-draft-needs-teacher-check', 'publishable': True, 'verbatim': False,
+         'verificationStatus': 'in-base', 'publishable': True, 'verbatim': False,
          'tags': ['правило', '6 класс', SEC[n]]}
     if trick: r['trick'] = trick
     t['rules'].append(r)
@@ -21,7 +21,7 @@ def ex(n, kind, instr, items, answers, level='basic'):
     if any(e['kind'] == kind and e['instr'] == instr for e in t['exercises']): return
     lv = {'basic': 'базовый', 'advanced': 'усложнённый'}[level]
     t['exercises'].append({'kind': kind, 'level': lv, 'levelId': level, 'instr': instr, 'items': items, 'answers': answers,
-        'src': SRC, 'sourceType': 'slovo-original', 'verificationStatus': 'author-draft-needs-teacher-check',
+        'src': SRC, 'sourceType': 'slovo-original', 'verificationStatus': 'in-base',
         'publishable': True, 'verbatim': False,
         'tags': [lv, '6 класс', SEC[n], 'упражнение', 'Тренажёр', 'тренажёр с ключом'], 'stage': 'Тренажёр', 'method': 'тренажёр с ключом'})
 

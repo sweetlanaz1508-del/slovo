@@ -9,9 +9,9 @@
      "title": "Что изучает русский язык",
      "text": "Русский язык — государственный язык России. Мы наблюдаем за звуками, словами, предложениями. Узнаём, как слова связаны, как они пишутся и произносятся. Для этого нужны словари: толковый, орфографический, орфоэпический.",
      "example": "толковый словарь — значение; орфографический — написание",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "trick": "Неизвестное слово — открой словарь.",
@@ -39,9 +39,9 @@
       "орфографический",
       "орфоэпический"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -68,9 +68,9 @@
       "баран, берёза, брат",
       "сад, сок, сын"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -103,9 +103,9 @@
       "ваза, цветок, щука",
       "жук, кот, окно"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -138,9 +138,9 @@
       "дом, цветок, щука",
       "гриб, ель, шарф"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -173,9 +173,9 @@
       "игла, парта, яблоко",
       "дом, кот, хлеб"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -208,9 +208,9 @@
       "лиса, лук, хлеб",
       "арбуз, ваза, тетрадь"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -243,9 +243,9 @@
       "ваза, лиса, чайка",
       "лук, флаг, хлеб"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -276,9 +276,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -319,9 +319,9 @@
      "title": "Звуки и буквы: сводка",
      "text": "Звуки бывают гласные и согласные; согласные — звонкие/глухие, твёрдые/мягкие. Буквы е, ё, ю, я после согласных показывают мягкость. Парные согласные на конце слова проверяем изменением слова: дуб — дубы.",
      "example": "дуб — дубы; грибы — гриб",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "trick": "Проверка парного согласного — измени слово, подбери форму с гласной после согласного.",
@@ -349,9 +349,9 @@
       "[д о м]",
       "[й′ а м а]"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -382,9 +382,9 @@
       "снег (снега)",
       "дуб (дубы)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -419,9 +419,9 @@
       "сугроб (сугробы)",
       "пирог (пироги)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -456,9 +456,9 @@
       "сугроб",
       "пирог"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -494,9 +494,9 @@
       "мост (мосты)",
       "шарф (шарфы)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -531,9 +531,9 @@
       "мост",
       "шарф"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -569,9 +569,9 @@
       "снег (снега)",
       "плод (плоды)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -606,9 +606,9 @@
       "снег",
       "плод"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -644,9 +644,9 @@
       "мороз (морозы)",
       "жук (жуки)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -681,9 +681,9 @@
       "мороз",
       "жук"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -717,9 +717,9 @@
       "[с′ и м′ й′ а́] — 5 букв, 5 звуков",
       "[п а д й′ э́ с т] — 7 букв, 7 звуков"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -753,9 +753,9 @@
       "[к л′ у́ ч′] — 4 буквы, 4 звука",
       "[ч′ а́ щ′ а] — 5 букв, 4 звука"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -785,9 +785,9 @@
       "[в′ й′ у́ г а] — 5 букв, 5 звуков",
       "[м ы́ ш] — 4 буквы, 3 звука"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -819,9 +819,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -898,9 +898,9 @@
      "title": "Лексическое значение слова",
      "text": "Каждое слово что-то обозначает — у него есть лексическое значение. Значение объясняет толковый словарь. Слова бывают однозначными и многозначными, есть синонимы (близкие по смыслу) и антонимы (противоположные).",
      "example": "храбрый — смелый; добрый — злой",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "trick": "Если слово не знаешь, посмотри в толковом словаре или подбери синоним.",
@@ -928,9 +928,9 @@
       "небольшой искусственный водоём",
       "край реки, озера, моря"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -959,9 +959,9 @@
       "скоро — медленно",
       "старт — конец"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -994,9 +994,9 @@
       "шагать",
       "хохотать"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1029,9 +1029,9 @@
       "огромный",
       "рыдать"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1064,9 +1064,9 @@
       "старый",
       "горе"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1099,9 +1099,9 @@
       "маленький",
       "закрыть"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1134,9 +1134,9 @@
       "медленно",
       "ночь"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1169,9 +1169,9 @@
       "слабый",
       "лёгкий"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1202,9 +1202,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -1245,9 +1245,9 @@
      "title": "Корень, приставка, суффикс, окончание",
      "text": "Корень — общая часть родственных слов. Приставка стоит перед корнем, суффикс — после корня. Окончание изменяется. Основа — слово без окончания. Родственные слова — слова с общим корнем: вода, водичка, водный.",
      "example": "вода, подводный, водичка",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1271,9 +1271,9 @@
       "водитель",
       "лестница"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1302,9 +1302,9 @@
       "лес-ник",
       "при-школ-ьн-ый"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1337,9 +1337,9 @@
       "корень -лес-, суффикс -ник-, окончание нулевое",
       "корень -вод-, суффикс -ичк-, окончание -а"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1373,9 +1373,9 @@
       "корень -бел-, суффикс -изн-, окончание -а",
       "приставка за-, корень -мороз-, суффикс -к-, окончание -и"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1407,9 +1407,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -1519,9 +1519,9 @@
      "title": "Части речи",
      "text": "Части речи — группы слов по значению, вопросам и роли в предложении: существительное (кто? что?), прилагательное (какой?), глагол (что делает?), местоимение (вместо существительного), предлог (маленькое служебное слово).",
      "example": "дом, красивый, строит, он, в",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "trick": "Вопрос + значение = часть речи.",
@@ -1553,9 +1553,9 @@
       "местоимение",
       "предлог"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1582,9 +1582,9 @@
       "красный (прилагательное)",
       "весёлый (прилагательное)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1617,9 +1617,9 @@
       "прилагательное",
       "междометие"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1652,9 +1652,9 @@
       "существительное",
       "предлог"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1687,9 +1687,9 @@
       "частица",
       "наречие"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1720,9 +1720,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -1763,9 +1763,9 @@
      "title": "Имя существительное: род, число, падеж",
      "text": "Существительные бывают мужского (он, мой), женского (она, моя), среднего (оно, моё) рода. Число: один — много. Падежи: И. кто? что? Р. нет кого? чего? Д. дать кому? чему? В. вижу кого? что? Т. доволен кем? чем? П. думаю о ком? о чём?",
      "example": "стол (м.), книга (ж.), окно (ср.)",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1793,9 +1793,9 @@
       "средний",
       "женский"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1826,9 +1826,9 @@
       "винительный",
       "творительный"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1861,9 +1861,9 @@
       "творительный",
       "предложный"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1898,9 +1898,9 @@
       "женский",
       "мужской"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1936,9 +1936,9 @@
       "средний",
       "средний"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -1974,9 +1974,9 @@
       "мужской",
       "женский"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2012,9 +2012,9 @@
       "именительный",
       "дательный"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2049,9 +2049,9 @@
       "родительный",
       "творительный"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2082,9 +2082,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -2125,9 +2125,9 @@
      "title": "Имя прилагательное",
      "text": "Прилагательное отвечает на вопрос какой? какая? какое? какие? и зависит от существительного: согласуется с ним в роде, числе и падеже.",
      "example": "красный дом, красная книга, красное окно",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2155,9 +2155,9 @@
       "красное",
       "красные"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2186,9 +2186,9 @@
       "добрая (ж.р.)",
       "доброе (ср.р.)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2219,9 +2219,9 @@
       "новой — родительный",
       "добрым — творительный"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2252,9 +2252,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -2295,9 +2295,9 @@
      "title": "Местоимение",
      "text": "Местоимение указывает на предмет, но не называет его: я, ты, он, она, оно, мы, вы, они. Оно заменяет имя существительное и помогает не повторять одно и то же слово. Личные местоимения изменяются по падежам: я — меня — мне.",
      "example": "Маша читает. Она любит книги.",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "trick": "Не повторяй: вместо «Маша… Маша…» — «Маша… она…».",
@@ -2312,9 +2312,9 @@
      "title": "Местоимения с предлогами",
      "text": "Личные местоимения 3-го лица (его, её, их, ему, ей, им) после предлогов принимают н-: у него, к ней, с ними.",
      "example": "у него, к ней, с ними",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "trick": "Есть предлог — добавь н: «у него, к нему». Без предлога — без н: «ему, его».",
@@ -2342,9 +2342,9 @@
       "Он",
       "Она"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2375,9 +2375,9 @@
       "дал ему (без н — нет предлога)",
       "с ними"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2410,9 +2410,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -2453,9 +2453,9 @@
      "title": "Глагол: время, число",
      "text": "Глагол отвечает на вопросы что делать? что сделать? и изменяется по временам: настоящее (читаю), прошедшее (читал), будущее (прочитаю, буду читать), по числам и лицам.",
      "example": "читаю, читал, буду читать",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2483,9 +2483,9 @@
       "будущее",
       "будущее"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2516,9 +2516,9 @@
       "начинается (что делает?)",
       "улыбаться (что делать?)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2551,9 +2551,9 @@
       "Пора собираться в поход. (что делать?)",
       "Хочу улыбаться всем. (что делать?)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2586,9 +2586,9 @@
       "Он старается изо всех сил. (что делает?)",
       "Он смеяется от души. (что делает?)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2619,9 +2619,9 @@
       "Он боится темноты. (что делает?)",
       "Дождь начинается рано. (что делает?)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2652,9 +2652,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -2721,9 +2721,9 @@
      "title": "Главные и второстепенные члены",
      "text": "Подлежащее отвечает на вопрос кто? что? Сказуемое — что делает? что делал? Одной чертой подчёркивают подлежащее, двумя — сказуемое. Остальные слова — второстепенные члены.",
      "example": "Мама мыла раму. (мама — подлежащее, мыла — сказуемое)",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2749,9 +2749,9 @@
       "птицы, улетели",
       "снег, идёт"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2780,9 +2780,9 @@
       "лаяла",
       "большая, белая, громко, во дворе"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2815,9 +2815,9 @@
       "река — замёрзла",
       "дети — играют"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2850,9 +2850,9 @@
       "ручьи — тают",
       "дождь — шёл"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2883,9 +2883,9 @@
       "сложное, сложносочинённое (ССП), 2 части: [Над рекой плыл туман], и [светила луна]; союз и",
       "сложное, сложноподчинённое (СПП), 2 части: [Мы остались дома], (потому что шёл дождь); придаточная причины, союз потому что"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2916,9 +2916,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -2959,9 +2959,9 @@
      "title": "Безударные гласные в корне",
      "text": "Безударную гласную в корне проверяют подбором однокоренного слова, в котором эта гласная под ударением: вода — воды, трава — травы, лес — леса.",
      "example": "г_ра — горы → гора",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -2991,9 +2991,9 @@
       "леса — лес",
       "земля — земли"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3026,9 +3026,9 @@
       "не выписывать (нет безударной гласной)",
       "выписать (гора)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3055,9 +3055,9 @@
       "На высоких горах росла трава.",
       "В лесу живёт лиса."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3088,9 +3088,9 @@
       "поле — поля",
       "дороги — дорога"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3119,9 +3119,9 @@
       "зэмля (земля)",
       "сынок написано верно — ошибки нет"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3156,9 +3156,9 @@
       "моря (море)",
       "гора (горы)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3194,9 +3194,9 @@
       "моря",
       "гора"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3232,9 +3232,9 @@
       "моря (море)",
       "гора (горы)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3270,9 +3270,9 @@
       "не выписывать (гласная ударная)",
       "выписать (сад)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3308,9 +3308,9 @@
       "вода (воды)",
       "трава (травы)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3346,9 +3346,9 @@
       "вода",
       "трава"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3384,9 +3384,9 @@
       "вода (воды)",
       "трава (травы)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3422,9 +3422,9 @@
       "выписать (земли)",
       "не выписывать (гласная ударная)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3460,9 +3460,9 @@
       "слова (слово)",
       "белеть (белый)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3498,9 +3498,9 @@
       "слова",
       "белеть"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3536,9 +3536,9 @@
       "слова (слово)",
       "белеть (белый)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3574,9 +3574,9 @@
       "выписать (глаз)",
       "выписать (город)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3612,9 +3612,9 @@
       "снега (снег)",
       "краснеть (красный)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3650,9 +3650,9 @@
       "снега",
       "краснеть"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3688,9 +3688,9 @@
       "снега (снег)",
       "краснеть (красный)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3726,9 +3726,9 @@
       "выписать (реки)",
       "не выписывать (гласная ударная)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3764,9 +3764,9 @@
       "флаг (флаги)",
       "нож (ножи)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3801,9 +3801,9 @@
       "флаг",
       "нож"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3839,9 +3839,9 @@
       "флаг (флаги)",
       "нож (ножи)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3877,9 +3877,9 @@
       "завтрак (завтраки)",
       "нос (носы)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3914,9 +3914,9 @@
       "завтрак",
       "нос"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3952,9 +3952,9 @@
       "завтрак (завтраки)",
       "нос (носы)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -3990,9 +3990,9 @@
       "торт (торты)",
       "пирог (пироги)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4027,9 +4027,9 @@
       "торт",
       "пирог"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4065,9 +4065,9 @@
       "торт (торты)",
       "пирог (пироги)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4103,9 +4103,9 @@
       "дуб (дубы)",
       "сугроб (сугробы)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4140,9 +4140,9 @@
       "дуб",
       "сугроб"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4178,9 +4178,9 @@
       "дуб (дубы)",
       "сугроб (сугробы)"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4214,9 +4214,9 @@
       "капуста",
       "портфель"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4249,9 +4249,9 @@
       "вокзал",
       "собака"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4284,9 +4284,9 @@
       "шоссе",
       "костюм"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4317,9 +4317,9 @@
       "белка — безударная е проверяется словом белый; орехи — словарное слово",
       "придёт — приставка при-"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4351,9 +4351,9 @@
       "обед — парная согласная на конце, проверка: обеды",
       "заглавная в начале, точка в конце"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4384,9 +4384,9 @@
       "снега — безударная гласная, проверка: снег",
       "трава — безударная гласная, проверка: травы"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4417,9 +4417,9 @@
       "Пишу «река»: безударная гласная; проверяю словом «реки» — в нём гласная ударная; пишу «е».",
       "Пишу «слова»: безударная гласная; проверяю словом «слово» — в нём гласная ударная; пишу «о»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4450,9 +4450,9 @@
       "Пишу «пила»: безударная гласная; проверяю словом «пилы» — в нём гласная ударная; пишу «и».",
       "Пишу «холода»: безударная гласная; проверяю словом «холод» — в нём гласная ударная; пишу «о»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4483,9 +4483,9 @@
       "Пишу «краснеть»: безударная гласная; проверяю словом «красный» — в нём гласная ударная; пишу «а».",
       "Пишу «леса»: безударная гласная; проверяю словом «лес» — в нём гласная ударная; пишу «е»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4516,9 +4516,9 @@
       "Пишу «поля»: безударная гласная; проверяю словом «поле» — в нём гласная ударная; пишу «о».",
       "Пишу «сады»: безударная гласная; проверяю словом «сад» — в нём гласная ударная; пишу «а»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4549,9 +4549,9 @@
       "Пишу «синеть»: безударная гласная; проверяю словом «синий» — в нём гласная ударная; пишу «и».",
       "Пишу «борода»: безударная гласная; проверяю словом «бороды» — в нём гласная ударная; пишу «о»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4582,9 +4582,9 @@
       "Пишу «гора»: безударная гласная; проверяю словом «горы» — в нём гласная ударная; пишу «о».",
       "Пишу «дома»: безударная гласная; проверяю словом «дом» — в нём гласная ударная; пишу «о»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4617,9 +4617,9 @@
       "Верно.",
       "Неверно. Правильно: «глаза» (проверка: глаз)."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4652,9 +4652,9 @@
       "Верно.",
       "Неверно. Правильно: «вода» (проверка: воды)."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4687,9 +4687,9 @@
       "Верно.",
       "Неверно. Правильно: «поля» (проверка: поле)."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4722,9 +4722,9 @@
       "Верно.",
       "Неверно. Правильно: «борода» (проверка: бороды)."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4757,9 +4757,9 @@
       "Верно.",
       "Неверно. Правильно: «моря» (проверка: море)."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4792,9 +4792,9 @@
       "Опасное место — «о» (безударная гласная); проверка: слово.",
       "Опасное место — «а» (безударная гласная); проверка: глаз."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4828,9 +4828,9 @@
       "Опасное место — «е» (безударная гласная); проверка: стены.",
       "Опасное место — «о» (безударная гласная); проверка: воды."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4864,9 +4864,9 @@
       "Опасное место — «е» (безударная гласная); проверка: белый.",
       "Опасное место — «о» (безударная гласная); проверка: поле."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4900,9 +4900,9 @@
       "Опасное место — «и» (безударная гласная); проверка: синий.",
       "Опасное место — «о» (безударная гласная); проверка: бороды."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4936,9 +4936,9 @@
       "Опасное место — «о» (безударная гласная); проверка: дом.",
       "Опасное место — «о» (безударная гласная); проверка: море."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -4970,9 +4970,9 @@
       "Пишу «пруд»: на конце слышу [т]; проверяю: «пруды» — слышу «д»; значит, пишу «д».",
       "Пишу «мороз»: на конце слышу [с]; проверяю: «морозы» — слышу «з»; значит, пишу «з»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5003,9 +5003,9 @@
       "Пишу «сугроб»: на конце слышу [п]; проверяю: «сугробы» — слышу «б»; значит, пишу «б».",
       "Пишу «пирог»: на конце слышу [к]; проверяю: «пироги» — слышу «г»; значит, пишу «г»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5036,9 +5036,9 @@
       "Пишу «гриб»: на конце слышу [п]; проверяю: «грибы» — слышу «б»; значит, пишу «б».",
       "Пишу «рассказ»: на конце слышу [с]; проверяю: «рассказы» — слышу «з»; значит, пишу «з»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5069,9 +5069,9 @@
       "Пишу «воз»: на конце слышу [с]; проверяю: «возы» — слышу «з»; значит, пишу «з».",
       "Пишу «берег»: на конце слышу [к]; проверяю: «берега» — слышу «г»; значит, пишу «г»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5102,9 +5102,9 @@
       "Пишу «сад»: на конце слышу [т]; проверяю: «сады» — слышу «д»; значит, пишу «д».",
       "Пишу «зуб»: на конце слышу [п]; проверяю: «зубы» — слышу «б»; значит, пишу «б»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5135,9 +5135,9 @@
       "Пишу «снег»: на конце слышу [к]; проверяю: «снега» — слышу «г»; значит, пишу «г».",
       "Пишу «луг»: на конце слышу [к]; проверяю: «луга» — слышу «г»; значит, пишу «г»."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5170,9 +5170,9 @@
       "Верно.",
       "Неверно. Правильно: «шарф» (проверка: шарфы)."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5205,9 +5205,9 @@
       "Верно.",
       "Неверно. Правильно: «нос» (проверка: носы)."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5240,9 +5240,9 @@
       "Верно.",
       "Неверно. Правильно: «воз» (проверка: возы)."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5275,9 +5275,9 @@
       "Верно.",
       "Неверно. Правильно: «зуб» (проверка: зубы)."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5310,9 +5310,9 @@
       "Верно.",
       "Неверно. Правильно: «нож» (проверка: ножи)."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5347,9 +5347,9 @@
       "арбуз, гриб, ёлка",
       "мост"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5385,9 +5385,9 @@
       "родительный",
       "красные"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5423,9 +5423,9 @@
       "рассказ (рассказы)",
       "винительный"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5457,9 +5457,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -5500,9 +5500,9 @@
      "title": "Однородные члены",
      "text": "Однородные члены предложения отвечают на один вопрос и относятся к одному слову. Между ними ставится запятая, а также союзы и, а, но: Мы купили хлеб, молоко и сыр.",
      "example": "В саду растут яблони, груши и сливы.",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "trick": "Однородные — как «вагончики одного поезда»: одинаковые вопросы.",
@@ -5530,9 +5530,9 @@
       "хлеб, молоко",
       "пели, танцевали"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5561,9 +5561,9 @@
       "На столе лежали книги, тетради и ручки.",
       "Я люблю и зиму, и лето."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5594,9 +5594,9 @@
       "Мы шли, смеялись и пели.",
       "Я люблю и зиму, и лето."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5628,9 +5628,9 @@
       "На столе лежали книги, тетради и ручки.",
       "Мы купили хлеб, молоко и сыр."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5660,9 +5660,9 @@
       "Дул холодный, пронизывающий ветер.",
       "Не только умён, но и добр."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5694,9 +5694,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",
@@ -5737,9 +5737,9 @@
      "title": "Как работать с текстом",
      "text": "Текст — предложения с общей темой и главной мыслью. План помогает пересказать: выдели части, назови каждую. Заголовок выражает тему или главную мысль.",
      "example": "План: 1. Зима пришла. 2. Дети на горке. 3. Домой.",
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "trick": "Каждая часть текста — одна микротема; назови её 3–5 словами.",
@@ -5763,9 +5763,9 @@
      "answers": [
       "2, 1, 3: Утром светило солнце. Мы пошли в лес. В лесу было много грибов."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5797,9 +5797,9 @@
       "Улов и уха",
       "Вывод: лучший день"
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "tags": [
@@ -5829,9 +5829,9 @@
       "Да / не уверен / нет. Если «нет» — выполни серию «Верно или неверно?».",
       "Запиши свои типичные ошибки — они попадут в повторение через 1, 3 и 7 дней."
      ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем",
+     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
      "sourceType": "slovo-original",
-     "verificationStatus": "author-draft-needs-teacher-check",
+     "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
      "stage": "Рефлексия",

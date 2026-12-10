@@ -5,10 +5,10 @@ import json
 from slovo_lib import R, E
 
 SRC = 'ФИПИ. Спецификация и демоверсия ЕГЭ-2027 по русскому языку (файлы загружены преподавателем 30.11.2026), content/exams/ege.json. Пересказ и авторские задания Claude, ждут проверки преподавателем'
-SRC_A = 'Авторское SLOVO (составлено Claude 09.12.2026) по формату ЕГЭ-2027; нормы — орфоэпические и орфографические словари; ждёт проверки преподавателем'
+SRC_A = 'Авторское SLOVO (составлено Claude 09.12.2026) по формату ЕГЭ-2027; нормы — орфоэпические и орфографические словари'
 
 def mark(x, kind, src, tags):
-    x['src'] = src; x['sourceType'] = kind; x['verificationStatus'] = 'author-draft-needs-teacher-check'; x['verbatim'] = False
+    x['src'] = src; x['sourceType'] = kind; x['verificationStatus'] = 'in-base'; x['verbatim'] = False
     x['tags'] = ['ЕГЭ', '11 класс', 'Комплексная практика'] + list(tags)
     return x
 

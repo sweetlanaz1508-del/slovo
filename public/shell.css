@@ -594,3 +594,19 @@ html[data-theme] #view h1:not(.sg-h){margin-bottom:10px}
 .memo-q{margin:4px 0}
 .memo-done p{margin:3px 0}
 .bs-var .input{width:auto;min-width:150px}
+/* Правка учебной базы */
+.be-grades{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.be-grid{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:16px;align-items:start}
+.be-topics{display:flex;flex-direction:column;gap:6px;position:sticky;top:8px;max-height:calc(100vh - 24px);overflow:auto}
+.be-t{text-align:left;border:1px solid var(--line,#dfe3ec);background:var(--card,#fff);color:inherit;border-radius:10px;padding:8px 10px;cursor:pointer;display:flex;flex-direction:column;gap:2px;font:inherit}
+.be-t.on{border-color:var(--accent,#3b6cff);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent,#3b6cff) 25%,transparent)}
+.be-h{font-size:16px;margin:0 0 8px}
+.be-main section{margin-bottom:22px}
+.be-sh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0 8px}.be-sh h3{margin:0;font-size:15px}
+.be-i{margin-bottom:8px;padding:10px 12px}
+.be-row{display:flex;gap:10px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+.be-tt{min-width:0;flex:1 1 260px}.be-tt .small{margin-top:2px;overflow-wrap:anywhere}
+.be-b{display:flex;gap:6px;flex-wrap:wrap}
+.be-f{margin-top:10px;border-top:1px solid var(--line,#dfe3ec);padding-top:6px}
+.be-f textarea{width:100%;box-sizing:border-box}
+@media (max-width:760px){.be-grid{grid-template-columns:1fr}.be-topics{position:static;max-height:none}}

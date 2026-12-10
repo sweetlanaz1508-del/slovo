@@ -1,12 +1,12 @@
 # Авторские правила и упражнения SLOVO для 5 класса (составлены Claude, 05.12.2026). Запуск: python3 scripts/mat/author_g05.py
 import json
-SRC = 'Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем'
+SRC = 'Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»'
 LV = {'basic': 'базовый', 'advanced': 'усложнённый', 'olympiad': 'олимпиадный'}
 def R(title, text, example=''):
-    return {'title': title, 'text': text, 'example': example, 'src': SRC, 'verbatim': False, 'sourceType': 'slovo-original', 'verificationStatus': 'author-draft-needs-teacher-check', 'publishable': True}
+    return {'title': title, 'text': text, 'example': example, 'src': SRC, 'verbatim': False, 'sourceType': 'slovo-original', 'verificationStatus': 'in-base', 'publishable': True}
 def E(kind, lvl, instr, items, answers):
     assert len(items) == len(answers), kind
-    return {'kind': kind, 'level': LV[lvl], 'levelId': lvl, 'instr': instr, 'items': items, 'answers': answers, 'src': SRC, 'verbatim': False, 'sourceType': 'slovo-original', 'verificationStatus': 'author-draft-needs-teacher-check', 'publishable': True}
+    return {'kind': kind, 'level': LV[lvl], 'levelId': lvl, 'instr': instr, 'items': items, 'answers': answers, 'src': SRC, 'verbatim': False, 'sourceType': 'slovo-original', 'verificationStatus': 'in-base', 'publishable': True}
 
 T = {}
 T[5] = ([

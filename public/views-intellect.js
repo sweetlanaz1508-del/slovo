@@ -282,6 +282,39 @@ export function createIntellectView(ctx) {
 
   /* ---------- Сценарий занятия ---------- */
 
+  function renderPlanEdit(plan) {
+    const steps = plan.steps.map((s) => ({ ...s }));
+    const kinds = Object.entries(STEP_LABELS);
+    const paint = () => {
+      view.innerHTML = `
+        <div class="page-head"><div><button class="btn ghost sm" id="pe-back">← К сценарию</button>
+          <h1 class="page-title" style="margin-top:8px">Правка сценария занятия</h1>
+          <p class="page-sub">${esc(plan.student)}. Меняйте название, время и описание этапов, переставляйте их стрелками, удаляйте лишние и добавляйте свои. Ничего не сохранится, пока вы не нажмёте «Сохранить».</p></div>
+          <div class="toolbar" style="margin:0"><button class="btn primary" id="pe-save">Сохранить</button></div></div>
+        <label class="ad-l" style="display:flex;flex-direction:column;gap:4px;font-weight:600">Цель занятия<input class="input" id="pe-obj" value="${esc(plan.objective)}" /></label>
+        <div class="list mt">${steps.map((s, i) => `<div class="card" data-i="${i}">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;justify-content:space-between"><b>${i + 1}. Этап</b>
+            <div><button class="btn sm" data-up="${i}" ${i === 0 ? 'disabled' : ''} aria-label="Выше">↑</button> <button class="btn sm" data-down="${i}" ${i === steps.length - 1 ? 'disabled' : ''} aria-label="Ниже">↓</button> <button class="btn sm danger" data-rm="${i}">Убрать этап</button></div></div>
+          <div class="ad-form" style="margin-top:8px"><label>Тип этапа<select class="input" data-f="kind">${kinds.map(([k, n]) => `<option value="${esc(k)}" ${k === s.kind ? 'selected' : ''}>${esc(n)}</option>`).join('')}${kinds.some(([k]) => k === s.kind) ? '' : `<option selected value="${esc(s.kind)}">${esc(s.kind)}</option>`}</select></label>
+            <label>Название этапа<input class="input" data-f="title" value="${esc(s.title)}" /></label>
+            <label>Минут<input class="input" type="number" min="1" max="180" data-f="minutes" value="${esc(s.minutes)}" /></label></div>
+          <label class="ad-l" style="display:flex;flex-direction:column;gap:4px;font-weight:600">Что делаем на этом этапе<textarea class="input" rows="3" data-f="description">${esc(s.description || '')}</textarea></label>
+        </div>`).join('')}</div>
+        <div class="toolbar mt"><button class="btn" id="pe-add">+ Добавить этап</button></div>`;
+      const sync = () => view.querySelectorAll('[data-i]').forEach((c) => { const s = steps[Number(c.dataset.i)]; c.querySelectorAll('[data-f]').forEach((f) => { s[f.dataset.f] = f.dataset.f === 'minutes' ? Number(f.value) || 10 : f.value; }); });
+      view.querySelector('#pe-back').onclick = () => renderPlan(plan);
+      view.querySelector('#pe-add').onclick = () => { sync(); steps.push({ kind: 'custom', title: 'Новый этап', minutes: 10, description: '', skillIds: [], skills: [], materials: [], branch: {} }); paint(); };
+      view.querySelectorAll('[data-up]').forEach((b) => { b.onclick = () => { sync(); const i = Number(b.dataset.up); [steps[i - 1], steps[i]] = [steps[i], steps[i - 1]]; paint(); }; });
+      view.querySelectorAll('[data-down]').forEach((b) => { b.onclick = () => { sync(); const i = Number(b.dataset.down); [steps[i + 1], steps[i]] = [steps[i], steps[i + 1]]; paint(); }; });
+      view.querySelectorAll('[data-rm]').forEach((b) => { b.onclick = () => { sync(); if (steps.length <= 1) { toast('В сценарии должен остаться хотя бы один этап'); return; } steps.splice(Number(b.dataset.rm), 1); paint(); }; });
+      view.querySelector('#pe-save').onclick = async () => {
+        sync();
+        try { const res = await api(`/api/plans/${plan.id}`, { method: 'PATCH', body: { objective: view.querySelector('#pe-obj').value, steps } }); toast('Сценарий сохранён'); renderPlan(res); } catch (e) { toast(e.message || 'Не удалось сохранить'); }
+      };
+    };
+    paint();
+  }
+
   async function renderPlan(plan) {
     view.innerHTML = `
       <div class="page-head">
@@ -292,6 +325,7 @@ export function createIntellectView(ctx) {
         </div>
         <div class="toolbar" style="margin:0">
           ${plan.status === 'draft' ? '<button class="btn primary" id="pl-approve">Утвердить</button>' : pill(plan.status === 'finished' ? 'завершён' : 'утверждён', 'ok')}
+          ${plan.status !== 'finished' ? '<button class="btn" id="pl-edit">Править сценарий</button>' : ''}
           <button class="btn danger" id="pl-del">Удалить</button>
         </div>
       </div>
@@ -308,6 +342,7 @@ export function createIntellectView(ctx) {
         renderPlan(res);
       };
     }
+    const ed = view.querySelector('#pl-edit'); if (ed) ed.onclick = () => renderPlanEdit(plan);
     view.querySelector('#pl-del').onclick = async () => {
       if (!confirm('Удалить сценарий?')) return;
       await api(`/api/plans/${plan.id}`, { method: 'DELETE' });

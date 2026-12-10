@@ -68,6 +68,7 @@ import {
 import { openDb } from './db.js';
 import { adminOverview } from './admin.js';
 import { listNotes, createNote, updateNote, deleteNote, previewStudent } from './reviewNotes.js';
+import { editorTopic, editorSummary, editorSave, editorDelete, editorMove } from './baseEdit.js';
 import { listBaseItems, createBaseItem, createBaseItemsBulk, updateBaseItem, deleteBaseItem } from './baseItems.js';
 import { clearCookie, hasCode, isAuthorized, isLoopback, setCode, tryLogin } from './auth.js';
 import {
@@ -196,6 +197,11 @@ api.post('/api/admin/review-notes', (req, { body }) => createNote(body ?? {}));
 api.put('/api/admin/review-notes/:id', (req, { params, body }) => updateNote(params.id, body ?? {}));
 api.delete('/api/admin/review-notes/:id', (req, { params }) => deleteNote(params.id));
 api.post('/api/admin/preview-student/:id', (req, { params, res }) => previewStudent(params.id, res));
+api.get('/api/admin/base-edit/:grade', (req, { params }) => editorSummary(params.grade));
+api.get('/api/admin/base-edit/:grade/:topic', (req, { params }) => editorTopic(params.grade, params.topic));
+api.put('/api/admin/base-edit/:grade/:topic/:kind/:i', (req, { params, body }) => editorSave(params.grade, params.topic, params.kind, params.i, body));
+api.delete('/api/admin/base-edit/:grade/:topic/:kind/:i', (req, { params }) => editorDelete(params.grade, params.topic, params.kind, params.i));
+api.post('/api/admin/base-edit/:grade/:topic/:kind/:i/move', (req, { params, body }) => editorMove(params.grade, params.topic, params.kind, params.i, body?.dir));
 api.get('/api/admin/base-items', (req, { query }) => listBaseItems({ grade: query?.grade, topic: query?.topic }));
 api.post('/api/admin/base-items', (req, { body }) => createBaseItem(body ?? {}));
 api.post('/api/admin/base-items/bulk', (req, { body }) => createBaseItemsBulk(body ?? {}));

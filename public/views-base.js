@@ -54,7 +54,7 @@ const bindMemos = (root) => {
 const topicMaterials = (m, n, esc) => {
   const t = m && (m.topics || []).find((x) => x.n === n);
   if (!t) return '';
-  const tag = (v, m, o) => (o === 'slovo-original' ? '<span class="small">· авторское SLOVO, ждёт проверки преподавателем</span>' : m ? '<span class="small">· загружено вручную</span>' : v ? '<span class="small">· дословно из источника</span>' : '<span class="small bs-draft">· пересказ ИИ, не проверено</span>');
+  const tag = (v, m, o) => (o === 'slovo-original' ? '<span class="small">· авторское SLOVO</span>' : m ? '<span class="small">· загружено вручную</span>' : v ? '<span class="small">· дословно из источника</span>' : '<span class="small bs-draft">· пересказ ИИ, не проверено</span>');
   const rules = (t.rules || []).map((r) => `<div class="bs-rule"><h5>${esc(r.title)} ${tag(r.verbatim, r.manual, r.sourceType)}</h5><p>${esc(r.text)}</p>${r.example ? `<p class="small"><i>Примеры:</i> ${esc(r.example)}</p>` : ''}<p class="small">Источник: ${esc(r.src)}</p></div>`).join('');
   const ex = (t.exercises || []).map((e, i) => `<details class="bs-unit bs-ex-i" data-lv="${esc(e.levelId || '')}" data-pf="${esc(e.profile || '')}"><summary><b>${i + 1}. ${esc(e.kind)}</b> <span class="small">${esc(e.level || '')}${e.profile ? ` · для ${{ weak: 'слабого', mid: 'среднего', strong: 'сильного' }[e.profile] || ''}` : ''}</span> ${tag(e.verbatim, e.manual, e.sourceType)}</summary><p>${esc(e.instr)}</p><ol>${e.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ol><details><summary class="small">Ответы</summary><ol>${e.answers.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></details><p class="small">Источник: ${esc(e.src)}</p></details>`).join('');
   const memos = (t.memos || []).length ? `<details class="bs-unit" open><summary><b>Памятки</b> <span class="small">${t.memos.length}</span></summary>${t.memos.map((x) => memoHtml(x, esc)).join('')}</details>` : '';
@@ -182,13 +182,13 @@ export function createBaseView(ctx) {
   async function renderPlan(g) {
     let d; try { d = await api(`/api/base/plan/${g}`); } catch (e) { toast(e.message); return; }
     const list = (arr) => `<ul>${arr.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
-    const topics = d.topics.map((t) => `<article class="card bs-topic"><h3><span class="bs-n">${t.n}</span> ${esc(t.title)}</h3>
+    const topics = d.topics.map((t) => `<article class="card bs-topic"><h3><span class="bs-n">${t.n}</span> ${esc(t.title)} <button class="btn sm" data-edit-topic="${t.n}" style="margin-left:8px">Править правила и упражнения</button></h3>
       <div class="bs-kc"><div><h4>Знать</h4>${t.knowList ? list(t.knowList) : `<p>${esc(t.know)}</p>`}</div>
       <div><h4>Уметь</h4>${t.canList ? list(t.canList) : `<p>${esc(t.can || 'в документе не указано')}</p>`}</div></div>${topicMaterials(d.materials, t.n, esc)}</article>`).join('');
     const src = (d.sources || []).map((x) => `<li>${esc(x.replace(/\*\*/g, ''))}</li>`).join('');
     view.innerHTML = `<div class="bs"><div class="page-head"><div><button class="btn sm" id="bs-back">← ${g} класс</button><h1 class="page-title" style="margin-top:8px">Тематическое планирование · ${g} класс</h1>
       <p class="page-sub">Тем: ${d.topics.length}. Без часов и дат: темп и порядок определяет преподаватель.</p></div><div><button class="btn primary" id="bs-open">Открыть темы ученикам ${g} класса</button><p class="small" style="max-width:260px;margin:6px 0 0">Темы появятся в разделе «Мои темы» у учеников этого класса.</p>
-        <label class="small" style="display:block;max-width:260px;margin-top:8px"><input type="checkbox" id="bs-drafts"> Показывать ученикам материалы, которые я ещё не проверила</label></div></div>
+        </div></div>
       <p class="small bs-note">Основа: ${esc(d.normative.title)}${d.normative.url ? ` · <a href="${esc(d.normative.url)}" target="_blank" rel="noopener">документ</a>` : ''}. Тексты тем перенесены из ваших документов без изменений.</p>
       ${d.boundary ? `<div class="card bs-boundary"><b>Граница класса.</b> ${esc(d.boundary)}</div>` : ''}
       <div class="bs-topics">${topics}</div>${olympBlock(d.materials && d.materials.olympiad, esc)}${manualBlock(d.materials, esc)}
@@ -199,9 +199,7 @@ export function createBaseView(ctx) {
     view.querySelector('#bs-open').onclick = async () => {
       try { const r = await api(`/api/base/plan/${g}/open-topics`, { method: 'POST', body: {} }); toast(r.added ? `Открыто тем: ${r.added}. Всего у учеников ${g} класса: ${r.total}` : `Темы уже открыты (${r.total})`); } catch (e) { toast(e.message || 'Не удалось открыть темы'); }
     };
-    const dr = view.querySelector('#bs-drafts');
-    api('/api/base/practice-visibility').then((r) => { dr.checked = Boolean(r.showDrafts); }).catch(() => {});
-    dr.onchange = async () => { try { await api('/api/base/practice-visibility', { method: 'PUT', body: { showDrafts: dr.checked } }); toast(dr.checked ? 'Ученики видят и непроверенные материалы' : 'Ученики видят только проверенные материалы'); } catch (e) { toast(e.message || 'Не получилось'); dr.checked = !dr.checked; } };
+    view.querySelectorAll('[data-edit-topic]').forEach((b) => { b.onclick = (ev) => { ev.preventDefault(); ev.stopPropagation(); ctx.baseEdit.render({ grade: g, topic: Number(b.dataset.editTopic), back: () => renderPlan(g) }); }; });
     bindMemos(view);
     bindVariants(view, g, api, esc, toast);
     view.querySelectorAll('.bs-lvf').forEach((box) => {

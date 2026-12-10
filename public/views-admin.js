@@ -19,7 +19,7 @@ export function createAdminView(ctx) {
     if (!d.access.codeSet) warn.push('Код доступа не задан.');
     view.innerHTML = `
       <div class="page-head"><div><h1 class="page-title">Администрирование</h1><p class="page-sub">Техническая часть платформы: состояние, данные, учебная база, копии</p></div>
-        <div class="toolbar" style="margin:0"><button class="btn primary" id="ad-upload">Загрузить материалы</button><button class="btn" id="ad-review">Обзор кабинетов</button><button class="btn" id="ad-back">← В кабинет преподавателя</button></div></div>
+        <div class="toolbar" style="margin:0"><button class="btn primary" id="ad-edit">Править учебную базу</button><button class="btn" id="ad-upload">Загрузить материалы</button><button class="btn" id="ad-review">Обзор кабинетов</button><button class="btn" id="ad-back">← В кабинет преподавателя</button></div></div>
       ${warn.length ? `<div class="ad-warn" role="status">${warn.map((w) => `<p>${esc(w)}</p>`).join('')}</div>` : '<div class="ad-ok">Всё в порядке: замечаний нет.</div>'}
       <div class="ad-grid">
         <section class="card ad-c"><h2>Платформа</h2>${kv([
@@ -50,11 +50,13 @@ export function createAdminView(ctx) {
           ${d.content.grades.map((g) => `<tr><td>${g.grade}</td><td>${g.topics}</td><td>${g.rules}</td><td>${g.exercises}</td><td>${g.olympiad}</td></tr>`).join('')}
         </tbody><tfoot><tr><th>Всего</th><th>${tot.topics}</th><th>${tot.rules}</th><th>${tot.exercises}</th><th>${tot.olympiad}</th></tr></tfoot></table></div>
       </section>`;
+    view.querySelector('#ad-edit').onclick = () => ctx.baseEdit.render({ back: () => renderAdmin() });
     view.querySelector('#ad-upload').onclick = () => renderUpload();
     view.querySelector('#ad-review').onclick = () => renderReview();
     view.querySelector('#ad-back').onclick = () => navigate('overview');
     view.querySelectorAll('[data-go]').forEach((x) => { x.onclick = () => navigate(x.dataset.go); });
   }
+  ctx.adminUpload = () => renderUpload();
   const KINDS = [['exercise', 'Упражнение'], ['rule', 'Правило'], ['dictation', 'Диктант'], ['text', 'Текст']];
   const up = { grade: '5', topic: '', kind: 'exercise', profile: '', difficulty: '', mode: 'one', edit: null };
   async function renderUpload() {

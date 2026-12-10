@@ -1,6 +1,6 @@
 # Недостающие темы орфографии (10 кл., тема 9) и пунктуации (11 кл., тема 9) по оглавлению Гольцовой; нормы сверены с Лопатиным. Формулировки авторские.
 import json
-SRC = 'Авторское SLOVO (составлено Claude 10.12.2026) по структуре учебника Гольцовой и норме Лопатина «Правила русской орфографии и пунктуации»; ждёт проверки преподавателем'
+SRC = 'Авторское SLOVO (составлено Claude 10.12.2026) по структуре учебника Гольцовой и норме Лопатина «Правила русской орфографии и пунктуации»'
 def load(g):
     f = f'content/materials/grade-{g}.json'; return f, json.load(open(f, encoding='utf-8'))
 def save(f, d): open(f, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
@@ -8,7 +8,7 @@ def rule(g, n, title, text, example, trick, section):
     f, d = load(g); t = d['topics'][n - 1]
     if any(r['title'] == title for r in t['rules']): return
     t['rules'].append({'title': title, 'text': text, 'example': example, 'src': SRC, 'sourceType': 'slovo-original',
-        'verificationStatus': 'author-draft-needs-teacher-check', 'publishable': True, 'verbatim': False, 'trick': trick,
+        'verificationStatus': 'in-base', 'publishable': True, 'verbatim': False, 'trick': trick,
         'tags': ['правило', f'{g} класс', section, 'фишка']}); save(f, d)
 def ex(g, n, kind, instr, items, answers, section, level='basic'):
     assert len(items) == len(answers), kind
@@ -16,7 +16,7 @@ def ex(g, n, kind, instr, items, answers, section, level='basic'):
     if any(e['kind'] == kind and e['instr'] == instr for e in t['exercises']): return
     lv = {'basic': 'базовый', 'advanced': 'усложнённый'}[level]
     t['exercises'].append({'kind': kind, 'level': lv, 'levelId': level, 'instr': instr, 'items': items, 'answers': answers, 'src': SRC,
-        'sourceType': 'slovo-original', 'verificationStatus': 'author-draft-needs-teacher-check', 'publishable': True, 'verbatim': False,
+        'sourceType': 'slovo-original', 'verificationStatus': 'in-base', 'publishable': True, 'verbatim': False,
         'tags': [lv, f'{g} класс', section, 'упражнение', 'Тренажёр', 'тренажёр с ключом'], 'stage': 'Тренажёр', 'method': 'тренажёр с ключом'}); save(f, d)
 
 O = 'Орфография'

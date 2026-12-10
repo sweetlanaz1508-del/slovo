@@ -1,6 +1,6 @@
 # Недостающие ступени лесенки в 10–11 классах (предложения, исправление ошибок, повторение). Предложения авторские.
 import json
-SRC = 'Авторское SLOVO (составлено Claude 10.12.2026) по лесенке упражнений Розенталя, Грекова, Гольцовой; ждёт проверки преподавателем'
+SRC = 'Авторское SLOVO (составлено Claude 10.12.2026) по лесенке упражнений Розенталя, Грекова, Гольцовой'
 def add(g, n, kind, instr, items, answers, level='basic', section=None):
     assert len(items) == len(answers), kind
     f = f'content/materials/grade-{g}.json'
@@ -8,7 +8,7 @@ def add(g, n, kind, instr, items, answers, level='basic', section=None):
     if any(e['kind'] == kind and e['instr'] == instr for e in t['exercises']): return
     lv = {'basic': 'базовый', 'advanced': 'усложнённый'}[level]
     t['exercises'].append({'kind': kind, 'level': lv, 'levelId': level, 'instr': instr, 'items': items, 'answers': answers, 'src': SRC,
-        'sourceType': 'slovo-original', 'verificationStatus': 'author-draft-needs-teacher-check', 'publishable': True, 'verbatim': False,
+        'sourceType': 'slovo-original', 'verificationStatus': 'in-base', 'publishable': True, 'verbatim': False,
         'tags': [lv, f'{int(g)} класс'] + ([section] if section else []) + ['упражнение', 'Тренажёр', 'тренажёр с ключом'],
         'stage': 'Тренажёр', 'method': 'тренажёр с ключом'})
     open(f, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
