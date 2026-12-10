@@ -47,6 +47,11 @@ function materialsFor(grade, topicName) {
 
 const splitKey = (k) => String(k).split(/\s\/\s|\sили\s/).map((x) => x.replace(/\s*\(.*$/, '')).map(clean).filter(Boolean);
 
+// Если в ключе есть знаки препинания, сравниваем и их: иначе «Ах как красиво» засчиталось бы за «Ах, как красиво!».
+const hasPunct = (k) => /[,;:!?—]/.test(String(k).replace(/\s*\(.*$/, ''));
+const strict = (s) => norm(s).replace(/[«»"“”„]/g, '').replace(/\s+[–—-]\s+/g, ' — ').replace(/\s*([,;:!?])\s*/g, '$1 ').replace(/[.…]+\s*$/, '').replace(/\s+/g, ' ').trim();
+const strictKeys = (k) => String(k).split(/\s\/\s/).map((x) => x.replace(/\s*\(.*$/, '')).map(strict).filter(Boolean);
+
 // Режим проверки пункта: stress (поставь ударение), auto (короткий ответ), self (развёрнутый: ученик сверяет сам).
 function modeOf(item, key) {
   const k = String(key ?? '').trim();
@@ -99,7 +104,7 @@ export function checkAnswer(studentId, topicKey, body = {}) {
   const answer = String(body.answer ?? '').slice(0, 2000);
   if (!answer.trim()) throw badRequest('Сначала запиши ответ');
   if (mode === 'self') return { mode, key };
-  const ok = mode === 'stress' ? answer.trim() === String(key).trim() : splitKey(key).includes(clean(answer));
+  const ok = mode === 'stress' ? answer.trim() === String(key).trim() : hasPunct(key) ? strictKeys(key).includes(strict(answer)) : splitKey(key).includes(clean(answer));
   if (ok) { record(studentId, t, true, answer, Number(body.seconds) || 0); return { mode, correct: true, key }; }
   return { mode, correct: false, key, canOverride: true };
 }
