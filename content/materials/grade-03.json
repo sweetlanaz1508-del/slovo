@@ -1295,47 +1295,6 @@
      "kind": "Окончание или суффикс",
      "level": "базовый",
      "levelId": "basic",
-     "instr": "Выдели ударением... Напиши, какая часть слова выделена: приставка, корень, суффикс или окончание.",
-     "items": [
-      "подводный (под-)",
-      "домик (-ик-)",
-      "лесной (-ой)",
-      "зимний (зим-)",
-      "пришёл (при-)",
-      "книжка (-к-)",
-      "снегами (-ами)",
-      "водичка (вод-)"
-     ],
-     "answers": [
-      "приставка",
-      "суффикс",
-      "окончание",
-      "корень",
-      "приставка",
-      "суффикс",
-      "окончание",
-      "корень"
-     ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
-     "sourceType": "slovo-original",
-     "verificationStatus": "in-base",
-     "publishable": true,
-     "verbatim": false,
-     "stage": "Тренажёр",
-     "method": "тренажёр с ключом",
-     "tags": [
-      "база",
-      "3 класс",
-      "Состав слова",
-      "упражнение",
-      "Тренажёр",
-      "тренажёр с ключом"
-     ]
-    },
-    {
-     "kind": "Окончание или суффикс",
-     "level": "базовый",
-     "levelId": "basic",
      "instr": "Какая часть слова указана в скобках? Напиши: приставка, корень, суффикс или окончание.",
      "items": [
       "подводный (под-)",
@@ -1362,6 +1321,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -2151,6 +2111,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -2323,6 +2284,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -2368,6 +2330,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -2405,6 +2368,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -5619,6 +5583,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -5853,6 +5818,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -5888,6 +5854,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [

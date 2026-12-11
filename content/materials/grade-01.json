@@ -240,6 +240,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -395,6 +396,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -1009,6 +1011,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -2021,6 +2024,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [
@@ -2178,6 +2182,7 @@
      "verificationStatus": "in-base",
      "publishable": true,
      "verbatim": false,
+     "gen": "bulk",
      "stage": "Тренажёр",
      "method": "тренажёр с ключом",
      "tags": [

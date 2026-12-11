@@ -413,7 +413,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Верно или неверно",
@@ -448,7 +449,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Алфавит",
@@ -487,7 +489,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Какой словарь",
@@ -522,7 +525,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Какой словарь",
@@ -547,7 +551,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -1003,7 +1008,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Верно или неверно",
@@ -1038,7 +1044,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Тип речи общения",
@@ -1073,7 +1080,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Речевой этикет",
@@ -1108,7 +1116,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Виды речевой деятельности",
@@ -1143,7 +1152,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -1708,7 +1718,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Верно или неверно",
@@ -1743,7 +1754,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Тип речи",
@@ -1782,7 +1794,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Абзацы",
@@ -1809,7 +1822,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Связь предложений",
@@ -1844,7 +1858,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Заголовок",
@@ -1879,7 +1894,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -2348,7 +2364,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Определи стиль",
@@ -2373,7 +2390,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Верно или неверно",
@@ -2408,7 +2426,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Верно или неверно",
@@ -2435,7 +2454,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Средства выразительности",
@@ -2474,7 +2494,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -2645,43 +2666,6 @@
       "5 класс",
       "Фонетика, графика и орфоэпия",
       "упражнение",
-      "Тренажёр",
-      "тренажёр с ключом"
-     ],
-     "stage": "Тренажёр",
-     "method": "тренажёр с ключом"
-    },
-    {
-     "kind": "Поставь ударение",
-     "level": "усложнённый",
-     "levelId": "advanced",
-     "instr": "Прочитай слова и поставь ударение. Проверь себя по орфоэпическому словарю.",
-     "items": [
-      "алфавит",
-      "каталог",
-      "квартал",
-      "договор",
-      "звонит",
-      "торты"
-     ],
-     "answers": [
-      "алфави́т",
-      "катало́г",
-      "ква́ртал",
-      "догово́р",
-      "звони́т",
-      "то́рты"
-     ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
-     "verbatim": false,
-     "sourceType": "slovo-original",
-     "verificationStatus": "in-base",
-     "publishable": true,
-     "tags": [
-      "усложнённый",
-      "5 класс",
-      "Фонетика, графика и орфоэпия",
-      "практика",
       "Тренажёр",
       "тренажёр с ключом"
      ],
@@ -8182,7 +8166,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Выбери слово",
@@ -8217,7 +8202,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Выбери слово",
@@ -8240,7 +8226,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Подбери синоним",
@@ -8275,7 +8262,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Фразеологизмы",
@@ -8310,7 +8298,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Значение слова",
@@ -8349,7 +8338,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -10201,7 +10191,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Часть речи",
@@ -10226,7 +10217,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Начальная форма",
@@ -10261,7 +10253,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Начальная форма",
@@ -10284,7 +10277,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Вопрос к слову",
@@ -10319,7 +10313,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -10459,45 +10454,6 @@
     }
    ],
    "exercises": [
-    {
-     "kind": "Определи склонение",
-     "level": "базовый",
-     "levelId": "basic",
-     "instr": "Определи склонение существительного.",
-     "items": [
-      "школа",
-      "стол",
-      "тетрадь",
-      "окно",
-      "земля",
-      "мышь",
-      "дедушка"
-     ],
-     "answers": [
-      "1-е",
-      "2-е",
-      "3-е",
-      "2-е",
-      "1-е",
-      "3-е",
-      "1-е"
-     ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
-     "verbatim": false,
-     "sourceType": "slovo-original",
-     "verificationStatus": "in-base",
-     "publishable": true,
-     "tags": [
-      "база",
-      "5 класс",
-      "Имя существительное",
-      "практика",
-      "Тренажёр",
-      "тренажёр с ключом"
-     ],
-     "stage": "Тренажёр",
-     "method": "тренажёр с ключом"
-    },
     {
      "kind": "Безударные окончания",
      "level": "усложнённый",
@@ -11383,7 +11339,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Падеж",
@@ -11414,7 +11371,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -12207,7 +12165,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Окончание прилагательного",
@@ -12242,7 +12201,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Падеж прилагательного",
@@ -12277,7 +12237,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Род и число",
@@ -12316,7 +12277,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -12545,43 +12507,6 @@
      "publishable": true,
      "tags": [
       "база",
-      "5 класс",
-      "Глагол",
-      "упражнение",
-      "Тренажёр",
-      "тренажёр с ключом"
-     ],
-     "stage": "Тренажёр",
-     "method": "тренажёр с ключом"
-    },
-    {
-     "kind": "Спряжение",
-     "level": "усложнённый",
-     "levelId": "advanced",
-     "instr": "Определи спряжение глагола. Ответ: I спряжение или II спряжение.",
-     "items": [
-      "строить",
-      "гнать",
-      "видеть",
-      "стелить",
-      "держать",
-      "слышать"
-     ],
-     "answers": [
-      "II (на -ить)",
-      "II (исключение)",
-      "II (исключение)",
-      "I (исключение)",
-      "II (исключение)",
-      "II (исключение)"
-     ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
-     "verbatim": false,
-     "sourceType": "slovo-original",
-     "verificationStatus": "in-base",
-     "publishable": true,
-     "tags": [
-      "усложнённый",
       "5 класс",
       "Глагол",
       "упражнение",
@@ -13417,38 +13342,17 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
-    },
-    {
-     "kind": "-ТСЯ или -ТЬСЯ",
-     "level": "базовый",
-     "levelId": "basic",
-     "instr": "Вставь -ться или -тся (напиши окончание). (серия 2)",
-     "items": [
-      "дверь открыва_",
-      "пора возвраща_",
-      "птица спуска_",
-      "мне нрави_",
-      "что случи_",
-      "нужно готови_",
-      "они спорят и ссо_",
-      "будем встреча_"
-     ],
-     "answers": [
-      "ется",
-      "ться",
-      "ется",
-      "тся",
-      "тся",
-      "ться",
-      "рятся",
-      "ться"
-     ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
-     "sourceType": "slovo-original",
-     "verificationStatus": "in-base",
-     "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "stage": "Тренажёр",
+     "method": "тренажёр с ключом",
+     "tags": [
+      "база",
+      "5 класс",
+      "Глагол",
+      "упражнение",
+      "Тренажёр",
+      "тренажёр с ключом"
+     ]
     },
     {
      "kind": "-ТСЯ или -ТЬСЯ",
@@ -13483,7 +13387,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "-ТСЯ или -ТЬСЯ",
@@ -13514,7 +13419,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Мягкий знак во 2 лице",
@@ -13553,7 +13459,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Спряжение",
@@ -13592,7 +13499,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Время глагола",
@@ -13631,7 +13539,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -14444,7 +14353,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Однородные члены",
@@ -14469,7 +14379,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Обращение",
@@ -14506,7 +14417,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Простое или сложное",
@@ -14545,7 +14457,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Прямая речь",
@@ -14576,7 +14489,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Словосочетание",
@@ -14615,7 +14529,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Грамматическая основа",
@@ -14650,7 +14565,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Сказуемое",
@@ -14685,7 +14601,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Второстепенные члены",
@@ -14722,7 +14639,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Вид предложения по цели",
@@ -14757,7 +14675,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Знак в конце",
@@ -14792,7 +14711,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {

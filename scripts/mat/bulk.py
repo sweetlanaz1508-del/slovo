@@ -12,7 +12,7 @@ def series(kind, instr, pairs, lvl='basic', size=10):
         if len(a) < 4 and out:  # хвост присоединяем к предыдущей серии
             out[-1]['items'] += a; out[-1]['answers'] += b; continue
         n = k // size + 1
-        out.append(E(kind, lvl, instr + (f' (серия {n})' if len(items) > size else ''), a, b))
+        ex = E(kind, lvl, instr + (f' (серия {n})' if len(items) > size else ''), a, b); ex['gen'] = 'bulk'; out.append(ex)
     return out
 
 def put(grade, topic, *blocks):
@@ -22,7 +22,7 @@ def put(grade, topic, *blocks):
     for t in d['topics']:  # повторный запуск заменяет прежние серии этих же заданий
         if t['n'] == topic:
             mine = [(b[0], b[1]) for b in blocks]
-            t['exercises'] = [e for e in t.get('exercises', []) if not (e.get('sourceType') == 'slovo-original' and any(e['kind'] == k and e['instr'].startswith(i.rstrip('.')) for k, i in mine))]
+            t['exercises'] = [e for e in t.get('exercises', []) if not (e.get('sourceType') == 'slovo-original' and any(e['kind'] == k and (e['instr'].startswith(i.rstrip('.')) or e.get('gen') == 'bulk') for k, i in mine))]
     open(f, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
     ex = []
     for b in blocks: ex += series(*b)

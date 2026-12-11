@@ -4020,39 +4020,6 @@
      "method": "тренажёр с ключом"
     },
     {
-     "kind": "Не с существительными",
-     "level": "базовый",
-     "levelId": "basic",
-     "instr": "Напиши слово с не слитно или раздельно и объясни.",
-     "items": [
-      "(не)ряха",
-      "(не)друг, а враг",
-      "(не)правда",
-      "(не)счастье"
-     ],
-     "answers": [
-      "неряха — слитно, без не не употребляется",
-      "не друг — раздельно, противопоставление с а",
-      "неправда — слитно, можно заменить словом ложь",
-      "несчастье — слитно, можно заменить словом горе"
-     ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
-     "sourceType": "slovo-original",
-     "verificationStatus": "in-base",
-     "publishable": true,
-     "verbatim": false,
-     "tags": [
-      "база",
-      "6 класс",
-      "Имя существительное",
-      "упражнение",
-      "Тренажёр",
-      "тренажёр с ключом"
-     ],
-     "stage": "Тренажёр",
-     "method": "тренажёр с ключом"
-    },
-    {
      "kind": "Ь после шипящих (серия 1)",
      "level": "базовый",
      "levelId": "basic",
@@ -4598,45 +4565,6 @@
      ]
     },
     {
-     "kind": "-ий, -ие, -ия",
-     "level": "базовый",
-     "levelId": "basic",
-     "instr": "Вставь окончание в предложном падеже: е или и. (серия 1)",
-     "items": [
-      "в санатор_",
-      "в здан_",
-      "в Росси_",
-      "о лини_",
-      "о мечт_",
-      "в арм_",
-      "в аудитор_",
-      "о земл_",
-      "в тетрад_",
-      "в стать_",
-      "о стать_",
-      "в пол_"
-     ],
-     "answers": [
-      "ии",
-      "ии",
-      "и",
-      "и",
-      "е",
-      "ии",
-      "ии",
-      "е",
-      "и",
-      "е",
-      "е",
-      "е"
-     ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
-     "sourceType": "slovo-original",
-     "verificationStatus": "in-base",
-     "publishable": true,
-     "verbatim": false
-    },
-    {
      "kind": "Разносклоняемые существительные",
      "level": "базовый",
      "levelId": "basic",
@@ -4671,7 +4599,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Не с существительными",
@@ -4710,7 +4639,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "-ий, -ие, -ия",
@@ -4749,7 +4679,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Род существительных",
@@ -4784,7 +4715,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Род существительных",
@@ -4807,7 +4739,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -4930,39 +4863,6 @@
     }
    ],
    "exercises": [
-    {
-     "kind": "Степени сравнения",
-     "level": "базовый",
-     "levelId": "basic",
-     "instr": "Образуй сравнительную и превосходную степень.",
-     "items": [
-      "красивый",
-      "высокий",
-      "хороший",
-      "плохой"
-     ],
-     "answers": [
-      "красивее, самый красивый",
-      "выше, высочайший",
-      "лучше, лучший",
-      "хуже, худший"
-     ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
-     "sourceType": "slovo-original",
-     "verificationStatus": "in-base",
-     "publishable": true,
-     "verbatim": false,
-     "tags": [
-      "база",
-      "6 класс",
-      "Имя прилагательное",
-      "упражнение",
-      "Тренажёр",
-      "тренажёр с ключом"
-     ],
-     "stage": "Тренажёр",
-     "method": "тренажёр с ключом"
-    },
     {
      "kind": "Н и НН",
      "level": "усложнённый",
@@ -5434,7 +5334,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Степени сравнения",
@@ -5457,7 +5358,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Н и НН",
@@ -5498,7 +5400,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Разряд прилагательного",
@@ -5533,7 +5436,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Разряд прилагательного",
@@ -5556,7 +5460,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Краткая форма",
@@ -5591,7 +5496,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -6199,7 +6105,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Ь в числительных",
@@ -6228,7 +6135,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Количественные и порядковые",
@@ -6267,7 +6175,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Собирательные числительные",
@@ -6298,7 +6207,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Склонение числительных",
@@ -6333,7 +6243,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Склонение числительных",
@@ -6356,7 +6267,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -6904,45 +6816,6 @@
      ]
     },
     {
-     "kind": "Неопределённые местоимения",
-     "level": "базовый",
-     "levelId": "basic",
-     "instr": "Напиши слитно или через дефис: слитно или дефис. (серия 1)",
-     "items": [
-      "кто(то)",
-      "что(нибудь)",
-      "какой(то)",
-      "кое(кто)",
-      "кое(что)",
-      "чей(то)",
-      "где(то)",
-      "когда(нибудь)",
-      "кто(либо)",
-      "сколько(нибудь)",
-      "кое(где)",
-      "откуда(то)"
-     ],
-     "answers": [
-      "дефис",
-      "дефис",
-      "дефис",
-      "дефис",
-      "дефис",
-      "дефис",
-      "дефис",
-      "дефис",
-      "дефис",
-      "дефис",
-      "дефис",
-      "дефис"
-     ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
-     "sourceType": "slovo-original",
-     "verificationStatus": "in-base",
-     "publishable": true,
-     "verbatim": false
-    },
-    {
      "kind": "Н после предлога",
      "level": "базовый",
      "levelId": "basic",
@@ -6975,7 +6848,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Н после предлога",
@@ -7000,7 +6874,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Отрицательные местоимения",
@@ -7037,7 +6912,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Неопределённые местоимения",
@@ -7072,7 +6948,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Неопределённые местоимения",
@@ -7095,7 +6972,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Разряд местоимения",
@@ -7130,7 +7008,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Разряд местоимения",
@@ -7153,7 +7032,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Падеж местоимения",
@@ -7188,7 +7068,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Падеж местоимения",
@@ -7211,7 +7092,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
@@ -8038,45 +7920,6 @@
      "method": "тренажёр с ключом"
     },
     {
-     "kind": "Суффиксы -ыва-/-ива-",
-     "level": "базовый",
-     "levelId": "basic",
-     "instr": "Вставь букву: о/е или ы/и (напиши две буквы суффикса: -ова- или -ева-, -ыва- или -ива-). (серия 1)",
-     "items": [
-      "рисовать (суффикс)",
-      "танцевать (суффикс)",
-      "советовать (суффикс)",
-      "малевать (суффикс)",
-      "горевать (суффикс)",
-      "рассказывать (суффикс)",
-      "расспрашивать (суффикс)",
-      "вырезывать (суффикс)",
-      "выслушивать (суффикс)",
-      "подписывать (суффикс)",
-      "вырисовывать (суффикс)",
-      "ночевать (суффикс)"
-     ],
-     "answers": [
-      "ова",
-      "ева",
-      "ова",
-      "ева",
-      "ева",
-      "ыва",
-      "ива",
-      "ыва",
-      "ива",
-      "ыва",
-      "ыва",
-      "ева"
-     ],
-     "src": "Авторское SLOVO (составлено Claude 05.12.2026); норма — «Правила русской орфографии и пунктуации»",
-     "sourceType": "slovo-original",
-     "verificationStatus": "in-base",
-     "publishable": true,
-     "verbatim": false
-    },
-    {
      "kind": "Вид глагола",
      "level": "базовый",
      "levelId": "basic",
@@ -8109,7 +7952,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Вид глагола",
@@ -8136,7 +7980,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Суффиксы -ыва-/-ива-",
@@ -8175,7 +8020,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Ь в повелительном наклонении",
@@ -8210,7 +8056,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Ь в повелительном наклонении",
@@ -8233,7 +8080,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Наклонение",
@@ -8274,7 +8122,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Переходность",
@@ -8313,7 +8162,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Возвратные глаголы",
@@ -8352,7 +8202,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Спряжение",
@@ -8387,7 +8238,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     },
     {
      "kind": "Спряжение",
@@ -8414,7 +8266,8 @@
      "sourceType": "slovo-original",
      "verificationStatus": "in-base",
      "publishable": true,
-     "verbatim": false
+     "verbatim": false,
+     "gen": "bulk"
     }
    ],
    "levelCoverage": {
