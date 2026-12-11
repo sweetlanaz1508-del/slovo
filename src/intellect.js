@@ -785,17 +785,6 @@ export function buildLessonPlan(studentId, body = {}) {
     });
   }
 
-  push({
-    kind: 'warmup',
-    title: 'Разминка и проверка понимания',
-    minutes: 5,
-    skillIds: focus.map((f) => f.skillId),
-    skills: focus.map((f) => f.skill),
-    description: 'Один короткий вопрос на понимание цели занятия: что сегодня должно получиться.',
-    materials: [],
-    branch: { ifWeak: 'Если цель не сформулирована — сузить до одного конкретного умения.' },
-  });
-
   for (const f of (userTopics.length ? [] : focus)) {
     const explain = materialsForSkill(f.skillId, 'explain');
     const practice = materialsForSkill(f.skillId, 'practice');

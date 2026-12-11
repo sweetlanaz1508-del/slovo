@@ -47,7 +47,7 @@ export function createSessionPlayer(ctx) {
     const auto = it.mode !== 'self';
     r.innerHTML = `<p class="sp-count">${counter()}</p>
       <article class="sp-card"><div class="sp-fmt">${esc(it.fmtLabel)}${it.wasWrong ? ' · вы ошибались здесь раньше' : ''}${S.mode === 'check' ? ` · ${esc(S.cur.title)}` : ''}</div>
-        <p class="sp-instr">${esc(it.instr)}</p><p class="sp-text">${blank(it.text)}</p>
+        <p class="sp-instr">${esc(it.instr)}</p><p class="sp-text">${blank(it.text)}</p>${it.teacher ? `<details class="sp-teacher" open><summary>Для преподавателя</summary><p>${esc(it.teacher)}</p></details>` : ''}
         ${auto ? '<div class="sp-row"><input class="input sp-in" id="sp-ans" autocomplete="off" aria-label="Ответ" /><button class="btn primary" id="sp-chk">Проверить</button></div>'
     : '<p class="sp-muted">Ученик выполняет задание (устно или в тетради). Затем отметьте результат.</p><div class="sp-row"><button class="btn primary" data-v="right">Верно</button><button class="btn" data-v="partly">Частично</button><button class="btn" data-v="wrong">Неверно</button></div>'}
         <div class="sp-res" id="sp-res" aria-live="polite"></div></article>`;

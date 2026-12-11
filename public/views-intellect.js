@@ -394,57 +394,20 @@ export function createIntellectView(ctx) {
     return { done: 'выполнено', partial: 'частично', skipped: 'пропущено', failed: 'не удалось' }[o] || o;
   }
 
-  async function openPlanDialog(studentId, onDone) {
-    let skills = [];
-    try {
-      skills = await api('/api/skills');
-    } catch {
-      skills = [];
-    }
+  function openPlanDialog(studentId) {
     const html = `
-      <div class="field"><label>О чём урок (можно несколько тем, каждая с новой строки)</label>
+      <div class="field"><label>О чём урок</label>
         <textarea class="input" id="pd-topics" rows="3" placeholder="Например:&#10;Н и НН в прилагательных&#10;Правописание приставок"></textarea>
-        <small style="color:var(--muted)">Напишите темы своими словами. Если тема есть в базе, возьму из неё правила и упражнения, если нет — подскажу, что добавить.</small>
-      </div>
-      <div class="field"><label>Цель занятия (необязательно)</label>
-        <input class="input" id="pd-obj" placeholder="Например: применять правило в новом контексте" />
-      </div>
-      <div class="field"><label>Длительность, минут</label>
-        <input class="input" id="pd-dur" type="number" min="20" max="180" value="60" />
-      </div>
-      <div class="field"><label>Фокус по навыкам (необязательно; если не выбирать — возьму слабые навыки)</label>
-        <select class="select" id="pd-focus" multiple size="5">
-          ${skills.map((s) => `<option value="${s.id}">${esc(s.name)}${s.area ? ` — ${esc(s.area)}` : ''}</option>`).join('')}
-        </select>
+        <small style="color:var(--muted)">Пишите темы своими словами, каждую с новой строки. Если оставить пустым, платформа предложит, с чего начать: проверочная работа на первом занятии, затем разбор ошибок или следующие темы программы.</small>
       </div>
       <div class="modal-actions">
         <button class="btn" id="pd-cancel">Отмена</button>
-        <button class="btn" id="pd-build">Собрать сценарий для правки</button>
         <button class="btn primary" id="pd-start">Начать урок</button>
       </div>
     `;
-    modal('Новый сценарий занятия', html, (dialog, close) => {
+    modal('Новый урок', html, (dialog, close) => {
       dialog.querySelector('#pd-cancel').onclick = close;
       dialog.querySelector('#pd-start').onclick = () => { const t = dialog.querySelector('#pd-topics').value; close(); ctx.sessionPlayer.start(studentId, t); };
-      dialog.querySelector('#pd-build').onclick = async () => {
-        const focusSkillIds = [...dialog.querySelector('#pd-focus').selectedOptions].map((o) => o.value);
-        try {
-          const plan = await api(`/api/students/${studentId}/plans`, {
-            method: 'POST',
-            body: {
-              objective: dialog.querySelector('#pd-obj').value.trim(),
-              topics: dialog.querySelector('#pd-topics').value,
-              durationMin: Number(dialog.querySelector('#pd-dur').value) || 60,
-              focusSkillIds,
-            },
-          });
-          close();
-          toast('Сценарий собран — проверьте и утвердите');
-          if (onDone) onDone(plan);
-        } catch (e) {
-          toast(e.message);
-        }
-      };
     });
   }
 

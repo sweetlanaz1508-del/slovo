@@ -292,9 +292,10 @@ async function renderStudentCard(studentId) {
         <div id="skills-box"><div class="small">Считаю…</div></div>
       </div>
       <div class="card">
-        <h3>Сценарии занятий</h3>
-        <div id="plans-box"><div class="small">Считаю…</div></div>
-        <button class="btn sm mt" id="new-plan">Собрать сценарий</button>
+        <h3>Урок</h3>
+        <p class="small" style="margin:0 0 8px">Платформа сама соберёт урок по программе класса и ошибкам ученика. Можно назвать темы своими словами.</p>
+        <div id="plans-box" hidden></div>
+        <button class="btn primary mt" id="new-plan">Начать урок</button>
       </div>
     </div>
 
@@ -468,7 +469,7 @@ async function renderPlansBox(studentId) {
     };
   });
   const btn = view.querySelector('#new-plan');
-  if (btn) btn.onclick = () => intellectView.openPlanDialog(studentId, (plan) => intellectView.renderPlan(plan));
+  if (btn) btn.onclick = () => intellectView.openPlanDialog(studentId);
 }
 
 async function renderAccountBox(student) {

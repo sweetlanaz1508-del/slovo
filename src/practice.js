@@ -76,7 +76,7 @@ export function practiceFor(studentId, topicKey) {
   (mt.exercises || []).forEach((e, ex) => {
     if (!drafts && isDraft(e)) { hidden += 1; return; }
     exercises.push({ ex, kind: e.kind, levelId: e.levelId || 'basic', level: e.level || '', instr: e.instr, draft: isDraft(e),
-      items: (e.items || []).map((text, i) => ({ i, text, mode: modeOf(text, (e.answers || [])[i]) })) });
+      items: (e.items || []).map((text, i) => ({ i, text: String(text).split('||')[0], mode: modeOf(text, (e.answers || [])[i]) })) });
   });
   return { rules, exercises, hiddenDrafts: hidden > 0 };
 }

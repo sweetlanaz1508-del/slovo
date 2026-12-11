@@ -120,7 +120,7 @@ function synth(t) {
     const ex = 1000 + ri * 10;
     res.push({ ex, i: 0, fmt: 'speak', kind: 'Устный ответ', instr: 'Ответь устно, как на уроке.', text: `Расскажи правило «${r.title}» своими словами и приведи три примера.` });
     const ch = String(r.example || '').split(/\s*;\s*|\s*,\s+/).map((x) => x.trim()).filter(Boolean);
-    ch.slice(0, 2).forEach((w, j) => res.push({ ex, i: 1 + j, fmt: 'speak', kind: 'Устный разбор', instr: 'Объясни устно, почему слово пишется именно так.', text: w }));
+    ch.filter((w) => w.split(/\s+/).length <= 3 && !/[:«»]/.test(w)).slice(0, 2).forEach((w, j) => res.push({ ex, i: 1 + j, fmt: 'speak', kind: 'Устный разбор', instr: 'Объясни устно, почему слово пишется именно так.', text: w }));
     res.push({ ex, i: 5, fmt: 'write', kind: 'Письменное задание', instr: 'Запиши в тетради.', text: `Придумай и запиши два предложения, где используется правило «${r.title}». Подчеркни нужные слова.` });
   });
   return res;
@@ -140,11 +140,12 @@ export function sessionItems(studentId, n, query = {}) {
   (t.mat.exercises || []).forEach((e, ex) => {
     if (isDraft(e) || e.stage === 'Рефлексия' || /оцени себя|самооценк/i.test(`${e.kind} ${e.instr}`)) return;
     const dict = /диктант/i.test(e.kind);
-    (e.items || []).forEach((text, i) => {
+    (e.items || []).forEach((raw, i) => {
+      const [text, teacher = ''] = String(raw).split('||');
       const ref = `ref:${s.grade}:${t.n}:${ex}:${i}`;
       if (skip.has(`${ex}:${i}`)) return;
       const h = hist.has(ref) ? hist.get(ref) : -1;
-      const md = modeOf(text, (e.answers || [])[i]); out.push({ ex, i, text, instr: e.instr, kind: e.kind, mode: md, fmt: formatOf(e, md), rank: (h === 0 ? 0 : h === -1 ? 1 : 2) + (dict ? 0.5 : 0) + (e.levelId === 'basic' || !e.levelId ? 0 : 0.1) });
+      const md = modeOf(raw, (e.answers || [])[i]); out.push({ ex, i, text, teacher, instr: e.instr, kind: e.kind, mode: md, fmt: formatOf(e, md), rank: (h === 0 ? 0 : h === -1 ? 1 : 2) + (dict ? 0.5 : 0) + (e.levelId === 'basic' || !e.levelId ? 0 : 0.1) });
     });
   });
   // Устные и письменные задания по правилам темы (из данных базы, без выдуманных фактов)
@@ -166,7 +167,7 @@ export function sessionItems(studentId, n, query = {}) {
     if (items.length < limit && short[k]) items.push(short[k]);
   }
   void first;
-  items.forEach((it, k) => { items[k] = { ex: it.ex, i: it.i, text: it.text, instr: it.instr, kind: it.kind, mode: it.mode, fmt: it.fmt, fmtLabel: FORMAT_LABEL[it.fmt], wasWrong: it.rank < 1 }; });
+  items.forEach((it, k) => { items[k] = { ex: it.ex, i: it.i, text: it.text, teacher: it.teacher || '', instr: it.instr, kind: it.kind, mode: it.mode, fmt: it.fmt, fmtLabel: FORMAT_LABEL[it.fmt], wasWrong: it.rank < 1 }; });
   return { n: t.n, title: t.title, items, left: Math.max(0, out.length - items.length) };
 }
 
