@@ -419,11 +419,13 @@ export function createIntellectView(ctx) {
       </div>
       <div class="modal-actions">
         <button class="btn" id="pd-cancel">Отмена</button>
-        <button class="btn primary" id="pd-build">Собрать сценарий</button>
+        <button class="btn" id="pd-build">Собрать сценарий для правки</button>
+        <button class="btn primary" id="pd-start">Начать урок</button>
       </div>
     `;
     modal('Новый сценарий занятия', html, (dialog, close) => {
       dialog.querySelector('#pd-cancel').onclick = close;
+      dialog.querySelector('#pd-start').onclick = () => { const t = dialog.querySelector('#pd-topics').value; close(); ctx.sessionPlayer.start(studentId, t); };
       dialog.querySelector('#pd-build').onclick = async () => {
         const focusSkillIds = [...dialog.querySelector('#pd-focus').selectedOptions].map((o) => o.value);
         try {

@@ -69,6 +69,7 @@ import { openDb } from './db.js';
 import { adminOverview } from './admin.js';
 import { listNotes, createNote, updateNote, deleteNote, previewStudent } from './reviewNotes.js';
 import { lessonSlides, lessonCheck } from './lessonPlayer.js';
+import { sessionStart, sessionItems, sessionCheck, sessionNext, DONE_PCT, DONE_MIN, HIDE_RULE_AT } from './session.js';
 import { editorTopic, editorSummary, editorSave, editorDelete, editorMove } from './baseEdit.js';
 import { listBaseItems, createBaseItem, createBaseItemsBulk, updateBaseItem, deleteBaseItem } from './baseItems.js';
 import { clearCookie, hasCode, isAuthorized, isLoopback, setCode, tryLogin } from './auth.js';
@@ -270,6 +271,10 @@ api.get('/api/students/:id/next-steps', (req, { params }) => nextSteps(params.id
 /* --- Сценарии занятий --- */
 api.get('/api/plans', (req, { query }) => listPlans({ studentId: query.studentId, status: query.status }));
 api.post('/api/students/:id/plans', (req, { params, body }) => buildLessonPlan(params.id, body ?? {}));
+api.post('/api/students/:id/session/start', (req, { params, body }) => ({ ...sessionStart(params.id, body ?? {}), rules: { donePct: DONE_PCT, doneMin: DONE_MIN, hideRuleAt: HIDE_RULE_AT } }));
+api.get('/api/students/:id/session/topics/:n/items', (req, { params, query }) => sessionItems(params.id, params.n, query));
+api.post('/api/students/:id/session/check', (req, { params, body }) => sessionCheck(params.id, body ?? {}));
+api.post('/api/students/:id/session/next', (req, { params, body }) => sessionNext(params.id, body ?? {}));
 api.get('/api/plans/:id/lesson', (req, { params }) => lessonSlides(params.id));
 api.post('/api/lesson/check', (req, { body }) => lessonCheck(body ?? {}));
 api.get('/api/plans/:id', (req, { params }) => getPlan(params.id));
