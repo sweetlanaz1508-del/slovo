@@ -703,7 +703,7 @@ function pickTopic(doc, hint, forcedTopic) {
 const STAGE_FOR = { warmup: ['Повторение'], review: ['Повторение', 'Смешанная практика'], explain: ['Наблюдение'], practice: ['Тренажёр', 'Анализ ошибок'], transfer: ['Применение', 'Творческое', 'Контроль'], reflection: ['Рефлексия'] };
 
 /** Правила, памятки, фишки и упражнения из файловой базы: по этапу занятия и силе ученика. */
-function fileMaterials(doc, topic, profileKey, stepKind, limit = 3) {
+function fileMaterials(doc, topic, profileKey, stepKind, limit = 3, hint = '') {
   if (!topic) return { items: [], trick: '' };
   const g = doc.grade ?? '';
   const mk = (kind, n, i, title, role) => ({ id: `file:${g}:${n}:${kind}:${i}`, title, kind: 'base', role });
@@ -721,6 +721,11 @@ function fileMaterials(doc, topic, profileKey, stepKind, limit = 3) {
   const all = (topic.exercises || []);
   let pool = all.filter((e) => stages.includes(e.stage) && leveled(e));
   if (!pool.length) pool = all.filter((e) => leveled(e) && (stepKind === 'transfer' ? ['advanced', 'olympiad'].includes(e.levelId) : true));
+  // Сначала упражнения, которые ближе всего к цели урока (по словам в названии, задании и метках)
+  const toks = (t) => String(t).toLowerCase().replace(/ё/g, 'е').split(/[^а-яa-z]+/).filter((w) => w && !['и', 'в', 'во', 'на', 'с', 'со', 'к', 'по', 'у', 'а', 'о'].includes(w)).map((w) => (w.length > 4 ? w.slice(0, 4) : w));
+  const hs = new Set(toks(hint));
+  const rel = (e) => (hs.size ? toks([e.kind, e.instr, ...(e.tags || [])].join(' ')).filter((w) => hs.has(w)).length : 0);
+  pool = pool.map((e, i) => ({ e, i, sc: rel(e) })).sort((a, b) => b.sc - a.sc || a.i - b.i).map((x) => x.e);
   const seen = new Set();
   for (const e of pool) {
     if (items.length >= limit) break;
@@ -877,15 +882,19 @@ export function buildLessonPlan(studentId, body = {}) {
   const prof = studentProfile(studentId, body.profile);
   let fdoc = null; let ftopic = null;
   try { fdoc = materialsDoc(student.grade); if (fdoc) fdoc.grade = student.grade; ftopic = pickTopic(fdoc, [objective, ...focus.map((f) => f.skill)].join(' '), body.topic); } catch { fdoc = null; ftopic = null; }
+  const usedIds = new Set();
   const addBase = (step, kinds) => {
     if (step.materials.length) return;
-    let m = baseMaterials(student.grade, prof.key, kinds);
+    // Если тема урока найдена в базе, берём упражнения только по ней, а не общие из других тем
+    let m = ftopic ? [] : baseMaterials(student.grade, prof.key, kinds);
     let trick = '';
     if (ftopic) {
-      const f = fileMaterials(fdoc, ftopic, prof.key, step.kind, step.kind === 'explain' ? 3 : 3 - Math.min(m.length, 2));
-      m = m.concat(f.items); trick = f.trick;
+      const f = fileMaterials(fdoc, ftopic, prof.key, step.kind, step.kind === 'explain' ? 3 : 3 - Math.min(m.length, 2), [objective, ...focus.map((f) => f.skill)].join(' '));
+      const fresh = f.items.filter((x) => !usedIds.has(x.id));
+      m = m.concat(fresh.length ? fresh : f.items); trick = f.trick;
     }
     if (m.length) {
+      m.forEach((x) => usedIds.add(x.id));
       step.materials = m; step.description += ` Из базы: ${m.map((x) => x.title).join('; ')}.`;
       if (trick) step.description += ` Фишка для запоминания: ${trick}`;
     }
