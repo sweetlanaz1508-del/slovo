@@ -103,10 +103,11 @@ export function checkAnswer(studentId, topicKey, body = {}) {
   const { t, item, key, mode } = pick(studentId, topicKey, body.ex, body.i);
   const answer = String(body.answer ?? '').slice(0, 2000);
   if (!answer.trim()) throw badRequest('Сначала запиши ответ');
-  if (mode === 'self') return { mode, key };
+  if (mode === 'self') return { mode };
   const ok = mode === 'stress' ? answer.trim() === String(key).trim() : hasPunct(key) ? strictKeys(key).includes(strict(answer)) : splitKey(key).includes(clean(answer));
   if (ok) { record(studentId, t, true, answer, Number(body.seconds) || 0); return { mode, correct: true, key }; }
-  return { mode, correct: false, key, canOverride: true };
+  record(studentId, t, false, answer, Number(body.seconds) || 0);
+  return { mode, correct: false, key };
 }
 
 export function verdict(studentId, topicKey, body = {}) {

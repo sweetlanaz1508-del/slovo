@@ -37,7 +37,8 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
     const exs = d.exercises.map((e) => `<details class="row" style="display:block"><summary class="row-title" style="cursor:pointer">${esc(e.instr)}${draft(e)}</summary>
       <div class="list" style="margin-top:8px">${e.items.map((it) => `<div class="pr-item" data-ex="${e.ex}" data-i="${it.i}" data-mode="${it.mode}" style="padding:8px 0;border-top:1px solid var(--line,#ddd)">
         <div style="margin-bottom:6px">${it.i + 1}. ${esc(it.text)}</div>
-        <div class="pr-ask" style="display:flex;gap:8px;flex-wrap:wrap"><input class="pr-in" type="text" maxlength="500" placeholder="${it.mode === 'stress' ? 'Напиши слово, ударную букву сделай заглавной' : 'Твой ответ'}" style="flex:1;min-width:160px"><button type="button" class="btn sm pr-go">Проверить</button></div>
+        ${it.mode === 'self' ? '<div class="small">Выполни в тетради или ответь устно. Репетитор проверит на занятии.</div>' : ''}
+        <div class="pr-ask" style="display:${it.mode === 'self' ? 'none' : 'flex'};gap:8px;flex-wrap:wrap"><input class="pr-in" type="text" maxlength="500" placeholder="${it.mode === 'stress' ? 'Напиши слово, ударную букву сделай заглавной' : 'Твой ответ'}" style="flex:1;min-width:160px"><button type="button" class="btn sm pr-go">Проверить</button></div>
         <div class="pr-res small" style="margin-top:6px" aria-live="polite"></div></div>`).join('')}</div></details>`).join('');
     box.innerHTML = `<h3 style="margin-top:0">Правила и тренировка</h3>
       ${rules ? `<div class="small" style="margin:0 0 6px">Правила</div><div class="list">${rules}</div>` : ''}
@@ -61,8 +62,7 @@ export function createStudentCabinet({ esc, api, pill, state, repaint, fmtDateTi
             res.querySelectorAll('[data-v]').forEach((b) => { b.onclick = () => sendVerdict(b.dataset.v); });
           } else if (r.correct) { done('✓ Верно!'); input.disabled = true; go.disabled = true; }
           else {
-            done(`Пока не так. Правильно: <b>${esc(r.key)}</b>. <button type="button" class="btn sm" data-v="wrong">Понятно, пойду дальше</button> <button type="button" class="btn sm" data-v="right">Я написал правильно, другой вариант</button>`);
-            res.querySelectorAll('[data-v]').forEach((b) => { b.onclick = () => sendVerdict(b.dataset.v); });
+            done(`Пока не так. Правильно: <b>${esc(r.key)}</b>.`); input.disabled = true; go.disabled = true;
           }
         } catch (e) { done(esc(e.message)); }
       };
