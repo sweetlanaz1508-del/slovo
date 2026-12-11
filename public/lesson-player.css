@@ -53,3 +53,22 @@ body.lp-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.lp-card{transition:none}.lp-stage{scroll-behavior:auto}}
 .lp-route li{border-radius:16px;flex-direction:row;text-align:left}
 .lp-t{flex:1 1 120px}.lp-in{flex:1 1 110px}
+/* Спокойная версия: цвет по этапу, крупное слово вместо случайных рисунков */
+.lp{background:#f7f4ee}
+.lp-stage{font-family:Inter,system-ui,sans-serif}
+.lp-hero{background:#1f2a44;color:#fff;border-radius:24px;box-shadow:none;position:relative;overflow:hidden}
+.lp-hero .lp-kicker,.lp-hero .lp-lead{color:#c9d3ea}
+.lp-hero-t{padding:clamp(28px,6vw,64px) clamp(20px,5vw,56px);position:relative}
+.lp-hero h1{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(30px,5.5vw,58px);max-width:18ch}
+.lp-hero .lp-corner{position:absolute;right:24px;top:20px;width:clamp(90px,16vw,200px);height:auto;opacity:.18;color:#fff}
+.lp-route li{background:rgba(255,255,255,.12);color:#fff}.lp-route li span{color:#c9d3ea}
+.lp-sh h2{font-family:Georgia,'Times New Roman',serif}
+.lp-card{border-radius:20px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 8px 24px rgba(40,30,10,.06);border:1px solid #ece6db}
+.lp-card:hover{transform:none;box-shadow:0 1px 0 rgba(0,0,0,.05),0 12px 30px rgba(40,30,10,.1)}
+.lp-ill{position:relative;line-height:1.2;padding:16px 20px;min-height:76px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.lp-lab{position:static;background:none;padding:0;font-size:12px;font-weight:700;letter-spacing:.04em;opacity:.85}
+.lp-ill .lp-corner{position:absolute;right:14px;top:12px;width:44px;height:44px;opacity:.45}
+.lp-word{font-family:Georgia,'Times New Roman',serif;font-size:clamp(30px,4.2vw,46px);font-weight:700;line-height:1.1;overflow-wrap:anywhere;padding-right:50px}
+.lp-word u{text-decoration:none;border-bottom:4px solid currentColor;display:inline-block;transform:translateY(-3px)}
+.lp-pad h2{font-family:Georgia,'Times New Roman',serif}
+.lp-chip{background:#f3eee5}.lp-trick{background:#fbf3d4}

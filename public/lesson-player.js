@@ -39,35 +39,38 @@ export function createLessonPlayer(ctx) {
       <g transform="translate(34 ${h / 2 - 34}) scale(2.8)" fill="none" stroke="${fg}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON[kind] || ICON.custom}</g>
       <circle cx="${150 + r(10, 60)}" cy="${30 + r(12, 30)}" r="5" fill="${fg}"/><circle cx="${190 + r(11, 50)}" cy="${h - 40}" r="8" fill="#fff" opacity=".8"/><path d="M${120 + r(13, 40)} 24l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#fff" opacity=".9"/></svg>`;
   }
-  const cardHead = (seed, kind, label, h) => `<div class="lp-ill">${art(seed, kind, h)}${label ? `<span class="lp-lab">${esc(label)}</span>` : ''}</div>`;
+  const TONE = { warmup: '#fde7cf', review: '#e3ecf9', explain: '#dff0e4', practice: '#f9e0e0', transfer: '#ebe3f7', reflection: '#f6efc9', custom: '#ece8e1' };
+  const INK = { warmup: '#9a5410', review: '#2c5a99', explain: '#2d7046', practice: '#a53c3c', transfer: '#5f43a3', reflection: '#837016', custom: '#555' };
+  const big = (t) => esc(t).replace(/_+/g, '<u>&nbsp;&nbsp;&nbsp;</u>');
+  const cardHead = (seed, kind, label, h, word) => `<div class="lp-ill" style="background:${TONE[kind] || TONE.custom};color:${INK[kind] || INK.custom}"><span class="lp-lab">${esc(label)}</span><svg class="lp-corner" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[kind] || ICON.custom}</svg>${word ? `<div class="lp-word">${big(word)}</div>` : ''}</div>`;
 
   function cardHtml(s, i) {
     const kind = s.stepKind || 'custom';
     if (s.type === 'chart') {
       const bars = s.bars;
-      return `<article class="lp-card lp-wide">${cardHead('График', 'review', 'Где ученик сейчас', 120)}<div class="lp-pad"><h2>Точность по темам</h2>${bars.length
+      return `<article class="lp-card lp-wide">${cardHead('График', 'review', 'Где ученик сейчас', 0, '')}<div class="lp-pad"><h2>Точность по темам</h2>${bars.length
         ? `<div class="lp-chart" role="img" aria-label="Точность по темам">${bars.map((b) => `<div class="lp-bar"><span class="lp-bn">${esc(b.skill)}</span><div class="lp-bt"><i style="width:${Math.max(3, b.accuracy)}%" class="${b.accuracy >= 80 ? 'ok' : b.accuracy >= 50 ? 'mid' : 'low'}"></i></div><span class="lp-bv">${b.accuracy}% <small>(${b.attempts})</small></span></div>`).join('')}</div><p class="lp-note">Зелёный — освоено (от 80%), жёлтый — закрепляем, красный — нужна помощь. В скобках число попыток.</p>`
         : '<p class="lp-lead">Данных пока нет. После первых упражнений здесь появится график точности.</p>'}</div></article>`;
     }
     if (s.type === 'rule') {
       const ex = chips(s.example);
-      return `<article class="lp-card">${cardHead(s.title, kind, 'Правило', 150)}<div class="lp-pad"><h2>${esc(s.title)}</h2><ul class="lp-rule">${sentences(s.text).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+      return `<article class="lp-card">${cardHead(s.title, kind, 'Правило', 0, ex[0])}<div class="lp-pad"><h2>${esc(s.title)}</h2><ul class="lp-rule">${sentences(s.text).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
         ${ex.length ? `<div class="lp-chips">${ex.map((x) => `<span class="lp-chip">${esc(x)}</span>`).join('')}</div>` : ''}${s.trick ? `<div class="lp-trick"><b>Как запомнить</b><p>${esc(s.trick)}</p></div>` : ''}</div></article>`;
     }
-    if (s.type === 'memo') return `<article class="lp-card lp-wide">${cardHead(s.memo.title, kind, 'Памятка', 130)}<div class="lp-pad">${memoHtml(s.memo)}</div></article>`;
-    if (s.type === 'exercise') return `<article class="lp-card lp-ex-card" data-s="${i}">${cardHead(s.title, kind, 'Упражнение', 130)}<div class="lp-pad"><h2>${esc(s.title)}</h2><p class="lp-lead">${esc(s.instr)}</p>
+    if (s.type === 'memo') return `<article class="lp-card lp-wide">${cardHead(s.memo.title, kind, 'Памятка', 0, '')}<div class="lp-pad">${memoHtml(s.memo)}</div></article>`;
+    if (s.type === 'exercise') return `<article class="lp-card lp-ex-card" data-s="${i}">${cardHead(s.title, kind, 'Упражнение', 0, (s.items[0] || {}).text)}<div class="lp-pad"><h2>${esc(s.title)}</h2><p class="lp-lead">${esc(s.instr)}</p>
       <div class="lp-items">${s.items.map((it, j) => `<div class="lp-item" data-j="${j}"><span class="lp-n">${j + 1}</span><span class="lp-t">${esc(it.text)}</span>
         ${it.mode === 'self' ? `<span class="lp-self"><button class="btn sm" data-show="${j}">Показать ответ</button><span class="lp-key" hidden>${esc(it.key)}</span></span>`
           : `<input class="input lp-in" data-j="${j}" aria-label="Ответ ${j + 1}" autocomplete="off" /><button class="btn sm primary" data-chk="${j}">Проверить</button><span class="lp-res" aria-live="polite"></span>`}</div>`).join('')}</div>
       <p class="lp-score" data-score></p></div></article>`;
-    if (s.type === 'prompt') return `<article class="lp-card">${cardHead(s.stepTitle, kind, 'Задание', 130)}<div class="lp-pad"><p class="lp-lead">${esc(s.text)}</p>${s.branch.ifStrong ? `<p class="lp-note"><b>Если ученик сильный:</b> ${esc(s.branch.ifStrong)}</p>` : ''}${s.branch.ifWeak ? `<p class="lp-note"><b>Если слабый:</b> ${esc(s.branch.ifWeak)}</p>` : ''}</div></article>`;
+    if (s.type === 'prompt') return `<article class="lp-card">${cardHead(s.stepTitle, kind, 'Задание', 0, '')}<div class="lp-pad"><p class="lp-lead">${esc(s.text)}</p>${s.branch.ifStrong ? `<p class="lp-note"><b>Если ученик сильный:</b> ${esc(s.branch.ifStrong)}</p>` : ''}${s.branch.ifWeak ? `<p class="lp-note"><b>Если слабый:</b> ${esc(s.branch.ifWeak)}</p>` : ''}</div></article>`;
     return '';
   }
 
   function pageHtml() {
     const sl = data.slides; const title = sl.find((x) => x.type === 'title');
     let out = '';
-    if (title) out += `<section class="lp-hero">${art(title.objective, 'explain', 260)}<div class="lp-hero-t"><p class="lp-kicker">Занятие${title.grade ? ` · ${esc(title.grade)} класс` : ''} · ${esc(title.student)}</p><h1>${esc(title.objective)}</h1><p class="lp-lead">${title.route.length} этапов · около ${esc(title.minutes)} минут</p>
+    if (title) out += `<section class="lp-hero"><div class="lp-hero-t"><svg class="lp-corner" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">${ICON.explain}</svg><p class="lp-kicker">Занятие${title.grade ? ` · ${esc(title.grade)} класс` : ''} · ${esc(title.student)}</p><h1>${esc(title.objective)}</h1><p class="lp-lead">${title.route.length} этапов · около ${esc(title.minutes)} минут</p>
       <ol class="lp-route">${title.route.map((r) => `<li>${icon(r.kind)}<b>${esc(r.title)}</b><span>${esc(r.minutes)} мин</span></li>`).join('')}</ol></div></section>`;
     let cur = null; let buf = '';
     const flush = () => { if (buf) out += `<div class="lp-grid">${buf}</div></section>`; buf = ''; };
