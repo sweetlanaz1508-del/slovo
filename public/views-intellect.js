@@ -402,13 +402,17 @@ export function createIntellectView(ctx) {
       skills = [];
     }
     const html = `
-      <div class="field"><label>Цель занятия</label>
+      <div class="field"><label>О чём урок (можно несколько тем, каждая с новой строки)</label>
+        <textarea class="input" id="pd-topics" rows="3" placeholder="Например:&#10;Н и НН в прилагательных&#10;Правописание приставок"></textarea>
+        <small style="color:var(--muted)">Напишите темы своими словами. Если тема есть в базе, возьму из неё правила и упражнения, если нет — подскажу, что добавить.</small>
+      </div>
+      <div class="field"><label>Цель занятия (необязательно)</label>
         <input class="input" id="pd-obj" placeholder="Например: применять правило в новом контексте" />
       </div>
       <div class="field"><label>Длительность, минут</label>
         <input class="input" id="pd-dur" type="number" min="20" max="180" value="60" />
       </div>
-      <div class="field"><label>Фокус (если не выбирать — возьму слабые навыки)</label>
+      <div class="field"><label>Фокус по навыкам (необязательно; если не выбирать — возьму слабые навыки)</label>
         <select class="select" id="pd-focus" multiple size="5">
           ${skills.map((s) => `<option value="${s.id}">${esc(s.name)}${s.area ? ` — ${esc(s.area)}` : ''}</option>`).join('')}
         </select>
@@ -427,6 +431,7 @@ export function createIntellectView(ctx) {
             method: 'POST',
             body: {
               objective: dialog.querySelector('#pd-obj').value.trim(),
+              topics: dialog.querySelector('#pd-topics').value,
               durationMin: Number(dialog.querySelector('#pd-dur').value) || 60,
               focusSkillIds,
             },

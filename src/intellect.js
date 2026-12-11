@@ -692,7 +692,7 @@ function pickTopic(doc, hint, forcedTopic) {
   let best = null; let bestScore = 0;
   for (const t of doc.topics) {
     if (!(t.rules || []).length && !(t.exercises || []).length) continue;
-    const words = stems([t.title, ...(t.rules || []).map((r) => r.title)].join(' '));
+    const words = stems([t.title, ...(t.rules || []).map((r) => r.title), ...(t.exercises || []).map((e) => e.kind)].join(' '));
     const score = words.filter((w) => hs.has(w)).length;
     if (score > bestScore) { best = t; bestScore = score; }
   }
@@ -749,7 +749,11 @@ export function buildLessonPlan(studentId, body = {}) {
   if (!student) throw notFound('Ученик не найден');
 
   const duration = clampInt(body.durationMin, 20, 180, 60);
-  const objective = String(body.objective ?? '').trim() || `Занятие по цели ученика: ${student.goals || 'уточнить цель'}`;
+  // Свои темы преподавателя: по одной в строке (или через запятую, точку с запятой), до 5 штук
+  const userTopics = (Array.isArray(body.topics) ? body.topics : String(body.topics ?? '').split(/[\n;]+/))
+    .map((t) => String(t).trim()).filter(Boolean).slice(0, 5);
+  const objective = String(body.objective ?? '').trim()
+    || (userTopics.length ? `Темы занятия: ${userTopics.join('; ')}` : `Занятие по цели ученика: ${student.goals || 'уточнить цель'}`);
   const focusIds = Array.isArray(body.focusSkillIds) ? body.focusSkillIds.filter(Boolean) : [];
   const focus = focusIds.length
     ? focusIds.map((v) => resolveSkill(v)).filter(Boolean).map((s) => ({ skillId: s.id, skill: s.name, mastery: 0 }))
@@ -792,7 +796,7 @@ export function buildLessonPlan(studentId, body = {}) {
     branch: { ifWeak: 'Если цель не сформулирована — сузить до одного конкретного умения.' },
   });
 
-  for (const f of focus) {
+  for (const f of (userTopics.length ? [] : focus)) {
     const explain = materialsForSkill(f.skillId, 'explain');
     const practice = materialsForSkill(f.skillId, 'practice');
     push({
@@ -825,6 +829,31 @@ export function buildLessonPlan(studentId, body = {}) {
         ifWeak: 'Если ошибки — вернуть опору и уменьшить шаг.',
       },
     });
+  }
+
+  if (userTopics.length) {
+    let doc0 = null;
+    try { doc0 = materialsDoc(student.grade); if (doc0) doc0.grade = student.grade; } catch { doc0 = null; }
+    const pk = studentProfile(studentId, body.profile).key;
+    const used0 = new Set();
+    for (const t of userTopics) {
+      const bt = pickTopic(doc0, t, null);
+      const ex = bt ? fileMaterials(doc0, bt, pk, 'explain', 3, t) : { items: [], trick: '' };
+      const pr = bt ? fileMaterials(doc0, bt, pk, 'practice', 3, t) : { items: [], trick: '' };
+      const exItems = ex.items.filter((x) => !used0.has(x.id)); exItems.forEach((x) => used0.add(x.id));
+      const prItems = pr.items.filter((x) => !used0.has(x.id)); prItems.forEach((x) => used0.add(x.id));
+      const found = bt ? `Нашёл в учебной базе (тема № ${bt.n}): правил ${(bt.rules || []).length}, упражнений ${(bt.exercises || []).length}.` : 'Этой темы пока нет в учебной базе: откройте «Учебная база» и добавьте правило и упражнения (кнопка «Править правила и упражнения»), либо проведите этап по своим материалам.';
+      push({
+        kind: 'explain', title: `Разбор: ${t}`, minutes: 10, skillIds: [], skills: [],
+        description: `${found}${ex.trick ? ` Как запомнить: ${ex.trick}` : ''}`,
+        own: true, materials: exItems, branch: { ifStrong: 'Если ученик объясняет сам — сократить разбор.', ifWeak: 'Если не объясняет — больше примеров и образец.' },
+      });
+      push({
+        kind: 'practice', title: `Практика: ${t}`, minutes: 12, skillIds: [], skills: [],
+        description: prItems.length ? 'Задания из базы: сначала с опорой, затем без. Отмечать подсказки и причину ошибки.' : 'Заданий по теме в базе нет, подберите их или добавьте в учебную базу.',
+        own: true, materials: prItems, branch: { ifStrong: 'Если 3 верных подряд — снять опору.', ifWeak: 'Если ошибки — вернуть опору и уменьшить шаг.' },
+      });
+    }
   }
 
   if (body.extraPractice) {
@@ -884,7 +913,7 @@ export function buildLessonPlan(studentId, body = {}) {
   try { fdoc = materialsDoc(student.grade); if (fdoc) fdoc.grade = student.grade; ftopic = pickTopic(fdoc, [objective, ...focus.map((f) => f.skill)].join(' '), body.topic); } catch { fdoc = null; ftopic = null; }
   const usedIds = new Set();
   const addBase = (step, kinds) => {
-    if (step.materials.length) return;
+    if (step.materials.length || step.own) return;
     // Если тема урока найдена в базе, берём упражнения только по ней, а не общие из других тем
     let m = ftopic ? [] : baseMaterials(student.grade, prof.key, kinds);
     let trick = '';
