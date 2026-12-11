@@ -27,3 +27,15 @@ def put(grade, topic, *blocks):
     ex = []
     for b in blocks: ex += series(*b)
     add(grade, {topic: ex})
+
+def B(words):
+    """«стекл[я]ный» → задание «стекл_ный», ответ «я»."""
+    import re
+    out = []
+    for w in words:
+        m = re.search(r'\[([^\]]*)\]', w)
+        out.append(f"{re.sub(r'\[[^\]]*\]', '_', w)} = {m.group(1)}")
+    return out
+def YN(pairs):
+    """[(утверждение, True/False)] → «утверждение = да/нет»."""
+    return [f"{a} = {'да' if v else 'нет'}" for a, v in pairs]
