@@ -1,4 +1,7 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>Слово — операционная система для репетиторов</title><meta name="description" content="Рабочая среда для репетиторов и онлайн-школ: ученики, расписание, видеосвязь, готовые уроки и диагностика."><link rel="stylesheet" href="/site.css"></head><body><div class="wrap">
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>Слово — операционная система для репетиторов</title><meta name="description" content="Слово — операционная система для репетиторов и онлайн-школ: ученики, расписание, видеосвязь и уроки, которые собираются по ошибкам ученика. Родителям — диагностика по русскому языку. 1–11 классы.">
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Слово"><meta property="og:title" content="Слово — операционная система для репетиторов и онлайн-школ"><meta property="og:description" content="Ученики, расписание, видеосвязь и уроки по ошибкам ученика. Родителям — диагностика по русскому языку.">
+<meta name="theme-color" content="#060c1c">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Слово", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "ru", "description": "Операционная система для репетиторов и онлайн-школ: ученики, расписание, видеосвязь, уроки по ошибкам ученика и диагностика. Сейчас — русский язык, 1–11 классы."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Платформа заменяет репетитора?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Она помогает репетитору: собирает урок, проверяет короткие ответы и хранит историю ошибок. Письменные и устные работы оценивает преподаватель."}}, {"@type": "Question", "name": "Платформа сама ищет учеников или берёт процент с занятий?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Платформа не школа и не биржа репетиторов. Вы сами находите учеников, назначаете цену и получаете оплату напрямую."}}, {"@type": "Question", "name": "Нужно ли ученику регистрироваться?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Репетитор отправляет ссылку, ученик открывает её и работает."}}, {"@type": "Question", "name": "Для каких классов и предметов?", "acceptedAnswer": {"@type": "Answer", "text": "Сейчас русский язык: правила и упражнения для 1–11 классов. Для ОГЭ и ЕГЭ в платформе уже есть структура экзаменов и критерии оценки, задания добавляются. Другие предметы в планах."}}, {"@type": "Question", "name": "Сколько стоит платформа?", "acceptedAnswer": {"@type": "Answer", "text": "Тарифы определяются. Родителям диагностика оплачивается отдельно, цену мы укажем на странице диагностики."}}]}]</script><link rel="stylesheet" href="/site.css"></head><body><div class="wrap">
 <header>
   <a class="brand" href="/home"><div class="mark">С</div>Слово</a>
   <nav aria-label="Разделы сайта">
@@ -8,16 +11,34 @@
   </nav>
 </header>
 <main>
-<div class="hero two">
+<div class="hero two" id="hero" data-aud="tutor">
   <div>
+    <div class="seg" role="group" aria-label="Кто вы"><button type="button" data-set="tutor" aria-pressed="true">Я репетитор</button><button type="button" data-set="parent" aria-pressed="false">Я родитель</button></div>
     <span class="crumb"><i></i>система работает · русский язык</span>
+    <div data-for="tutor">
     <h1>Операционная система для <em>репетиторов</em> и онлайн-школ</h1>
-    <p class="lead">Ученики, расписание, видеосвязь, уроки и диагностика работают как одна система. Она помнит ошибки каждого ученика и сама собирает урок. Преподаватель остаётся главным.</p>
-    <div class="btns"><a class="btn" href="/repetitoram">Я репетитор</a><a class="btn ghost" href="/diagnostika">Я родитель</a></div>
-    <ul class="facts"><li>сейчас: русский язык</li><li>дальше: литература, английский и другие предметы</li></ul>
-    <div class="term" id="term-box" aria-label="Как платформа собирает урок" aria-live="off"></div>
+      <p class="lead">Ученики, расписание, видеосвязь, уроки и диагностика работают как одна система. Она помнит ошибки каждого ученика и сама собирает урок. Преподаватель остаётся главным.</p>
+      <div class="btns"><a class="btn" href="/repetitoram">Я репетитор</a><a class="btn ghost" href="/diagnostika">Я родитель</a></div>
+      <ul class="facts"><li>сейчас: русский язык</li><li>дальше: литература, английский и другие предметы</li></ul>
+    </div>
+    <div data-for="parent" hidden>
+    <p class="h1">Диагностика по русскому языку: <em>что подтянуть</em> до 5 класса</p>
+    <p class="lead">Ребёнок проходит короткие задания онлайн. Вы получаете понятный отчёт: что уже получается, где пробелы и что делать дальше.</p>
+    <div class="btns"><a class="btn" href="/diagnostika">Узнать про диагностику</a><a class="btn ghost" href="/diagnostika#primer">Пример отчёта</a></div>
+    <ul class="facts"><li>для детей, переходящих из 4 в 5 класс</li><li>результат в виде понятного плана</li></ul>
+    </div>
+
+    <div class="term" data-for="tutor" id="term-box" aria-label="Как платформа собирает урок" aria-live="off"></div>
   </div>
-  <div class="win" aria-label="Попробуйте: так выглядит урок">
+  <div class="win" data-for="parent" hidden aria-label="Пример отчёта родителю">
+    <div class="bar3"><i></i><i></i><i></i><span>Отчёт родителю</span><em class="live">пример</em></div>
+    <div style="padding:18px"><b class="big">Ученик · 4 класс</b>
+      <div class="row"><span>Орфография</span><div class="bar"><i style="width:68%;background:var(--mid)"></i></div></div>
+      <div class="row"><span>Падежи</span><div class="bar"><i style="width:82%;background:var(--ok)"></i></div></div>
+      <div class="row"><span>Части речи</span><div class="bar"><i style="width:45%;background:var(--bad)"></i></div></div>
+      <div class="plan">План: части речи, по 15 минут в день.</div></div>
+  </div>
+  <div class="win" data-for="tutor" aria-label="Попробуйте: так выглядит урок">
     <div class="bar3"><i></i><i></i><i></i><span>Урок · безударные гласные</span><em class="live">демо</em></div>
     <div class="split">
       <div class="rule"><span class="cap">Правило</span><b id="d-rule-t">Безударная гласная в корне</b><p id="d-rule-p">Измените слово так, чтобы гласная оказалась под ударением.</p></div>
@@ -186,7 +207,7 @@
   <div class="btns" style="justify-content:center"><a class="btn" href="/repetitoram">Я репетитор</a><a class="btn ghost" href="/diagnostika">Я родитель</a></div>
 </div>
 </main>
-<footer><span>Слово · рабочая среда для репетиторов</span><span id="contact"></span><a href="/login.html">Вход для репетиторов</a></footer></div><script>
+<footer><span>Слово · операционная система для репетиторов</span><span id="contact"></span><a href="/login.html">Вход для репетиторов</a></footer></div><script>
 (function(){
   var T=[{w:'з_лёный лес',o:['е','и'],r:'е',rt:'Безударная гласная в корне',rp:'Подберите проверочное слово: зелень.'},
          {w:'тр_ва у дома',o:['а','о'],r:'а',rt:'Безударная гласная в корне',rp:'Подберите проверочное слово: травы.'},
@@ -265,6 +286,19 @@
   var w=document.querySelector('.win'); if(w){w.style.transition='transform .2s';var host=w.parentNode;
     host.addEventListener('pointermove',function(e){var r=w.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;w.style.transform='perspective(900px) rotateY('+(x*5).toFixed(2)+'deg) rotateX('+(-y*5).toFixed(2)+'deg)'});
     host.addEventListener('pointerleave',function(){w.style.transform=''});}
+})();
+</script>
+<script>
+(function(){
+  var hero=document.getElementById('hero'); if(!hero) return;
+  function set(a,push){
+    hero.setAttribute('data-aud',a);
+    [].forEach.call(hero.querySelectorAll('[data-for]'),function(n){n.hidden=n.getAttribute('data-for')!==a});
+    [].forEach.call(hero.querySelectorAll('.seg button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-set')===a?'true':'false')});
+    if(push){try{history.replaceState(null,'',a==='parent'?'#roditel':'#repetitor')}catch(e){}}
+  }
+  [].forEach.call(hero.querySelectorAll('.seg button'),function(b){b.onclick=function(){set(b.getAttribute('data-set'),true)}});
+  if(location.hash==='#roditel')set('parent',false);
 })();
 </script>
 <script src="/site-fx.js"></script>

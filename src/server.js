@@ -170,6 +170,7 @@ const MIME = {
   '.jpeg': 'image/jpeg',
   '.ico': 'image/x-icon',
   '.webmanifest': 'application/manifest+json',
+  '.txt': 'text/plain; charset=utf-8',
 };
 
 const api = createRouter();
@@ -551,6 +552,14 @@ const server = createServer(async (req, res) => {
       return sendJson(res, 405, { error: 'Метод не поддерживается' });
     }
 
+    if (pathname === '/sitemap.xml') {
+      const base = String(process.env.SLOVO_SITE_URL || '').replace(/\/+$/, '');
+      if (!/^https?:\/\//.test(base)) { res.writeHead(404); return res.end(); }
+      const urls = ['/home', '/diagnostika', '/repetitoram'].map((u) => `<url><loc>${base}${u}</loc></url>`).join('');
+      res.writeHead(200, { 'Content-Type': 'application/xml; charset=utf-8' });
+      return res.end(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
+    }
+
     // Главная страница для внешних посетителей: выбор «родитель / репетитор». Владелец и локальный запуск попадают сразу в платформу.
     if ((pathname === '/' || pathname === '/home') && (pathname === '/home' || (!isLoopback(req) && !isAuthorized(req)))) {
       const shown = await serveFile('/home.html', res);
@@ -558,7 +567,7 @@ const server = createServer(async (req, res) => {
     }
 
     // Страница ученика доступна по прямой ссылке: она сама просит вход.
-    const isStudentPage = pathname === '/diagnostika' || pathname === '/repetitoram' || pathname === '/site.css' || pathname === '/site.js' || pathname.startsWith('/call/') || pathname === '/call.js' || pathname === '/video-call.js' || pathname === '/call.html' || pathname === '/theme.css' || pathname === '/student' || pathname === '/student.html' || pathname === '/student.js' || pathname.startsWith('/d/') || pathname.startsWith('/r/') || pathname === '/report.js' || pathname === '/diag.js' || pathname === '/diag.css' || pathname.startsWith('/diag/');
+    const isStudentPage = pathname === '/diagnostika' || pathname === '/repetitoram' || pathname === '/robots.txt' || pathname === '/llms.txt' || pathname === '/site.css' || pathname === '/site.js' || pathname.startsWith('/call/') || pathname === '/call.js' || pathname === '/video-call.js' || pathname === '/call.html' || pathname === '/theme.css' || pathname === '/student' || pathname === '/student.html' || pathname === '/student.js' || pathname.startsWith('/d/') || pathname.startsWith('/r/') || pathname === '/report.js' || pathname === '/diag.js' || pathname === '/diag.css' || pathname.startsWith('/diag/');
 
     // Файлы оформления и скриптов (без данных) отдаются всем: нужны страницам ученика и входа. Сами данные закрыты API.
     const isAsset = /\.(js|css|svg|png|jpg|jpeg|webp|ico|webmanifest|woff2?)$/i.test(pathname) && pathname !== '/login.html';

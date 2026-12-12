@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /login.html
+Disallow: /d/
+Disallow: /r/
+Disallow: /call/
+Disallow: /student
