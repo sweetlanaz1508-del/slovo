@@ -15,21 +15,23 @@
     <div class="btns"><a class="btn" href="/repetitoram">Я репетитор</a><a class="btn ghost" href="/diagnostika">Я родитель</a></div>
     <ul class="facts"><li>сейчас: русский язык</li><li>дальше: литература, английский и другие предметы</li></ul>
   </div>
-  <div class="win" aria-label="Так выглядит урок">
-    <div class="bar3"><i></i><i></i><i></i><span>Урок: безударные гласные</span></div>
+  <div class="win" aria-label="Попробуйте: так выглядит урок">
+    <div class="bar3"><i></i><i></i><i></i><span>Урок · безударные гласные</span><em class="live">демо</em></div>
     <div class="split">
-      <div class="rule"><span class="cap">Правило</span><b>Безударная гласная в корне</b><p>Измените слово так, чтобы гласная оказалась под ударением: зелёный, зелень.</p></div>
-      <div class="task"><span class="cap">Задание 3 из 10</span><div class="prog"><i style="width:30%"></i></div><b>з_лёный лес</b><div class="ans"><span>е</span><span class="y">и</span></div><div class="ok">Правильный ответ: «е»</div></div>
+      <div class="rule"><span class="cap">Правило</span><b id="d-rule-t">Безударная гласная в корне</b><p id="d-rule-p">Измените слово так, чтобы гласная оказалась под ударением.</p></div>
+      <div class="task"><span class="cap" id="d-n">Задание 1 из 3</span><div class="prog"><i id="d-prog" style="width:0%"></i></div><b id="d-word" class="word"></b><div class="ans" id="d-ans"></div><div class="ok" id="d-res" hidden></div><button class="next" id="d-next" hidden type="button">Дальше</button></div>
     </div>
   </div>
 </div>
 
-<section class="collage" aria-label="Из чего состоит занятие">
-  <div class="paper p1" style="--r:-3deg"><span class="tape"></span><small>проверяем ударением</small><b>з<mark>е</mark>лёный</b><span>зелень, зелёнка</span></div>
-  <div class="paper p2 lined" style="--r:2deg"><span class="tape"></span><small>диктант</small><i>Весна пришла внезапно: за ночь с крыш сошёл снег.</i></div>
-  <div class="paper p3" style="--r:-2deg"><span class="tape"></span><small>разбор ошибок</small><b>пр_красный</b><span>ошибка → завтра урок про пре- и при-</span></div>
-  <div class="paper p4" style="--r:3deg"><span class="tape"></span><small>устный ответ</small><i>«Расскажи правило своими словами»</i></div>
-  <div class="paper p5" style="--r:-1.5deg"><span class="tape"></span><small>тема освоена</small><b>✓ не менее 90% верных ответов</b><span>если слабеет, вернёмся</span></div>
+<section class="pipe" aria-label="Как платформа собирает урок">
+  <div class="node"><span class="n">01</span><b>Ошибка</b><small>ученик ошибся в слове «пр_красный»</small></div>
+  <div class="link" aria-hidden="true"></div>
+  <div class="node"><span class="n">02</span><b>История</b><small>платформа запомнила тему: пре- и при-</small></div>
+  <div class="link" aria-hidden="true"></div>
+  <div class="node"><span class="n">03</span><b>Урок</b><small>завтра разбор ошибки и практика по теме</small></div>
+  <div class="link" aria-hidden="true"></div>
+  <div class="node"><span class="n">04</span><b>Проверка</b><small>тема закрыта, когда ответы верные</small></div>
 </section>
 
 <section class="strip" aria-label="Что в платформе">
@@ -132,4 +134,30 @@
   <div class="btns" style="justify-content:center"><a class="btn" href="/repetitoram">Я репетитор</a><a class="btn ghost" href="/diagnostika">Я родитель</a></div>
 </div>
 </main>
-<footer><span>Слово · рабочая среда для репетиторов</span><span id="contact"></span><a href="/login.html">Вход для репетиторов</a></footer></div><script src="/site-config.js"></script><script src="/site.js"></script></body></html>
+<footer><span>Слово · рабочая среда для репетиторов</span><span id="contact"></span><a href="/login.html">Вход для репетиторов</a></footer></div><script>
+(function(){
+  var T=[{w:'з_лёный лес',o:['е','и'],r:'е',rt:'Безударная гласная в корне',rp:'Подберите проверочное слово: зелень.'},
+         {w:'тр_ва у дома',o:['а','о'],r:'а',rt:'Безударная гласная в корне',rp:'Подберите проверочное слово: травы.'},
+         {w:'в_сна пришла',o:['е','и'],r:'е',rt:'Безударная гласная в корне',rp:'Подберите проверочное слово: вёсны.'}];
+  var i=0,done=false;
+  var el=function(id){return document.getElementById(id)};
+  function show(){
+    var t=T[i];done=false;
+    el('d-word').textContent=t.w;el('d-n').textContent='Задание '+(i+1)+' из '+T.length;
+    el('d-prog').style.width=(i/T.length*100)+'%';
+    el('d-rule-t').textContent=t.rt;el('d-rule-p').textContent=t.rp;
+    el('d-res').hidden=true;el('d-next').hidden=true;
+    var box=el('d-ans');box.innerHTML='';
+    t.o.forEach(function(l){var b=document.createElement('button');b.type='button';b.textContent=l;b.className='opt';
+      b.onclick=function(){ if(done)return; done=true;
+        var ok=(l===t.r);b.className='opt '+(ok?'good':'bad');
+        el('d-res').hidden=false;el('d-res').textContent=ok?'Верно: «'+t.r+'»':'Правильный ответ: «'+t.r+'»';
+        el('d-prog').style.width=((i+1)/T.length*100)+'%';
+        el('d-next').hidden=false;el('d-next').textContent=(i===T.length-1)?'Сначала':'Дальше';};
+      box.appendChild(b);});
+  }
+  el('d-next').onclick=function(){i=(i+1)%T.length;show();};
+  show();
+})();
+</script>
+<script src="/site-config.js"></script><script src="/site.js"></script></body></html>
