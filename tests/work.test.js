@@ -179,7 +179,9 @@ test('через прокси (https-сайт) вход обязателен, а
   const get = (path) => fetch(BASE + path, { headers: h, redirect: 'manual' });
   for (const p of ['/api/students', '/api/public-url', '/api/settings/payment', '/api/finance']) assert.equal((await get(p)).status, 401, p);
   const index = await get('/');
-  assert.ok((await index.text()).includes('code'), 'главная просит код');
+  const home = await index.text();
+  assert.ok(home.includes('/login.html') && !home.includes('students'), 'главная — страница выбора со ссылкой на вход, без данных');
+  assert.ok((await (await get('/login.html')).text()).includes('code'), 'страница входа просит код');
   for (const p of ['/styles.css', '/theme.js', '/shell.css']) assert.equal((await get(p)).status, 200, p);
   const css = await get('/styles.css');
   assert.ok((css.headers.get('content-type') || '').includes('css'));
