@@ -1,159 +1,84 @@
-<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="claude:viewport-fit-sides" content="cover">
-<title>Слово — диагностика по русскому языку</title>
-<meta name="description" content="Диагностика по русскому языку для детей 4→5 класса: отчёт с картой навыков и планом на две недели.">
-<style>
-:root{--bg:#f6f7fb;--card:#fff;--fg:#1b2030;--mute:#5d667c;--line:#e0e4ef;--accent:#4a5df0;--accent-fg:#fff;--soft:#e9ecff;--warm:#fff3e6;--warm-line:#f2dcc2;--ok:#2f9e6b;--mid:#e0a020;--bad:#d0584f}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161c;--card:#1d2029;--fg:#eceff6;--mute:#a2aabd;--line:#2d3240;--accent:#8c98ff;--accent-fg:#12131a;--soft:#262b44;--warm:#2b241c;--warm-line:#4a3a28;--ok:#5ac28f;--mid:#e8b84a;--bad:#ee8a82}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:980px;margin:0 auto}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:20px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
-.mark{width:38px;height:38px;border-radius:11px;background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;font-size:20px}
-.login{color:var(--mute);text-decoration:none;font-size:15px;padding:10px 4px}
-.login:hover{color:var(--fg)}
-.hero{padding-block:40px 56px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
-h1{font-size:clamp(30px,5.2vw,48px);line-height:1.12;margin:0 0 16px;text-wrap:balance}
-.lead{color:var(--mute);font-size:19px;margin:0 0 24px;max-width:46ch}
-.btn{display:inline-block;padding:16px 28px;border-radius:14px;background:var(--accent);color:var(--accent-fg);text-decoration:none;font-weight:600;font-size:17px;border:0;min-height:52px}
-.btn:focus-visible,.login:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
-.btn.off{background:var(--soft);color:var(--mute);pointer-events:none}
-.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin:20px 0 0;padding:0;list-style:none;color:var(--mute);font-size:15px}
-.facts li::before{content:"✓ ";color:var(--ok);font-weight:700}
-section{padding-block:36px}
-h2{font-size:clamp(24px,3.6vw,32px);line-height:1.2;margin:0 0 22px;text-wrap:balance}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;counter-reset:s;padding:0;margin:0;list-style:none}
-.steps li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:s}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--accent);font-weight:700;margin-bottom:12px}
-.steps b{display:block;margin-bottom:4px}
-.steps span{color:var(--mute);font-size:16px}
-.report{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;min-width:0}
-.report .cap{font-size:13px;color:var(--mute);margin-bottom:10px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
-.row:first-of-type{border-top:0}
-.bar{height:9px;border-radius:6px;background:var(--soft);overflow:hidden}
-.bar i{display:block;height:100%;border-radius:6px}
-.plan{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--warm);border:1px solid var(--warm-line);font-size:15px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
-.two ul{margin:0;padding-left:20px}
-.two li{margin:10px 0}
-.basis{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
-.basis p{margin:0 0 10px;color:var(--mute)}
-.basis p:last-child{margin:0}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:600}
-details p{margin:10px 0 0;color:var(--mute)}
-.price{background:var(--warm);border:1px solid var(--warm-line);border-radius:20px;padding:28px;text-align:center}
-.price b{font-size:30px;display:block;margin-bottom:6px}
-.cta{text-align:center;padding-block:44px 28px}
-.cta p{color:var(--mute);margin:0 0 20px}
-footer{border-top:1px solid var(--line);padding-block:24px 40px;color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-footer a{color:var(--accent)}
-[hidden]{display:none!important}
-@media (max-width:760px){.hero,.two{grid-template-columns:1fr}.hero{padding-block:16px 36px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <div class="brand"><div class="mark">С</div>Слово</div>
-    <a class="login" href="/login.html">Вход для репетиторов</a>
-  </header>
-
-  <main>
-    <div class="hero">
-      <div>
-        <h1>Диагностика по русскому языку для 4→5 класса</h1>
-        <p class="lead">Узнайте, что у ребёнка уже получается, а что нужно подтянуть до пятого класса. Это не экзамен.</p>
-        <a class="btn off" id="order" href="#" aria-disabled="true">Заказ скоро откроется</a>
-        <ul class="facts">
-          <li>без регистрации</li>
-          <li>по ссылке, с любого устройства</li>
-          <li>отчёт с планом на две недели</li>
-        </ul>
-      </div>
-      <div class="report" aria-label="Пример отчёта">
-        <div class="cap">Пример отчёта (условный ребёнок)</div>
-        <div class="row"><span>Орфография: безударные гласные</span><div class="bar"><i style="width:88%;background:var(--ok)"></i></div></div>
-        <div class="row"><span>Падежные окончания</span><div class="bar"><i style="width:52%;background:var(--mid)"></i></div></div>
-        <div class="row"><span>Части речи</span><div class="bar"><i style="width:74%;background:var(--ok)"></i></div></div>
-        <div class="row"><span>Знаки в предложении</span><div class="bar"><i style="width:35%;background:var(--bad)"></i></div></div>
-        <div class="plan">План на две недели: падежи и знаки препинания, по 15 минут в день.</div>
-      </div>
-    </div>
-
-    <section id="how">
-      <h2>Как это проходит</h2>
-      <ol class="steps">
-        <li><b>Вы получаете ссылку</b><span>Регистрация не нужна. Ребёнок открывает её на телефоне, планшете или компьютере.</span></li>
-        <li><b>Ребёнок выполняет задания</b><span>Две части примерно по 25 минут. Можно остановиться, ответы сохраняются, вторую часть сделать в другой день.</span></li>
-        <li><b>Вы получаете отчёт</b><span>Карта навыков, что закрепить, что делать дома, план на две недели. Отчёт можно сохранить как PDF.</span></li>
-      </ol>
-    </section>
-
-    <section>
-      <h2>Что вы узнаете</h2>
-      <div class="two">
-        <ul>
-          <li>какие темы ребёнок знает уверенно;</li>
-          <li>где он чаще всего ошибается и почему;</li>
-          <li>с чего начать повторение, чтобы не учить всё подряд;</li>
-          <li>что делать дома и сколько времени на это нужно.</li>
-        </ul>
-        <div class="basis">
-          <p><b>На чём основана диагностика</b></p>
-          <p>Задания составлены по программе начальной школы по ФГОС и по требованиям школ к поступающим в 5 класс.</p>
-          <p>Открытые ответы проверяет преподаватель.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="price" hidden>
-      <div class="price"><b id="price-v"></b><span id="price-t"></span></div>
-    </section>
-
-    <section>
-      <h2>Вопросы и ответы</h2>
-      <details><summary>Нужно ли регистрироваться?</summary><p>Нет. Вы получаете ссылку, ребёнок открывает её и начинает.</p></details>
-      <details><summary>Сколько это занимает по времени?</summary><p>Две части, примерно по 25 минут каждая. Вторую часть можно сделать в другой день по той же ссылке.</p></details>
-      <details><summary>Что, если ребёнок устал и не закончил?</summary><p>Остановиться можно в любой момент: ответы сохраняются, и он продолжит с того же места.</p></details>
-      <details><summary>Это экзамен?</summary><p>Нет. Задача не поставить оценку, а показать, что уже получается и что стоит повторить.</p></details>
-      <details><summary>Что будет в отчёте?</summary><p>Карта навыков, список того, что закрепить, рекомендации для занятий дома и план на две недели. Отчёт можно сохранить как PDF.</p></details>
-    </section>
-
-    <div class="cta">
-      <p id="term"></p>
-      <a class="btn off" id="order2" href="#" aria-disabled="true">Заказ скоро откроется</a>
-    </div>
-  </main>
-
-  <footer>
-    <span>Слово · платформа для занятий по русскому языку</span>
-    <span id="contact"></span>
-    <a href="/login.html">Вход для репетиторов</a>
-  </footer>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>Слово — платформа для занятий по русскому языку</title><meta name="description" content="Платформа для репетиторов по русскому языку и диагностика для детей 4→5 класса."><link rel="stylesheet" href="/site.css"></head><body><div class="wrap">
+<header>
+  <a class="brand" href="/home"><div class="mark">С</div>Слово</a>
+  <nav aria-label="Разделы сайта">
+    <a href="/diagnostika">Родителям: диагностика</a>
+    <a href="/repetitoram">Репетиторам</a>
+    <a class="go" href="/login.html">Войти</a>
+  </nav>
+</header>
+<main>
+<div class="hero two">
+  <div>
+    <h1>Платформа для занятий по русскому языку</h1>
+    <p class="lead">Репетитору она собирает урок по ошибкам ученика и проверяет ответы. Родителю показывает, что у ребёнка получается, а что нужно подтянуть.</p>
+    <div class="btns"><a class="btn" href="/repetitoram">Я репетитор</a><a class="btn ghost" href="/diagnostika">Я родитель</a></div>
+    <ul class="facts"><li>для 1–11 классов</li><li>ученику не нужен аккаунт</li><li>с телефона и компьютера</li></ul>
+  </div>
+  <div class="lesson" aria-label="Так выглядит урок">
+    <div class="rule"><span class="cap">Правило</span><b>Безударная гласная в корне</b><p>Чтобы проверить, измени слово так, чтобы гласная оказалась под ударением: зелёный, зелень.</p></div>
+    <div class="task"><span class="cap">Задание 3 из 10</span><b>з_лёный лес</b><p>Какую букву нужно вставить?</p><div class="ans"><span>е</span><span class="y">и</span></div><div class="ok">Правильный ответ: «е»</div></div>
+  </div>
 </div>
-<script src="/site-config.js"></script>
-<script>
-(function(){
-  var c = window.SLOVO_SITE || {};
-  ['order','order2'].forEach(function(id){
-    var o = document.getElementById(id);
-    if (c.orderUrl) { o.href = c.orderUrl; o.className = 'btn'; o.textContent = 'Заказать диагностику'; o.removeAttribute('aria-disabled'); }
-  });
-  if (c.price) { document.getElementById('price').hidden = false; document.getElementById('price-v').textContent = c.price; document.getElementById('price-t').textContent = c.term || ''; }
-  if (c.term) document.getElementById('term').textContent = c.term;
-  var f = document.getElementById('contact');
-  if (c.contactUrl) { var a = document.createElement('a'); a.href = c.contactUrl; a.textContent = c.contactText || 'Связаться'; f.appendChild(a); }
-  else if (c.contactText) f.textContent = c.contactText;
-})();
-</script>
-</body>
-</html>
+
+<section class="strip" aria-label="Что в платформе">
+  <div><b>1–11</b><span>классы в базе</span></div>
+  <div><b>600+</b><span>правил с примерами</span></div>
+  <div><b>2000+</b><span>упражнений, диктантов, изложений и сочинений</span></div>
+  <div><b>3 уровня</b><span>базовый, усложнённый, олимпиадный</span></div>
+</section>
+
+<section aria-labelledby="a-h">
+  <h2 id="a-h">Кому подойдёт</h2>
+  <div class="aud">
+    <div class="card warm">
+      <span class="tag">Родителям</span>
+      <h3>Диагностика: что ребёнок знает, а что нет</h3>
+      <p>Ребёнок проходит задания по ссылке, без регистрации. Вы получаете отчёт: что получается, что повторить и план на две недели.</p>
+      <a class="btn" href="/diagnostika">Узнать о диагностике</a>
+    </div>
+    <div class="card">
+      <span class="tag">Репетиторам</span>
+      <h3>Рабочее место для занятий</h3>
+      <p>Ученики, расписание, урок, который собирается сам, проверка ответов и видеосвязь по ссылке. Всё в одном месте.</p>
+      <a class="btn" href="/repetitoram">Узнать о платформе</a>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="p-h">
+  <h2 id="p-h">Как устроен урок на платформе</h2>
+  <ol class="steps">
+    <li><b>Разбор ошибок</b><span>Урок начинается с того, в чём ученик ошибался раньше. У нового ученика сначала проверочная работа по программе класса.</span></li>
+    <li><b>Практика там, где слабо</b><span>Диктанты, изложения, сочинения, устные ответы и упражнения. Заданий больше по тем темам, где ошибок больше.</span></li>
+    <li><b>Проверка и ответ</b><span>Ученик работает без подсказок. После проверки видит правильный ответ.</span></li>
+    <li><b>Тема закрыта по результату</b><span>Тема считается освоенной, когда верно не менее 90% ответов. Если ученик слабеет, платформа возвращает к теме.</span></li>
+  </ol>
+</section>
+
+<section aria-labelledby="w-h">
+  <h2 id="w-h">Что внутри</h2>
+  <div class="feat">
+    <div><h3>Урок, который собирается сам</h3><p>Платформа подбирает темы и задания по ошибкам ученика. Темы можно вписать своими словами.</p></div>
+    <div><h3>Правило всегда перед глазами</h3><p>Пока тема новая, правило стоит слева. Когда ученик освоил её, правило убирается.</p></div>
+    <div><h3>Практика вместо тестов</h3><p>Говорение, диктант, изложение, сочинение. Упражнения с автоматической проверкой.</p></div>
+    <div><h3>Видеосвязь по ссылке</h3><p>Ученик открывает ссылку и подключается. Регистрация не нужна.</p></div>
+    <div><h3>Ученики и расписание</h3><p>Карточка ученика, расписание, цена урока, история занятий.</p></div>
+    <div><h3>Диагностика</h3><p>Отчёт с картой пробелов и планом на две недели. Сейчас для 4→5 класса.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="f-h">
+  <h2 id="f-h">Вопросы и ответы</h2>
+  <details><summary>Для каких классов платформа?</summary><p>В базе правила и упражнения для 1–11 классов. Для подготовки к ОГЭ и ЕГЭ в платформе уже есть структура экзаменов и критерии оценки, задания добавляются.</p></details>
+  <details><summary>Нужно ли ученику регистрироваться?</summary><p>Нет. Репетитор отправляет ссылку, ученик открывает её и работает.</p></details>
+  <details><summary>Платформа заменяет репетитора?</summary><p>Нет. Она помогает репетитору: собирает урок, проверяет короткие ответы и хранит историю ошибок. Письменные и устные работы оценивает преподаватель.</p></details>
+  <details><summary>Как родителю заказать диагностику?</summary><p>Откройте раздел «Родителям» и нажмите «Заказать диагностику». Ребёнок получит ссылку на задания, вы получите отчёт.</p></details>
+</section>
+
+<div class="cta">
+  <h2>С чего начнёте?</h2>
+  <div class="btns" style="justify-content:center"><a class="btn" href="/repetitoram">Я репетитор</a><a class="btn ghost" href="/diagnostika">Я родитель</a></div>
+</div>
+</main>
+<footer><span>Слово · платформа для занятий по русскому языку</span><span id="contact"></span><a href="/login.html">Вход для репетиторов</a></footer></div><script src="/site-config.js"></script><script src="/site.js"></script></body></html>
