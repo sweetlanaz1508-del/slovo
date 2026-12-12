@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>Слово — рабочая среда для репетиторов</title><meta name="description" content="Рабочая среда для репетиторов и онлайн-школ: ученики, расписание, видеосвязь, готовые уроки и диагностика."><link rel="stylesheet" href="/site.css"></head><body><div class="wrap">
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="claude:viewport-fit-sides" content="cover"><title>Слово — операционная система для репетиторов</title><meta name="description" content="Рабочая среда для репетиторов и онлайн-школ: ученики, расписание, видеосвязь, готовые уроки и диагностика."><link rel="stylesheet" href="/site.css"></head><body><div class="wrap">
 <header>
   <a class="brand" href="/home"><div class="mark">С</div>Слово</a>
   <nav aria-label="Разделы сайта">
@@ -11,8 +11,8 @@
 <div class="hero two">
   <div>
     <span class="crumb"><i></i>система работает · русский язык</span>
-    <h1>Рабочая среда для <em>репетиторов</em> и онлайн-школ</h1>
-    <p class="lead">Ученики, расписание, видеосвязь, готовые уроки и диагностика в одном месте. Урок собирается по ошибкам каждого ученика, а преподаватель остаётся главным.</p>
+    <h1>Операционная система для <em>репетиторов</em> и онлайн-школ</h1>
+    <p class="lead">Ученики, расписание, видеосвязь, уроки и диагностика работают как одна система. Она помнит ошибки каждого ученика и сама собирает урок. Преподаватель остаётся главным.</p>
     <div class="btns"><a class="btn" href="/repetitoram">Я репетитор</a><a class="btn ghost" href="/diagnostika">Я родитель</a></div>
     <ul class="facts"><li>сейчас: русский язык</li><li>дальше: литература, английский и другие предметы</li></ul>
     <div class="term" id="term-box" aria-label="Как платформа собирает урок" aria-live="off"></div>
@@ -41,6 +41,39 @@
   <div><b>600+</b><span>правил с примерами</span></div>
   <div><b>2000+</b><span>упражнений, диктантов, изложений и сочинений</span></div>
   <div><b>0</b><span>аккаунтов для ученика: он заходит по ссылке</span></div>
+</section>
+
+<section id="center" class="rv" aria-labelledby="c-h">
+  <h2 id="c-h">Центр управления репетитора</h2>
+  <p class="sub">Так платформа выглядит изнутри. Нажимайте на строки, клетки и кнопки. Все ученики и числа в примере условные.</p>
+  <div class="con" id="con">
+    <div class="con-top"><i class="dot"></i><span class="mono">занятие идёт <b id="c-clock">00:00</b></span><span class="mono dm">демо-данные</span></div>
+    <div class="con-body">
+      <div class="con-nav" role="tablist" aria-label="Разделы">
+        <button type="button" role="tab" aria-selected="true" aria-controls="cp-st">Ученики</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="cp-ls">Урок</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="cp-rep">Отчёт родителю</button>
+      </div>
+      <div class="con-main">
+        <div class="con-panel" id="cp-st">
+          <div class="tw"><table class="tbl"><thead><tr id="c-th"><th data-k="n">Ученик</th><th data-k="c">Класс</th><th data-k="m">Освоение</th><th data-k="w">Слабая тема</th><th data-k="next">Урок</th></tr></thead><tbody id="c-tb"></tbody></table></div>
+          <div class="det"><div><b id="c-name"></b><div class="mono dm" id="c-weak"></div><div id="c-chart" class="chart"></div></div>
+          <div><span class="cap">Карта тем</span><div class="heat" id="c-heat"></div><div class="mono dm tip" id="c-tip"></div></div></div>
+        </div>
+        <div class="con-panel" id="cp-ls" hidden>
+          <div class="ls"><div><span class="cap">Тема сейчас</span><b id="c-topic" class="big">Приставки пре- и при-</b>
+            <p class="dm" style="margin:6px 0 14px">Вы за преподавателя: отметьте ответы ученика и посмотрите, когда закроется тема.</p>
+            <div class="btns"><button type="button" class="btn" id="c-yes">Ответил верно</button><button type="button" class="btn ghost" id="c-no">Ошибся</button><button type="button" class="btn ghost" id="c-reset">Сначала</button></div>
+            <div class="mono dm" id="c-cnt" style="margin-top:14px"></div><div class="mono" id="c-state" style="margin-top:6px"></div></div>
+            <div class="ringw" id="c-ring"></div></div>
+        </div>
+        <div class="con-panel" id="cp-rep" hidden>
+          <span class="cap">Отчёт для родителя</span><b id="c-repn" class="big"></b><div id="c-rep" style="margin-top:10px"></div>
+        </div>
+      </div>
+      <aside class="con-feed" aria-label="Лента событий"><span class="cap">События</span><ul id="c-feed"></ul></aside>
+    </div>
+  </div>
 </section>
 
 <section class="rv" aria-labelledby="l-h">
@@ -234,4 +267,5 @@
     host.addEventListener('pointerleave',function(){w.style.transform=''});}
 })();
 </script>
+<script src="/site-console.js"></script>
 <script src="/site-config.js"></script><script src="/site.js"></script></body></html>
