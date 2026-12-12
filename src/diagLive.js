@@ -51,13 +51,12 @@ export function ensureDiagSchema() {
 
 const cache = new Map();
 export function listTemplates() {
-  return readdirSync(DIR).filter((f) => f.endsWith('.json')).map((f) => {
-    const t = loadTemplate(f.replace(/\.json$/, ''));
+  return readdirSync(DIR).filter((f) => f.endsWith('.json')).map((f) => loadTemplate(f.replace(/\.json$/, ''))).filter((t) => Array.isArray(t.slides)).map((t) => {
     return { id: t.id, title: t.title, grade: t.grade, durationMin: t.durationMin, slides: t.slides.length, max: totals(t).base, extraMax: totals(t).extra };
   });
 }
 export function loadTemplate(templateId) {
-  if (!/^[a-z0-9-]+$/.test(String(templateId))) throw notFound('Диагностика не найдена');
+  if (!/^[a-z0-9-]+(\.[a-z0-9-]+)*$/.test(String(templateId))) throw notFound('Диагностика не найдена');
   if (!cache.has(templateId)) {
     try { cache.set(templateId, JSON.parse(readFileSync(join(DIR, `${templateId}.json`), 'utf8'))); }
     catch { throw notFound('Диагностика не найдена'); }
