@@ -10,10 +10,12 @@
 <main>
 <div class="hero two">
   <div>
-    <h1>Рабочая среда для репетиторов и онлайн-школ</h1>
+    <span class="crumb"><i></i>система работает · русский язык</span>
+    <h1>Рабочая среда для <em>репетиторов</em> и онлайн-школ</h1>
     <p class="lead">Ученики, расписание, видеосвязь, готовые уроки и диагностика в одном месте. Урок собирается по ошибкам каждого ученика, а преподаватель остаётся главным.</p>
     <div class="btns"><a class="btn" href="/repetitoram">Я репетитор</a><a class="btn ghost" href="/diagnostika">Я родитель</a></div>
     <ul class="facts"><li>сейчас: русский язык</li><li>дальше: литература, английский и другие предметы</li></ul>
+    <div class="term" id="term-box" aria-label="Как платформа собирает урок" aria-live="off"></div>
   </div>
   <div class="win" aria-label="Попробуйте: так выглядит урок">
     <div class="bar3"><i></i><i></i><i></i><span>Урок · безударные гласные</span><em class="live">демо</em></div>
@@ -39,6 +41,23 @@
   <div><b>600+</b><span>правил с примерами</span></div>
   <div><b>2000+</b><span>упражнений, диктантов, изложений и сочинений</span></div>
   <div><b>0</b><span>аккаунтов для ученика: он заходит по ссылке</span></div>
+</section>
+
+<section class="rv" aria-labelledby="l-h">
+  <h2 id="l-h">Попробуйте: урок по ошибкам ученика</h2>
+  <div class="lab">
+    <div>
+      <p style="color:var(--mute);margin:0 0 6px">Отметьте, в чём ученик ошибся. Платформа соберёт урок.</p>
+      <div class="chips" role="group" aria-label="Ошибки ученика">
+        <button class="chip" type="button" aria-pressed="false" data-t="pre">пре- и при-</button>
+        <button class="chip" type="button" aria-pressed="false" data-t="tsya">-тся и -ться</button>
+        <button class="chip" type="button" aria-pressed="false" data-t="nn">н и нн</button>
+        <button class="chip" type="button" aria-pressed="false" data-t="comma">запятые при однородных</button>
+        <button class="chip" type="button" aria-pressed="false" data-t="ne">не слитно и раздельно</button>
+      </div>
+    </div>
+    <div class="out" id="lab-out" aria-live="polite"><span class="empty">Выберите хотя бы одну ошибку слева.</span></div>
+  </div>
 </section>
 
 <section aria-labelledby="a-h">
@@ -158,6 +177,61 @@
   }
   el('d-next').onclick=function(){i=(i+1)%T.length;show();};
   show();
+})();
+</script>
+<script>
+(function(){
+  var box=document.getElementById('term-box'); if(!box) return;
+  var L=[['p','> загружаю историю ученика…'],['','  найдено ошибок: 14, повторяются: 3'],['w','> слабая тема: пре- и при-'],['p','> собираю урок'],['g','  разбор ошибок · практика · диктант'],['g','✓ урок готов, правило слева']];
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function line(c,t){var d=document.createElement('span');d.className='l '+c;d.textContent=t;return d}
+  if(reduce){L.forEach(function(x){box.appendChild(line(x[0],x[1]))});return}
+  var i=0,cur=document.createElement('span');cur.className='cur';
+  function step(){
+    if(i>=L.length){setTimeout(function(){box.innerHTML='';i=0;step()},3200);return}
+    var x=L[i++],d=line(x[0],''),n=0;box.appendChild(d);d.appendChild(cur);
+    (function type(){ if(n<=x[1].length){ d.firstChild&&d.firstChild.nodeType===3?d.firstChild.nodeValue=x[1].slice(0,n):d.insertBefore(document.createTextNode(x[1].slice(0,n)),cur); n++; setTimeout(type,x[1].length>20?22:30)} else setTimeout(step,420)})();
+  }
+  step();
+})();
+</script>
+<script>
+(function(){
+  var D={pre:['Приставки пре- и при-','«пр_красный», «пр_морский»: значение приставки','упражнения и мини-диктант'],
+    tsya:['Глаголы на -тся и -ться','«он учи_ся», «хочет учи_ся»: вопрос к глаголу','упражнения на подстановку и диктант'],
+    nn:['Н и НН в словах','«жарен_ый», «деревян_ый»: сначала часть речи','упражнения на правило и устный ответ'],
+    comma:['Запятые при однородных','«и», «но», «а»: нужна ли запятая','упражнения на знаки и изложение'],
+    ne:['НЕ слитно и раздельно','«(не)радостный, а печальный»: противопоставление','упражнения и мини-сочинение']};
+  var out=document.getElementById('lab-out'); var chips=document.querySelectorAll('.chip'); if(!out) return;
+  function render(){
+    var on=[].filter.call(chips,function(c){return c.getAttribute('aria-pressed')==='true'}).map(function(c){return c.getAttribute('data-t')});
+    if(!on.length){out.innerHTML='<span class="empty">Выберите хотя бы одну ошибку слева.</span>';return}
+    var h='<div class="row2"><span class="t">Старт</span><span>Разбор прошлых ошибок: '+on.length+' '+(on.length===1?'тема':on.length<5?'темы':'тем')+'</span></div>';
+    on.forEach(function(k,i){var d=D[k];h+='<div class="row2"><span class="t">Тема '+(i+1)+'</span><span><b>'+d[0]+'</b><br>'+d[1]+'<br><small>'+d[2]+'</small></span></div>'});
+    h+='<div class="row2"><span class="t">Итог</span><span>Диктант или текст по этим темам. Тема закрывается по результату.</span></div><span class="m">правило слева · ответ показывается после проверки · без подсказок</span>';
+    out.innerHTML=h;
+  }
+  chips.forEach(function(c){c.onclick=function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true');render()}});
+  chips[0].click(); chips[3].click();
+})();
+(function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // свет под курсором на карточках
+  document.querySelectorAll('.card,.feat>div,.node,.strip div').forEach(function(el){
+    el.classList.add('glow'); var s=document.createElement('span');s.className='spot';el.insertBefore(s,el.firstChild);
+    el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px')});
+  });
+  if(reduce||!('IntersectionObserver' in window)){document.documentElement.classList.add('noanim');return}
+  // появление блоков при прокрутке
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('main section,.cta').forEach(function(el){el.classList.add('rv');io.observe(el)});
+  // счётчики
+  document.querySelectorAll('.strip b').forEach(function(b){var m=b.textContent.match(/^(\d+)(.*)$/);if(!m)return;var to=+m[1],suf=m[2],t0=null;b.textContent='0'+suf;
+    var o=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;o.disconnect();(function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/900);b.textContent=Math.round(to*k)+suf;if(k<1)requestAnimationFrame(f)})(performance.now())});o.observe(b)});
+  // лёгкий наклон окна урока
+  var w=document.querySelector('.win'); if(w){w.style.transition='transform .2s';var host=w.parentNode;
+    host.addEventListener('pointermove',function(e){var r=w.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;w.style.transform='perspective(900px) rotateY('+(x*5).toFixed(2)+'deg) rotateX('+(-y*5).toFixed(2)+'deg)'});
+    host.addEventListener('pointerleave',function(){w.style.transform=''});}
 })();
 </script>
 <script src="/site-config.js"></script><script src="/site.js"></script></body></html>
