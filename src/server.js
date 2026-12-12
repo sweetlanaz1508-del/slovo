@@ -551,6 +551,12 @@ const server = createServer(async (req, res) => {
       return sendJson(res, 405, { error: 'Метод не поддерживается' });
     }
 
+    // Главная страница для внешних посетителей: выбор «родитель / репетитор». Владелец и локальный запуск попадают сразу в платформу.
+    if ((pathname === '/' || pathname === '/home') && (pathname === '/home' || (!isLoopback(req) && !isAuthorized(req)))) {
+      const shown = await serveFile('/home.html', res);
+      if (shown) return;
+    }
+
     // Страница ученика доступна по прямой ссылке: она сама просит вход.
     const isStudentPage = pathname.startsWith('/call/') || pathname === '/call.js' || pathname === '/video-call.js' || pathname === '/call.html' || pathname === '/theme.css' || pathname === '/student' || pathname === '/student.html' || pathname === '/student.js' || pathname.startsWith('/d/') || pathname.startsWith('/r/') || pathname === '/report.js' || pathname === '/diag.js' || pathname === '/diag.css' || pathname.startsWith('/diag/');
 
