@@ -691,6 +691,16 @@ function migrate(conn) {
       );
       CREATE INDEX IF NOT EXISTS idx_tutor_messages_student ON tutor_messages(student_id, created_at);
     `)],
+    ['0020_parent_sessions', () => conn.exec(`
+      CREATE TABLE IF NOT EXISTS parent_sessions (
+        id TEXT PRIMARY KEY,
+        parent_id TEXT NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        token_hash TEXT NOT NULL UNIQUE,
+        expires_at TEXT NOT NULL,
+        created_at TEXT NOT NULL,
+        revoked_at TEXT
+      );
+    `)],
   ];
 
   for (const [id, run] of migrations) {
