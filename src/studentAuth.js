@@ -17,7 +17,7 @@ export function hashPassword(password, salt = randomBytes(16).toString('hex')) {
   return { salt, hash: scryptSync(String(password), salt, 64).toString('hex') };
 }
 
-function verifyPassword(password, salt, expectedHex) {
+export function verifyPassword(password, salt, expectedHex) {
   const attempt = scryptSync(String(password), salt, 64);
   const expected = Buffer.from(expectedHex, 'hex');
   if (attempt.length !== expected.length) return false;

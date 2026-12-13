@@ -629,6 +629,68 @@ function migrate(conn) {
     `)],
     // Показывать ли ученикам материалы базы, которые преподаватель ещё не проверила (по умолчанию да, пока она тестирует на себе).
     ['0018_practice_drafts', () => conn.exec("ALTER TABLE teachers ADD COLUMN show_drafts INTEGER NOT NULL DEFAULT 1")],
+    // Семейный контур: родитель, ребёнок (привязка к существующему ученику), подписка, заявка на занятие, память и протокол цифрового преподавателя.
+    ['0019_family', () => conn.exec(`
+      CREATE TABLE IF NOT EXISTS parents (
+        id TEXT PRIMARY KEY,
+        contact TEXT NOT NULL UNIQUE,
+        contact_kind TEXT NOT NULL DEFAULT 'email',
+        pass_hash TEXT NOT NULL,
+        salt TEXT NOT NULL,
+        status TEXT NOT NULL DEFAULT 'active',
+        consent_at TEXT,
+        consent_version TEXT NOT NULL DEFAULT '',
+        created_at TEXT NOT NULL
+      );
+      CREATE TABLE IF NOT EXISTS family_children (
+        student_id TEXT PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+        parent_id TEXT NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        alias TEXT NOT NULL,
+        character TEXT NOT NULL DEFAULT '',
+        created_at TEXT NOT NULL
+      );
+      CREATE INDEX IF NOT EXISTS idx_family_children_parent ON family_children(parent_id);
+      CREATE TABLE IF NOT EXISTS family_subscriptions (
+        id TEXT PRIMARY KEY,
+        parent_id TEXT NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        plan TEXT NOT NULL DEFAULT 'base',
+        status TEXT NOT NULL DEFAULT 'trial',
+        price_rub INTEGER NOT NULL DEFAULT 0,
+        period_start TEXT NOT NULL,
+        period_end TEXT NOT NULL,
+        payment_note TEXT NOT NULL DEFAULT '',
+        created_at TEXT NOT NULL
+      );
+      CREATE INDEX IF NOT EXISTS idx_family_subs_parent ON family_subscriptions(parent_id, period_end);
+      CREATE TABLE IF NOT EXISTS lesson_requests (
+        id TEXT PRIMARY KEY,
+        parent_id TEXT NOT NULL REFERENCES parents(id) ON DELETE CASCADE,
+        student_id TEXT NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        topic TEXT NOT NULL DEFAULT '',
+        tried TEXT NOT NULL DEFAULT '',
+        status TEXT NOT NULL DEFAULT 'new',
+        created_at TEXT NOT NULL,
+        updated_at TEXT NOT NULL
+      );
+      CREATE TABLE IF NOT EXISTS child_memory (
+        id TEXT PRIMARY KEY,
+        student_id TEXT NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        kind TEXT NOT NULL DEFAULT 'hypothesis',
+        text TEXT NOT NULL,
+        evidence TEXT NOT NULL DEFAULT '',
+        created_at TEXT NOT NULL,
+        revoked_at TEXT
+      );
+      CREATE INDEX IF NOT EXISTS idx_child_memory_student ON child_memory(student_id, revoked_at);
+      CREATE TABLE IF NOT EXISTS tutor_messages (
+        id TEXT PRIMARY KEY,
+        student_id TEXT NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        role TEXT NOT NULL,
+        text TEXT NOT NULL,
+        created_at TEXT NOT NULL
+      );
+      CREATE INDEX IF NOT EXISTS idx_tutor_messages_student ON tutor_messages(student_id, created_at);
+    `)],
   ];
 
   for (const [id, run] of migrations) {
