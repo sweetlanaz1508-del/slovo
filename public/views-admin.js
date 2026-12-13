@@ -19,7 +19,7 @@ export function createAdminView(ctx) {
     if (!d.access.codeSet) warn.push('Код доступа не задан.');
     view.innerHTML = `
       <div class="page-head"><div><h1 class="page-title">Администрирование</h1><p class="page-sub">Техническая часть платформы: состояние, данные, учебная база, копии</p></div>
-        <div class="toolbar" style="margin:0"><button class="btn primary" id="ad-edit">Править учебную базу</button><button class="btn" id="ad-upload">Загрузить материалы</button><button class="btn" id="ad-review">Обзор кабинетов</button><button class="btn" id="ad-back">← В кабинет преподавателя</button></div></div>
+        <div class="toolbar" style="margin:0"><button class="btn primary" id="ad-edit">Править учебную базу</button><button class="btn" id="ad-families">Семьи и подписки</button><button class="btn" id="ad-upload">Загрузить материалы</button><button class="btn" id="ad-review">Обзор кабинетов</button><button class="btn" id="ad-back">← В кабинет преподавателя</button></div></div>
       ${warn.length ? `<div class="ad-warn" role="status">${warn.map((w) => `<p>${esc(w)}</p>`).join('')}</div>` : '<div class="ad-ok">Всё в порядке: замечаний нет.</div>'}
       <div class="ad-grid">
         <section class="card ad-c"><h2>Платформа</h2>${kv([
@@ -52,6 +52,7 @@ export function createAdminView(ctx) {
       </section>`;
     view.querySelector('#ad-edit').onclick = () => ctx.baseEdit.render({ back: () => renderAdmin() });
     view.querySelector('#ad-upload').onclick = () => renderUpload();
+    view.querySelector('#ad-families').onclick = () => ctx.familiesView.render();
     view.querySelector('#ad-review').onclick = () => renderReview();
     view.querySelector('#ad-back').onclick = () => navigate('overview');
     view.querySelectorAll('[data-go]').forEach((x) => { x.onclick = () => navigate(x.dataset.go); });

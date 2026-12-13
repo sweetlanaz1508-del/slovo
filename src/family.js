@@ -129,3 +129,35 @@ export const deleteChildData = (parentId, studentId) => {
   if (!ownsChild(parentId, studentId)) throw notFound('Ребёнок не найден');
   getDb().prepare('DELETE FROM students WHERE id = ?').run(studentId);
 };
+
+// ---- Для владельца: семьи, подписки, заявки ----
+export function ownerFamilies() {
+  const db = getDb();
+  const parents = db.prepare('SELECT id, contact, contact_kind, consent_at, created_at FROM parents ORDER BY created_at DESC').all();
+  const req = db.prepare(`SELECT r.id, r.topic, r.tried, r.status, r.created_at, c.alias, s.grade
+    FROM lesson_requests r JOIN family_children c ON c.student_id = r.student_id JOIN students s ON s.id = r.student_id
+    WHERE r.parent_id = ? ORDER BY r.created_at DESC`);
+  return parents.map((p) => ({
+    id: p.id, contact: p.contact, consentAt: p.consent_at, createdAt: p.created_at,
+    subscription: subscriptionState(p.id),
+    children: listChildren(p.id),
+    requests: req.all(p.id),
+  }));
+}
+
+export function ownerRequests(status = 'new') {
+  return getDb().prepare(`SELECT r.id, r.topic, r.tried, r.status, r.created_at, p.contact, c.alias, s.grade
+    FROM lesson_requests r JOIN parents p ON p.id = r.parent_id
+    JOIN family_children c ON c.student_id = r.student_id JOIN students s ON s.id = r.student_id
+    WHERE r.status = ? ORDER BY r.created_at`).all(status);
+}
+
+// Владелец отметила оплату: новый оплаченный период (продлевает действующий).
+export function ownerGrantPeriod(parentId, { days = 30, priceRub = 0, note = '' } = {}) {
+  const d = Math.min(Math.max(Number(days) || 30, 1), 366);
+  const sub = getDb().prepare('SELECT id FROM family_subscriptions WHERE parent_id = ? ORDER BY period_end DESC LIMIT 1').get(parentId);
+  if (!sub) return startSubscription(parentId, { days: d, status: 'active', priceRub: Number(priceRub) || 0, note });
+  const r = markPaid(sub.id, { days: d, note });
+  if (priceRub) getDb().prepare('UPDATE family_subscriptions SET price_rub = ? WHERE id = ?').run(Number(priceRub) || 0, sub.id);
+  return r;
+}

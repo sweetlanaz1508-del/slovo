@@ -147,6 +147,7 @@ import {
 } from './library.js';
 import { cleanupExpiredSessions, registerStudentRoutes } from './studentRoutes.js';
 import { registerParentRoutes } from './parentRoutes.js';
+import { ownerFamilies, ownerRequests, ownerGrantPeriod, setRequestStatus } from './family.js';
 import { registerStudentCabinetRoutes } from './studentCabinet.js';
 import { registerBaseRoutes } from './base.js';
 import { registerStudentConnectRoutes } from './studentConnect.js';
@@ -196,6 +197,9 @@ api.post('/api/logout', (req, { res }) => {
 });
 
 api.get('/api/admin/overview', () => adminOverview());
+api.get('/api/admin/families', () => ({ families: ownerFamilies(), newRequests: ownerRequests('new').length }));
+api.post('/api/admin/families/:id/paid', (req, { params, body }) => ownerGrantPeriod(params.id, body ?? {}));
+api.put('/api/admin/lesson-requests/:id', (req, { params, body }) => { setRequestStatus(params.id, body?.status); return { ok: true }; });
 api.get('/api/admin/review-notes', () => listNotes());
 api.post('/api/admin/review-notes', (req, { body }) => createNote(body ?? {}));
 api.put('/api/admin/review-notes/:id', (req, { params, body }) => updateNote(params.id, body ?? {}));

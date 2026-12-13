@@ -57,3 +57,22 @@ test('ребёнок сам занимается: урок, проверка, р
   const late = await call('/api/student/session/start', { method: 'POST', cookie: setup.cookie, body: {} });
   assert.equal(late.status, 402);
 });
+
+test('владелец: список семей, заявки, отметка оплаты', async () => {
+  const reg = await call('/api/parent/register', { method: 'POST', body: { contact: 'o@x.ru', password: '12345678', consent: true } });
+  const kid = await call('/api/parent/children', { method: 'POST', cookie: reg.cookie, body: { alias: 'Сова', grade: 5 } });
+  await call(`/api/parent/children/${kid.data.child.studentId}/lesson-request`, { method: 'POST', cookie: reg.cookie, body: { topic: 'причастия', tried: 'таблица' } });
+  const list = await call('/api/admin/families');
+  assert.equal(list.status, 200);
+  assert.equal(list.data.newRequests >= 1, true);
+  const f = list.data.families.find((x) => x.contact === 'o@x.ru');
+  assert.equal(f.children.length, 1);
+  assert.equal(f.requests[0].topic, 'причастия');
+  const paid = await call(`/api/admin/families/${f.id}/paid`, { method: 'POST', body: { days: 30, priceRub: 590 } });
+  assert.equal(paid.status, 200);
+  const me = await call('/api/parent/me', { cookie: reg.cookie });
+  assert.equal(me.data.subscription.state, 'active');
+  const st = await call(`/api/admin/lesson-requests/${f.requests[0].id}`, { method: 'PUT', body: { status: 'accepted' } });
+  assert.equal(st.status, 200);
+  assert.equal((await call(`/api/admin/lesson-requests/${f.requests[0].id}`, { method: 'PUT', body: { status: 'nope' } })).status, 400);
+});
