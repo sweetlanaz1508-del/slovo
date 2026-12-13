@@ -120,5 +120,5 @@ export async function teacherReply(studentId, body = {}) {
 export function teacherHistory(studentId) {
   const ctx = childContext(studentId);
   const ch = CHARACTERS[ctx.character] || CHARACTERS[''];
-  return { name: ch.name, hello: ch.hello, messages: recentMessages(studentId, 30).filter((m) => m.role !== 'system').map((m) => ({ role: m.role, text: m.text })) };
+  return { name: ch.name, hello: ch.hello, character: ctx.character || '', messages: recentMessages(studentId, 30).filter((m) => m.role !== 'system').map((m) => ({ role: m.role, text: m.text })) };
 }
