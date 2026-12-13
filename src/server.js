@@ -475,7 +475,14 @@ async function serveFile(pathname, res) {
   try {
     const info = await stat(target);
     if (!info.isFile()) return false;
-    const data = await readFile(target);
+    let data = await readFile(target);
+    // Публичные страницы: канонический адрес и og:url, если задан адрес сайта (SLOVO_SITE_URL).
+    const siteUrl = String(process.env.SLOVO_SITE_URL || '').replace(/\/+$/, '');
+    const canon = { '/home.html': '/home', '/diagnostika.html': '/diagnostika', '/repetitoram.html': '/repetitoram' }[pathname];
+    if (canon && /^https?:\/\//.test(siteUrl)) {
+      const tags = `<link rel="canonical" href="${siteUrl}${canon}"><meta property="og:url" content="${siteUrl}${canon}">`;
+      data = Buffer.from(data.toString('utf8').replace('</head>', `${tags}</head>`));
+    }
     res.writeHead(200, {
       'content-type': MIME[extname(target).toLowerCase()] || 'application/octet-stream',
       'content-length': data.length,
@@ -558,6 +565,12 @@ const server = createServer(async (req, res) => {
       return sendJson(res, 405, { error: 'Метод не поддерживается' });
     }
 
+    if (pathname === '/robots.txt') {
+      const base = String(process.env.SLOVO_SITE_URL || '').replace(/\/+$/, '');
+      const txt = await readFile(join(PUBLIC_DIR, 'robots.txt'), 'utf8');
+      res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8' });
+      return res.end(/^https?:\/\//.test(base) ? `${txt.trimEnd()}\nSitemap: ${base}/sitemap.xml\n` : txt);
+    }
     if (pathname === '/sitemap.xml') {
       const base = String(process.env.SLOVO_SITE_URL || '').replace(/\/+$/, '');
       if (!/^https?:\/\//.test(base)) { res.writeHead(404); return res.end(); }
