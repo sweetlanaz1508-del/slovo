@@ -569,7 +569,7 @@ const server = createServer(async (req, res) => {
     }
 
     // Страница ученика доступна по прямой ссылке: она сама просит вход.
-    const isStudentPage = pathname === '/diagnostika' || pathname === '/repetitoram' || pathname === '/robots.txt' || pathname === '/roditel' || pathname === '/roditel.js' || pathname === '/llms.txt' || pathname === '/site.css' || pathname === '/site.js' || pathname.startsWith('/call/') || pathname === '/call.js' || pathname === '/video-call.js' || pathname === '/call.html' || pathname === '/theme.css' || pathname === '/student' || pathname === '/student.html' || pathname === '/student.js' || pathname.startsWith('/d/') || pathname.startsWith('/r/') || pathname === '/report.js' || pathname === '/diag.js' || pathname === '/diag.css' || pathname.startsWith('/diag/');
+    const isStudentPage = pathname === '/diagnostika' || pathname === '/repetitoram' || pathname === '/robots.txt' || pathname === '/roditel' || pathname === '/urok' || pathname === '/urok.js' || pathname === '/roditel.js' || pathname === '/llms.txt' || pathname === '/site.css' || pathname === '/site.js' || pathname.startsWith('/call/') || pathname === '/call.js' || pathname === '/video-call.js' || pathname === '/call.html' || pathname === '/theme.css' || pathname === '/student' || pathname === '/student.html' || pathname === '/student.js' || pathname.startsWith('/d/') || pathname.startsWith('/r/') || pathname === '/report.js' || pathname === '/diag.js' || pathname === '/diag.css' || pathname.startsWith('/diag/');
 
     // Файлы оформления и скриптов (без данных) отдаются всем: нужны страницам ученика и входа. Сами данные закрыты API.
     const isAsset = /\.(js|css|svg|png|jpg|jpeg|webp|ico|webmanifest|woff2?)$/i.test(pathname) && pathname !== '/login.html';
@@ -580,7 +580,7 @@ const server = createServer(async (req, res) => {
       return;
     }
 
-    const served = await serveFile(pathname === '/diagnostika' ? '/diagnostika.html' : pathname === '/repetitoram' ? '/repetitoram.html' : pathname === '/home' ? '/home.html' : pathname === '/roditel' ? '/roditel.html' : pathname === '/student' ? '/student.html' : pathname.startsWith('/call/') ? '/call.html' : pathname.startsWith('/d/') ? '/diag.html' : pathname.startsWith('/r/') ? '/report.html' : pathname, res);
+    const served = await serveFile(pathname === '/diagnostika' ? '/diagnostika.html' : pathname === '/repetitoram' ? '/repetitoram.html' : pathname === '/home' ? '/home.html' : pathname === '/roditel' ? '/roditel.html' : pathname === '/urok' ? '/urok.html' : pathname === '/student' ? '/student.html' : pathname.startsWith('/call/') ? '/call.html' : pathname.startsWith('/d/') ? '/diag.html' : pathname.startsWith('/r/') ? '/report.html' : pathname, res);
     if (served) return;
 
     // SPA-фолбэк только для навигационных запросов

@@ -6,7 +6,8 @@ export function createSessionPlayer(ctx) {
   const sentences = (t) => String(t || '').split(/(?<=[.!?])\s+/).filter(Boolean);
   const chips = (t) => String(t || '').split(/\s*;\s*|\s*,\s+/).map((x) => x.trim()).filter(Boolean).slice(0, 14);
   const blank = (t) => esc(t).replace(/_+/g, '<u>&nbsp;&nbsp;&nbsp;</u>');
-  const post = (path, body) => api(`/api/students/${S.sid}/session/${path}`, { method: 'POST', body });
+  const base = () => (ctx.sessionBase ? ctx.sessionBase : `/api/students/${S.sid}/session`);
+  const post = (path, body) => api(`${base()}/${path}`, { method: 'POST', body });
 
   function ruleHtml(b) {
     const mem = (b.memos || []).filter((m) => m.kind === 'table').slice(0, 1).map((m) => `<details class="sp-memo"><summary>${esc(m.title)}</summary><div class="sp-scroll"><table><thead><tr>${(m.head || []).map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${(m.rows || []).map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`).join('');
@@ -49,7 +50,7 @@ export function createSessionPlayer(ctx) {
       <article class="sp-card"><div class="sp-fmt">${esc(it.fmtLabel)}${it.wasWrong ? ' · вы ошибались здесь раньше' : ''}${S.mode === 'check' ? ` · ${esc(S.cur.title)}` : ''}</div>
         <p class="sp-instr">${esc(it.instr)}</p><p class="sp-text">${blank(it.text)}</p>${it.teacher ? `<details class="sp-teacher" open><summary>Для преподавателя</summary><p>${esc(it.teacher)}</p></details>` : ''}
         ${auto ? '<div class="sp-row"><input class="input sp-in" id="sp-ans" autocomplete="off" aria-label="Ответ" /><button class="btn primary" id="sp-chk">Проверить</button></div>'
-    : '<p class="sp-muted">Ученик выполняет задание (устно или в тетради). Затем отметьте результат.</p><div class="sp-row"><button class="btn primary" data-v="right">Верно</button><button class="btn" data-v="partly">Частично</button><button class="btn" data-v="wrong">Неверно</button></div>'}
+    : '<p class="sp-muted">' + (ctx.childMode ? 'Выполни задание устно или в тетради. Потом честно отметь, получилось ли.' : 'Ученик выполняет задание (устно или в тетради). Затем отметьте результат.') + '</p><div class="sp-row"><button class="btn primary" data-v="right">Верно</button><button class="btn" data-v="partly">Частично</button><button class="btn" data-v="wrong">Неверно</button></div>'}
         <div class="sp-res" id="sp-res" aria-live="polite"></div></article>`;
     const send = async (verdict) => {
       const answer = auto ? r.querySelector('#sp-ans').value : '';
@@ -79,7 +80,7 @@ export function createSessionPlayer(ctx) {
 
   async function loadItems() {
     const q = new URLSearchParams({ limit: S.mode === 'check' ? '2' : '10', skip: [...S.shown].join(',') });
-    const d = await api(`/api/students/${S.sid}/session/topics/${S.cur.n}/items?${q}`);
+    const d = await api(`${base()}/topics/${S.cur.n}/items?${q}`);
     S.items = d.items;
   }
 

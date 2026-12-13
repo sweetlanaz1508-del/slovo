@@ -15,6 +15,8 @@ import {
   submitWork,
   getSubmissionFile,
 } from './assignments.js';
+import { sessionStart, sessionItems, sessionCheck, sessionNext, DONE_PCT, DONE_MIN, HIDE_RULE_AT } from './session.js';
+import { subscriptionState } from './family.js';
 import { studentBoard, studentBoards, studentSaveBoard } from './boards.js';
 
 // Маршруты ученика: всё под /api/student, доступ по сессионной куке.
@@ -189,6 +191,28 @@ export function registerStudentRoutes(api) {
         objective: r.objective,
       }));
   });
+
+
+  // Самостоятельный урок ребёнка: тот же движок, что у репетитора, но без пометок «для преподавателя».
+  // Если ребёнок добавлен родителем, нужна действующая подписка (пробный период тоже считается).
+  const requireLearner = (req) => {
+    const studentId = requireStudent(req);
+    const fam = getDb().prepare('SELECT parent_id FROM family_children WHERE student_id = ?').get(studentId);
+    if (fam && !['trial', 'active'].includes(subscriptionState(fam.parent_id).state)) {
+      throw new HttpError(402, 'Подписка закончилась. Попросите родителя продлить доступ.');
+    }
+    return studentId;
+  };
+  api.post('/api/student/session/start', (req, { body }) => ({
+    ...sessionStart(requireLearner(req), { topics: body?.topics ?? '' }),
+    rules: { donePct: DONE_PCT, doneMin: DONE_MIN, hideRuleAt: HIDE_RULE_AT },
+  }));
+  api.get('/api/student/session/topics/:n/items', (req, { params, query }) => {
+    const out = sessionItems(requireLearner(req), params.n, query);
+    return { ...out, items: out.items.map((it) => ({ ...it, teacher: '' })) };
+  });
+  api.post('/api/student/session/check', (req, { body }) => sessionCheck(requireLearner(req), body ?? {}));
+  api.post('/api/student/session/next', (req, { body }) => sessionNext(requireLearner(req), body ?? {}));
 
   api.get('/api/student/materials', (req) => {
     const studentId = requireStudent(req);

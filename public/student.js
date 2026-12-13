@@ -344,7 +344,7 @@ function paintTasks(body) {
   const done = o.assignments.filter((a) => a.status === 'submitted' || a.status === 'checked');
 
   body.innerHTML = `
-    <section class="w-hello"><h1>Домашняя работа</h1><p>Здесь всё, что нужно сделать, и то, что ты уже сдал.</p></section>
+    <section class="w-hello"><h1>Домашняя работа</h1><p>Здесь всё, что нужно сделать, и то, что ты уже сдал.</p><p><a class="btn primary" href="/urok">Заниматься самостоятельно</a></p></section>
     <div class="sheet">
       <h3>К выполнению</h3>
       <div id="tk-open"></div>
