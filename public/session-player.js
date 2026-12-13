@@ -45,6 +45,7 @@ export function createSessionPlayer(ctx) {
     const r = root.querySelector('#sp-right'); const it = S.item;
     root.querySelector('#sp-where').textContent = '';
     if (!it) { r.innerHTML = '<p class="sp-muted">Загружаю задания…</p>'; return; }
+    if (ctx.onItem) ctx.onItem({ topic: S.cur && S.cur.title, text: it.text, instr: it.instr });
     const auto = it.mode !== 'self';
     r.innerHTML = `<p class="sp-count">${counter()}</p>
       <article class="sp-card"><div class="sp-fmt">${esc(it.fmtLabel)}${it.wasWrong ? ' · вы ошибались здесь раньше' : ''}${S.mode === 'check' ? ` · ${esc(S.cur.title)}` : ''}</div>
