@@ -59,10 +59,15 @@ const SVG = `<svg class="fx" viewBox="0 0 300 360" role="img" aria-label="Лис
 <ellipse class="m m3" style="display:none" cx="150" cy="182" rx="7" ry="9" fill="#7a2a1a" stroke="${DK}" stroke-width="3"/></g>
 </g></g></svg>`;
 
-export function createFox(wrap) {
+export function createFox(wrap, opts = {}) {
   if (!document.getElementById('fx-css')) { const s = document.createElement('style'); s.id = 'fx-css'; s.textContent = CSS; document.head.appendChild(s); }
-  wrap.innerHTML = SVG;
+  wrap.innerHTML = SVG
+    .replaceAll(`fill="${O}"`, 'style="fill:var(--fx-o)"').replaceAll(`fill="${OD}"`, 'style="fill:var(--fx-od)"')
+    .replaceAll(`fill="${TEAL}"`, 'style="fill:var(--fx-s)"').replaceAll('fill="#17594a"', 'style="fill:var(--fx-s2)"');
   const el = wrap.firstElementChild;
+  const pal = opts.palette || {};
+  el.style.setProperty('--fx-o', pal.o || O); el.style.setProperty('--fx-od', pal.od || OD);
+  el.style.setProperty('--fx-s', pal.scarf || TEAL); el.style.setProperty('--fx-s2', pal.scarf2 || '#17594a');
   const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const mouths = [...el.querySelectorAll('.m')];
   const setMouth = (i) => mouths.forEach((m, k) => { m.style.display = k === i ? '' : 'none'; });

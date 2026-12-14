@@ -10,9 +10,11 @@ const PRAISE = ['Верно!', 'Отлично!', 'Так держать!', 'Т�
 const MISS = ['Почти. Смотри, как правильно.', 'Ничего страшного, на ошибках учатся. Вот верный ответ.', 'Давай разберём вместе. Правильно так.'];
 const pick = (a) => a[Math.floor(Math.random() * a.length)];
 
-export function startClassroom({ api, root, character = '', fallbackName = 'Учитель SLOVO' }) {
-  const kind = SVG[character] ? character : 'fox';
-  const charName = NAMES[kind] || fallbackName;
+export function startClassroom({ api, root, character = '', fallbackName = 'Учитель SLOVO', persona = {} }) {
+  const L = persona.lines || {};
+  const lineOf = (key, dflt) => { const a = L[key]; return a && a.length ? pick(a) : pick(dflt); };
+  const kind = 'fox';
+  const charName = fallbackName;
   const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const blank = (t) => esc(t).replace(/_+/g, '<u></u>');
   const sentences = (t) => String(t || '').split(/(?<=[.!?])\s+/).filter(Boolean);
@@ -30,7 +32,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   // (Rive, см. docs/CHARACTER_BRIEF.md), модуль положит свой фабрику в window.SLOVO_ACTORS[вид]
   // с методами talk(on), cheer(), oops(), wave() — остальной код урока не меняется.
   const wrap = $('#cr-charwrap');
-  const external = kind === 'fox' ? createFox : (window.SLOVO_ACTORS && window.SLOVO_ACTORS[kind]);
+  const external = (window.SLOVO_ACTORS && window.SLOVO_ACTORS[character]) || ((w) => createFox(w, { palette: persona.palette }));
   let actor;
   if (external) actor = external(wrap);
   else {
@@ -121,7 +123,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
         $('#cr-board').querySelectorAll('button:not(#cr-showrule), input').forEach((x) => { x.disabled = true; });
         const showKey = !(res.correct && auto) && res.key;
         const was = S.item.wasWrong && res.correct;
-        say(res.correct ? (was ? 'Вот! Здесь мы спотыкались, а теперь получилось. Это и есть прогресс.' : pick(PRAISE)) : (S.mode === 'check' ? 'Спасибо, это мне поможет.' : pick(MISS)), res.correct ? '' : 'Разбор');
+        say(res.correct ? (was ? 'Вот! Здесь мы спотыкались, а теперь получилось. Это и есть прогресс.' : lineOf('right', PRAISE)) : (S.mode === 'check' ? 'Спасибо, это мне поможет.' : lineOf('wrong', MISS)), res.correct ? '' : 'Разбор');
         if (res.correct) cheer();
         $('#cr-res').innerHTML = `<div class="cr-res ${res.correct ? 'ok' : 'bad'}"><b>${res.correct ? 'Верно' : 'Неверно'}.</b>${showKey && S.mode !== 'check' ? ` Правильно: <span class="cr-key">${esc(res.key)}</span>` : ''}</div>${mainBtn('cr-next', 'Дальше')}`;
         $('#cr-next').onclick = advance; $('#cr-next').focus();
@@ -178,7 +180,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   };
 
   async function start() {
-    say(`Здравствуй! Я ${charName}, твой цифровой учитель. Собираю урок специально для тебя…`);
+    say(persona.hello || `Здравствуй! Я ${charName}, твой цифровой учитель. Собираю урок специально для тебя…`);
     setBoard('<h2>Готовлю урок</h2><p class="cr-instr">Смотрю, что ты уже умеешь и что стоит повторить.</p>');
     const d = await post('start', {});
     $('#cr-who').textContent = `${d.student} · ${d.grade} класс`;

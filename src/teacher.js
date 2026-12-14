@@ -11,12 +11,21 @@ import { activeMemory, logMessage, recentMessages } from './family.js';
 //   SLOVO_LLM_MODEL название модели
 // Без настроек работает «сценарный» учитель: правила и подсказки без нейросети.
 
-export const CHARACTERS = {
-  '': { name: 'Учитель SLOVO', hello: 'Привет! Я цифровой учитель SLOVO. Давай разберёмся вместе.' },
-  owl: { name: 'Сова', hello: 'Ух-у! Я Сова, твой цифровой учитель. Не спешим, разбираемся по шагам.' },
-  fox: { name: 'Лис', hello: 'Привет! Я Лис, твой цифровой учитель. Люблю хитрые задачки. Начнём?' },
-  cat: { name: 'Кот', hello: 'Мяу! Я Кот, твой цифровой учитель. Спокойно, всё получится по шагам.' },
-};
+const PERSONAS_PATH = join(process.cwd(), 'content', 'teacher', 'personas.json');
+let personaCache = null;
+function loadPersonas() {
+  if (!personaCache) {
+    try { personaCache = JSON.parse(readFileSync(PERSONAS_PATH, 'utf8')); } catch { personaCache = { personas: [], default: '' }; }
+  }
+  return personaCache;
+}
+export const personaList = () => loadPersonas().personas.map(({ id, name, card, palette }) => ({ id, name, card, palette }));
+export const isPersona = (id) => loadPersonas().personas.some((p) => p.id === id);
+// Старые значения (сова, лис, кот, пусто) = учитель по умолчанию, пока ребёнок не выбрал личность.
+export function persona(id) {
+  const d = loadPersonas();
+  return d.personas.find((p) => p.id === id) || d.personas.find((p) => p.id === d.default) || { id: '', name: 'Учитель SLOVO', hello: 'Привет! Я цифровой учитель SLOVO. Давай разберёмся вместе.', style: '', lines: {}, palette: null };
+}
 
 const STYLE_PATH = join(process.cwd(), 'content', 'teacher', 'style.md');
 export const styleText = () => (existsSync(STYLE_PATH) ? readFileSync(STYLE_PATH, 'utf8') : '');
@@ -37,8 +46,17 @@ function childContext(studentId) {
   return { grade: row.grade, alias: row.alias || 'ученик', character: row.character || '' };
 }
 
+function ageBand(grade) {
+  const g = Number(grade) || 5;
+  if (g <= 2) return '1–2 класс: очень простые слова, короткие фразы, один шаг за раз, больше примеров, без академических терминов.';
+  if (g <= 4) return '3–4 класс: простые слова, термины вводить постепенно, короткие объяснения с примером.';
+  if (g <= 6) return '5–6 класс: ясно и по делу, допустимы термины с пояснением, больше самостоятельных попыток.';
+  if (g <= 8) return '7–8 класс: уважительный тон старшего подростка, без детских оборотов, требуй обоснования.';
+  return '9–11 класс: говори как со взрослым, точными формулировками, без инфантильности; учитывай подготовку к экзаменам.';
+}
+
 export function buildSystemPrompt(ctx, memory, task) {
-  const ch = CHARACTERS[ctx.character] || CHARACTERS[''];
+  const ch = persona(ctx.character);
   const mem = memory.length ? memory.map((m) => `- (${m.kind === 'fact' ? 'факт' : 'гипотеза'}) ${m.text}`).join('\n') : '- пока нет записей';
   return [
     `Ты — цифровой учитель русского языка SLOVO. Тебя зовут ${ch.name}. Ты не человек и не выдаёшь себя за человека.`,
@@ -54,6 +72,10 @@ export function buildSystemPrompt(ctx, memory, task) {
     'Что известно о ребёнке (факт — подтверждено, гипотеза — предположение):',
     mem,
     task ? `Сейчас ребёнок работает над темой «${task.topic || ''}». Задание: «${task.text || ''}». Инструкция: «${task.instr || ''}».` : 'Конкретного задания сейчас нет.',
+    'Единый стандарт для всех учителей SLOVO: личность меняет только форму общения, но не правильность содержания, критерии проверки и правила безопасности. Не хвали за неверное решение и не упрощай требования ради приятного разговора.',
+    `Возраст: ${ageBand(ctx.grade)}`,
+    'Границы: ты цифровой учитель, а не друг, психолог или врач. Не ставь диагнозов и не давай ярлыков («ленивый», «невнимательный»). Не формируй привязанность, не говори, что только ты понимаешь ребёнка, не проси хранить секреты от родителей, не изображай обиду и не вызывай чувство вины, если ребёнок не хочет заниматься. При неуверенности честно скажи об этом и предложи обсудить с родителем или репетитором.',
+    `Личность «${ch.name}»: ${ch.style || 'спокойный и доброжелательный'}`,
     'Манера речи:',
     styleText(),
   ].join('\n');
@@ -62,11 +84,12 @@ export function buildSystemPrompt(ctx, memory, task) {
 // Сценарный учитель: работает без нейросети. Не даёт ответ, подсказывает и возвращает к заданию.
 export function scriptReply(text, task, ctx) {
   const t = String(text || '').toLowerCase();
-  const ch = CHARACTERS[ctx.character] || CHARACTERS[''];
+  const ch = persona(ctx.character);
   if (/привет|здравств|добрый/.test(t)) return ch.hello;
   if (/ответ|скажи|подскажи|не знаю|не понима|помоги/.test(t)) {
+    const hints = ch.lines && ch.lines.hint;
     return task && task.text
-      ? 'Давай по шагам. Сначала прочитай задание ещё раз и найди слово, в котором сомневаешься. Что ты уже знаешь про это правило? Открой правило слева, оно рядом с заданием.'
+      ? (hints && hints.length ? hints[Math.floor(Math.random() * hints.length)] + ' Правило рядом с заданием, можно открыть его.' : 'Давай по шагам. Сначала прочитай задание ещё раз и найди слово, в котором сомневаешься. Что ты уже знаешь про это правило? Открой правило слева, оно рядом с заданием.')
       : 'Давай начнём с урока: нажми «Начать урок», и я помогу с первым заданием.';
   }
   if (/спасибо/.test(t)) return 'Пожалуйста! Продолжим?';
@@ -114,11 +137,18 @@ export async function teacherReply(studentId, body = {}) {
   const viaModel = await llmReply(messages);
   const reply = viaModel || scriptReply(text, task, ctx);
   logMessage(studentId, 'teacher', reply);
-  return { reply, name: (CHARACTERS[ctx.character] || CHARACTERS['']).name, engine: viaModel ? 'model' : 'script' };
+  return { reply, name: persona(ctx.character).name, engine: viaModel ? 'model' : 'script' };
 }
 
 export function teacherHistory(studentId) {
   const ctx = childContext(studentId);
-  const ch = CHARACTERS[ctx.character] || CHARACTERS[''];
-  return { name: ch.name, hello: ch.hello, character: ctx.character || '', messages: recentMessages(studentId, 30).filter((m) => m.role !== 'system').map((m) => ({ role: m.role, text: m.text })) };
+  const ch = persona(ctx.character);
+  return { name: ch.name, hello: ch.hello, character: ctx.character || '', chosen: isPersona(ctx.character), lines: ch.lines || {}, palette: ch.palette || null, personas: personaList(), messages: recentMessages(studentId, 30).filter((m) => m.role !== 'system').map((m) => ({ role: m.role, text: m.text })) };
+}
+
+export function chooseTeacher(studentId, id) {
+  if (!isPersona(id)) throw badRequest('Такого учителя нет');
+  childContext(studentId);
+  getDb().prepare('UPDATE family_children SET character = ? WHERE student_id = ?').run(id, studentId);
+  return teacherHistory(studentId);
 }

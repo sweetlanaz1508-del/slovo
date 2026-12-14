@@ -17,7 +17,7 @@ import {
 } from './assignments.js';
 import { sessionStart, sessionItems, sessionCheck, sessionNext, DONE_PCT, DONE_MIN, HIDE_RULE_AT } from './session.js';
 import { subscriptionState } from './family.js';
-import { teacherReply, teacherHistory } from './teacher.js';
+import { teacherReply, teacherHistory, chooseTeacher } from './teacher.js';
 import { studentBoard, studentBoards, studentSaveBoard } from './boards.js';
 
 // Маршруты ученика: всё под /api/student, доступ по сессионной куке.
@@ -216,6 +216,7 @@ export function registerStudentRoutes(api) {
   api.post('/api/student/session/next', (req, { body }) => sessionNext(requireLearner(req), body ?? {}));
 
   api.post('/api/student/tutor/message', async (req, { body }) => teacherReply(requireLearner(req), body ?? {}));
+  api.post('/api/student/tutor/choose', (req, { body }) => chooseTeacher(requireLearner(req), String(body?.character || '')));
   api.get('/api/student/tutor/history', (req) => teacherHistory(requireLearner(req)));
 
   api.get('/api/student/materials', (req) => {

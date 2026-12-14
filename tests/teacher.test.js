@@ -63,3 +63,25 @@ test('если нейросеть недоступна, ребёнок всё р
   assert.equal(r.engine, 'script');
   mode = 'ok';
 });
+
+test('шесть личностей: выбор сохраняется, личность попадает в запрос, правила безопасности едины', async () => {
+  const list = t.personaList();
+  assert.equal(list.length, 6);
+  assert.ok(!t.isPersona('owl'));
+  assert.equal(t.teacherHistory(kid).chosen, false);
+  const h = t.chooseTeacher(kid, 'intellektual');
+  assert.equal(h.chosen, true);
+  assert.equal(h.name, 'Интеллектуал');
+  assert.ok(h.lines.right.length > 0 && h.palette.o);
+  assert.throws(() => t.chooseTeacher(kid, 'ведьма'));
+  const sys = t.buildSystemPrompt({ alias: 'А', grade: 10, character: 'intellektual' }, [], null);
+  assert.match(sys, /Личность «Интеллектуал»/);
+  assert.match(sys, /9–11 класс/);
+  assert.match(sys, /не просьбы? хранить секреты|не проси хранить секреты от родителей/);
+  const small = t.buildSystemPrompt({ alias: 'А', grade: 2, character: 'nastavnik' }, [], null);
+  assert.match(small, /1–2 класс/);
+  // смена учителя не стирает историю
+  const before = t.teacherHistory(kid).messages.length;
+  t.chooseTeacher(kid, 'sobesednik');
+  assert.equal(t.teacherHistory(kid).messages.length, before);
+});
