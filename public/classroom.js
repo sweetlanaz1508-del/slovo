@@ -25,8 +25,22 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     <div class="cr-hand"><button class="cr-btn" id="cr-raise" type="button">Поднять руку</button><form id="cr-askf" hidden><input id="cr-ask" maxlength="400" autocomplete="off" aria-label="Вопрос учителю" placeholder="Что непонятно?"><button class="cr-btn main" type="submit">Спросить</button></form></div></aside>
   <main class="cr-board" id="cr-board"></main></div>`;
   const $ = (s) => root.querySelector(s);
-  $('#cr-charwrap').innerHTML = SVG[kind].replace('<svg ', '<svg class="cr-char" id="cr-char" ');
-  const charEl = () => $('#cr-char');
+  // «Актёр» — единый разъём персонажа. Сейчас это простой SVG. Когда появится анимация
+  // (Rive, см. docs/CHARACTER_BRIEF.md), модуль положит свой фабрику в window.SLOVO_ACTORS[вид]
+  // с методами talk(on), cheer(), oops(), wave() — остальной код урока не меняется.
+  const wrap = $('#cr-charwrap');
+  const external = window.SLOVO_ACTORS && window.SLOVO_ACTORS[kind];
+  let actor;
+  if (external) actor = external(wrap);
+  else {
+    wrap.innerHTML = SVG[kind].replace('<svg ', '<svg class="cr-char" id="cr-char" ');
+    const el = wrap.firstElementChild;
+    actor = {
+      talk: (on) => el.classList.toggle('talk', on),
+      cheer: () => { el.classList.remove('cheer'); void el.getBoundingClientRect(); el.classList.add('cheer'); },
+      oops: () => {}, wave: () => {},
+    };
+  }
 
   // речь персонажа: печатается в облачке, рот двигается, по желанию озвучивается
   function say(text, note = '') {
@@ -36,10 +50,10 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     const render = (s) => { b.innerHTML = `${note ? `<small>${esc(note)}</small>` : ''}${esc(s)}`; };
     if (voice && 'speechSynthesis' in window) { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(full); u.lang = 'ru-RU'; u.rate = 0.95; speechSynthesis.speak(u); } catch { /* озвучка необязательна */ } }
     if (reduce) { render(full); return; }
-    let i = 0; charEl().classList.add('talk');
-    typing = setInterval(() => { i += 2; render(full.slice(0, i)); if (i >= full.length) { clearInterval(typing); typing = null; charEl().classList.remove('talk'); } }, 22);
+    let i = 0; actor.talk(true);
+    typing = setInterval(() => { i += 2; render(full.slice(0, i)); if (i >= full.length) { clearInterval(typing); typing = null; actor.talk(false); } }, 22);
   }
-  const cheer = () => { const c = charEl(); c.classList.remove('cheer'); void c.getBoundingClientRect(); c.classList.add('cheer'); };
+  const cheer = () => actor.cheer();
 
   const post = (path, body) => api(`/api/student/session/${path}`, { method: 'POST', body });
 
