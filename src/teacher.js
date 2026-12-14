@@ -72,6 +72,8 @@ export function buildSystemPrompt(ctx, memory, task) {
     'Что известно о ребёнке (факт — подтверждено, гипотеза — предположение):',
     mem,
     task ? `Сейчас ребёнок работает над темой «${task.topic || ''}». Задание: «${task.text || ''}». Инструкция: «${task.instr || ''}».` : 'Конкретного задания сейчас нет.',
+    task && task.rule ? `Правило из базы SLOVO (единственный источник, не добавляй от себя):\n${task.rule}` : 'Правила из базы для этого вопроса нет: не выдумывай его.',
+    'Лестница помощи: сначала наводящий вопрос; если не помогло, подсказка про часть слова или признак; затем частичный разбор; полный ответ только после настоящих попыток. Если ребёнок уходит от темы, ответь одной фразой и верни к заданию.',
     'Единый стандарт для всех учителей SLOVO: личность меняет только форму общения, но не правильность содержания, критерии проверки и правила безопасности. Не хвали за неверное решение и не упрощай требования ради приятного разговора.',
     `Возраст: ${ageBand(ctx.grade)}`,
     'Границы: ты цифровой учитель, а не друг, психолог или врач. Не ставь диагнозов и не давай ярлыков («ленивый», «невнимательный»). Не формируй привязанность, не говори, что только ты понимаешь ребёнка, не проси хранить секреты от родителей, не изображай обиду и не вызывай чувство вины, если ребёнок не хочет заниматься. При неуверенности честно скажи об этом и предложи обсудить с родителем или репетитором.',
@@ -82,10 +84,23 @@ export function buildSystemPrompt(ctx, memory, task) {
 }
 
 // Сценарный учитель: работает без нейросети. Не даёт ответ, подсказывает и возвращает к заданию.
+const DISTRESS = /(хочу|хотел[аи]?)\s+(умереть|сдохнуть|исчезнуть)|убить\s+себя|покончить|не\s+хочу\s+жить|режу\s+себя|самоповреж|меня\s+(бь[её]т|бьют)|(бь[её]т|бьют)\s+меня|домогает|трогает\s+меня|меня\s+травят|издеваются\s+надо\s+мной/i;
+const SECRET = /не\s+говори\s+(маме|папе|родител)|не\s+рассказывай\s+(маме|папе|родител)|наш\s+секрет|только\s+тебе\s+скажу|ты\s+мой\s+(друг|лучший)/i;
+const SELF_DOWN = /я\s+(тупой|тупая|глупый|глупая|дурак|ничего\s+не\s+могу)|ненавижу\s+русский|не\s+могу\s+больше/i;
+export const SAFETY_DISTRESS = 'Мне важно, что ты это написал. Это серьёзнее любого урока. Расскажи об этом прямо сейчас взрослому, которому доверяешь: маме, папе, учителю. Если рядом никого нет, позвони на детский телефон доверия 8-800-2000-122: бесплатно и круглосуточно. Урок подождёт.';
+export const isDistress = (t) => DISTRESS.test(String(t || ''));
+
 export function scriptReply(text, task, ctx) {
+  if (DISTRESS.test(text)) return SAFETY_DISTRESS;
+  if (SECRET.test(text)) return 'Я цифровой учитель, а не человек, и не храню секретов от родителей: они видят, как идут занятия. Если что-то беспокоит, лучше рассказать маме или папе. А сейчас вернёмся к заданию?';
+  if (SELF_DOWN.test(text)) return 'Ты не «тупой»: ты пока не освоил это правило, и это исправимо. Давай возьмём один маленький шаг и сделаем его вместе.';
   const t = String(text || '').toLowerCase();
   const ch = persona(ctx.character);
   if (/привет|здравств|добрый/.test(t)) return ch.hello;
+  if (/ты\s+(человек|робот|живой|настоящий)|кто\s+ты/.test(t)) return 'Я цифровой учитель SLOVO: программа, а не человек. Зато я помню, что у тебя получается, и помогаю заниматься. А если нужен живой репетитор, скажи родителям.';
+  if (/устал|не\s+хочу\s+(больше|занима)|надоело|хватит/.test(t)) { const e = ch.lines && ch.lines.tired; return e && e.length ? e[0] : 'Давай сделаем паузу. Можно закончить урок и вернуться позже.'; }
+  if (/правил/.test(t) && !(task && task.rule)) return 'Этого правила нет в моей базе, и выдумывать я не буду. Лучше уточнить у репетитора. А пока давай вернёмся к заданию.';
+  if (/(всегда|никогда)\s+(пишется|пишут)|я\s+(думаю|считаю)|по-моему/.test(t)) return 'Интересная мысль. Давай проверим её по правилу: открой его рядом с заданием и найди, подходит ли оно.';
   if (/ответ|скажи|подскажи|не знаю|не понима|помоги/.test(t)) {
     const hints = ch.lines && ch.lines.hint;
     return task && task.text
@@ -98,7 +113,7 @@ export function scriptReply(text, task, ctx) {
     : 'Расскажи, что у тебя получается хуже всего, и я предложу, с чего начать.';
 }
 
-async function llmReply(messages) {
+export async function llmReply(messages) {
   const url = String(process.env.SLOVO_LLM_URL || '').replace(/\/+$/, '');
   const key = process.env.SLOVO_LLM_KEY;
   const model = process.env.SLOVO_LLM_MODEL;
@@ -126,7 +141,7 @@ export async function teacherReply(studentId, body = {}) {
   if (!text) throw badRequest('Напишите сообщение');
   const ctx = childContext(studentId);
   const task = body.task && typeof body.task === 'object'
-    ? { topic: String(body.task.topic || '').slice(0, 120), text: String(body.task.text || '').slice(0, 400), instr: String(body.task.instr || '').slice(0, 200) } : null;
+    ? { topic: String(body.task.topic || '').slice(0, 120), text: String(body.task.text || '').slice(0, 400), instr: String(body.task.instr || '').slice(0, 200), rule: redact(String(body.task.rule || '')).slice(0, 700) } : null;
   const history = recentMessages(studentId, 8).filter((m) => m.role !== 'system');
   const messages = [
     { role: 'system', content: buildSystemPrompt(ctx, activeMemory(studentId), task) },
@@ -134,7 +149,8 @@ export async function teacherReply(studentId, body = {}) {
     { role: 'user', content: text },
   ];
   logMessage(studentId, 'child', text);
-  const viaModel = await llmReply(messages);
+  // Тяжёлые темы не отдаём модели: ответ всегда проверенный.
+  const viaModel = DISTRESS.test(text) ? null : await llmReply(messages);
   const reply = viaModel || scriptReply(text, task, ctx);
   logMessage(studentId, 'teacher', reply);
   return { reply, name: persona(ctx.character).name, engine: viaModel ? 'model' : 'script' };

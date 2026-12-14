@@ -106,7 +106,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
 
   function paintTask() {
     const it = S.item; const auto = it.mode !== 'self';
-    curTask = { topic: S.cur.title, text: it.text, instr: it.instr };
+    curTask = { topic: S.cur.title, text: it.text, instr: it.instr, rule: (S.cur.rules || []).slice(0, 2).map((r) => `${r.title}: ${r.text}`).join('\n') };
     say(it.instr, S.mode === 'check' ? 'Проверочная работа' : S.cur.title);
     setBoard(`<p class="cr-instr">${esc(it.fmtLabel || '')}${it.wasWrong ? ' · здесь мы раньше ошибались' : ''}</p><p class="cr-task">${blank(it.text)}</p>
       ${auto ? '<div class="cr-ans"><input id="cr-in" autocomplete="off" aria-label="Твой ответ"><button class="cr-btn main" id="cr-chk" type="button">Проверить</button></div>'
