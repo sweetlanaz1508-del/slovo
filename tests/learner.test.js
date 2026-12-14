@@ -72,6 +72,11 @@ test('владелец: список семей, заявки, отметка о
   assert.equal(paid.status, 200);
   const me = await call('/api/parent/me', { cookie: reg.cookie });
   assert.equal(me.data.subscription.state, 'active');
+  // Отчёт для родителя: календарь 14 дней, критерии показаны, заявка видна в истории занятий.
+  assert.equal(me.data.children[0].calendar.length, 14);
+  assert.match(me.data.criteria.mastered, /85%/);
+  assert.ok(Array.isArray(me.data.children[0].advice) && Array.isArray(me.data.children[0].review));
+  assert.equal(me.data.children[0].lessons[0].topic, 'причастия');
   const st = await call(`/api/admin/lesson-requests/${f.requests[0].id}`, { method: 'PUT', body: { status: 'accepted' } });
   assert.equal(st.status, 200);
   assert.equal((await call(`/api/admin/lesson-requests/${f.requests[0].id}`, { method: 'PUT', body: { status: 'nope' } })).status, 400);

@@ -17,22 +17,32 @@
     api(mode==='reg'?'/api/parent/register':'/api/parent/login','POST',body).then(load).catch(function(x){$('#a-err').textContent=x.message})};
   $('#out').onclick=function(){api('/api/parent/logout','POST',{}).then(load)};
   $('#f-kid').onsubmit=function(e){e.preventDefault();$('#k-err').textContent='';
-    api('/api/parent/children','POST',{alias:$('#k-alias').value,grade:+$('#k-grade').value,character:$('#k-char').value})
+    api('/api/parent/children','POST',{alias:$('#k-alias').value,grade:+$('#k-grade').value})
       .then(function(d){codes[d.child.studentId]=d.inviteCode;$('#k-alias').value='';load()}).catch(function(x){$('#k-err').textContent=x.message})};
   function ago(iso){if(!iso)return 'ещё не занимался';var m=Math.round((Date.now()-new Date(iso).getTime())/60000);
     if(m<2)return 'сейчас';if(m<60)return m+' мин назад';var h=Math.round(m/60);if(h<24)return h+' ч назад';return Math.round(h/24)+' дн. назад'}
+  function sec(d,title){var x=el('div','sec');x.appendChild(el('h4','',title));d.appendChild(x);return x}
+  function chips(box,list,fmt){var w=el('div','chips');list.forEach(function(i){w.appendChild(el('span','',fmt(i)))});box.appendChild(w)}
+  var STATUS={new:'заявка отправлена',accepted:'принята',done:'проведено',cancelled:'отменена'};
   function card(c){
     var d=el('div','pcard');
     d.appendChild(el('h3','',c.alias+' · '+c.grade+' класс'));
-    d.appendChild(el('div','small','Последняя активность: '+ago(c.lastActiveAt)));
+    d.appendChild(el('div','small','Учитель: '+(c.teacher||'ещё не выбран ребёнком')+' · последняя активность: '+ago(c.lastActiveAt)));
     var s=el('div','stat3');
-    [[c.today.answers,'ответов сегодня'],[c.today.answers?Math.round(c.today.correct/c.today.answers*100)+'%':'—','верно сегодня'],[c.week.activeDays+' из 7','дней за неделю']].forEach(function(x){var t=el('div');t.appendChild(el('b','',String(x[0])));t.appendChild(el('span','',x[1]));s.appendChild(t)});
+    [[c.today.answers,'ответов сегодня'],[c.today.answers?c.today.correct+' из '+c.today.answers:'—','верных сегодня'],[c.week.activeDays+' из 7','дней за неделю']].forEach(function(x){var t=el('div');t.appendChild(el('b','',String(x[0])));t.appendChild(el('span','',x[1]));s.appendChild(t)});
     d.appendChild(s);
     if(!c.hasData){d.appendChild(el('p','small','Пока нет занятий. Дайте ребёнку код входа ниже: откроется его страница.'))}
     else{
-      if(c.recent.length){var dots=el('div','dots');dots.setAttribute('aria-label','Последние ответы');c.recent.forEach(function(r){var i=el('i');i.style.background=r.correct?'var(--ok)':'var(--bad)';i.title=(r.correct?'Верно':'Ошибка')+(r.topic?': '+r.topic:'');dots.appendChild(i)});d.appendChild(el('div','small','Последние ответы'));d.appendChild(dots)}
-      if(c.weak.length){d.appendChild(el('div','small','Что даётся труднее всего:'));var ul=el('ul','small');c.weak.forEach(function(w){ul.appendChild(el('li','',w.skill+' — '+w.accuracy+'% верных'))});d.appendChild(ul)}
+      sec(d,'Текущая цель').appendChild(el('p','',c.goal));
+      var r=sec(d,'Регулярность: последние 14 дней');var cal=el('div','cal');c.calendar.forEach(function(x){var i=el('i',x.active?'on':'');i.title=x.day+(x.active?': занимался':': не занимался');cal.appendChild(i)});r.appendChild(cal);
+      if(c.mastered.length){chips(sec(d,'Освоено подтверждённо'),c.mastered,function(m){return m.skill+' ('+m.correct+' из '+m.attempts+')'})}
+      if(c.review.length){var rv=sec(d,'Нужно закрепить');var ul=el('ul','small');c.review.forEach(function(w){ul.appendChild(el('li','',w.skill+': верных '+w.correct+' из '+w.attempts+' ('+w.reason+')'))});rv.appendChild(ul)}
+      if(c.dynamics.length){var dy=sec(d,'Динамика (первые 3 ответа и последние 3)');var u2=el('ul','small');c.dynamics.forEach(function(x){u2.appendChild(el('li','',x.skill+': было '+x.from+', стало '+x.to+(x.better?' ✓':'')))});dy.appendChild(u2)}
+      if(c.errorTypes.length){chips(sec(d,'Какие бывают ошибки (по последним ответам)'),c.errorTypes,function(e){return e.label+': '+e.n})}
+      if(c.advice.length){var ad=sec(d,'Рекомендации');c.advice.forEach(function(x){var q=el('div','adv '+x.kind);q.appendChild(el('b','',x.text));q.appendChild(el('span','small','Почему: '+x.why));ad.appendChild(q)})}
+      if(c.recent.length){var dots=el('div','dots');dots.setAttribute('aria-label','Последние ответы');c.recent.forEach(function(r){var i=el('i');i.style.background=r.correct?'var(--ok)':'var(--bad)';i.title=(r.correct?'Верно':'Ошибка')+(r.topic?': '+r.topic:'');dots.appendChild(i)});var rc=sec(d,'Последние ответы');rc.appendChild(dots)}
     }
+    if(c.lessons.length){var ls=sec(d,'Занятия с репетитором');var u3=el('ul','small');c.lessons.forEach(function(l){u3.appendChild(el('li','',(l.topic||'без темы')+' — '+(STATUS[l.status]||l.status)))});ls.appendChild(u3)}
     var a=el('div','acts');
     var b1=el('button','btn ghost','Код входа для ребёнка');b1.type='button';
     var out=el('div','');
@@ -62,6 +72,7 @@
       var k=$('#kids');k.textContent='';
       if(!m.children.length)k.appendChild(el('p','small','Пока нет детей. Добавьте первого ниже.'));
       m.children.forEach(function(c){k.appendChild(card(c))});
+      var old=document.getElementById('how');if(old)old.remove();if(m.criteria){var hw=el('details','how');hw.id='how';hw.appendChild(el('summary','','Как мы считаем'));['mastered','review','recommend'].forEach(function(key){hw.appendChild(el('p','',m.criteria[key]))});hw.appendChild(el('p','','Мы не показываем «процент знаний»: только числа верных ответов и понятные правила выше. Ошибки определяются автоматически и могут быть неточными.'));k.parentNode.insertBefore(hw,k.nextSibling)}
       if(!timer)timer=setInterval(function(){if(!document.hidden&&!document.activeElement.closest('form'))load()},15000);
     }).catch(function(){});
   }
