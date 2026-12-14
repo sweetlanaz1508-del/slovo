@@ -1,4 +1,5 @@
 // Класс SLOVO: урок ведёт персонаж. Движок заданий тот же, что у репетитора (сессия), меняется подача.
+import { createFox } from '/actor-fox.js';
 const SVG = {
   owl: `<svg viewBox="0 0 200 230" role="img" aria-label="Сова-учитель"><ellipse cx="100" cy="135" rx="62" ry="78" fill="#8b6b4a"/><ellipse cx="100" cy="155" rx="42" ry="56" fill="#e8d9b8"/><path d="M60 70 L52 40 L84 58Z M140 70 L148 40 L116 58Z" fill="#6f5238"/><circle cx="100" cy="85" r="46" fill="#8b6b4a"/><circle cx="78" cy="82" r="21" fill="#fff"/><circle cx="122" cy="82" r="21" fill="#fff"/><g class="eye"><circle cx="80" cy="84" r="9" fill="#222"/><circle cx="120" cy="84" r="9" fill="#222"/></g><g fill="none" stroke="#2a2a28" stroke-width="3"><circle cx="78" cy="82" r="24"/><circle cx="122" cy="82" r="24"/><path d="M102 82h-4"/></g><path class="mouth" d="M100 96 L89 112 L111 112Z" fill="#e89a2e"/><path d="M40 130 Q22 170 48 196 Q58 160 56 132Z M160 130 Q178 170 152 196 Q142 160 144 132Z" fill="#6f5238"/><path d="M82 205 h12 M106 205 h12" stroke="#e89a2e" stroke-width="6" stroke-linecap="round"/></svg>`,
   fox: `<svg viewBox="0 0 200 230" role="img" aria-label="Лис-учитель"><path d="M150 190 Q205 170 190 120 Q175 150 140 160Z" fill="#e8742a"/><path d="M186 124 Q196 146 178 160 Q190 144 186 124Z" fill="#fff"/><ellipse cx="100" cy="165" rx="48" ry="58" fill="#e8742a"/><ellipse cx="100" cy="178" rx="28" ry="40" fill="#fbead5"/><path d="M52 78 L42 26 L92 58Z M148 78 L158 26 L108 58Z" fill="#d6601c"/><path d="M56 70 L52 42 L80 60Z M144 70 L148 42 L120 60Z" fill="#2a1a12"/><path d="M48 92 Q100 40 152 92 Q160 130 100 148 Q40 130 48 92Z" fill="#e8742a"/><path d="M52 100 Q70 140 100 148 Q130 140 148 100 Q124 118 100 116 Q76 118 52 100Z" fill="#fff"/><g class="eye"><circle cx="78" cy="94" r="7" fill="#222"/><circle cx="122" cy="94" r="7" fill="#222"/></g><g fill="none" stroke="#2a2a28" stroke-width="3"><circle cx="78" cy="94" r="14"/><circle cx="122" cy="94" r="14"/><path d="M92 94h16"/></g><ellipse cx="100" cy="116" rx="8" ry="6" fill="#2a1a12"/><path class="mouth" d="M92 126 Q100 138 108 126 Q100 130 92 126Z" fill="#7a2a1a"/></svg>`,
@@ -10,8 +11,8 @@ const MISS = ['Почти. Смотри, как правильно.', 'Ниче�
 const pick = (a) => a[Math.floor(Math.random() * a.length)];
 
 export function startClassroom({ api, root, character = '', fallbackName = 'Учитель SLOVO' }) {
-  const kind = SVG[character] ? character : 'owl';
-  const charName = NAMES[character] || fallbackName;
+  const kind = SVG[character] ? character : 'fox';
+  const charName = NAMES[kind] || fallbackName;
   const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const blank = (t) => esc(t).replace(/_+/g, '<u></u>');
   const sentences = (t) => String(t || '').split(/(?<=[.!?])\s+/).filter(Boolean);
@@ -29,7 +30,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   // (Rive, см. docs/CHARACTER_BRIEF.md), модуль положит свой фабрику в window.SLOVO_ACTORS[вид]
   // с методами talk(on), cheer(), oops(), wave() — остальной код урока не меняется.
   const wrap = $('#cr-charwrap');
-  const external = window.SLOVO_ACTORS && window.SLOVO_ACTORS[kind];
+  const external = kind === 'fox' ? createFox : (window.SLOVO_ACTORS && window.SLOVO_ACTORS[kind]);
   let actor;
   if (external) actor = external(wrap);
   else {
