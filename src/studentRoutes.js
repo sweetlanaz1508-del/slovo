@@ -1,4 +1,5 @@
 import { getDb } from './db.js';
+import { pickStyle, recordStyleOutcome } from './learn.js';
 import { materialsDoc } from './base.js';
 import { HttpError, badRequest, notFound, now } from './util.js';
 import { teacherId } from './repo.js';
@@ -217,6 +218,8 @@ export function registerStudentRoutes(api) {
 
   api.post('/api/student/tutor/message', async (req, { body }) => teacherReply(requireLearner(req), body ?? {}));
   api.post('/api/student/tutor/choose', (req, { body }) => chooseTeacher(requireLearner(req), String(body?.character || '')));
+  api.get('/api/student/learn/style', (req) => pickStyle(requireLearner(req), 'unclassified'));
+  api.post('/api/student/learn/outcome', (req, { body }) => { requireLearner(req); return recordStyleOutcome(String(body?.context || ''), String(body?.style || ''), !!body?.success); });
   api.get('/api/student/tutor/history', (req) => teacherHistory(requireLearner(req)));
 
   api.get('/api/student/materials', (req) => {

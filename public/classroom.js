@@ -64,6 +64,18 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     if (!b.rules || !b.rules.length) return '<p class="cr-instr">Правила по этой теме в базе пока нет.</p>';
     return b.rules.slice(0, 3).map((r) => `<section class="cr-rule"><h3>${esc(r.title)}</h3><ul>${sentences(r.text).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${chips(r.example).length ? `<div class="cr-chips">${chips(r.example).map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}${r.trick ? `<p class="cr-trick"><b>Запомни:</b> ${esc(r.trick)}</p>` : ''}</section>`).join('');
   }
+  // Четыре формы показа одного и того же проверенного правила; какую показать, решает самообучение.
+  function styledRule(b, style) {
+    const rs = (b.rules || []).slice(0, 3);
+    if (!rs.length || style === 'rule') return ruleHtml(b);
+    const body = (r) => {
+      if (style === 'steps') return `<ol>${sentences(r.text).map((x) => `<li>${esc(x)}</li>`).join('')}</ol>`;
+      const ex = chips(r.example);
+      if (style === 'example') return `${ex.length ? `<div class="cr-chips">${ex.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}<p>${esc(sentences(r.text)[0] || '')}</p>`;
+      return `${ex.length ? `<div class="cr-chips">${ex.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}<p><b>Сравни:</b> чем эти примеры похожи и чем различаются? Что решает выбор?</p>`;
+    };
+    return rs.map((r) => `<section class="cr-rule"><h3>${esc(r.title)}</h3>${body(r)}${r.trick ? `<p class="cr-trick"><b>Запомни:</b> ${esc(r.trick)}</p>` : ''}</section>`).join('');
+  }
   const ruleVisible = () => S.mode !== 'check' && S.cur.mastery < S.rules.hideRuleAt;
 
   function pips() {
@@ -117,6 +129,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
       if (auto && !answer.trim()) return;
       try {
         const res = await post('check', { n: S.cur.n, ex: S.item.ex, i: S.item.i, answer, verdict });
+        if (S.pend && S.pend.n === S.cur.n) { fetch('/api/student/learn/outcome', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ context: S.pend.context, style: S.pend.style, success: !!res.correct }) }).catch(() => {}); S.pend = null; }
         S.stat.answered += 1; if (res.correct) S.stat.correct += 1; S.results.push(!!res.correct);
         if (res.mastery != null) S.cur.mastery = res.mastery;
         S.shown.add(`${S.item.ex}:${S.item.i}`); pips();
@@ -126,7 +139,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
         say(res.correct ? (was ? 'Вот! Здесь мы спотыкались, а теперь получилось. Это и есть прогресс.' : lineOf('right', PRAISE)) : (S.mode === 'check' ? 'Спасибо, это мне поможет.' : lineOf('wrong', MISS)), res.correct ? '' : 'Разбор');
         if (res.correct) cheer();
         $('#cr-res').innerHTML = `<div class="cr-res ${res.correct ? 'ok' : 'bad'}"><b>${res.correct ? 'Верно' : 'Неверно'}.</b>${showKey && S.mode !== 'check' ? ` Правильно: <span class="cr-key">${esc(res.key)}</span>` : ''}</div>${mainBtn('cr-next', 'Дальше')}`;
-        if (S.mode !== 'check') { $('#cr-res').insertAdjacentHTML('afterbegin', '<button class="cr-rulebtn" id="cr-showrule" type="button">Разобрать правило</button>'); $('#cr-showrule').onclick = () => { const box = $('#cr-rulebox'); box.innerHTML = box.innerHTML ? '' : ruleHtml(S.cur); }; }
+        if (S.mode !== 'check') { $('#cr-res').insertAdjacentHTML('afterbegin', '<button class="cr-rulebtn" id="cr-showrule" type="button">Разобрать правило</button>'); $('#cr-showrule').onclick = async () => { const box = $('#cr-rulebox'); if (box.innerHTML) { box.innerHTML = ''; return; } let st = 'rule'; try { const l = await fetch('/api/student/learn/style', { credentials: 'same-origin' }).then((r) => r.json()); if (l.style && !res.correct) { st = l.style; S.pend = { context: l.context, style: l.style, n: S.cur.n }; } } catch (e) { /* без самообучения показываем обычное правило */ } box.innerHTML = styledRule(S.cur, st); }; }
         $('#cr-next').onclick = advance; $('#cr-next').focus();
       } catch (e) { say(e.message || 'Не получилось проверить. Попробуй ещё раз.'); }
     };
