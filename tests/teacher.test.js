@@ -52,7 +52,7 @@ test('нейросеть подключается настройками; в з�
   const sys = seen[0].body.messages[0].content;
   assert.match(sys, /цифровой учитель/);
   assert.match(sys, /гипотеза\) путает/);
-  assert.match(sys, /Не называй правильный ответ сразу/);
+  assert.match(sys, /Подсказок не даёшь/);
   assert.match(sys, /Манера речи/);
   assert.equal(seen[0].auth, 'Bearer k');
 });

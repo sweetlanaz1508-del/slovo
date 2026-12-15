@@ -111,7 +111,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     setBoard(`<p class="cr-instr">${esc(it.fmtLabel || '')}${it.wasWrong ? ' · здесь мы раньше ошибались' : ''}</p><p class="cr-task">${blank(it.text)}</p>
       ${auto ? '<div class="cr-ans"><input id="cr-in" autocomplete="off" aria-label="Твой ответ"><button class="cr-btn main" id="cr-chk" type="button">Проверить</button></div>'
     : '<p class="cr-instr">Выполни задание устно или в тетради. Потом честно отметь, получилось ли.</p><div class="cr-verdict"><button class="cr-btn main" data-v="right" type="button">Верно</button><button class="cr-btn" data-v="partial" type="button">Частично</button><button class="cr-btn" data-v="wrong" type="button">Неверно</button></div>'}
-      <div id="cr-res" aria-live="polite"></div>${S.mode !== 'check' ? '<button class="cr-rulebtn" id="cr-showrule" type="button">Показать правило</button>' : ''}<div id="cr-rulebox"></div>`);
+      <div id="cr-res" aria-live="polite"></div><div id="cr-rulebox"></div>`);
     const send = async (verdict) => {
       const answer = auto ? $('#cr-in').value : '';
       if (auto && !answer.trim()) return;
@@ -126,12 +126,12 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
         say(res.correct ? (was ? 'Вот! Здесь мы спотыкались, а теперь получилось. Это и есть прогресс.' : lineOf('right', PRAISE)) : (S.mode === 'check' ? 'Спасибо, это мне поможет.' : lineOf('wrong', MISS)), res.correct ? '' : 'Разбор');
         if (res.correct) cheer();
         $('#cr-res').innerHTML = `<div class="cr-res ${res.correct ? 'ok' : 'bad'}"><b>${res.correct ? 'Верно' : 'Неверно'}.</b>${showKey && S.mode !== 'check' ? ` Правильно: <span class="cr-key">${esc(res.key)}</span>` : ''}</div>${mainBtn('cr-next', 'Дальше')}`;
+        if (S.mode !== 'check') { $('#cr-res').insertAdjacentHTML('afterbegin', '<button class="cr-rulebtn" id="cr-showrule" type="button">Разобрать правило</button>'); $('#cr-showrule').onclick = () => { const box = $('#cr-rulebox'); box.innerHTML = box.innerHTML ? '' : ruleHtml(S.cur); }; }
         $('#cr-next').onclick = advance; $('#cr-next').focus();
       } catch (e) { say(e.message || 'Не получилось проверить. Попробуй ещё раз.'); }
     };
     if (auto) { $('#cr-chk').onclick = () => send(); const inp = $('#cr-in'); inp.focus(); inp.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); send(); } }; }
     else $('#cr-board').querySelectorAll('[data-v]').forEach((b) => { b.onclick = () => send(b.dataset.v); });
-    const sr = $('#cr-showrule'); if (sr) sr.onclick = () => { const box = $('#cr-rulebox'); box.innerHTML = box.innerHTML ? '' : ruleHtml(S.cur); };
   }
 
   async function advance() {

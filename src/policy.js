@@ -34,8 +34,10 @@ export function recordOutcome(stats, key, style, success) {
   return next;
 }
 
-/** Лестница помощи по числу неудачных попыток в одном задании: 0 вопрос, 1 подсказка, 2 частичный разбор, 3 ответ. */
-export const helpLevel = (failedAttempts) => Math.max(0, Math.min(3, Number(failedAttempts) || 0));
+/** Подсказок нет. Лестница вопросов: 0 «что ты замечаешь?», 1 «на что опираешься, что общего?», 2 «как проверить?».
+ *  Верный ответ и правило раскрываются только после ответа ребёнка. */
+export const questionLevel = (failedAttempts) => Math.max(0, Math.min(2, Number(failedAttempts) || 0));
+export const MAY_REVEAL_BEFORE_ANSWER = false;
 
 /** Сигнал усталости: последние ответы заметно хуже предыдущих или стали намного медленнее. recent — от новых к старым: {correct, seconds}. */
 export function fatigueSignal(recent) {

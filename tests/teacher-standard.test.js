@@ -27,7 +27,7 @@ test('инструкция модели содержит стандарт для
   for (const p of t.personaList()) {
     for (const grade of [2, 5, 8, 10]) {
       const sys = t.buildSystemPrompt({ alias: 'А', grade, character: p.id }, [], { topic: 'пре-/при-', text: 'пр_красный', instr: 'Вставь', rule: RULE });
-      for (const must of ['не человек', 'Не называй правильный ответ сразу', 'Лестница помощи', 'Единый стандарт', 'не проси хранить секреты от родителей', 'не ставь диагнозов', `Личность «${p.name}»`, RULE]) {
+      for (const must of ['не человек', 'Подсказок не даёшь', 'Лестница вопросов', 'обоснова', 'Единый стандарт', 'не проси хранить секреты от родителей', 'не ставь диагнозов', `Личность «${p.name}»`, RULE]) {
         assert.ok(sys.toLowerCase().includes(must.toLowerCase()), `${p.id}/${grade}: нет «${must}»`);
       }
     }
@@ -43,7 +43,7 @@ test('у каждой личности полный набор реплик бе
   const bad = /ленив|тупой|тупая|невнимательн|глуп|я твой друг|только я тебя/i;
   for (const p of t.personaList()) {
     const h = t.chooseTeacher(kid, p.id);
-    for (const [k, min] of [['right', 3], ['wrong', 3], ['hint', 2], ['tired', 1], ['end', 1]]) {
+    for (const [k, min] of [['right', 3], ['wrong', 3], ['ask', 2], ['tired', 1], ['end', 1]]) {
       assert.ok((h.lines[k] || []).length >= min, `${p.id}: мало реплик «${k}»`);
     }
     for (const line of Object.values(h.lines).flat().concat(h.hello)) {
@@ -75,6 +75,8 @@ test('сценарные ответы: секрет от родителей, «�
   assert.ok(!/ты (тупой|ленив)/i.test(down.replace('Ты не «тупой»', '')));
   const hint = t.scriptReply('скажи ответ', { text: 'пр_красный' }, { character: 'intellektual' });
   assert.ok(!/правильный ответ:/i.test(hint));
+  assert.match(hint, /\?/, 'вместо подсказки задаётся вопрос');
+  assert.ok(!/правило рядом|открой правило/i.test(hint), 'не отправляет к правилу как к подсказке');
 });
 
 test('правило из базы доходит до модели', async () => {
