@@ -28,6 +28,11 @@
     var d=el('div','pcard');
     d.appendChild(el('h3','',c.alias+' · '+c.grade+' класс'));
     d.appendChild(el('div','small','Учитель: '+(c.teacher||'ещё не выбран ребёнком')+' · последняя активность: '+ago(c.lastActiveAt)));
+    var fresh=(c.alerts||[]).filter(function(a){return !a.seen});
+    if(fresh.length){var al=el('div','alert');al.setAttribute('role','alert');al.appendChild(el('b','','Обратите внимание'));
+      fresh.forEach(function(a){al.appendChild(el('p','',a.text+' ('+ago(a.at)+').'))});
+      al.appendChild(el('p','small','Что делать: спокойно поговорите с ребёнком, без упрёков. Если ему страшно или плохо, детский телефон доверия 8-800-2000-122 бесплатный и круглосуточный. Текст сообщения мы здесь не показываем.'));
+      var ok=el('button','btn ghost','Понятно');ok.type='button';ok.onclick=function(){api('/api/parent/children/'+c.studentId+'/alerts/seen','POST',{}).then(load)};al.appendChild(ok);d.appendChild(al)}
     var s=el('div','stat3');
     [[c.today.answers,'ответов сегодня'],[c.today.answers?c.today.correct+' из '+c.today.answers:'—','верных сегодня'],[c.week.activeDays+' из 7','дней за неделю']].forEach(function(x){var t=el('div');t.appendChild(el('b','',String(x[0])));t.appendChild(el('span','',x[1]));s.appendChild(t)});
     d.appendChild(s);
@@ -43,6 +48,11 @@
       if(c.recent.length){var dots=el('div','dots');dots.setAttribute('aria-label','Последние ответы');c.recent.forEach(function(r){var i=el('i');i.style.background=r.correct?'var(--ok)':'var(--bad)';i.title=(r.correct?'Верно':'Ошибка')+(r.topic?': '+r.topic:'');dots.appendChild(i)});var rc=sec(d,'Последние ответы');rc.appendChild(dots)}
     }
     if(c.lessons.length){var ls=sec(d,'Занятия с репетитором');var u3=el('ul','small');c.lessons.forEach(function(l){u3.appendChild(el('li','',(l.topic||'без темы')+' — '+(STATUS[l.status]||l.status)))});ls.appendChild(u3)}
+    var st=sec(d,'Как учитель общается с ребёнком');var cs=c.settings||{};
+    [['tone','Тон',[['calm','спокойнее'],['normal','обычный'],['lively','живее']]],['length','Ответы',[['short','короче'],['normal','обычные'],['detailed','подробнее']]],['independence','Самостоятельность',[['normal','обычная'],['more','больше самому']]]].forEach(function(g){
+      var row=el('label','small',g[1]+': ');var sel=el('select');g[2].forEach(function(o){var op=el('option','',o[1]);op.value=o[0];if(cs[g[0]]===o[0])op.selected=true;sel.appendChild(op)});
+      sel.onchange=function(){var b={};b[g[0]]=sel.value;api('/api/parent/children/'+c.studentId+'/settings','PUT',b).catch(function(x){alert(x.message)})};row.appendChild(sel);st.appendChild(row)});
+    st.appendChild(el('p','small','Правила не меняются: учитель по-прежнему не даёт готовых ответов.'));
     var a=el('div','acts');
     var b1=el('button','btn ghost','Код входа для ребёнка');b1.type='button';
     var out=el('div','');

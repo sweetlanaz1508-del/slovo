@@ -161,3 +161,38 @@ export function ownerGrantPeriod(parentId, { days = 30, priceRub = 0, note = '' 
   if (priceRub) getDb().prepare('UPDATE family_subscriptions SET price_rub = ? WHERE id = ?').run(Number(priceRub) || 0, sub.id);
   return r;
 }
+
+// Тревожные сигналы: только тип и время, без текста ребёнка. Видит родитель этого ребёнка.
+export const ALERT_KINDS = { distress: 'Ребёнок написал о том, что ему плохо или страшно', secret: 'Ребёнок просил учителя что-то скрыть от родителей', self_down: 'Ребёнок сильно себя ругает (говорит, что глупый или ничего не может)' };
+export function raiseAlert(studentId, kind) {
+  if (!ALERT_KINDS[kind]) return;
+  const dup = getDb().prepare('SELECT 1 FROM teacher_alerts WHERE student_id = ? AND kind = ? AND created_at > ?').get(studentId, kind, new Date(Date.now() - 600e3).toISOString());
+  if (dup) return; // не засыпаем родителя одинаковыми сигналами
+  getDb().prepare('INSERT INTO teacher_alerts (id, student_id, kind, created_at) VALUES (?, ?, ?, ?)').run(id('alr'), studentId, kind, now());
+}
+export const listAlerts = (studentId, limit = 10) =>
+  getDb().prepare('SELECT id, kind, created_at, seen_at FROM teacher_alerts WHERE student_id = ? ORDER BY created_at DESC LIMIT ?').all(studentId, limit)
+    .map((a) => ({ id: a.id, kind: a.kind, text: ALERT_KINDS[a.kind] || a.kind, at: a.created_at, seen: !!a.seen_at }));
+export function markAlertsSeen(parentId, studentId) {
+  if (!ownsChild(parentId, studentId)) throw notFound('Ребёнок не найден');
+  getDb().prepare('UPDATE teacher_alerts SET seen_at = ? WHERE student_id = ? AND seen_at IS NULL').run(now(), studentId);
+}
+
+// Настройки общения: родитель выбирает, учитель подстраивается. Содержание и правила не меняются.
+export const COMM_OPTIONS = { tone: ['calm', 'normal', 'lively'], length: ['short', 'normal', 'detailed'], independence: ['normal', 'more'] };
+export function getCommSettings(studentId) {
+  const r = getDb().prepare('SELECT tone, length, independence FROM child_comm_settings WHERE student_id = ?').get(studentId);
+  return r ? { ...r } : { tone: 'normal', length: 'normal', independence: 'normal' };
+}
+export function setCommSettings(parentId, studentId, patch = {}) {
+  if (!ownsChild(parentId, studentId)) throw notFound('Ребёнок не найден');
+  const cur = getCommSettings(studentId);
+  for (const k of Object.keys(COMM_OPTIONS)) {
+    if (patch[k] === undefined) continue;
+    if (!COMM_OPTIONS[k].includes(patch[k])) throw badRequest('Недопустимое значение настройки');
+    cur[k] = patch[k];
+  }
+  getDb().prepare('INSERT INTO child_comm_settings (student_id, tone, length, independence, updated_at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(student_id) DO UPDATE SET tone=excluded.tone, length=excluded.length, independence=excluded.independence, updated_at=excluded.updated_at')
+    .run(studentId, cur.tone, cur.length, cur.independence, now());
+  return cur;
+}

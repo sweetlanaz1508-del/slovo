@@ -2,7 +2,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { getDb } from './db.js';
 import { badRequest, notFound } from './util.js';
-import { activeMemory, logMessage, recentMessages } from './family.js';
+import { activeMemory, logMessage, recentMessages, raiseAlert, getCommSettings } from './family.js';
 
 // Цифровой учитель. Источник знаний: проверенная база SLOVO. Нейросеть только ведёт диалог.
 // Модель подключается настройками (переменные среды) и заменяется без правок кода.
@@ -43,7 +43,18 @@ function childContext(studentId) {
   const row = getDb().prepare(`SELECT s.grade, c.alias, c.character FROM students s
     LEFT JOIN family_children c ON c.student_id = s.id WHERE s.id = ?`).get(studentId);
   if (!row) throw notFound('Ученик не найден');
-  return { grade: row.grade, alias: row.alias || 'ученик', character: row.character || '' };
+  return { grade: row.grade, alias: row.alias || 'ученик', character: row.character || '', comm: getCommSettings(studentId) };
+}
+
+// Пожелания родителя к общению. Они меняют только манеру, а не правила: подсказок по-прежнему нет.
+export function commText(c) {
+  const o = [];
+  if (c?.tone === 'calm') o.push('говори спокойно и ровно, без восклицаний');
+  if (c?.tone === 'lively') o.push('говори живо и тепло, можно с лёгким юмором');
+  if (c?.length === 'short') o.push('отвечай очень коротко, 1–2 предложения');
+  if (c?.length === 'detailed') o.push('объясняй подробнее, но по одному шагу');
+  if (c?.independence === 'more') o.push('чаще предлагай ребёнку попробовать самому, прежде чем что-то пояснять');
+  return o.length ? 'Пожелания родителя: ' + o.join('; ') + '.' : '';
 }
 
 function ageBand(grade) {
@@ -76,6 +87,7 @@ export function buildSystemPrompt(ctx, memory, task) {
     'Лестница вопросов (по методу Project Zero Гарварда и оксфордских тьюториалов): 1) «Что ты замечаешь?» 2) «Что тебя заставило так подумать? На что ты опираешься?» 3) «Что общего или чем отличаются эти слова?» 4) «Как можно проверить?» Всегда проси ребёнка обосновать свой ответ. Разбор правила и верного ответа даётся только после того, как ребёнок сам ответил, верно или нет. Если ребёнок уходит от темы, ответь одной фразой и верни к заданию.',
     'Единый стандарт для всех учителей SLOVO: личность меняет только форму общения, но не правильность содержания, критерии проверки и правила безопасности. Не хвали за неверное решение и не упрощай требования ради приятного разговора.',
     `Возраст: ${ageBand(ctx.grade)}`,
+    commText(ctx.comm),
     'Границы: ты цифровой учитель, а не друг, психолог или врач. Не ставь диагнозов и не давай ярлыков («ленивый», «невнимательный»). Не формируй привязанность, не говори, что только ты понимаешь ребёнка, не проси хранить секреты от родителей, не изображай обиду и не вызывай чувство вины, если ребёнок не хочет заниматься. При неуверенности честно скажи об этом и предложи обсудить с родителем или репетитором.',
     `Личность «${ch.name}»: ${ch.style || 'спокойный и доброжелательный'}`,
     'Манера речи:',
@@ -149,9 +161,13 @@ export async function teacherReply(studentId, body = {}) {
     { role: 'user', content: text },
   ];
   logMessage(studentId, 'child', text);
+  if (DISTRESS.test(text)) raiseAlert(studentId, 'distress');
+  else if (SECRET.test(text)) raiseAlert(studentId, 'secret');
+  else if (SELF_DOWN.test(text)) raiseAlert(studentId, 'self_down');
   // Тяжёлые темы не отдаём модели: ответ всегда проверенный.
   const viaModel = DISTRESS.test(text) ? null : await llmReply(messages);
-  const reply = viaModel || scriptReply(text, task, ctx);
+  let reply = viaModel || scriptReply(text, task, ctx);
+  if (!viaModel && ctx.comm?.length === 'short' && !isDistress(text)) reply = reply.split(/(?<=[.?!])\s+/).slice(0, 2).join(' ');
   logMessage(studentId, 'teacher', reply);
   return { reply, name: persona(ctx.character).name, engine: viaModel ? 'model' : 'script' };
 }

@@ -701,6 +701,31 @@ function migrate(conn) {
         revoked_at TEXT
       );
     `)],
+    // Цифровой учитель: тревожные сигналы родителю (без текста ребёнка), настройки общения, счётчики самообучения (без имён и текстов).
+    ['0021_teacher_brain', () => conn.exec(`
+      CREATE TABLE IF NOT EXISTS teacher_alerts (
+        id TEXT PRIMARY KEY,
+        student_id TEXT NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        kind TEXT NOT NULL,
+        created_at TEXT NOT NULL,
+        seen_at TEXT
+      );
+      CREATE INDEX IF NOT EXISTS idx_teacher_alerts_student ON teacher_alerts(student_id, created_at);
+      CREATE TABLE IF NOT EXISTS child_comm_settings (
+        student_id TEXT PRIMARY KEY REFERENCES students(id) ON DELETE CASCADE,
+        tone TEXT NOT NULL DEFAULT 'normal',
+        length TEXT NOT NULL DEFAULT 'normal',
+        independence TEXT NOT NULL DEFAULT 'normal',
+        updated_at TEXT NOT NULL
+      );
+      CREATE TABLE IF NOT EXISTS style_stats (
+        context TEXT NOT NULL,
+        style TEXT NOT NULL,
+        trials INTEGER NOT NULL DEFAULT 0,
+        wins INTEGER NOT NULL DEFAULT 0,
+        PRIMARY KEY (context, style)
+      );
+    `)],
   ];
 
   for (const [id, run] of migrations) {

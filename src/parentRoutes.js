@@ -122,6 +122,7 @@ function childView(parentId, c) {
     goal: goalSkill ? `Закрепить: ${goalSkill.skill}` : (prof.skills.length ? 'Продолжать по плану урока' : 'Определится после первых занятий'),
     mastered: mastered.slice(0, 8), review: review.slice(0, 5), dynamics: dynamics.slice(0, 4), errorTypes, advice,
     lessons,
+    alerts: fam.listAlerts(c.studentId, 5), settings: fam.getCommSettings(c.studentId),
     recent: prof.recentAttempts.slice(0, 8).map((r) => ({ correct: r.correct, topic: r.topic, skill: r.skill, error: r.errorLabel })),
     hasData: prof.skills.length > 0 || prof.recentAttempts.length > 0,
   };
@@ -172,6 +173,17 @@ export function registerParentRoutes(api) {
   api.post('/api/parent/children/:id/lesson-request', (req, { params, body }) => {
     const p = requireParent(req);
     return fam.requestLesson(p.id, params.id, { topic: body?.topic, tried: body?.tried });
+  });
+
+  api.post('/api/parent/children/:id/alerts/seen', (req, { params }) => {
+    const p = requireParent(req);
+    fam.markAlertsSeen(p.id, params.id);
+    return { ok: true };
+  });
+
+  api.put('/api/parent/children/:id/settings', (req, { params, body }) => {
+    const p = requireParent(req);
+    return fam.setCommSettings(p.id, params.id, body ?? {});
   });
 
   api.delete('/api/parent/children/:id', (req, { params }) => {
