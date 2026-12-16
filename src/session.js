@@ -7,6 +7,7 @@ import { teacherId } from './repo.js';
 import { planDoc } from './base.js';
 import { recordAttempt, studentSkillProfile } from './intellect.js';
 import { modeOf, matchAnswer } from './practice.js';
+import { diagnose, questionFor } from './socratic.js';
 
 export const DONE_PCT = 90;
 export const DONE_MIN = 10;
@@ -191,7 +192,14 @@ export function sessionCheck(studentId, body = {}) {
   if (mode === 'self' && body.verdict == null) return { mode, key, needVerdict: true };
   if (mode === 'self') correct = body.verdict === 'right';
   else { if (!answer.trim()) throw badRequest('Сначала запишите ответ'); correct = mode === 'stress' ? answer.trim() === String(key).trim() : matchAnswer(key, answer); }
+  // Вторая попытка после наводящего вопроса не записывается: в статистике остаётся честный первый ответ.
+  if (body.retry === true && mode !== 'self') return { mode, key, correct, retried: true };
   const r = recordAttempt(studentId, { skillId: skillIdFor(t.title), source: 'lesson', correct, answer, note: `ref:${s.grade}:${t.n}:${Number(body.ex)}:${i}` });
+  // Учебный режим: ошибка → вопрос, а не ответ. Ключ скрыт до второй попытки.
+  if (body.guided === true && mode !== 'self' && !correct) {
+    const kind = diagnose(key, answer);
+    return { mode, correct, retry: true, kind, question: questionFor(kind, 0), mastery: r.state ? Math.round(r.state.mastery) : null };
+  }
   return { mode, key, correct, mastery: r.state ? Math.round(r.state.mastery) : null };
 }
 

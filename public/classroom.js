@@ -124,22 +124,28 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
       ${auto ? '<div class="cr-ans"><input id="cr-in" autocomplete="off" aria-label="Твой ответ"><button class="cr-btn main" id="cr-chk" type="button">Проверить</button></div>'
     : '<p class="cr-instr">Выполни задание устно или в тетради. Потом честно отметь, получилось ли.</p><div class="cr-verdict"><button class="cr-btn main" data-v="right" type="button">Верно</button><button class="cr-btn" data-v="partial" type="button">Частично</button><button class="cr-btn" data-v="wrong" type="button">Неверно</button></div>'}
       <div id="cr-res" aria-live="polite"></div><div id="cr-rulebox"></div>`);
+    let tried = false;
     const send = async (verdict) => {
       const answer = auto ? $('#cr-in').value : '';
       if (auto && !answer.trim()) return;
       try {
-        const res = await post('check', { n: S.cur.n, ex: S.item.ex, i: S.item.i, answer, verdict });
+        const res = await post('check', { n: S.cur.n, ex: S.item.ex, i: S.item.i, answer, verdict, guided: auto && S.mode !== 'check' && !tried, retry: tried });
+        if (res.retry) { // первая ошибка: учитель задаёт вопрос, ответ не показывает
+          tried = true; S.errKind = res.kind; S.stat.answered += 1; S.results.push(false); S.item.wasWrong = true;
+          say(res.question, 'Подумай'); $('#cr-res').innerHTML = '<div class="cr-res bad"><b>Пока не то.</b> Подумай над вопросом и попробуй ещё раз.</div>';
+          $('#cr-chk').textContent = 'Ещё раз'; const inp = $('#cr-in'); inp.focus(); inp.select(); return;
+        }
         if (S.pend && S.pend.n === S.cur.n) { fetch('/api/student/learn/outcome', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ context: S.pend.context, style: S.pend.style, success: !!res.correct }) }).catch(() => {}); S.pend = null; }
-        S.stat.answered += 1; if (res.correct) S.stat.correct += 1; S.results.push(!!res.correct);
+        if (!res.retried) { S.stat.answered += 1; if (res.correct) S.stat.correct += 1; S.results.push(!!res.correct); }
         if (res.mastery != null) S.cur.mastery = res.mastery;
         S.shown.add(`${S.item.ex}:${S.item.i}`); pips();
         $('#cr-board').querySelectorAll('button:not(#cr-showrule), input').forEach((x) => { x.disabled = true; });
         const showKey = !(res.correct && auto) && res.key;
-        const was = S.item.wasWrong && res.correct;
+        const was = (S.item.wasWrong || res.retried) && res.correct;
         say(res.correct ? (was ? 'Вот! Здесь мы спотыкались, а теперь получилось. Это и есть прогресс.' : lineOf('right', PRAISE)) : (S.mode === 'check' ? 'Спасибо, это мне поможет.' : lineOf('wrong', MISS)), res.correct ? '' : 'Разбор');
         if (res.correct) cheer();
         $('#cr-res').innerHTML = `<div class="cr-res ${res.correct ? 'ok' : 'bad'}"><b>${res.correct ? 'Верно' : 'Неверно'}.</b>${showKey && S.mode !== 'check' ? ` Правильно: <span class="cr-key">${esc(res.key)}</span>` : ''}</div>${mainBtn('cr-next', 'Дальше')}`;
-        if (S.mode !== 'check') { $('#cr-res').insertAdjacentHTML('afterbegin', '<button class="cr-rulebtn" id="cr-showrule" type="button">Разобрать правило</button>'); $('#cr-showrule').onclick = async () => { const box = $('#cr-rulebox'); if (box.innerHTML) { box.innerHTML = ''; return; } let st = 'rule'; try { const l = await fetch('/api/student/learn/style', { credentials: 'same-origin' }).then((r) => r.json()); if (l.style && !res.correct) { st = l.style; S.pend = { context: l.context, style: l.style, n: S.cur.n }; } } catch (e) { /* без самообучения показываем обычное правило */ } box.innerHTML = styledRule(S.cur, st); }; }
+        if (S.mode !== 'check') { $('#cr-res').insertAdjacentHTML('afterbegin', '<button class="cr-rulebtn" id="cr-showrule" type="button">Разобрать правило</button>'); $('#cr-showrule').onclick = async () => { const box = $('#cr-rulebox'); if (box.innerHTML) { box.innerHTML = ''; return; } let st = 'rule'; try { const l = await fetch('/api/student/learn/style?kind=' + encodeURIComponent(S.errKind || ''), { credentials: 'same-origin' }).then((r) => r.json()); if (l.style && !res.correct) { st = l.style; S.pend = { context: l.context, style: l.style, n: S.cur.n }; } } catch (e) { /* без самообучения показываем обычное правило */ } box.innerHTML = styledRule(S.cur, st); }; }
         $('#cr-next').onclick = advance; $('#cr-next').focus();
       } catch (e) { say(e.message || 'Не получилось проверить. Попробуй ещё раз.'); }
     };

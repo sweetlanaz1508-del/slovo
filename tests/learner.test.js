@@ -46,8 +46,13 @@ test('ребёнок сам занимается: урок, проверка, р
   assert.ok(first);
   const chk = await call('/api/student/session/check', { method: 'POST', cookie: setup.cookie, body: { n, ex: first.ex, i: first.i, answer: 'zzz' } });
   assert.equal(chk.status, 200);
+  // учебный режим: ошибка даёт вопрос и скрывает ключ; вторая попытка не пишется в статистику
+  const g1 = await call('/api/student/session/check', { method: 'POST', cookie: setup.cookie, body: { n, ex: first.ex, i: first.i, answer: 'zzz', guided: true } });
+  assert.equal(g1.data.retry, true); assert.equal(g1.data.key, undefined); assert.ok(g1.data.question);
+  const g2 = await call('/api/student/session/check', { method: 'POST', cookie: setup.cookie, body: { n, ex: first.ex, i: first.i, answer: 'zzz', retry: true } });
+  assert.equal(g2.data.retried, true); assert.ok('key' in g2.data);
   const me = await call('/api/parent/me', { cookie: reg.cookie });
-  assert.equal(me.data.children[0].today.answers, 1);
+  assert.equal(me.data.children[0].today.answers, 2);
   assert.equal(me.data.children[0].hasData, true);
   // подписка закончилась: ребёнок получает 402
   const { DatabaseSync } = await import('node:sqlite');

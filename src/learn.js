@@ -1,6 +1,7 @@
 // Самообучение учителя: выбирает только форму показа уже проверенного правила; содержание и проверка ответов не меняются.
 import { getDb } from './db.js';
 import { badRequest } from './util.js';
+import { ERROR_KINDS } from './socratic.js';
 import { STYLES, chooseStyle, contextKey } from './policy.js';
 
 const statsFor = (ctx) => {
@@ -12,7 +13,7 @@ const statsFor = (ctx) => {
 export function pickStyle(studentId, errorKind) {
   const g = getDb().prepare('SELECT grade FROM students WHERE id = ?').get(studentId);
   if (!g) throw badRequest('Ученик не найден');
-  const context = contextKey(g.grade, errorKind);
+  const context = contextKey(g.grade, ERROR_KINDS.includes(errorKind) ? errorKind : 'unclassified');
   return { context, style: chooseStyle(statsFor(context), context, STYLES) };
 }
 
