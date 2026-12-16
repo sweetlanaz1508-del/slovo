@@ -20,7 +20,7 @@ function loadPersonas() {
   }
   return personaCache;
 }
-export const personasFull = () => loadPersonas().personas.map((p) => ({ id: p.id, name: p.name, defaults: { hello: p.hello, lines: p.lines || {} }, current: withEdits(p) }));
+export const personasFull = () => loadPersonas().personas.map((p) => ({ id: p.id, name: p.name, voice: p.voice || {}, defaults: { hello: p.hello, lines: p.lines || {} }, current: withEdits(p) }));
 export const personaList = () => loadPersonas().personas.map(({ id, name, card, palette }) => ({ id, name, card, palette }));
 export const isPersona = (id) => loadPersonas().personas.some((p) => p.id === id);
 // Старые значения (сова, лис, кот, пусто) = учитель по умолчанию, пока ребёнок не выбрал личность.

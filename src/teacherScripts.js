@@ -10,7 +10,7 @@ const clean = (v, n = 240) => String(v ?? '').trim().slice(0, n);
 export function listScripts() {
   return {
     families: families().map((f) => ({ id: f.id, name: f.name, match: f.match, q0: f.q0, q1: f.q1, restate: f.restate, edited: !!f.edited, custom: !!f.custom })),
-    personas: personasFull().map((p) => ({ id: p.id, name: p.name, hello: p.current.hello, lines: p.current.lines, defaults: p.defaults, edited: !!readOverrides().personas[p.id] })),
+    personas: personasFull().map((p) => ({ id: p.id, name: p.name, voice: p.voice || {}, hello: p.current.hello, lines: p.current.lines, defaults: p.defaults, edited: !!readOverrides().personas[p.id] })),
     llm: !!(process.env.SLOVO_LLM_URL && process.env.SLOVO_LLM_KEY && process.env.SLOVO_LLM_MODEL),
   };
 }
