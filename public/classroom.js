@@ -1,5 +1,6 @@
 // Класс SLOVO: урок ведёт персонаж. Движок заданий тот же, что у репетитора (сессия), меняется подача.
 import { createFox } from '/actor-fox.js';
+import { createVoice, listenOnce } from '/voice.js';
 const SVG = {
   owl: `<svg viewBox="0 0 200 230" role="img" aria-label="Сова-учитель"><ellipse cx="100" cy="135" rx="62" ry="78" fill="#8b6b4a"/><ellipse cx="100" cy="155" rx="42" ry="56" fill="#e8d9b8"/><path d="M60 70 L52 40 L84 58Z M140 70 L148 40 L116 58Z" fill="#6f5238"/><circle cx="100" cy="85" r="46" fill="#8b6b4a"/><circle cx="78" cy="82" r="21" fill="#fff"/><circle cx="122" cy="82" r="21" fill="#fff"/><g class="eye"><circle cx="80" cy="84" r="9" fill="#222"/><circle cx="120" cy="84" r="9" fill="#222"/></g><g fill="none" stroke="#2a2a28" stroke-width="3"><circle cx="78" cy="82" r="24"/><circle cx="122" cy="82" r="24"/><path d="M102 82h-4"/></g><path class="mouth" d="M100 96 L89 112 L111 112Z" fill="#e89a2e"/><path d="M40 130 Q22 170 48 196 Q58 160 56 132Z M160 130 Q178 170 152 196 Q142 160 144 132Z" fill="#6f5238"/><path d="M82 205 h12 M106 205 h12" stroke="#e89a2e" stroke-width="6" stroke-linecap="round"/></svg>`,
   fox: `<svg viewBox="0 0 200 230" role="img" aria-label="Лис-учитель"><path d="M150 190 Q205 170 190 120 Q175 150 140 160Z" fill="#e8742a"/><path d="M186 124 Q196 146 178 160 Q190 144 186 124Z" fill="#fff"/><ellipse cx="100" cy="165" rx="48" ry="58" fill="#e8742a"/><ellipse cx="100" cy="178" rx="28" ry="40" fill="#fbead5"/><path d="M52 78 L42 26 L92 58Z M148 78 L158 26 L108 58Z" fill="#d6601c"/><path d="M56 70 L52 42 L80 60Z M144 70 L148 42 L120 60Z" fill="#2a1a12"/><path d="M48 92 Q100 40 152 92 Q160 130 100 148 Q40 130 48 92Z" fill="#e8742a"/><path d="M52 100 Q70 140 100 148 Q130 140 148 100 Q124 118 100 116 Q76 118 52 100Z" fill="#fff"/><g class="eye"><circle cx="78" cy="94" r="7" fill="#222"/><circle cx="122" cy="94" r="7" fill="#222"/></g><g fill="none" stroke="#2a2a28" stroke-width="3"><circle cx="78" cy="94" r="14"/><circle cx="122" cy="94" r="14"/><path d="M92 94h16"/></g><ellipse cx="100" cy="116" rx="8" ry="6" fill="#2a1a12"/><path class="mouth" d="M92 126 Q100 138 108 126 Q100 130 92 126Z" fill="#7a2a1a"/></svg>`,
@@ -20,12 +21,17 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   const sentences = (t) => String(t || '').split(/(?<=[.!?])\s+/).filter(Boolean);
   const chips = (t) => String(t || '').split(/\s*;\s*|\s*,\s+/).map((x) => x.trim()).filter(Boolean).slice(0, 14);
   const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let S = null; let voice = false; let typing = null; let curTask = null;
+  const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* нет хранилища */ } } };
+  const engine = createVoice(persona.voice || {});
+  let voice = engine.supported && store.get('slovo_voice') !== 'off';
+  let lastSaid = '';
+  const mic = listenOnce();
+  let S = null; let typing = null; let curTask = null;
 
   root.className = 'cr';
-  root.innerHTML = `<header class="cr-top"><b id="cr-who"></b><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><span class="cr-sp"></span><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
-  <div class="cr-scene"><aside class="cr-teacher"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><div id="cr-charwrap"></div><div class="cr-desk"></div><div class="cr-name">${esc(charName)}</div>
-    <div class="cr-hand"><button class="cr-btn" id="cr-raise" type="button">Поднять руку</button><form id="cr-askf" hidden><input id="cr-ask" maxlength="400" autocomplete="off" aria-label="Вопрос учителю" placeholder="Что непонятно?"><button class="cr-btn main" type="submit">Спросить</button></form></div></aside>
+  root.innerHTML = `<header class="cr-top"><div class="cr-who"><b id="cr-who"></b><span id="cr-topic"></span></div><div class="cr-prog"><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><small id="cr-plabel"></small></div><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
+  <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-name">${esc(charName)}</div>
+    <div class="cr-hand"><button class="cr-btn" id="cr-raise" type="button">Поднять руку</button><form id="cr-askf" hidden><input id="cr-ask" maxlength="400" autocomplete="off" aria-label="Вопрос учителю" placeholder="Что непонятно?"><button class="cr-btn" id="cr-mic" type="button" aria-label="Сказать голосом" hidden>🎤</button><button class="cr-btn main" type="submit">Спросить</button></form></div></aside>
   <main class="cr-board" id="cr-board"></main></div>`;
   const $ = (s) => root.querySelector(s);
   // «Актёр» — единый разъём персонажа. Сейчас это простой SVG. Когда появится анимация
@@ -48,13 +54,15 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   // речь персонажа: печатается в облачке, рот двигается, по желанию озвучивается
   function say(text, note = '') {
     if (typing) clearInterval(typing);
+    engine.stop(); actor.talk(false);
     const b = $('#cr-bubble');
-    const full = String(text);
+    const full = String(text); lastSaid = full;
     const render = (s) => { b.innerHTML = `${note ? `<small>${esc(note)}</small>` : ''}${esc(s)}`; };
-    if (voice && 'speechSynthesis' in window) { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(full); u.lang = 'ru-RU'; u.rate = 0.95; speechSynthesis.speak(u); } catch { /* озвучка необязательна */ } }
+    const speaking = voice && engine.supported;
+    if (speaking) engine.speak(full, { onStart: () => actor.talk(true), onEnd: () => actor.talk(false) }).then((ok) => { if (!ok) actor.talk(false); });
     if (reduce) { render(full); return; }
-    let i = 0; actor.talk(true);
-    typing = setInterval(() => { i += 2; render(full.slice(0, i)); if (i >= full.length) { clearInterval(typing); typing = null; actor.talk(false); } }, 22);
+    let i = 0; if (!speaking) actor.talk(true);
+    typing = setInterval(() => { i += 2; render(full.slice(0, i)); if (i >= full.length) { clearInterval(typing); typing = null; if (!speaking) actor.talk(false); } }, 22);
   }
   const cheer = () => actor.cheer();
 
@@ -81,7 +89,9 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   function pips() {
     const need = S.mode === 'check' ? 2 : S.rules.doneMin;
     const box = $('#cr-pips'); box.innerHTML = '';
-    for (let k = 0; k < need; k += 1) { const i = document.createElement('i'); if (k < S.results.length) i.className = S.results[k] ? 'on' : 'no'; box.appendChild(i); }
+    for (let k = 0; k < Math.max(need, S.results.length); k += 1) { const i = document.createElement('i'); if (k < S.results.length) i.className = S.results[k] ? 'on' : 'no'; box.appendChild(i); }
+    $('#cr-topic').textContent = S.cur ? S.cur.title : '';
+    $('#cr-plabel').textContent = S.mode === 'check' ? 'Проверочная работа' : `Ответов: ${S.results.length} из ${need}`;
   }
 
   function setBoard(html) { $('#cr-board').innerHTML = html; }
@@ -117,6 +127,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   }
 
   function paintTask() {
+    pips();
     const it = S.item; const auto = it.mode !== 'self';
     curTask = { topic: S.cur.title, text: it.text, instr: it.instr, rule: (S.cur.rules || []).slice(0, 2).map((r) => `${r.title}: ${r.text}`).join('\n') };
     say(it.instr, S.mode === 'check' ? 'Проверочная работа' : S.cur.title);
@@ -124,15 +135,15 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
       ${auto ? '<div class="cr-ans"><input id="cr-in" autocomplete="off" aria-label="Твой ответ"><button class="cr-btn main" id="cr-chk" type="button">Проверить</button></div>'
     : '<p class="cr-instr">Выполни задание устно или в тетради. Потом честно отметь, получилось ли.</p><div class="cr-verdict"><button class="cr-btn main" data-v="right" type="button">Верно</button><button class="cr-btn" data-v="partial" type="button">Частично</button><button class="cr-btn" data-v="wrong" type="button">Неверно</button></div>'}
       <div id="cr-res" aria-live="polite"></div><div id="cr-rulebox"></div>`);
-    let tried = false;
+    let tries = 0; let helped = false;
     const send = async (verdict) => {
       const answer = auto ? $('#cr-in').value : '';
       if (auto && !answer.trim()) return;
       try {
-        const res = await post('check', { n: S.cur.n, ex: S.item.ex, i: S.item.i, answer, verdict, guided: auto && S.mode !== 'check' && !tried, retry: tried });
+        const res = await post('check', { n: S.cur.n, ex: S.item.ex, i: S.item.i, answer, verdict, guided: auto && S.mode !== 'check', attempt: tries + 1 });
         if (res.retry) { // первая ошибка: учитель задаёт вопрос, ответ не показывает
-          tried = true; S.errKind = res.kind; S.stat.answered += 1; S.results.push(false); S.item.wasWrong = true;
-          say(res.question, 'Подумай'); $('#cr-res').innerHTML = '<div class="cr-res bad"><b>Пока не то.</b> Подумай над вопросом и попробуй ещё раз.</div>';
+          tries += 1; S.errKind = res.kind; helped = true; if (tries === 1) { S.stat.answered += 1; S.results.push(false); S.item.wasWrong = true; }
+          say(res.question, tries === 1 ? 'Подумай' : 'Ещё подумай'); $('#cr-res').innerHTML = `<div class="cr-res bad"><b>Пока не то.</b> ${tries === 1 ? 'Подумай над вопросом и попробуй ещё раз.' : 'Последняя попытка. Потом я покажу, как проверить.'}</div>`;
           $('#cr-chk').textContent = 'Ещё раз'; const inp = $('#cr-in'); inp.focus(); inp.select(); return;
         }
         if (S.pend && S.pend.n === S.cur.n) { fetch('/api/student/learn/outcome', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ context: S.pend.context, style: S.pend.style, success: !!res.correct }) }).catch(() => {}); S.pend = null; }
@@ -145,6 +156,11 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
         say(res.correct ? (was ? 'Вот! Здесь мы спотыкались, а теперь получилось. Это и есть прогресс.' : lineOf('right', PRAISE)) : (S.mode === 'check' ? 'Спасибо, это мне поможет.' : lineOf('wrong', MISS)), res.correct ? '' : 'Разбор');
         if (res.correct) cheer();
         $('#cr-res').innerHTML = `<div class="cr-res ${res.correct ? 'ok' : 'bad'}"><b>${res.correct ? 'Верно' : 'Неверно'}.</b>${showKey && S.mode !== 'check' ? ` Правильно: <span class="cr-key">${esc(res.key)}</span>` : ''}</div>${mainBtn('cr-next', 'Дальше')}`;
+        if (helped && res.correct && S.mode !== 'check') { // метапознание: ребёнок называет, что помогло
+          $('#cr-res').insertAdjacentHTML('beforeend', '<div class="cr-reflect"><p>Что тебе помогло?</p><div class="cr-verdict"><button class="cr-btn" data-r="q" type="button">Твой вопрос</button><button class="cr-btn" data-r="rule" type="button">Вспомнил правило</button><button class="cr-btn" data-r="check" type="button">Проверил слово</button><button class="cr-btn" data-r="guess" type="button">Угадал</button></div></div>');
+          const RR = { q: 'Хорошо, что вопрос навёл. Запомни это: когда сомневаешься, задай такой вопрос себе сам.', rule: 'Отлично. Когда помнишь правило, ошибок меньше. Скажи его своими словами, если сможешь.', check: 'Проверка слова — главный приём грамотных людей. Так держать.', guess: 'Спасибо за честность. В следующий раз давай проверим: на какое правило ты опираешься?' };
+          $('#cr-res').querySelectorAll('[data-r]').forEach((bt) => { bt.onclick = () => { say(RR[bt.dataset.r], 'Молодец, что подумал'); $('#cr-res .cr-reflect').remove(); }; });
+        }
         if (S.mode !== 'check') { $('#cr-res').insertAdjacentHTML('afterbegin', '<button class="cr-rulebtn" id="cr-showrule" type="button">Разобрать правило</button>'); $('#cr-showrule').onclick = async () => { const box = $('#cr-rulebox'); if (box.innerHTML) { box.innerHTML = ''; return; } let st = 'rule'; try { const l = await fetch('/api/student/learn/style?kind=' + encodeURIComponent(S.errKind || ''), { credentials: 'same-origin' }).then((r) => r.json()); if (l.style && !res.correct) { st = l.style; S.pend = { context: l.context, style: l.style, n: S.cur.n }; } } catch (e) { /* без самообучения показываем обычное правило */ } box.innerHTML = styledRule(S.cur, st); }; }
         $('#cr-next').onclick = advance; $('#cr-next').focus();
       } catch (e) { say(e.message || 'Не получилось проверить. Попробуй ещё раз.'); }
@@ -188,7 +204,11 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
 
   // ---- управление ----
   $('#cr-end').onclick = finish;
-  $('#cr-voice').onclick = () => { voice = !voice; $('#cr-voice').setAttribute('aria-pressed', voice); $('#cr-voice').textContent = `Озвучка: ${voice ? 'вкл' : 'выкл'}`; if (!voice && 'speechSynthesis' in window) speechSynthesis.cancel(); };
+  const paintVoice = () => { const v = $('#cr-voice'); v.setAttribute('aria-pressed', voice); v.textContent = engine.supported ? `Голос: ${voice ? 'вкл' : 'выкл'}` : 'Голоса нет'; v.disabled = !engine.supported; };
+  $('#cr-voice').onclick = () => { voice = !voice; store.set('slovo_voice', voice ? 'on' : 'off'); if (!voice) { engine.stop(); actor.talk(false); } else if (lastSaid) say(lastSaid); paintVoice(); };
+  paintVoice();
+  if (mic) { const mb = $('#cr-mic'); mb.hidden = false; mb.onclick = async () => { mb.classList.add('rec'); try { const t = await mic(); $('#cr-ask').value = t; } catch { say('Не расслышал. Попробуй ещё раз или напиши.'); } mb.classList.remove('rec'); }; }
+  $('#cr-repeat').onclick = () => { if (lastSaid) { const was = voice; voice = engine.supported; say(lastSaid); voice = was; } };
   $('#cr-raise').onclick = () => { const f = $('#cr-askf'); f.hidden = !f.hidden; if (!f.hidden) $('#cr-ask').focus(); };
   $('#cr-askf').onsubmit = async (e) => {
     e.preventDefault();

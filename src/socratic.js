@@ -31,8 +31,10 @@ const Q = {
   other: ['Что ты замечаешь в задании? О чём оно, что тут надо определить?', 'На какое правило ты опираешься, давая этот ответ? Что в слове или предложении тебя убедило?'],
 };
 
-export function questionFor(kind, level = 0) {
+export function questionFor(kind, level = 0, topic = '') {
   const list = Q[kind] || Q.other;
-  return list[Math.max(0, Math.min(list.length - 1, Number(level) || 0))];
+  const q = list[Math.max(0, Math.min(list.length - 1, Number(level) || 0))];
+  // вторая ступень привязана к теме урока: напоминает, где искать опору, но правило не называет
+  return level >= 1 && topic ? `Мы сейчас в теме «${topic}». ${q}` : q;
 }
 export const ERROR_KINDS = Object.keys(Q);

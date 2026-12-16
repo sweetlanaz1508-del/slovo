@@ -192,13 +192,18 @@ export function sessionCheck(studentId, body = {}) {
   if (mode === 'self' && body.verdict == null) return { mode, key, needVerdict: true };
   if (mode === 'self') correct = body.verdict === 'right';
   else { if (!answer.trim()) throw badRequest('Сначала запишите ответ'); correct = mode === 'stress' ? answer.trim() === String(key).trim() : matchAnswer(key, answer); }
-  // Вторая попытка после наводящего вопроса не записывается: в статистике остаётся честный первый ответ.
-  if (body.retry === true && mode !== 'self') return { mode, key, correct, retried: true };
+  // Лестница вопросов. Попытка 1 пишется в статистику (честный первый ответ), попытки 2–3 нет.
+  // Ключ скрыт, пока есть вопросы; после третьей попытки он показывается.
+  const attempt = Math.max(1, Math.min(3, Number(body.attempt) || (body.retry === true ? 3 : 1)));
+  const guided = body.guided === true && mode !== 'self';
+  if (attempt >= 2) {
+    if (!correct && guided && attempt === 2) { const kind = diagnose(key, answer); return { mode, correct, retry: true, kind, question: questionFor(kind, 1, t.title) }; }
+    return { mode, key, correct, retried: true };
+  }
   const r = recordAttempt(studentId, { skillId: skillIdFor(t.title), source: 'lesson', correct, answer, note: `ref:${s.grade}:${t.n}:${Number(body.ex)}:${i}` });
-  // Учебный режим: ошибка → вопрос, а не ответ. Ключ скрыт до второй попытки.
-  if (body.guided === true && mode !== 'self' && !correct) {
+  if (guided && !correct) {
     const kind = diagnose(key, answer);
-    return { mode, correct, retry: true, kind, question: questionFor(kind, 0), mastery: r.state ? Math.round(r.state.mastery) : null };
+    return { mode, correct, retry: true, kind, question: questionFor(kind, 0, t.title), mastery: r.state ? Math.round(r.state.mastery) : null };
   }
   return { mode, key, correct, mastery: r.state ? Math.round(r.state.mastery) : null };
 }

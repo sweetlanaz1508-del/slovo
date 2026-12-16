@@ -11,7 +11,7 @@ let profile = null; let h = null;
 
 function enter() {
   const root = document.createElement('div'); document.body.innerHTML = ''; document.body.appendChild(root);
-  startClassroom({ api, root, character: h.character, fallbackName: h.name, persona: { hello: h.hello, lines: h.lines, palette: h.palette } })
+  startClassroom({ api, root, character: h.character, fallbackName: h.name, persona: { hello: h.hello, lines: h.lines, palette: h.palette, voice: h.voice } })
     .start().catch((e) => { root.querySelector('#cr-bubble').textContent = e.message; });
 }
 

@@ -175,7 +175,7 @@ export async function teacherReply(studentId, body = {}) {
 export function teacherHistory(studentId) {
   const ctx = childContext(studentId);
   const ch = persona(ctx.character);
-  return { name: ch.name, hello: ch.hello, character: ctx.character || '', chosen: isPersona(ctx.character), lines: ch.lines || {}, palette: ch.palette || null, personas: personaList(), messages: recentMessages(studentId, 30).filter((m) => m.role !== 'system').map((m) => ({ role: m.role, text: m.text })) };
+  return { name: ch.name, hello: ch.hello, character: ctx.character || '', chosen: isPersona(ctx.character), lines: ch.lines || {}, palette: ch.palette || null, voice: ch.voice || {}, personas: personaList(), messages: recentMessages(studentId, 30).filter((m) => m.role !== 'system').map((m) => ({ role: m.role, text: m.text })) };
 }
 
 export function chooseTeacher(studentId, id) {
