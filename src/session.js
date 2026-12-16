@@ -7,7 +7,7 @@ import { teacherId } from './repo.js';
 import { planDoc } from './base.js';
 import { recordAttempt, studentSkillProfile } from './intellect.js';
 import { modeOf, matchAnswer } from './practice.js';
-import { diagnose, questionFor } from './socratic.js';
+import { diagnose, questionFor, restateFor } from './socratic.js';
 
 export const DONE_PCT = 90;
 export const DONE_MIN = 10;
@@ -196,14 +196,15 @@ export function sessionCheck(studentId, body = {}) {
   // Ключ скрыт, пока есть вопросы; после третьей попытки он показывается.
   const attempt = Math.max(1, Math.min(3, Number(body.attempt) || (body.retry === true ? 3 : 1)));
   const guided = body.guided === true && mode !== 'self';
+  const qctx = { kind: e.kind, instr: e.instr, tags: (e.tags || []).join(' '), topic: t.title };
   if (attempt >= 2) {
-    if (!correct && guided && attempt === 2) { const kind = diagnose(key, answer); return { mode, correct, retry: true, kind, question: questionFor(kind, 1, t.title) }; }
-    return { mode, key, correct, retried: true };
+    if (!correct && guided && attempt === 2) { const kind = diagnose(key, answer); return { mode, correct, retry: true, kind, question: questionFor(kind, 1, t.title, qctx) }; }
+    return { mode, key, correct, retried: true, ...(correct ? {} : { restate: restateFor(qctx) }) };
   }
   const r = recordAttempt(studentId, { skillId: skillIdFor(t.title), source: 'lesson', correct, answer, note: `ref:${s.grade}:${t.n}:${Number(body.ex)}:${i}` });
   if (guided && !correct) {
     const kind = diagnose(key, answer);
-    return { mode, correct, retry: true, kind, question: questionFor(kind, 0, t.title), mastery: r.state ? Math.round(r.state.mastery) : null };
+    return { mode, correct, retry: true, kind, question: questionFor(kind, 0, t.title, qctx), mastery: r.state ? Math.round(r.state.mastery) : null };
   }
   return { mode, key, correct, mastery: r.state ? Math.round(r.state.mastery) : null };
 }

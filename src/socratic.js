@@ -31,10 +31,38 @@ const Q = {
   other: ['Что ты замечаешь в задании? О чём оно, что тут надо определить?', 'На какое правило ты опираешься, давая этот ответ? Что в слове или предложении тебя убедило?'],
 };
 
-export function questionFor(kind, level = 0, topic = '') {
-  const list = Q[kind] || Q.other;
-  const q = list[Math.max(0, Math.min(list.length - 1, Number(level) || 0))];
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { readOverrides } from './scripts.js';
+
+let baseCache = null;
+const baseFamilies = () => (baseCache ||= (() => { try { return JSON.parse(readFileSync(join(process.cwd(), 'content', 'teacher', 'questions.json'), 'utf8')).families; } catch { return []; } })());
+const rx = new Map();
+const re = (src) => { if (!rx.has(src)) { try { rx.set(src, new RegExp(src, 'i')); } catch { rx.set(src, /$^/); } } return rx.get(src); };
+
+/** Все семьи вопросов с учётом правок владельца: своя правка заменяет базовый текст, свои семьи идут первыми. */
+export function families() {
+  const o = readOverrides();
+  const base = baseFamilies().map((f) => ({ ...f, ...(o.families[f.id] || {}), edited: !!o.families[f.id], custom: false }));
+  const mine = (o.custom || []).map((f) => ({ ...f, edited: false, custom: true }));
+  return [...mine, ...base];
+}
+
+/** Какая семья вопросов подходит заданию: сначала по названию и инструкции, затем по теме и меткам. */
+export function classify(ctx = {}) {
+  const fs = families();
+  const first = `${ctx.kind || ''} ${ctx.instr || ''}`; const second = `${ctx.tags || ''} ${ctx.topic || ''}`;
+  return fs.find((f) => re(f.match).test(first)) || fs.find((f) => re(f.match).test(second)) || null;
+}
+
+export function questionFor(kind, level = 0, topic = '', ctx = null) {
+  const fam = ctx ? classify(ctx) : null;
+  const generic = Q[kind] || Q.other;
+  const pickGeneric = generic[Math.max(0, Math.min(generic.length - 1, Number(level) || 0))];
+  const precise = ['empty', 'form', 'spacing', 'count'].includes(kind);
+  const q = level >= 1 ? (fam?.q1 || pickGeneric) : (precise ? pickGeneric : (fam?.q0 || pickGeneric));
   // вторая ступень привязана к теме урока: напоминает, где искать опору, но правило не называет
   return level >= 1 && topic ? `Мы сейчас в теме «${topic}». ${q}` : q;
 }
+export const restateFor = (ctx) => classify(ctx)?.restate || 'Скажи правило своими словами. От чего зависит выбор?';
 export const ERROR_KINDS = Object.keys(Q);

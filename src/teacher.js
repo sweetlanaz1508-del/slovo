@@ -2,6 +2,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { getDb } from './db.js';
 import { badRequest, notFound } from './util.js';
+import { readOverrides } from './scripts.js';
 import { activeMemory, logMessage, recentMessages, raiseAlert, getCommSettings } from './family.js';
 
 // Цифровой учитель. Источник знаний: проверенная база SLOVO. Нейросеть только ведёт диалог.
@@ -19,10 +20,18 @@ function loadPersonas() {
   }
   return personaCache;
 }
+export const personasFull = () => loadPersonas().personas.map((p) => ({ id: p.id, name: p.name, defaults: { hello: p.hello, lines: p.lines || {} }, current: withEdits(p) }));
 export const personaList = () => loadPersonas().personas.map(({ id, name, card, palette }) => ({ id, name, card, palette }));
 export const isPersona = (id) => loadPersonas().personas.some((p) => p.id === id);
 // Старые значения (сова, лис, кот, пусто) = учитель по умолчанию, пока ребёнок не выбрал личность.
 export function persona(id) {
+  return withEdits(personaRaw(id));
+}
+function withEdits(p) {
+  const o = readOverrides().personas[p.id];
+  return o ? { ...p, hello: o.hello || p.hello, lines: { ...(p.lines || {}), ...(o.lines || {}) } } : p;
+}
+export function personaRaw(id) {
   const d = loadPersonas();
   return d.personas.find((p) => p.id === id) || d.personas.find((p) => p.id === d.default) || { id: '', name: 'Учитель SLOVO', hello: 'Привет! Я цифровой учитель SLOVO. Давай разберёмся вместе.', style: '', lines: {}, palette: null };
 }
