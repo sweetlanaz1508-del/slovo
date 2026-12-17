@@ -24,7 +24,6 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   let S = null; let typing = null; let curTask = null;
 
   root.className = 'cr';
-  root.style.setProperty('--acc', (persona.palette && persona.palette.o) || '#ff8a3d');
   root.innerHTML = `<header class="cr-top"><div class="cr-who"><b id="cr-who"></b><span id="cr-topic"></span></div><div class="cr-prog"><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><small id="cr-plabel"></small></div><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
   <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-name">${esc(charName)}</div>
     <div class="cr-hand"><button class="cr-btn" id="cr-raise" type="button">Поднять руку</button><form id="cr-askf" hidden><input id="cr-ask" maxlength="400" autocomplete="off" aria-label="Вопрос учителю" placeholder="Что непонятно?"><button class="cr-btn" id="cr-mic" type="button" aria-label="Сказать голосом" hidden>🎤</button><button class="cr-btn main" type="submit">Спросить</button></form></div></aside>
@@ -143,7 +142,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
         say(res.correct ? (was ? 'Вот! Здесь мы спотыкались, а теперь получилось. Это и есть прогресс.' : lineOf('right', PRAISE)) : (S.mode === 'check' ? 'Спасибо, это мне поможет.' : lineOf('wrong', MISS)), res.correct ? '' : 'Разбор');
         if (res.correct) cheer();
         $('#cr-res').innerHTML = `<div class="cr-res ${res.correct ? 'ok' : 'bad'}"><b>${res.correct ? 'Верно' : 'Неверно'}.</b>${showKey && S.mode !== 'check' ? ` Правильно: <span class="cr-key">${esc(res.key)}</span>` : ''}</div>${mainBtn('cr-next', 'Дальше')}`;
-        if (res.restate) $('#cr-res').insertAdjacentHTML('beforeend', `<p class="cr-restate">Теперь про себя или вслух: ${esc(res.restate)}</p>`);
+        if (res.restate) $('#cr-res').insertAdjacentHTML('beforeend', `<p class="cr-restate">${esc(res.restate)}</p>`);
         if (helped && res.correct && S.mode !== 'check') { // метапознание: ребёнок называет, что помогло
           $('#cr-res').insertAdjacentHTML('beforeend', '<div class="cr-reflect"><p>Что тебе помогло?</p><div class="cr-verdict"><button class="cr-btn" data-r="q" type="button">Твой вопрос</button><button class="cr-btn" data-r="rule" type="button">Вспомнил правило</button><button class="cr-btn" data-r="check" type="button">Проверил слово</button><button class="cr-btn" data-r="guess" type="button">Угадал</button></div></div>');
           const RR = { q: 'Хорошо, что вопрос навёл. Запомни это: когда сомневаешься, задай такой вопрос себе сам.', rule: 'Отлично. Когда помнишь правило, ошибок меньше. Скажи его своими словами, если сможешь.', check: 'Проверка слова — главный приём грамотных людей. Так держать.', guess: 'Спасибо за честность. В следующий раз давай проверим: на какое правило ты опираешься?' };
