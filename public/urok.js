@@ -18,7 +18,7 @@ function enter() {
 function picker() {
   $('#u-pick').hidden = false; $('#u-go').hidden = true;
   $('#u-hi').textContent = 'Выбери учителя. Все они учат одному и тому же, а разговаривают по-разному. Потом можно сменить, и твои успехи сохранятся.';
-  $('#u-cards').innerHTML = h.personas.map((p) => `<button type="button" class="pc" data-id="${esc(p.id)}" style="--c:${esc(p.palette?.o || '#e8742a')}"><i></i><b>${esc(p.name)}</b><span>${esc(p.card)}</span></button>`).join('');
+  $('#u-cards').innerHTML = h.personas.map((p) => `<button type="button" class="pc" data-id="${esc(p.id)}" style="--c:${esc(p.palette?.o || '#3D6BFF')};--cd:${esc(p.palette?.od || '#1B2F9E')}"><i></i><b>${esc(p.name)}</b><span>${esc(p.card)}</span></button>`).join('');
   $('#u-cards').querySelectorAll('.pc').forEach((b) => {
     b.onclick = async () => {
       try { h = await api('/api/student/tutor/choose', { method: 'POST', body: { character: b.dataset.id } }); ready(); }

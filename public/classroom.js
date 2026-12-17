@@ -216,7 +216,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     if (d.mode === 'suggest') {
       say('С чего начнём? Выбирай, а я подстроюсь.');
       const k = await new Promise((ok) => {
-        setBoard(`<h2>С чего начнём?</h2>${d.options.map((o, i) => `<button class="cr-btn" style="text-align:left;padding:14px" data-k="${i}"><b>${esc(o.label)}</b><br><span style="font-weight:400">${esc(o.why)}</span></button>`).join('')}`);
+        setBoard(`<h2>С чего начнём?</h2>${d.options.map((o, i) => `<button class="cr-opt" data-k="${i}"><b>${esc(o.label)}</b><span>${esc(o.why)}</span></button>`).join('')}`);
         $('#cr-board').querySelectorAll('[data-k]').forEach((b) => { b.onclick = () => ok(Number(b.dataset.k)); });
       });
       blocks = d.options[k].blocks; mode = 'topics';

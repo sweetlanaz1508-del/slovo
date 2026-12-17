@@ -104,3 +104,7 @@ html[data-theme="tech"] .cr{--acc:#FF6A4D;--acf:#1A0A06;--ink:#EDF1F7;--muted:#8
 .cr-res.ok::before{content:"проверка · верно";color:var(--ok)}
 .cr-res.bad::before{content:"проверка · не то";color:var(--acc)}
 @media (max-width:820px){.cr-wave,.cr-mark{display:none}.cr-bubble{border-left-width:3px}.cr-board::before{inset:7px}.cr-btn kbd{display:none}}
+
+.cr-opt{display:grid;gap:4px;width:100%;text-align:left;margin-top:10px;padding:16px 18px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.8);color:var(--ink);font:inherit;cursor:pointer;transition:transform .15s,box-shadow .15s,border-color .15s}
+.cr-opt b{font-size:18px}.cr-opt span{color:var(--mut);font-size:15px;line-height:1.45}
+.cr-opt:hover,.cr-opt:focus-visible{outline:none;border-color:var(--blue,#2F5BFF);transform:translateY(-2px);box-shadow:0 12px 28px -14px var(--blue,#2F5BFF)}
