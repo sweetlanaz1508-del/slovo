@@ -71,3 +71,36 @@ html[data-theme="tech"] .cr{--acc:#FF6A4D;--acf:#1A0A06;--ink:#EDF1F7;--muted:#8
   .cr-bubble{font-size:16px;min-height:66px}.cr-bubble::after{left:-8px;bottom:auto;top:22px;transform:rotate(135deg)}
   .cr-board{min-height:0;border-radius:22px}.cr-task{font-size:clamp(24px,7.4vw,32px)}
 }
+
+/* ——— технологичный слой: стекло, сетка, рамки-уголки, волна речи, системные подписи ——— */
+.cr{background-image:radial-gradient(70vmax 46vmax at 88% -12%,color-mix(in srgb,var(--blue) 13%,transparent),transparent 62%),radial-gradient(56vmax 44vmax at -12% 112%,color-mix(in srgb,var(--acc) 11%,transparent),transparent 62%),radial-gradient(var(--line) 1px,transparent 1.2px);background-size:auto,auto,28px 28px}
+.cr-mark{display:inline-flex;align-items:center;gap:8px;font:700 13px var(--mono);letter-spacing:.16em}
+.cr-mark i{width:10px;height:10px;border-radius:3px;background:var(--acc);box-shadow:0 0 12px var(--acc)}
+.cr-pips i.on{box-shadow:0 0 10px color-mix(in srgb,var(--acc) 70%,transparent)}
+.cr-top{background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(16px)}
+.cr-bubble{background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(12px);border-left:3px solid var(--acc)}
+.cr-bubble::after{display:none}
+.cr-wave{display:flex;gap:4px;height:28px;align-items:center;justify-content:center}
+.cr-wave i{width:4px;height:5px;border-radius:2px;background:var(--acc);opacity:.35;transition:height .2s}
+.cr-wave.on i{opacity:1;animation:crwv .8s ease-in-out infinite}
+.cr-wave i:nth-child(1){animation-delay:-.7s}.cr-wave i:nth-child(2){animation-delay:-.5s}.cr-wave i:nth-child(3){animation-delay:-.3s}.cr-wave i:nth-child(4){animation-delay:-.1s}.cr-wave i:nth-child(5){animation-delay:-.6s}.cr-wave i:nth-child(6){animation-delay:-.2s}.cr-wave i:nth-child(7){animation-delay:-.4s}.cr-wave i:nth-child(8){animation-delay:-.8s}.cr-wave i:nth-child(9){animation-delay:-.15s}
+@keyframes crwv{0%,100%{height:5px}50%{height:26px}}
+.cr-name{text-transform:uppercase;letter-spacing:.12em;font-size:11.5px}
+.cr-board{background:color-mix(in srgb,var(--card) 80%,transparent);backdrop-filter:blur(16px);box-shadow:0 0 0 1px color-mix(in srgb,var(--blue) 8%,transparent),0 30px 70px -30px color-mix(in srgb,var(--blue) 45%,transparent)}
+.cr-board::before{content:"";position:absolute;inset:10px;pointer-events:none;border-radius:20px;
+ background:linear-gradient(var(--acc),var(--acc)) left top/22px 2px,linear-gradient(var(--acc),var(--acc)) left top/2px 22px,linear-gradient(var(--acc),var(--acc)) right top/22px 2px,linear-gradient(var(--acc),var(--acc)) right top/2px 22px,
+ linear-gradient(var(--acc),var(--acc)) left bottom/22px 2px,linear-gradient(var(--acc),var(--acc)) left bottom/2px 22px,linear-gradient(var(--acc),var(--acc)) right bottom/22px 2px,linear-gradient(var(--acc),var(--acc)) right bottom/2px 22px;background-repeat:no-repeat;opacity:.75}
+.cr-meta{display:flex;gap:8px;flex-wrap:wrap}
+.cr-chip{display:inline-flex;align-items:center;gap:8px;font:600 11.5px var(--mono);text-transform:uppercase;letter-spacing:.1em;border:1px solid var(--line);border-radius:99px;padding:5px 12px;color:var(--muted);background:var(--card);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cr-chip.live{color:var(--ink)}.cr-chip i{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok);animation:crdot 1.6s ease-in-out infinite}
+@keyframes crdot{50%{opacity:.35}}
+.cr-inw{position:relative;flex:1;min-width:160px;display:block}
+.cr-inw input{width:100%;padding-left:46px;caret-color:var(--acc)}
+.cr-prompt{position:absolute;left:18px;top:50%;transform:translateY(-52%);font:700 24px var(--mono);color:var(--acc);pointer-events:none}
+.cr-ans input:focus{box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 20%,transparent),0 0 28px -4px color-mix(in srgb,var(--acc) 55%,transparent)}
+.cr-btn.main{box-shadow:0 10px 26px -10px var(--acc)}
+.cr-btn kbd{font:600 11px var(--mono);border:1px solid color-mix(in srgb,var(--acf) 45%,transparent);border-radius:6px;padding:2px 6px;margin-left:8px;opacity:.85}
+.cr-res::before{display:block;font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;color:var(--muted)}
+.cr-res.ok::before{content:"проверка · верно";color:var(--ok)}
+.cr-res.bad::before{content:"проверка · не то";color:var(--acc)}
+@media (max-width:820px){.cr-wave,.cr-mark{display:none}.cr-bubble{border-left-width:3px}.cr-board::before{inset:7px}.cr-btn kbd{display:none}}

@@ -3,6 +3,8 @@
 const CSS = `
 .ob{width:min(250px,64vw);height:auto;overflow:visible;display:block}
 .ob .halo{transform-box:fill-box;transform-origin:center}
+.ob .orbit{fill:none;stroke:var(--ob-o);stroke-width:1.6;stroke-dasharray:1.5 8;opacity:.55;transform-box:fill-box;transform-origin:center}
+.ob .sat{fill:var(--ob-o);transform-box:view-box;transform-origin:100px 100px}
 .ob .ring{fill:none;stroke:var(--ob-o);stroke-width:2.5;opacity:0;transform-box:fill-box;transform-origin:center}
 .ob .body{transform-box:fill-box;transform-origin:center;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
 .ob .eye{fill:#fff;transform-box:fill-box;transform-origin:center;transition:transform .09s,height .2s}
@@ -12,6 +14,8 @@ const CSS = `
 .ob .pupils{transition:transform .16s ease-out}
 .ob .spark{fill:var(--ob-s);opacity:0;transform-box:fill-box;transform-origin:center}
 @media (prefers-reduced-motion:no-preference){
+ .ob .orbit{animation:obspin 40s linear infinite}.ob .sat{animation:obspin 7s linear infinite}
+ @keyframes obspin{to{transform:rotate(360deg)}}
  .ob .body{animation:obfloat 5s ease-in-out infinite}
  .ob .halo{animation:obbreath 4.2s ease-in-out infinite}
  @keyframes obfloat{50%{transform:translateY(-7px)}}
@@ -44,6 +48,7 @@ const SVG = `<svg class="ob" viewBox="0 0 200 220" role="img" aria-label="Учи
 <ellipse cx="100" cy="196" rx="52" ry="9" fill="rgba(60,40,10,.18)"/>
 <g class="body">
  <circle class="halo" cx="100" cy="100" r="96" fill="url(#obh)"/>
+ <circle class="orbit" cx="100" cy="100" r="88"/><g class="sat"><circle cx="100" cy="12" r="3.4"/></g>
  <circle class="ring" cx="100" cy="100" r="66"/><circle class="ring" cx="100" cy="100" r="66"/><circle class="ring" cx="100" cy="100" r="66"/>
  <circle class="core" cx="100" cy="100" r="66" fill="url(#obg)"/>
  <ellipse cx="78" cy="68" rx="22" ry="12" fill="#fff" opacity=".35" transform="rotate(-28 78 68)" filter="url(#obsoft)"/>

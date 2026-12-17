@@ -24,8 +24,8 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   let S = null; let typing = null; let curTask = null;
 
   root.className = 'cr';
-  root.innerHTML = `<header class="cr-top"><div class="cr-who"><b id="cr-who"></b><span id="cr-topic"></span></div><div class="cr-prog"><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><small id="cr-plabel"></small></div><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
-  <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-name">${esc(charName)}</div>
+  root.innerHTML = `<header class="cr-top"><span class="cr-mark"><i></i>SLOVO</span><div class="cr-who"><b id="cr-who"></b><span id="cr-topic"></span></div><div class="cr-prog"><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><small id="cr-plabel"></small></div><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
+  <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-wave" id="cr-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cr-name">учитель · ${esc(charName)}</div>
     <div class="cr-hand"><button class="cr-btn" id="cr-raise" type="button">Поднять руку</button><form id="cr-askf" hidden><input id="cr-ask" maxlength="400" autocomplete="off" aria-label="Вопрос учителю" placeholder="Что непонятно?"><button class="cr-btn" id="cr-mic" type="button" aria-label="Сказать голосом" hidden>🎤</button><button class="cr-btn main" type="submit">Спросить</button></form></div></aside>
   <main class="cr-board" id="cr-board"></main></div>`;
   const $ = (s) => root.querySelector(s);
@@ -37,17 +37,18 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   const actor = external(wrap);
 
   // речь персонажа: печатается в облачке, рот двигается, по желанию озвучивается
+  const setTalk = (on) => { actor.talk(on); const w = $('#cr-wave'); if (w) w.classList.toggle('on', !!on); };
   function say(text, note = '') {
     if (typing) clearInterval(typing);
-    engine.stop(); actor.talk(false);
+    engine.stop(); setTalk(false);
     const b = $('#cr-bubble');
     const full = String(text); lastSaid = full;
     const render = (s) => { b.innerHTML = `${note ? `<small>${esc(note)}</small>` : ''}${esc(s)}`; };
     const speaking = voice && engine.supported;
-    if (speaking) engine.speak(full, { onStart: () => actor.talk(true), onEnd: () => actor.talk(false) }).then((ok) => { if (!ok) actor.talk(false); });
+    if (speaking) engine.speak(full, { onStart: () => setTalk(true), onEnd: () => setTalk(false) }).then((ok) => { if (!ok) setTalk(false); });
     if (reduce) { render(full); return; }
-    let i = 0; if (!speaking) actor.talk(true);
-    typing = setInterval(() => { i += 2; render(full.slice(0, i)); if (i >= full.length) { clearInterval(typing); typing = null; if (!speaking) actor.talk(false); } }, 22);
+    let i = 0; if (!speaking) setTalk(true);
+    typing = setInterval(() => { i += 2; render(full.slice(0, i)); if (i >= full.length) { clearInterval(typing); typing = null; if (!speaking) setTalk(false); } }, 22);
   }
   const cheer = () => actor.cheer();
 
@@ -116,8 +117,9 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     const it = S.item; const auto = it.mode !== 'self';
     curTask = { topic: S.cur.title, text: it.text, instr: it.instr, rule: (S.cur.rules || []).slice(0, 2).map((r) => `${r.title}: ${r.text}`).join('\n') };
     say(it.instr, S.mode === 'check' ? 'Проверочная работа' : S.cur.title);
-    setBoard(`<p class="cr-instr">${esc(it.fmtLabel || '')}${it.wasWrong ? ' · здесь мы раньше ошибались' : ''}</p><p class="cr-task">${blank(it.text)}</p>
-      ${auto ? '<div class="cr-ans"><input id="cr-in" autocomplete="off" aria-label="Твой ответ"><button class="cr-btn main" id="cr-chk" type="button">Проверить</button></div>'
+    const num = String(S.results.length + 1).padStart(2, '0');
+    setBoard(`<div class="cr-meta"><span class="cr-chip live"><i></i>задание ${num}</span><span class="cr-chip">${esc(S.mode === 'check' ? 'проверочная' : S.cur.title)}</span></div><p class="cr-instr">${esc(it.fmtLabel || '')}${it.wasWrong ? ' · здесь мы раньше ошибались' : ''}</p><p class="cr-task">${blank(it.text)}</p>
+      ${auto ? '<div class="cr-ans"><span class="cr-inw"><b class="cr-prompt" aria-hidden="true">›</b><input id="cr-in" autocomplete="off" aria-label="Твой ответ"></span><button class="cr-btn main" id="cr-chk" type="button">Проверить <kbd>Enter</kbd></button></div>'
     : '<p class="cr-instr">Выполни задание устно или в тетради. Потом честно отметь, получилось ли.</p><div class="cr-verdict"><button class="cr-btn main" data-v="right" type="button">Верно</button><button class="cr-btn" data-v="partial" type="button">Частично</button><button class="cr-btn" data-v="wrong" type="button">Неверно</button></div>'}
       <div id="cr-res" aria-live="polite"></div><div id="cr-rulebox"></div>`);
     let tries = 0; let helped = false;
