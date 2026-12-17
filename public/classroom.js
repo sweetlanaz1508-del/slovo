@@ -24,6 +24,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   let S = null; let typing = null; let curTask = null;
 
   root.className = 'cr';
+  root.style.setProperty('--acc', (persona.palette && persona.palette.o) || '#ff8a3d');
   root.innerHTML = `<header class="cr-top"><div class="cr-who"><b id="cr-who"></b><span id="cr-topic"></span></div><div class="cr-prog"><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><small id="cr-plabel"></small></div><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
   <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-name">${esc(charName)}</div>
     <div class="cr-hand"><button class="cr-btn" id="cr-raise" type="button">Поднять руку</button><form id="cr-askf" hidden><input id="cr-ask" maxlength="400" autocomplete="off" aria-label="Вопрос учителю" placeholder="Что непонятно?"><button class="cr-btn" id="cr-mic" type="button" aria-label="Сказать голосом" hidden>🎤</button><button class="cr-btn main" type="submit">Спросить</button></form></div></aside>
@@ -136,6 +137,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
         if (res.mastery != null) S.cur.mastery = res.mastery;
         S.shown.add(`${S.item.ex}:${S.item.i}`); pips();
         $('#cr-board').querySelectorAll('button:not(#cr-showrule), input').forEach((x) => { x.disabled = true; });
+        const chk = $('#cr-chk'); if (chk) { chk.textContent = 'Проверить'; chk.hidden = true; }
         const showKey = !(res.correct && auto) && res.key;
         const was = (S.item.wasWrong || res.retried) && res.correct;
         say(res.correct ? (was ? 'Вот! Здесь мы спотыкались, а теперь получилось. Это и есть прогресс.' : lineOf('right', PRAISE)) : (S.mode === 'check' ? 'Спасибо, это мне поможет.' : lineOf('wrong', MISS)), res.correct ? '' : 'Разбор');
