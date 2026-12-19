@@ -2,7 +2,7 @@
 import { createFox } from '/actor-fox.js';
 import { createOrb } from '/actor-orb.js';
 import { createVoice, listenOnce } from '/voice.js';
-const PRAISE = ['Верно!', 'Отлично!', 'Так держать!', 'Точно!', 'Ты внимателен!', 'Молодец!'];
+const PRAISE = ['Верно!', 'Отлично!', 'Так держать!', 'Точно!', 'Внимательно!', 'Хорошо!'];
 const MISS = ['Почти. Смотри, как правильно.', 'Ничего страшного, на ошибках учатся. Вот верный ответ.', 'Давай разберём вместе. Правильно так.'];
 const pick = (a) => a[Math.floor(Math.random() * a.length)];
 
@@ -116,7 +116,11 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     pips();
     const it = S.item; const auto = it.mode !== 'self';
     curTask = { topic: S.cur.title, text: it.text, instr: it.instr, rule: (S.cur.rules || []).slice(0, 2).map((r) => `${r.title}: ${r.text}`).join('\n') };
-    say(it.instr, S.mode === 'check' ? 'Проверочная работа' : S.cur.title);
+    const miss3 = S.mode !== 'check' && S.results.length >= 3 && S.results.slice(-3).every((r) => !r) && S.backAt !== S.results.length;
+    if (miss3) S.backAt = S.results.length;
+    say((miss3 ? 'Давай не будем спешить и сначала вспомним правило темы. ' : '') + it.instr, S.mode === 'check' ? 'Проверочная работа' : S.cur.title);
+    const t0 = Date.now(); clearTimeout(S.idle);
+    if (S.mode !== 'check') S.idle = setTimeout(() => { const i = $('#cr-in'); if (i && !i.value) say('Я рядом. Что в этом задании нужно выбрать? Можно сказать своими словами: нажми «Поднять руку».', 'Я рядом'); }, 60000);
     const num = String(S.results.length + 1).padStart(2, '0');
     setBoard(`<div class="cr-meta"><span class="cr-chip live"><i></i>задание ${num}</span><span class="cr-chip">${esc(S.mode === 'check' ? 'проверочная' : S.cur.title)}</span></div><p class="cr-instr">${esc(it.fmtLabel || '')}${it.wasWrong ? ' · здесь мы раньше ошибались' : ''}</p><p class="cr-task">${blank(it.text)}</p>
       ${auto ? '<div class="cr-ans"><span class="cr-inw"><b class="cr-prompt" aria-hidden="true">›</b><input id="cr-in" autocomplete="off" aria-label="Твой ответ"></span><button class="cr-btn main" id="cr-chk" type="button">Проверить <kbd>Enter</kbd></button></div>'
@@ -124,13 +128,14 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
       <div id="cr-res" aria-live="polite"></div><div id="cr-rulebox"></div>`);
     let tries = 0; let helped = false;
     const send = async (verdict) => {
+      clearTimeout(S.idle);
       const answer = auto ? $('#cr-in').value : '';
       if (auto && !answer.trim()) return;
       try {
         const res = await post('check', { n: S.cur.n, ex: S.item.ex, i: S.item.i, answer, verdict, guided: auto && S.mode !== 'check', attempt: tries + 1 });
         if (res.retry) { // первая ошибка: учитель задаёт вопрос, ответ не показывает
           tries += 1; S.errKind = res.kind; helped = true; if (tries === 1) { S.stat.answered += 1; S.results.push(false); S.item.wasWrong = true; }
-          say(res.question, tries === 1 ? 'Подумай' : 'Ещё подумай'); $('#cr-res').innerHTML = `<div class="cr-res bad"><b>Пока не то.</b> ${tries === 1 ? 'Подумай над вопросом и попробуй ещё раз.' : 'Последняя попытка. Потом я покажу, как проверить.'}</div>`;
+          say((tries === 1 && Date.now() - t0 < 4000 ? 'Ты ответил(а) очень быстро. Давай притормозим и подумаем. ' : '') + res.question, tries === 1 ? 'Подумай' : 'Ещё подумай'); $('#cr-res').innerHTML = `<div class="cr-res bad"><b>Пока не то.</b> ${tries === 1 ? 'Подумай над вопросом и попробуй ещё раз.' : 'Последняя попытка. Потом я покажу, как проверить.'}</div>`;
           $('#cr-chk').textContent = 'Ещё раз'; const inp = $('#cr-in'); inp.focus(); inp.select(); return;
         }
         if (S.pend && S.pend.n === S.cur.n) { fetch('/api/student/learn/outcome', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ context: S.pend.context, style: S.pend.style, success: !!res.correct }) }).catch(() => {}); S.pend = null; }
@@ -157,7 +162,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
         if (helped && res.correct && S.mode !== 'check') { // метапознание: ребёнок называет, что помогло
           $('#cr-res').insertAdjacentHTML('beforeend', '<div class="cr-reflect"><p>Что тебе помогло?</p><div class="cr-verdict"><button class="cr-btn" data-r="q" type="button">Твой вопрос</button><button class="cr-btn" data-r="rule" type="button">Вспомнил правило</button><button class="cr-btn" data-r="check" type="button">Проверил слово</button><button class="cr-btn" data-r="guess" type="button">Угадал</button></div></div>');
           const RR = { q: 'Хорошо, что вопрос навёл. Запомни это: когда сомневаешься, задай такой вопрос себе сам.', rule: 'Отлично. Когда помнишь правило, ошибок меньше. Скажи его своими словами, если сможешь.', check: 'Проверка слова — главный приём грамотных людей. Так держать.', guess: 'Спасибо за честность. В следующий раз давай проверим: на какое правило ты опираешься?' };
-          $('#cr-res').querySelectorAll('[data-r]').forEach((bt) => { bt.onclick = () => { say(RR[bt.dataset.r], 'Молодец, что подумал'); $('#cr-res .cr-reflect').remove(); }; });
+          $('#cr-res').querySelectorAll('[data-r]').forEach((bt) => { bt.onclick = () => { say(RR[bt.dataset.r], 'Хорошо, что подумал(а)'); $('#cr-res .cr-reflect').remove(); }; });
         }
         if (S.mode !== 'check') { $('#cr-res').insertAdjacentHTML('afterbegin', '<button class="cr-rulebtn" id="cr-showrule" type="button">Разобрать правило</button>'); $('#cr-showrule').onclick = async () => { const box = $('#cr-rulebox'); if (box.innerHTML) { box.innerHTML = ''; return; } let st = 'rule'; try { const l = await fetch('/api/student/learn/style?kind=' + encodeURIComponent(S.errKind || ''), { credentials: 'same-origin' }).then((r) => r.json()); if (l.style && !res.correct) { st = l.style; S.pend = { context: l.context, style: l.style, n: S.cur.n }; } } catch (e) { /* без самообучения показываем обычное правило */ } box.innerHTML = styledRule(S.cur, st); }; }
         $('#cr-next').onclick = advance; $('#cr-next').focus();
@@ -172,7 +177,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     if (S.mode === 'check') { if (a >= 2 || !S.items.length) return nextBlock(); }
     else if (a >= S.rules.doneMin && acc * 100 >= S.rules.donePct) {
       S.done.push(S.cur.n);
-      say(`Тема «${S.cur.title}» пройдена: ${Math.round(acc * 100)}% верных. Ты молодец!`, 'Тема закрыта'); cheer();
+      say(`Тема «${S.cur.title}» пройдена: ${Math.round(acc * 100)}% верных. У тебя получилось!`, 'Тема закрыта'); cheer();
       setBoard(`<h2>Тема пройдена</h2><p class="cr-instr">«${esc(S.cur.title)}»: ${S.stat.correct} верных из ${a}.</p>${mainBtn('cr-go', 'Идём дальше')}`);
       await new Promise((ok) => { $('#cr-go').onclick = ok; });
       return nextBlock();
@@ -195,7 +200,8 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     if (S.cur && S.stat.answered && !S.finished.some((x) => x.n === S.cur.n && x.answered === S.stat.answered)) S.finished.push({ n: S.cur.n, title: S.cur.title, ...S.stat });
     const rows = S.finished.filter((x) => x.answered);
     const all = rows.reduce((s, x) => s + x.answered, 0); const ok = rows.reduce((s, x) => s + x.correct, 0);
-    say(rows.length ? `На сегодня всё. Ты ответил на ${all} заданий, верно ${ok}. Я всё запомнил, и в следующий раз мы начнём с того, что требует повторения.` : 'Пока ответов не было. Приходи, когда будет время. Я буду ждать.', 'Конец урока');
+    const weak = rows.filter((x) => x.correct / x.answered < 0.7).map((x) => `«${x.title}»`); const strong = rows.filter((x) => x.answered >= 2 && x.correct / x.answered >= 0.8).map((x) => `«${x.title}»`);
+    say(rows.length ? `На сегодня всё. Заданий выполнено: ${all}, верно: ${ok}.${strong.length ? ` Лучше всего получилось: ${strong.slice(0, 2).join(', ')}.` : ''}${weak.length ? ` В следующий раз повторим: ${weak.slice(0, 2).join(', ')}.` : ' Я всё запомнил, в следующий раз начнём с того, что требует повторения.'}` : 'Пока ответов не было. Приходи, когда будет время. Я буду ждать.', 'Конец урока');
     setBoard(`<h2>Итог урока</h2><div class="cr-sum">${rows.length ? `<table><thead><tr><th>Тема</th><th>Верно</th></tr></thead><tbody>${rows.map((x) => `<tr><td>${esc(x.title)}</td><td>${x.correct} из ${x.answered}</td></tr>`).join('')}</tbody></table>` : ''}</div><div><a class="cr-btn main" style="display:inline-grid;place-items:center;text-decoration:none" href="/student">В кабинет</a></div>`);
     cheer();
   }
