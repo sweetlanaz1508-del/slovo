@@ -3,6 +3,8 @@ import { join } from 'node:path';
 import { getDb } from './db.js';
 import { badRequest, notFound } from './util.js';
 import { readOverrides } from './scripts.js';
+import { smallTalk } from './dialog.js';
+import { classify } from './socratic.js';
 import { activeMemory, logMessage, recentMessages, raiseAlert, getCommSettings } from './family.js';
 
 // Цифровой учитель. Источник знаний: проверенная база SLOVO. Нейросеть только ведёт диалог.
@@ -122,6 +124,8 @@ export function scriptReply(text, task, ctx) {
   if (/устал|не\s+хочу\s+(больше|занима)|надоело|хватит/.test(t)) { const e = ch.lines && ch.lines.tired; return e && e.length ? e[0] : 'Давай сделаем паузу. Можно закончить урок и вернуться позже.'; }
   if (/правил/.test(t) && !(task && task.rule)) return 'Этого правила нет в моей базе, и выдумывать я не буду. Лучше уточнить у репетитора. А пока давай вернёмся к заданию.';
   if (/(всегда|никогда)\s+(пишется|пишут)|я\s+(думаю|считаю)|по-моему/.test(t)) return 'Интересная мысль. На что ты опираешься? Как это можно проверить?';
+  const st = smallTalk(text, { teacherName: ch.name });
+  if (st) return st.reply;
   if (/ответ|(?<![а-я])скажи|подскажи|не знаю|не понима|помоги/.test(t)) {
     const asks = ch.lines && ch.lines.ask;
     return task && task.text
@@ -129,6 +133,7 @@ export function scriptReply(text, task, ctx) {
       : 'Давай начнём с урока: нажми «Начать урок», и я помогу с первым заданием.';
   }
   if (/спасибо/.test(t)) return 'Пожалуйста! Продолжим?';
+  if (task && task.text) { const fam = classify({ instr: task.instr, topic: task.topic }); return `Давай вернёмся к заданию. ${fam?.q0 || 'Что ты в нём замечаешь? Мне важно понять твою мысль.'}`; }
   return task && task.text
     ? 'Давай вернёмся к заданию. Что ты в нём замечаешь? Мне важно понять твою мысль.'
     : 'Расскажи, что у тебя получается хуже всего, и я предложу, с чего начать.';
