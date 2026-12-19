@@ -34,3 +34,6 @@ test('у каждого учителя все реплики-вопросы «as
   const d = JSON.parse(readFileSync('content/teacher/personas.json', 'utf8'));
   for (const p of d.personas) for (const l of p.lines.ask || []) { assert.match(l, /\?/, `${p.id}: ${l}`); assert.deepEqual(lintText(l), [], `${p.id}: ${l}`); }
 });
+test('растянутые буквы не мешают понять реплику', () => {
+  assert.equal(smallTalk('мне скучнооо')?.id, 'bored');
+});

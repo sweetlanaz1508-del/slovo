@@ -42,7 +42,7 @@ const INTENTS = [
 
 /** Реакция учителя на свободную реплику или null, если ни одна не подошла. */
 export function smallTalk(text, { teacherName = 'Учитель SLOVO' } = {}) {
-  const t = String(text || '');
+  const t = String(text || '').replace(/(.)\1{2,}/g, '$1').replace(/\s+/g, ' '); // «скучнооо» → «скучно»
   for (const [id, rx, replies] of INTENTS) {
     if (!rx.test(t)) continue;
     const r = pick(replies, t);
