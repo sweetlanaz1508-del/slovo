@@ -144,14 +144,16 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
         say(res.correct ? (was ? 'Вот! Здесь мы спотыкались, а теперь получилось. Это и есть прогресс.' : lineOf('right', PRAISE)) : (S.mode === 'check' ? 'Спасибо, это мне поможет.' : lineOf('wrong', MISS)), res.correct ? '' : 'Разбор');
         if (res.correct) cheer();
         $('#cr-res').innerHTML = `<div class="cr-res ${res.correct ? 'ok' : 'bad'}"><b>${res.correct ? 'Верно' : 'Неверно'}.</b>${showKey && S.mode !== 'check' ? ` Правильно: <span class="cr-key">${esc(res.key)}</span>` : ''}</div>${mainBtn('cr-next', 'Дальше')}`;
-        if (res.restate) {
-          $('#cr-res').insertAdjacentHTML('beforeend', `<p class="cr-restate">${esc(res.restate)}</p><div class="cr-exp"><textarea id="cr-exp" rows="2" placeholder="Скажи своими словами"></textarea><button class="cr-btn" id="cr-exp-go" type="button">Ответить</button></div><p class="cr-restate" id="cr-exp-fb" aria-live="polite"></p>`);
+        const explainBox = (prompt) => {
+          $('#cr-res').insertAdjacentHTML('beforeend', `<p class="cr-restate">${esc(prompt)}</p><div class="cr-exp"><textarea id="cr-exp" rows="2" placeholder="Скажи своими словами"></textarea><button class="cr-btn" id="cr-exp-go" type="button">Ответить</button></div><p class="cr-restate" id="cr-exp-fb" aria-live="polite"></p>`);
           $('#cr-exp-go').onclick = async () => {
             const text = $('#cr-exp').value.trim(); if (!text) return;
             try { const e = await api('/api/student/learn/explain', { method: 'POST', body: { text, topic: S.cur.title, rules: (S.cur.rules || []).slice(0, 3).map((r) => ({ title: r.title, text: r.text })) } }); $('#cr-exp-fb').textContent = e.reply; say(e.reply, 'Разбор'); }
             catch (err) { $('#cr-exp-fb').textContent = 'Спасибо, что объяснил(а). Идём дальше.'; }
           };
-        }
+        };
+        if (res.restate) explainBox(res.restate);
+        else if (res.correct && !was && S.mode !== 'check' && !helped && S.stat.correct % 3 === 0) explainBox('Почему здесь именно так? Объясни своими словами, как ты это понял.'); // самообъяснение: каждый третий верный ответ с первой попытки
         if (helped && res.correct && S.mode !== 'check') { // метапознание: ребёнок называет, что помогло
           $('#cr-res').insertAdjacentHTML('beforeend', '<div class="cr-reflect"><p>Что тебе помогло?</p><div class="cr-verdict"><button class="cr-btn" data-r="q" type="button">Твой вопрос</button><button class="cr-btn" data-r="rule" type="button">Вспомнил правило</button><button class="cr-btn" data-r="check" type="button">Проверил слово</button><button class="cr-btn" data-r="guess" type="button">Угадал</button></div></div>');
           const RR = { q: 'Хорошо, что вопрос навёл. Запомни это: когда сомневаешься, задай такой вопрос себе сам.', rule: 'Отлично. Когда помнишь правило, ошибок меньше. Скажи его своими словами, если сможешь.', check: 'Проверка слова — главный приём грамотных людей. Так держать.', guess: 'Спасибо за честность. В следующий раз давай проверим: на какое правило ты опираешься?' };
