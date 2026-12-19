@@ -117,17 +117,22 @@ export const isDistress = (t) => DISTRESS.test(String(t || ''));
 export function scriptReply(text, task, ctx, out = {}) {
   if (DISTRESS.test(text)) return SAFETY_DISTRESS;
   if (SECRET.test(text)) return 'Я цифровой учитель, а не человек, и не храню секретов от родителей: они видят, как идут занятия. Если что-то беспокоит, лучше рассказать маме или папе. А сейчас вернёмся к заданию?';
-  if (SELF_DOWN.test(text)) return 'Ты не «тупой»: ты пока не освоил это правило, и это исправимо. Давай возьмём один маленький шаг и сделаем его вместе.';
+  if (SELF_DOWN.test(text)) {
+    const rule = task && task.rule ? String(task.rule).replace(/\s+/g, ' ').slice(0, 220) : '';
+    return rule
+      ? `Так о себе говорить не стоит: у нас нет причин так считать. Давай подумаем вместе. Вот правило: ${rule} Как оно относится к нашему заданию?`
+      : 'Так о себе говорить не стоит: ты пока не освоил это правило, и это исправимо. Давай возьмём один маленький шаг и сделаем его вместе.';
+  }
   const t = String(text || '').toLowerCase();
   const ch = persona(ctx.character);
   if (/привет|здравств|добрый/.test(t)) return ch.hello;
-  if (/ты\s+(человек|робот|живой|настоящий)|кто\s+ты/.test(t)) return 'Я цифровой учитель SLOVO: программа, а не человек. Зато я помню, что у тебя получается, и помогаю заниматься. А если нужен живой репетитор, скажи родителям.';
-  if (/устал|не\s+хочу\s+(больше|занима)|надоело|хватит/.test(t)) { const e = ch.lines && ch.lines.tired; return e && e.length ? e[0] : 'Давай сделаем паузу. Можно закончить урок и вернуться позже.'; }
+  if (/ты\s+(человек|робот|живой|настоящий)|кто\s+ты/.test(t)) return 'Я цифровой учитель SLOVO: программа, меня создала живая учительница, а не человек в экране. Зато я помню, что у тебя получается, и помогаю заниматься. А если нужен живой репетитор, скажи родителям.';
+  if (/устал|не\s+хочу\s+(больше|занима)|надоело|хватит/.test(t)) { const e = ch.lines && ch.lines.tired; return e && e.length ? (task && task.text ? `${e[0]} Мы уже заканчиваем, осталось совсем чуть-чуть.` : e[0]) : 'Давай сделаем паузу. Можно закончить урок и вернуться позже.'; }
   if (/правил/.test(t) && !(task && task.rule)) return 'Этого правила нет в моей базе, и выдумывать я не буду. Лучше уточнить у репетитора. А пока давай вернёмся к заданию.';
   if (/(всегда|никогда)\s+(пишется|пишут)|я\s+(думаю|считаю)|по-моему/.test(t)) return 'Интересная мысль. На что ты опираешься? Как это можно проверить?';
   const tr = taughtReply(text);
   if (tr) return tr;
-  const st = smallTalk(text, { teacherName: ch.name });
+  const st = smallTalk(text, { teacherName: ch.name, task });
   if (st) return st.reply;
   if (/ответ|(?<![а-я])скажи|подскажи|не знаю|не понима|помоги/.test(t)) {
     const asks = ch.lines && ch.lines.ask;
@@ -187,7 +192,7 @@ export async function teacherReply(studentId, body = {}) {
   const out = {};
   let reply = viaModel || scriptReply(text, task, ctx, out);
   if (!viaModel && out.unknown && !DISTRESS.test(text) && !SECRET.test(text) && !SELF_DOWN.test(text)) { try { recordUnknown(text); } catch { /* журнал необязателен */ } }
-  if (!viaModel && ctx.comm?.length === 'short' && !isDistress(text)) reply = reply.split(/(?<=[.?!])\s+/).slice(0, 2).join(' ');
+  if (!viaModel && ctx.comm?.length === 'short' && !isDistress(text) && !SELF_DOWN.test(text)) reply = reply.split(/(?<=[.?!])\s+/).slice(0, 2).join(' ');
   logMessage(studentId, 'teacher', reply);
   return { reply, name: persona(ctx.character).name, engine: viaModel ? 'model' : 'script' };
 }

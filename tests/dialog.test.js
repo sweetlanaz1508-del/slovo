@@ -7,7 +7,7 @@ import { lintText } from '../src/scripts.js';
 const cases = {
   skip: 'пропусти это', progress: 'сколько ещё осталось', word: 'что значит это слово', why: 'почему так пишется',
   repeat: 'повтори пожалуйста', checkme: 'так правильно?', proud: 'у меня получилось', bored: 'мне скучно', bye: 'ну всё пока',
-  howare: 'как дела', name: 'как тебя зовут', cheat: 'я загуглю', typo: 'я ошибся', subject: 'помоги с математикой', rude: 'ты дурак',
+  howare: 'как дела', name: 'как тебя зовут', unclear: 'не понимаю что тут делать', sound: 'потому что звучит как и', offtopic: 'можно я нарисую картинку', cheat: 'я загуглю', typo: 'я ошибся', subject: 'помоги с математикой', rude: 'ты дурак',
 };
 test('каждая реакция срабатывает на своей фразе', () => {
   for (const [id, text] of Object.entries(cases)) assert.equal(smallTalk(text)?.id, id, `${id}: ${text}`);
@@ -40,4 +40,16 @@ test('растянутые буквы не мешают понять репли�
 test('опечатки в словах не мешают понять реплику', () => {
   for (const [t, id] of [['прапусти это', 'skip'], ['павтори пожалуйста', 'repeat'], ['сколька осталось', 'progress'], ['мне скучна', 'bored']]) assert.equal(smallTalk(t)?.id, id, t);
   assert.equal(smallTalk('привет, готов заниматься'), null);
+});
+
+test('реакции возвращают к исходной мысли и подставляют тему и задание', () => {
+  const task = { topic: 'Приставки пре- и при-', text: 'пр_красный вечер' };
+  const r = smallTalk('можно я нарисую картинку', { task }).reply;
+  assert.match(r, /пр_красный вечер/); assert.doesNotMatch(r, /\{/);
+  assert.match(smallTalk('я не понимаю что тут делать', { task }).reply, /У нас тема «Приставки пре- и при-»/);
+  assert.doesNotMatch(smallTalk('можно я нарисую картинку').reply, /«|\{/);
+});
+test('«я тупой»: правило из базы и вопрос, без оценки ребёнка; тревога родителю остаётся', () => {
+  const r = scriptReply('я тупой', { text: 'пр_красный', rule: 'Приставка пре- означает высшую степень, при- приближение.' }, { character: '' });
+  assert.match(r, /Вот правило: Приставка пре-/); assert.match(r, /\?$/);
 });
