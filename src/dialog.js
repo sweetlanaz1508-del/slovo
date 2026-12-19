@@ -1,5 +1,6 @@
 // Запрограммированные реакции на свободные слова ребёнка. Работают без нейросети.
 // Правило то же, что у всего учителя: ответ и правило не раскрываются, учитель возвращает к мышлению.
+import { stem, sameStem } from './ru.js';
 const pick = (arr, seed) => arr[Math.abs([...String(seed)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7)) % arr.length];
 const NL = '(?<![а-яё])'; // граница слова: \b с кириллицей не работает
 
@@ -40,11 +41,23 @@ const INTENTS = [
     'Похоже, ты злишься, и это нормально. Давай сделаем паузу или вернёмся к заданию, как тебе удобнее.']],
 ];
 
+// Слова-ориентиры для нечёткого понимания: ребёнок пишет с опечатками («павтори», «скучна», «прапусти»).
+const KW = { skip: ['пропусти', 'пропустить', 'следующее'], progress: ['осталось', 'закончим', 'сколько'], repeat: ['повтори', 'повторить', 'расслышал'],
+  bored: ['скучно', 'неинтересно'], cheat: ['списать', 'загуглить', 'интернете', 'нейросеть'], typo: ['ошибся', 'опечатался'], rude: ['дурак', 'идиот'],
+  subject: ['математика', 'английский', 'физика', 'история', 'биология', 'география', 'химия'], bye: ['свидания'], howare: ['дела'] };
+const KWS = Object.entries(KW).map(([id, ws]) => [id, ws.map(stem)]);
+const fuzzy = (t) => {
+  const ts = t.toLowerCase().replace(/ё/g, 'е').split(/[^а-я]+/).filter((w) => w.length >= 5).map(stem);
+  for (const [id, ks] of KWS) if (ts.some((x) => ks.some((k) => sameStem(x, k)))) return id;
+  return null;
+};
+
 /** Реакция учителя на свободную реплику или null, если ни одна не подошла. */
 export function smallTalk(text, { teacherName = 'Учитель SLOVO' } = {}) {
   const t = String(text || '').replace(/(.)\1{2,}/g, '$1').replace(/\s+/g, ' '); // «скучнооо» → «скучно»
+  const fz = fuzzy(t);
   for (const [id, rx, replies] of INTENTS) {
-    if (!rx.test(t)) continue;
+    if (!rx.test(t) && id !== fz) continue;
     const r = pick(replies, t);
     return { id, reply: r === 'NAME' ? `Я цифровой учитель, меня зовут ${teacherName}. Продолжим урок?` : r };
   }
