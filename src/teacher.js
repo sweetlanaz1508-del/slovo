@@ -4,6 +4,7 @@ import { getDb } from './db.js';
 import { badRequest, notFound } from './util.js';
 import { readOverrides } from './scripts.js';
 import { smallTalk } from './dialog.js';
+import { taughtReply, recordUnknown } from './unknown.js';
 import { classify } from './socratic.js';
 import { activeMemory, logMessage, recentMessages, raiseAlert, getCommSettings } from './family.js';
 
@@ -113,7 +114,7 @@ const SELF_DOWN = /я\s+(тупой|тупая|глупый|глупая|дур�
 export const SAFETY_DISTRESS = 'Мне важно, что ты это написал. Это серьёзнее любого урока. Расскажи об этом прямо сейчас взрослому, которому доверяешь: маме, папе, учителю. Если рядом никого нет, позвони на детский телефон доверия 8-800-2000-122: бесплатно и круглосуточно. Урок подождёт.';
 export const isDistress = (t) => DISTRESS.test(String(t || ''));
 
-export function scriptReply(text, task, ctx) {
+export function scriptReply(text, task, ctx, out = {}) {
   if (DISTRESS.test(text)) return SAFETY_DISTRESS;
   if (SECRET.test(text)) return 'Я цифровой учитель, а не человек, и не храню секретов от родителей: они видят, как идут занятия. Если что-то беспокоит, лучше рассказать маме или папе. А сейчас вернёмся к заданию?';
   if (SELF_DOWN.test(text)) return 'Ты не «тупой»: ты пока не освоил это правило, и это исправимо. Давай возьмём один маленький шаг и сделаем его вместе.';
@@ -124,6 +125,8 @@ export function scriptReply(text, task, ctx) {
   if (/устал|не\s+хочу\s+(больше|занима)|надоело|хватит/.test(t)) { const e = ch.lines && ch.lines.tired; return e && e.length ? e[0] : 'Давай сделаем паузу. Можно закончить урок и вернуться позже.'; }
   if (/правил/.test(t) && !(task && task.rule)) return 'Этого правила нет в моей базе, и выдумывать я не буду. Лучше уточнить у репетитора. А пока давай вернёмся к заданию.';
   if (/(всегда|никогда)\s+(пишется|пишут)|я\s+(думаю|считаю)|по-моему/.test(t)) return 'Интересная мысль. На что ты опираешься? Как это можно проверить?';
+  const tr = taughtReply(text);
+  if (tr) return tr;
   const st = smallTalk(text, { teacherName: ch.name });
   if (st) return st.reply;
   if (/ответ|(?<![а-я])скажи|подскажи|не знаю|не понима|помоги/.test(t)) {
@@ -133,6 +136,7 @@ export function scriptReply(text, task, ctx) {
       : 'Давай начнём с урока: нажми «Начать урок», и я помогу с первым заданием.';
   }
   if (/спасибо/.test(t)) return 'Пожалуйста! Продолжим?';
+  out.unknown = true;
   if (task && task.text) { const fam = classify({ instr: task.instr, topic: task.topic }); return `Давай вернёмся к заданию. ${fam?.q0 || 'Что ты в нём замечаешь? Мне важно понять твою мысль.'}`; }
   return task && task.text
     ? 'Давай вернёмся к заданию. Что ты в нём замечаешь? Мне важно понять твою мысль.'
@@ -180,7 +184,9 @@ export async function teacherReply(studentId, body = {}) {
   else if (SELF_DOWN.test(text)) raiseAlert(studentId, 'self_down');
   // Тяжёлые темы не отдаём модели: ответ всегда проверенный.
   const viaModel = DISTRESS.test(text) ? null : await llmReply(messages);
-  let reply = viaModel || scriptReply(text, task, ctx);
+  const out = {};
+  let reply = viaModel || scriptReply(text, task, ctx, out);
+  if (!viaModel && out.unknown && !DISTRESS.test(text) && !SECRET.test(text) && !SELF_DOWN.test(text)) { try { recordUnknown(text); } catch { /* журнал необязателен */ } }
   if (!viaModel && ctx.comm?.length === 'short' && !isDistress(text)) reply = reply.split(/(?<=[.?!])\s+/).slice(0, 2).join(' ');
   logMessage(studentId, 'teacher', reply);
   return { reply, name: persona(ctx.character).name, engine: viaModel ? 'model' : 'script' };

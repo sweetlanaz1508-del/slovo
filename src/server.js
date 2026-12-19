@@ -1,3 +1,4 @@
+import { listUnknown, teach, dismissUnknown, untaught } from './unknown.js';
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, join, normalize, resolve } from 'node:path';
@@ -208,6 +209,10 @@ api.post('/api/admin/teacher-scripts/families', (req, { body }) => addFamily(bod
 api.delete('/api/admin/teacher-scripts/families/:id', (req, { params }) => resetFamily(params.id));
 api.put('/api/admin/teacher-scripts/personas/:id', (req, { params, body }) => savePersona(params.id, body ?? {}));
 api.delete('/api/admin/teacher-scripts/personas/:id', (req, { params }) => resetPersona(params.id));
+api.get('/api/admin/teacher-unknown', () => listUnknown());
+api.post('/api/admin/teacher-unknown/teach', (req, { body }) => teach(body ?? {}));
+api.post('/api/admin/teacher-unknown/dismiss', (req, { body }) => dismissUnknown(body?.phrase));
+api.post('/api/admin/teacher-unknown/forget', (req, { body }) => untaught(String(body?.phrase || '')));
 api.post('/api/admin/teacher-scripts/lint', (req, { body }) => ({ problems: lintText(body?.text, { question: !!body?.question }) }));
 api.post('/api/admin/teacher-scripts/suggest', async (req, { body }) => suggest(body ?? {}));
 api.get('/api/admin/review-notes', () => listNotes());

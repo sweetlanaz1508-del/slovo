@@ -5,7 +5,8 @@ import { dirname, resolve, join } from 'node:path';
 
 const overridePath = () => process.env.SLOVO_TEACHER_SCRIPTS
   || resolve(process.env.SLOVO_DB ? dirname(process.env.SLOVO_DB) : join(process.cwd(), 'data'), 'teacher-scripts.json');
-const EMPTY = () => ({ families: {}, custom: [], personas: {} });
+export const sideFile = (name) => resolve(process.env.SLOVO_DB ? dirname(process.env.SLOVO_DB) : join(process.cwd(), 'data'), name);
+const EMPTY = () => ({ families: {}, custom: [], personas: {}, taught: [] });
 
 let cache = { path: '', mtime: -1, data: EMPTY() };
 export function readOverrides() {
