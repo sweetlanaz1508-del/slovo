@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
-    "test": "node --test tests/api.test.js tests/extras.test.js tests/methodic-import.test.mjs tests/diag.test.js tests/work.test.js tests/cabinet.test.js tests/family.test.js tests/parent.test.js tests/learner.test.js tests/teacher.test.js tests/teacher-standard.test.js tests/policy.test.js tests/alerts.test.js tests/learn.test.js tests/socratic.test.js tests/scripts.test.js tests/dialog.test.js",
+    "test": "node --test tests/api.test.js tests/extras.test.js tests/methodic-import.test.mjs tests/diag.test.js tests/work.test.js tests/cabinet.test.js tests/family.test.js tests/parent.test.js tests/learner.test.js tests/teacher.test.js tests/teacher-standard.test.js tests/policy.test.js tests/alerts.test.js tests/learn.test.js tests/socratic.test.js tests/scripts.test.js tests/dialog.test.js tests/explain.test.js",
     "test:live": "node tests/modules-live.mjs && node tests/access-live.mjs && node tests/library-live.mjs && node tests/student-materials-live.mjs && node tests/backup-live.mjs && node tests/video-live.mjs && node tests/assistant-live.mjs",
     "test:all": "npm run test && npm run test:live",
     "seed": "node scripts/seed.mjs",
