@@ -131,6 +131,57 @@ export function createAiView(ctx) {
     });
   }
 
+  /* Задания для ученика: подбор из учебной базы под его уровень, без повторов, с ключом.
+     Ничего не уходит ученику: «Сохранить» создаёт ЧЕРНОВИК задания, публикуете вы сами. */
+  async function openTasksDialog(studentId) {
+    const student = await api(`/api/students/${studentId}`);
+    const topicList = await api(`/api/topics?grade=${student.grade || ''}`).catch(() => []);
+    const next = await api(`/api/students/${studentId}/next-steps`).catch(() => null);
+    const sug = (next?.lessonTopics?.suggestions ?? []).filter((x) => x.inBase);
+    const sugHtml = sug.length
+      ? `<div class="field"><label>Что предлагает платформа по данным ученика</label><div class="list">${sug.map((x, i) => `
+          <div class="row"><div class="row-main"><div class="row-title">${esc(x.topicTitle || `Тема № ${x.topicN}`)}</div><div class="row-sub">${esc(x.reason)}</div></div>
+            <button class="btn sm" data-tsug="${i}">Взять</button></div>`).join('')}</div></div>`
+      : '';
+    const html = `${sugHtml}
+      <datalist id="t-topics">${topicList.map((t) => `<option value="${esc(t.name)}"></option>`).join('')}</datalist>
+      <div class="field"><label>Тема</label><input class="input" id="t-topic" list="t-topics" placeholder="Например, безударные гласные в корне"></div>
+      <div class="field"><label>Сколько заданий</label><input class="input" id="t-n" type="number" min="3" max="20" value="8"></div>
+      <p class="small">Берутся готовые задания из учебной базы с коротким ответом (слово, буква, «да»/«нет»): их можно проверить автоматически. Уровень — по освоению ученика, уже выданное не повторяется.</p>
+      <div id="t-out" class="ai-box"></div>
+      <div class="modal-actions"><button class="btn" id="t-cancel">Закрыть</button><button class="btn primary" id="t-go">Подобрать задания</button></div>`;
+    modal('Задания для ученика', html, (dialog, close) => {
+      dialog.querySelector('#t-cancel').onclick = close;
+      dialog.querySelectorAll('[data-tsug]').forEach((b) => {
+        b.onclick = () => { const x = sug[Number(b.dataset.tsug)]; dialog.querySelector('#t-topic').value = x.topicTitle || x.skill; toast('Тема подставлена'); };
+      });
+      const run = async () => {
+        const out = dialog.querySelector('#t-out');
+        const topic = dialog.querySelector('#t-topic').value.trim();
+        if (!topic) { out.innerHTML = '<div class="empty">Укажите тему.</div>'; return; }
+        out.innerHTML = '<div class="small">Подбираю…</div>';
+        try {
+          const q = new URLSearchParams({ studentId, topicName: topic, n: dialog.querySelector('#t-n').value });
+          const r = await api(`/api/base/variant?${q}`);
+          let last = '';
+          const body = r.items.map((x) => { const h = x.instr !== last ? `<div class="ai-label">${esc(x.instr)}</div>` : ''; last = x.instr; return `${h}<p style="margin:2px 0"><b>${x.num}.</b> ${esc(x.item)}</p>`; }).join('');
+          out.innerHTML = `
+            <p>${pill('черновик, ученику не виден', 'muted')} ${r.count} заданий по теме «${esc(r.topic.title)}». Уровень ученика: <b>${esc(r.profile.label)}</b> (${esc(r.profile.why)}).</p>
+            ${body}
+            ${list(r.caveats, (c) => `<li class="small">${esc(c)}</li>`)}
+            <details><summary class="small">Показать ключ</summary>${r.key.map((k) => `<p style="margin:2px 0"><b>${k.num}.</b> ${esc(k.answer)}</p>`).join('')}</details>
+            <div class="modal-actions"><button class="btn" id="t-again">Другой набор</button><button class="btn primary" id="t-save">Сохранить как черновик задания</button></div>`;
+          out.querySelector('#t-again').onclick = run;
+          out.querySelector('#t-save').onclick = async () => {
+            try { await api('/api/assignments', { method: 'POST', body: r.assignment }); toast('Черновик создан: откройте «Задания», проверьте ключ и опубликуйте'); close(); }
+            catch (e) { toast(e.message || 'Не удалось сохранить'); }
+          };
+        } catch (e) { out.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+      };
+      dialog.querySelector('#t-go').onclick = run;
+    });
+  }
+
   async function renderAiBox(studentId, box, onPlan) {
     const st = await api('/api/ai/status').catch(() => ({ mode: 'rules' }));
     box.innerHTML = `
@@ -139,13 +190,15 @@ export function createAiView(ctx) {
         <button class="btn sm" id="ai-an">Что видно по данным</button>
         <button class="btn sm" id="ai-before">Подсказки к занятию</button>
         <button class="btn sm primary" id="ai-draft">Составить черновик занятия</button>
+        <button class="btn sm" id="ai-tasks">Подобрать задания</button>
       </div>
       <div id="ai-out" class="ai-box"></div>`;
     const out = box.querySelector('#ai-out');
     box.querySelector('#ai-an').onclick = () => showAnalysis(studentId, out);
     box.querySelector('#ai-before').onclick = () => showCopilot(studentId, 'before', out);
     box.querySelector('#ai-draft').onclick = () => openDraftDialog(studentId, onPlan).catch((e) => toast(e.message));
+    box.querySelector('#ai-tasks').onclick = () => openTasksDialog(studentId).catch((e) => toast(e.message));
   }
 
-  return { renderAiBox, openDraftDialog, showCopilot, copilotHtml };
+  return { renderAiBox, openDraftDialog, openTasksDialog, showCopilot, copilotHtml };
 }

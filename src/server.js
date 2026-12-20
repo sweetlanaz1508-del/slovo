@@ -156,6 +156,7 @@ import { registerBaseRoutes } from './base.js';
 import { registerStudentConnectRoutes } from './studentConnect.js';
 import { registerExtraRoutes, setupExtras } from './extras.js';
 import { suggestLessonTopics } from './aiBridge.js';
+import { variantFor } from './taskGenerator.js';
 
 // Хостинг: первый код доступа можно задать переменной SLOVO_ACCESS_CODE (только если кода ещё нет).
 if (process.env.SLOVO_ACCESS_CODE && !hasCode()) {
@@ -289,6 +290,8 @@ api.get('/api/students/:id/skills', (req, { params }) => studentSkillProfile(par
 api.get('/api/students/:id/skill-gaps', (req, { params }) => skillGaps(params.id));
 api.post('/api/students/:id/attempts', (req, { params, body }) => recordAttempt(params.id, body ?? {}));
 api.get('/api/students/:id/next-steps', (req, { params }) => ({ ...nextSteps(params.id), lessonTopics: suggestLessonTopics(params.id) }));
+// Тот же адрес, что у общего «Собрать вариант»: с studentId подбор персональный (регистрируется раньше базовых маршрутов — роутер берёт первый подходящий).
+api.get('/api/base/variant', (req, { query }) => variantFor(query ?? {}));
 
 /* --- Сценарии занятий --- */
 api.get('/api/plans', (req, { query }) => listPlans({ studentId: query.studentId, status: query.status }));
