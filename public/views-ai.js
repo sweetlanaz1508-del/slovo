@@ -64,7 +64,15 @@ export function createAiView(ctx) {
       api(`/api/students/${studentId}`), api('/api/skills').catch(() => []), api('/api/ai/status').catch(() => ({ frames: {} })),
     ]);
     const topicList = await api(`/api/topics?grade=${student.grade || ''}`).catch(() => []);
-    const html = `
+    const next = await api(`/api/students/${studentId}/next-steps`).catch(() => null);
+    const sug = next?.lessonTopics?.suggestions ?? [];
+    const sugHtml = sug.length
+      ? `<div class="field"><label>Что предлагает платформа по данным ученика</label><div class="list">${sug.map((x, i) => `
+          <div class="row"><div class="row-main"><div class="row-title">${esc(x.inBase ? (x.topicTitle || `Тема № ${x.topicN}`) : x.skill)}</div>
+            <div class="row-sub">${esc(x.skill)} · ${esc(x.reason)}${x.note ? ` · ${esc(x.note)}` : ''}</div></div>
+            ${x.inBase ? `<button class="btn sm" data-sug="${i}">Взять</button>` : ''}</div>`).join('')}</div></div>`
+      : (next?.lessonTopics?.note ? `<p class="small">${esc(next.lessonTopics.note)}</p>` : '');
+    const html = sugHtml + `
       <datalist id="d-topics">${topicList.map((t) => `<option value="${esc(t.name)}"></option>`).join('')}</datalist>
       <div class="field"><label>Цель занятия</label><textarea class="textarea" id="d-goal" rows="2">${esc(student.goals || '')}</textarea>
         <p class="small" style="margin:6px 0 0">По умолчанию — цель ученика. Урок подстраивается под неё.</p></div>
@@ -84,6 +92,15 @@ export function createAiView(ctx) {
       <div class="modal-actions"><button class="btn" id="d-cancel">Закрыть</button><button class="btn primary" id="d-go">Составить черновик</button></div>`;
     modal('Черновик занятия (ИИ)', html, (dialog, close) => {
       dialog.querySelector('#d-cancel').onclick = close;
+      dialog.querySelectorAll('[data-sug]').forEach((b) => {
+        b.onclick = () => {
+          const x = sug[Number(b.dataset.sug)];
+          dialog.querySelector('#d-topic').value = x.topicTitle || x.skill;
+          const opt = x.skillId && dialog.querySelector(`#d-skill option[value="${x.skillId}"]`);
+          if (opt) opt.selected = true;
+          toast('Тема подставлена: проверьте цель и составьте черновик');
+        };
+      });
       dialog.querySelector('#d-go').onclick = async () => {
         const out = dialog.querySelector('#d-out');
         out.innerHTML = '<div class="small">Составляю…</div>';

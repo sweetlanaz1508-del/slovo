@@ -155,6 +155,7 @@ import { registerStudentCabinetRoutes } from './studentCabinet.js';
 import { registerBaseRoutes } from './base.js';
 import { registerStudentConnectRoutes } from './studentConnect.js';
 import { registerExtraRoutes, setupExtras } from './extras.js';
+import { suggestLessonTopics } from './aiBridge.js';
 
 // Хостинг: первый код доступа можно задать переменной SLOVO_ACCESS_CODE (только если кода ещё нет).
 if (process.env.SLOVO_ACCESS_CODE && !hasCode()) {
@@ -287,7 +288,7 @@ api.delete('/api/intellect/material-links/:id', (req, { params }) => unlinkMater
 api.get('/api/students/:id/skills', (req, { params }) => studentSkillProfile(params.id));
 api.get('/api/students/:id/skill-gaps', (req, { params }) => skillGaps(params.id));
 api.post('/api/students/:id/attempts', (req, { params, body }) => recordAttempt(params.id, body ?? {}));
-api.get('/api/students/:id/next-steps', (req, { params }) => nextSteps(params.id));
+api.get('/api/students/:id/next-steps', (req, { params }) => ({ ...nextSteps(params.id), lessonTopics: suggestLessonTopics(params.id) }));
 
 /* --- Сценарии занятий --- */
 api.get('/api/plans', (req, { query }) => listPlans({ studentId: query.studentId, status: query.status }));

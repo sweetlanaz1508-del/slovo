@@ -279,6 +279,67 @@ function attachBaseMaterials(student, studentId, steps, { hint, topicN, profile 
   return info;
 }
 
+/* ---- Тема следующего занятия по данным ученика ----
+   Сигналы: последняя диагностика (разделы ниже 60%) и освоение навыков (ниже 60%).
+   Чем слабее — тем выше. Каждый слабый навык сопоставляется с темой учебной базы; если темы нет, это сказано прямо.
+   Это предложение: выбирает и решает преподаватель. Ничего не записывается. */
+const WEAK_BELOW = 60;
+
+export function suggestLessonTopics(studentId, { limit = 3 } = {}) {
+  const student = loadStudent(studentId);
+  const db = getDb();
+  const signals = new Map(); // название навыка → { skill, skillId, score, reasons[] }
+  const put = (skill, skillId, score, reason) => {
+    const key = String(skill).trim().toLowerCase();
+    if (!key) return;
+    const cur = signals.get(key) ?? { skill: String(skill).trim(), skillId: null, score: 100, reasons: [] };
+    cur.score = Math.min(cur.score, score);
+    cur.skillId = cur.skillId ?? skillId ?? null;
+    cur.reasons.push(reason);
+    signals.set(key, cur);
+  };
+
+  const diag = db.prepare('SELECT * FROM diagnostics WHERE student_id = ? ORDER BY taken_at DESC LIMIT 1').get(studentId);
+  if (diag) {
+    let sections = [];
+    try { sections = JSON.parse(diag.sections); } catch { sections = []; }
+    for (const s of sections) {
+      if (Number(s.score) < WEAK_BELOW) put(s.skill, null, Number(s.score), `диагностика «${diag.title || 'Диагностика'}»: ${Math.round(Number(s.score))}%`);
+    }
+  }
+  const weak = db.prepare(
+    `SELECT st.skill_id, s.name AS skill_name, st.mastery FROM student_skill_state st JOIN skills s ON s.id = st.skill_id
+     WHERE st.student_id = ? AND st.mastery < ? ORDER BY st.mastery LIMIT 10`,
+  ).all(studentId, WEAK_BELOW);
+  for (const w of weak) put(w.skill_name, w.skill_id, Number(w.mastery), `освоение навыка ${Math.round(Number(w.mastery))}%`);
+  // Навык из диагностики, совпавший по названию с навыком платформы, получает его id (для подбора умения в диалоге).
+  for (const c of signals.values()) {
+    if (!c.skillId) c.skillId = db.prepare('SELECT id FROM skills WHERE teacher_id = ? AND name = ?').get(teacherId(), c.skill)?.id ?? null;
+  }
+
+  const ranked = [...signals.values()].sort((a, b) => a.score - b.score);
+  if (!ranked.length) {
+    return { studentId, suggestions: [], note: 'Слабых мест по данным пока не видно: нет диагностики или попыток ниже 60%. Проведите диагностику или отметьте попытки ученика.' };
+  }
+
+  const grade = Number(student.grade);
+  let doc = null;
+  if (grade >= 1 && grade <= 11) { try { doc = materialsDoc(grade); if (doc) doc.grade = grade; } catch { doc = null; } }
+  const out = []; const seenTopics = new Set();
+  for (const c of ranked) {
+    const topic = doc ? pickTopic(doc, c.skill, null) : null;
+    if (topic && seenTopics.has(topic.n)) continue;
+    if (topic) seenTopics.add(topic.n);
+    out.push({
+      skill: c.skill, skillId: c.skillId, score: Math.round(c.score), reason: c.reasons.join('; '),
+      inBase: Boolean(topic), topicN: topic?.n ?? null, topicTitle: topic ? (topic.title || topic.rules?.[0]?.title || '') : '',
+      note: topic ? '' : 'Темы под этот навык в учебной базе нет: добавьте материалы или проведите занятие по своим.',
+    });
+    if (out.length >= limit) break;
+  }
+  return { studentId, suggestions: out, note: '' };
+}
+
 /* ---- Подсказки до / во время / после занятия ---- */
 export async function copilot(studentId, phase, body = {}) {
   const student = loadStudent(studentId);

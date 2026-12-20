@@ -66,3 +66,32 @@ test('без цели черновик не составляется (повед
   const r = await designLessonDraft('s5', { skillIds: ['k1'], durationMin: 45 });
   assert.notEqual(r.status, 'draft_ready');
 });
+
+const { suggestLessonTopics } = await import('../src/aiBridge.js');
+
+test('тема следующего урока: слабое место из диагностики → тема учебной базы', () => {
+  const db = getDb();
+  db.prepare("INSERT INTO students (id, teacher_id, full_name, grade, created_at, updated_at) VALUES ('s6', ?, 'Проверка Диагностики', 5, ?, ?)").run(tid, t(), t());
+  const none = suggestLessonTopics('s6');
+  assert.deepEqual(none.suggestions, [], 'без данных предложений нет');
+  assert.ok(none.note.includes('диагностику'), 'об отсутствии данных сказано прямо');
+  db.prepare("INSERT INTO diagnostics (id, student_id, taken_at, title, sections, overall, notes, created_at) VALUES ('d1', 's6', ?, 'Входная', ?, 0, '', ?)")
+    .run(t(), JSON.stringify([{ skill: 'Безударные гласные в корне', score: 30, comment: '' }, { skill: 'Запятая в сложном предложении', score: 85, comment: '' }, { skill: 'Совсем нет такой темы ъъъ', score: 40, comment: '' }]), t());
+  const r = suggestLessonTopics('s6');
+  assert.ok(r.suggestions.length >= 1);
+  assert.equal(r.suggestions[0].skill, 'Безударные гласные в корне', 'самое слабое — первым');
+  assert.equal(r.suggestions[0].score, 30);
+  assert.ok(!r.suggestions.some((x) => x.skill.startsWith('Запятая')), 'сильные разделы (85%) не предлагаются');
+  const missing = r.suggestions.find((x) => x.skill.startsWith('Совсем нет'));
+  if (missing) { assert.equal(missing.inBase, false); assert.ok(missing.note.includes('нет'), 'отсутствие темы названо прямо'); }
+});
+
+test('тема следующего урока: слабый навык платформы получает skillId, повторов тем нет', () => {
+  const db = getDb();
+  db.prepare("INSERT INTO student_skill_state (student_id, skill_id, mastery, updated_at) VALUES ('s5', 'k1', 20, ?)").run(t());
+  const r = suggestLessonTopics('s5');
+  const mine = r.suggestions.find((x) => x.skillId === 'k1');
+  assert.ok(mine, 'навык платформы с id попал в предложения');
+  const topics = r.suggestions.filter((x) => x.topicN != null).map((x) => x.topicN);
+  assert.equal(new Set(topics).size, topics.length);
+});
