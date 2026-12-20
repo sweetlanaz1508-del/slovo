@@ -661,7 +661,7 @@ const PROFILE_NAME = { weak: 'слабый', mid: 'средний', strong: 'с�
 const LEVEL_FOR = { weak: 'basic', mid: 'mid', strong: 'hard' };
 
 /** Сила ученика по накопленным данным: средний балл освоения умений. Нет данных — «средний». */
-function studentProfile(studentId, forced) {
+export function studentProfile(studentId, forced) {
   if (PROFILE_NAME[forced]) return { key: forced, why: 'выбран преподавателем' };
   const r = getDb().prepare('SELECT AVG(mastery) AS m, COUNT(*) AS n FROM student_skill_state WHERE student_id = ?').get(studentId);
   if (!r || !r.n) return { key: 'mid', why: 'данных об освоении пока нет, принят средний уровень' };
@@ -684,7 +684,7 @@ const LEVEL_RU = { basic: 'базовый', advanced: 'усложнённый', 
 const stems = (t) => String(t || '').toLowerCase().replace(/[^а-яё\s]/g, ' ').split(/\s+/).filter((w) => w.length >= 5).map((w) => w.slice(0, 5));
 
 /** Тема файловой базы под цель занятия: по номеру из запроса или по совпадению слов цели/умений с названием темы и правил. */
-function pickTopic(doc, hint, forcedTopic) {
+export function pickTopic(doc, hint, forcedTopic) {
   if (!doc || !doc.topics) return null;
   if (forcedTopic != null) return doc.topics.find((t) => t.n === Number(forcedTopic)) || null;
   const hs = new Set(stems(hint));
@@ -703,7 +703,7 @@ function pickTopic(doc, hint, forcedTopic) {
 const STAGE_FOR = { warmup: ['Повторение'], review: ['Повторение', 'Смешанная практика'], explain: ['Наблюдение'], practice: ['Тренажёр', 'Анализ ошибок'], transfer: ['Применение', 'Творческое', 'Контроль'], reflection: ['Рефлексия'] };
 
 /** Правила, памятки, фишки и упражнения из файловой базы: по этапу занятия и силе ученика. */
-function fileMaterials(doc, topic, profileKey, stepKind, limit = 3, hint = '') {
+export function fileMaterials(doc, topic, profileKey, stepKind, limit = 3, hint = '') {
   if (!topic) return { items: [], trick: '' };
   const g = doc.grade ?? '';
   const mk = (kind, n, i, title, role) => ({ id: `file:${g}:${n}:${kind}:${i}`, title, kind: 'base', role });

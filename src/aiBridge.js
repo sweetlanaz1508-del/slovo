@@ -8,6 +8,8 @@ import { teacherId } from './repo.js';
 import { Orchestrator } from './ai/orchestrator.js';
 import { ModelGateway } from './ai/gateway.js';
 import { findApprovedMethodicFragments } from './methodicSources.js';
+import { materialsDoc } from './base.js';
+import { studentProfile, pickTopic, fileMaterials } from './intellect.js';
 
 /* ---- Необязательная локальная модель (LM Studio / Ollama, только этот компьютер) ---- */
 function localOpenAiProvider() {
@@ -205,6 +207,11 @@ export async function designLessonDraft(studentId, body = {}) {
     ai: { stageKind: st.kind, supportLevel: st.supportLevel, basis: st.basis, contentSource: st.contentSource },
   }));
 
+  const baseInfo = attachBaseMaterials(student, studentId, steps, {
+    hint: [topic, goalText, ...Object.values(names)].filter(Boolean).join(' '),
+    topicN: body.topicN, profile: body.profile,
+  });
+
   const objective = goal.statement + (goal.successCriterion ? ` Критерий: ${goal.successCriterion}` : '');
   const db = getDb();
   const planId = newId('pln');
@@ -212,7 +219,7 @@ export async function designLessonDraft(studentId, body = {}) {
     `INSERT INTO lesson_plans (id, teacher_id, lesson_id, student_id, objective, status, steps, current_step, log, created_at, updated_at)
      VALUES (?, ?, ?, ?, ?, 'draft', ?, 0, ?, ?, ?)`,
   ).run(planId, teacherId(), body.lessonId || null, studentId, objective, JSON.stringify(steps),
-    JSON.stringify([{ at: nowIso(), event: 'ИИ-черновик создан', pattern: lesson.learnerState.pattern, frame: frameKey }]), nowIso(), nowIso());
+    JSON.stringify([{ at: nowIso(), event: 'ИИ-черновик создан', pattern: lesson.learnerState.pattern, frame: frameKey, base: { topicN: baseInfo.topicN, profile: baseInfo.profile.key, attached: baseInfo.attached } }]), nowIso(), nowIso());
 
   return {
     status: 'draft_ready',
@@ -224,13 +231,52 @@ export async function designLessonDraft(studentId, body = {}) {
     alternativePath: lesson.alternativePath,
     checkpoints: lesson.checkpoints,
     sources,
+    base: baseInfo,
     limitations: [
-      ...lesson.limitations,
+      ...lesson.limitations.filter((l) => !(baseInfo.attached && l.startsWith('Содержание заданий и нормативные основания'))),
       'Это черновик: утвердите или измените его на странице сценариев. Ничего не опубликовано ученику.',
-      ...(sources.length ? [] : ['Сверенных фрагментов первоисточников по теме нет: упражнения и правила нужно взять из вашей методической базы вручную.']),
+      ...(baseInfo.note ? [baseInfo.note] : []),
+      ...(baseInfo.found ? [`Правила и упражнения подобраны из учебной базы (тема № ${baseInfo.topicN}) под уровень «${baseInfo.profile.label}» (${baseInfo.profile.why}). Проверьте подбор и замените при необходимости.`] : []),
+      ...(!baseInfo.attached && !sources.length ? ['Сверенных фрагментов первоисточников по теме нет: упражнения и правила нужно взять из вашей методической базы вручную.'] : []),
     ],
     qualityIssues: designed.qualityIssues ?? [],
   };
+}
+
+/* ---- Подбор правил и упражнений из учебной базы под этапы черновика ----
+   Берём те же функции, что и обычный сценарий (intellect.js): тема по цели, сила ученика, этап занятия.
+   Ничего не сочиняем: если темы в базе нет, материалы остаются пустыми и преподаватель получает об этом пометку. */
+const PROFILE_RU = { weak: 'слабый', mid: 'средний', strong: 'сильный' };
+const BASE_STEP = {
+  diagnostic_probe: 'warmup', warmup_recall: 'warmup', teacher_explanation: 'explain',
+  guided_practice: 'practice', faded_practice: 'practice', independent_application: 'practice', extension: 'practice',
+  transfer: 'transfer', own_text_application: 'transfer',
+};
+
+function attachBaseMaterials(student, studentId, steps, { hint, topicN, profile }) {
+  const grade = Number(student.grade);
+  const prof = studentProfile(studentId, profile);
+  const info = { found: false, topicN: null, topicTitle: '', attached: 0, profile: { key: prof.key, label: PROFILE_RU[prof.key], why: prof.why } };
+  if (!(grade >= 1 && grade <= 11)) return { ...info, note: 'У ученика не указан класс: материалы из учебной базы не подобраны.' };
+  let doc = null;
+  try { doc = materialsDoc(grade); if (doc) doc.grade = grade; } catch { doc = null; }
+  const topic = pickTopic(doc, hint, topicN ?? null);
+  if (!topic) return { ...info, note: 'Подходящей темы в учебной базе не нашлось: откройте «Учебную базу» и добавьте правило и упражнения, либо укажите тему точнее.' };
+  info.found = true; info.topicN = topic.n; info.topicTitle = topic.title || topic.rules?.[0]?.title || '';
+  const used = new Set();
+  steps.forEach((s) => {
+    const baseKind = BASE_STEP[s.ai?.stageKind];
+    if (!baseKind) return;
+    const want = baseKind === 'explain' ? 3 : 2;
+    // Берём с запасом, чтобы после отсева уже использованных на других этапах хватило свежих материалов.
+    const { items, trick } = fileMaterials(doc, topic, prof.key, baseKind, 10, hint);
+    const fresh = items.filter((m) => !used.has(m.id)).slice(0, want);
+    fresh.forEach((m) => used.add(m.id));
+    s.materials = fresh;
+    if (trick && baseKind === 'explain') s.description = `${s.description} Как запомнить: ${trick}`.trim();
+    info.attached += fresh.length;
+  });
+  return info;
 }
 
 /* ---- Подсказки до / во время / после занятия ---- */

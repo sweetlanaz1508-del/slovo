@@ -103,7 +103,8 @@ export function createAiView(ctx) {
           out.innerHTML = `
             <p>${pill('черновик, не опубликован', 'muted')} Рамка: <b>${esc(r.frame.label)}</b></p>
             <p class="small">${esc(r.frame.source)}</p>
-            <div class="list">${r.steps.map((s) => `<div class="row"><div class="row-main"><div class="row-title">${esc(s.title)}</div><div class="row-sub">${s.minutes} мин</div></div></div>`).join('')}</div>
+            ${r.base?.found ? `<p class="small">Из учебной базы: тема № ${esc(String(r.base.topicN))}${r.base.topicTitle ? ` «${esc(r.base.topicTitle)}»` : ''}. Уровень ученика: <b>${esc(r.base.profile.label)}</b> (${esc(r.base.profile.why)}).</p>` : ''}
+            <div class="list">${r.steps.map((s) => `<div class="row"><div class="row-main"><div class="row-title">${esc(s.title)}</div><div class="row-sub">${s.minutes} мин${s.materials?.length ? ` · ${esc(s.materials.map((m) => m.title).join('; '))}` : ''}</div></div></div>`).join('')}</div>
             ${r.sources.length ? `<div class="ai-label">Первоисточники (дословно)</div>${list(r.sources, (x) => `<li class="small">${esc(x.citation)}</li>`)}` : ''}
             <div class="ai-label">Ограничения</div>${list(r.limitations, (l) => `<li class="small">${esc(l)}</li>`)}
             <div class="modal-actions"><button class="btn primary" id="d-open">Открыть сценарий</button></div>`;
