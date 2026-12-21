@@ -19,6 +19,19 @@ const student = (sid) => {
 };
 const map = (r) => ({ id: r.id, studentId: r.student_id, title: r.title, status: r.status, token: r.token, body: parseJson(r.body, {}), createdAt: r.created_at, publishedAt: r.published_at });
 
+const list = (a) => a.join('; ');
+/** Живой текст для родителя без цифр и процентов: что освоено, где ребёнок пока «плавает», что дальше. Преподаватель правит перед отправкой. */
+export function humanMessage({ name, topics = [], learned = [], strong = [], shaky = [], focus = [] }) {
+  const got = [...new Set([...learned, ...strong])].slice(0, 8);
+  if (!got.length && !shaky.length && !topics.length && !focus.length) return '';
+  const parts = [`Здравствуйте! Подвожу итог наших занятий с ${name}.`];
+  if (topics.length) parts.push(`Что разбирали: ${list(topics)}.`);
+  if (got.length) parts.push(`Что уже получается уверенно: ${list(got)}.`);
+  if (shaky.length) parts.push(`Где пока «плавает»: ${list(shaky)}. Здесь ещё бывают ошибки, поэтому будем возвращаться к этим темам и повторять.`);
+  if (focus.length) parts.push(`Дальше займёмся: ${list(focus)}.`);
+  return parts.join('\n\n');
+}
+
 /** Черновик из фактов платформы: преподаватель его правит перед публикацией. */
 export function draftReport(studentId, { from, to } = {}) {
   const db = getDb();
@@ -34,13 +47,18 @@ export function draftReport(studentId, { from, to } = {}) {
   const last = db.prepare('SELECT * FROM diagnostics WHERE student_id = ? ORDER BY taken_at DESC LIMIT 1').get(studentId);
   const levels = last ? parseJson(last.sections, []).filter((x) => x.skill).map((x) => ({ skill: x.skill, level: levelOf(x.score), label: LEVELS[levelOf(x.score)] })) : [];
   const solved = db.prepare("SELECT title FROM review_items WHERE student_id = ? AND status = 'resolved' AND resolved_at >= ? AND resolved_at <= ?").all(studentId, start, end).map((r) => r.title);
+  const skills = db.prepare('SELECT s.name, st.mastery FROM student_skill_state st JOIN skills s ON s.id = st.skill_id WHERE st.student_id = ? ORDER BY st.mastery').all(studentId);
+  const strong = skills.filter((x) => Number(x.mastery) >= 75).map((x) => x.name).slice(-6);
+  const shaky = skills.filter((x) => Number(x.mastery) < 50).map((x) => x.name).slice(0, 5);
+  const topics = [...new Set(done.map((l) => l.topic).filter(Boolean))].slice(0, 10);
   return {
     from: start, to: end,
     studentName: s.full_name, grade: s.grade,
+    skills: { strong, shaky },
+    message: humanMessage({ name: s.full_name, topics, learned, strong, shaky, focus }),
     lessons: { held: done.length, missed },
-    topics: [...new Set(done.map((l) => l.topic).filter(Boolean))].slice(0, 10),
+    topics,
     learned, focus, solved, levels,
-    message: '',
     // что показывать родителю: решает преподаватель
     show: { lessons: true, topics: true, learned: true, focus: true, solved: true, levels: Boolean(levels.length) },
   };
