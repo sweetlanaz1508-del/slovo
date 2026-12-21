@@ -50,9 +50,11 @@ export function families() {
 
 /** Какая семья вопросов подходит заданию: сначала по названию и инструкции, затем по теме и меткам. */
 export function classify(ctx = {}) {
-  const fs = families();
+  // семьи с отметкой fallback берутся только если не подошла ни одна основная
+  const all = families();
   const first = `${ctx.kind || ''} ${ctx.instr || ''}`; const second = `${ctx.tags || ''} ${ctx.topic || ''}`;
-  return fs.find((f) => re(f.match).test(first)) || fs.find((f) => re(f.match).test(second)) || null;
+  const pick = (fs) => fs.find((f) => re(f.match).test(first)) || fs.find((f) => re(f.match).test(second)) || null;
+  return pick(all.filter((f) => !f.fallback)) || pick(all.filter((f) => f.fallback));
 }
 
 export function questionFor(kind, level = 0, topic = '', ctx = null) {
