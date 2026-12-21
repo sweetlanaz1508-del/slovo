@@ -157,6 +157,7 @@ import { registerStudentConnectRoutes } from './studentConnect.js';
 import { registerExtraRoutes, setupExtras } from './extras.js';
 import { suggestLessonTopics } from './aiBridge.js';
 import { variantFor } from './taskGenerator.js';
+import { reviewDraft } from './reviewHelper.js';
 
 // Хостинг: первый код доступа можно задать переменной SLOVO_ACCESS_CODE (только если кода ещё нет).
 if (process.env.SLOVO_ACCESS_CODE && !hasCode()) {
@@ -359,7 +360,7 @@ api.post('/api/assignments/:id/archive', (req, { params }) => archiveAssignment(
 api.delete('/api/assignments/:id', (req, { params }) => deleteAssignment(teacherId(), params.id));
 
 /* --- Работы на проверку --- */
-api.get('/api/submissions', () => listSubmissionsToCheck(teacherId()));
+api.get('/api/submissions', () => listSubmissionsToCheck(teacherId()).map((sub) => ({ ...sub, helper: reviewDraft(sub) })));
 api.post('/api/submissions/:id/review', (req, { params, body }) => reviewSubmission(teacherId(), params.id, body ?? {}));
 
 /* --- Доступ учеников --- */

@@ -21,6 +21,19 @@ const STATUS_LABEL = {
 export function createAssignmentsView(ctx) {
   const { api, esc, view, modal, toast, pill, emptyState, fmtDate, fmtTime, toLocalInput, state, loginGuess } = ctx;
 
+  const helperBox = (sub) => {
+    const h = sub.helper;
+    if (!h.hasDraft) return `<p class="small mt">Помощник: ${esc(h.note)}</p>`;
+    const flagged = h.items.map((x) => `<li>№${x.n}: ${esc(x.why)}${x.maybeRight ? ' <b>(возможно верно)</b>' : ''}</li>`).join('');
+    return `<div class="card mt" style="background:var(--soft,#f5f5f5)">
+      <div class="small"><b>Черновик помощника</b> (по правилам, без нейросети). Ученик ничего не увидит, пока ты не нажмёшь «Проверено».</div>
+      <div class="small">Совпало с ключом: ${h.right} из ${h.total}${h.score !== null ? ` · предлагаемая оценка ${h.score} из ${h.maxScore}` : ''}</div>
+      ${flagged ? `<ul class="small">${flagged}</ul>` : ''}
+      ${h.note ? `<div class="small">${esc(h.note)}</div>` : ''}
+      <button class="btn sm" data-draft="${sub.id}">Подставить черновик</button>
+    </div>`;
+  };
+
   async function renderAssignments() {
     if (!state.assignTab) state.assignTab = 'list';
     if (!state.students.length) state.students = await api('/api/students');
@@ -92,6 +105,7 @@ export function createAssignmentsView(ctx) {
                   : ''}
                 ${sub.text ? `<div class="answer-text">${esc(sub.text)}</div>` : sub.answers?.length || sub.files?.length ? '' : '<p class="small">Текст не приложен.</p>'}
                 ${sub.files?.length ? `<div class="att-list">${sub.files.map((f) => `<a class="att" href="/api/submission-files/${f.id}" target="_blank" rel="noopener">${f.isImage ? `<img src="/api/submission-files/${f.id}" alt="${esc(f.name)}">` : '<span class="att-ico">📄</span>'}<span>${esc(f.name)}</span></a>`).join('')}</div>` : ''}
+                ${sub.helper ? helperBox(sub) : ''}
                 <div class="toolbar mt">
                   <input class="input" type="number" id="score-${sub.id}" placeholder="Оценка${sub.maxScore ? ` из ${sub.maxScore}` : ''}" min="0" max="100" style="max-width:140px" />
                   <input class="input" id="comment-${sub.id}" placeholder="Комментарий ученику" style="flex:1;min-width:180px" />
@@ -103,6 +117,16 @@ export function createAssignmentsView(ctx) {
             .join('')}</div>`
         : emptyState('Работ на проверку нет.');
 
+      body.querySelectorAll('[data-draft]').forEach((btn) => {
+        btn.onclick = () => {
+          const sid = btn.dataset.draft;
+          const h = toCheck.find((x) => x.id === sid)?.helper;
+          if (!h?.hasDraft) return;
+          if (h.score !== null) body.querySelector(`#score-${sid}`).value = h.score;
+          body.querySelector(`#comment-${sid}`).value = h.comment;
+          toast('Черновик подставлен: проверь и поправь');
+        };
+      });
       body.querySelectorAll('[data-check]').forEach((btn) => {
         btn.onclick = async () => {
           const sid = btn.dataset.check;
