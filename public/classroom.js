@@ -25,8 +25,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
 
   root.className = 'cr';
   root.innerHTML = `<header class="cr-top"><span class="cr-mark"><i></i>SLOVO</span><div class="cr-who"><b id="cr-who"></b><span id="cr-topic"></span></div><div class="cr-prog"><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><small id="cr-plabel"></small></div><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
-  <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-wave" id="cr-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cr-name">учитель · ${esc(charName)}</div>
-</div></aside>
+  <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-wave" id="cr-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cr-name">учитель · ${esc(charName)}</div></aside>
   <main class="cr-board cr-feed" id="cr-board" aria-live="polite"></main></div>
   <form class="cr-bar" id="cr-bar" autocomplete="off"><input id="cr-in" maxlength="400" autocomplete="off" aria-label="Твоё сообщение" placeholder="Напиши здесь"><button class="cr-btn" id="cr-mic" type="button" aria-label="Сказать голосом" hidden>🎤</button><button class="cr-btn" id="cr-askbtn" type="button">Спросить учителя</button><button class="cr-btn main" id="cr-chk" type="submit" disabled>Ответить</button></form>`;
   const $ = (s) => root.querySelector(s);
@@ -243,6 +242,8 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     // ответ на задание берёт значение из строки сам; приветственные реплики очищают строку здесь
     if (!$('#cr-bar').dataset.keep) $('#cr-in').value = '';
   };
+  // когда ждём не ответ, а свободное сообщение: Enter отправляет вопрос учителю (форма с неактивной кнопкой Enter не принимает)
+  $('#cr-in').addEventListener('keydown', (e) => { if (e.key === 'Enter' && !onSend) { e.preventDefault(); $('#cr-askbtn').click(); } });
   $('#cr-askbtn').onclick = async () => {
     const text = $('#cr-in').value.trim(); if (!text) { $('#cr-in').focus(); return; }
     $('#cr-in').value = ''; cmsg(text); say('Секунду, думаю…', '', { log: false });
@@ -260,6 +261,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
       new Promise((ok) => { $('#cr-board').querySelectorAll('[data-mood]').forEach((b) => { b.onclick = () => { cmsg(b.dataset.mood); ok(b.dataset.mood); }; }); }),
     ]);
     setBar();
+    $('#cr-board').querySelectorAll('.cr-card').forEach((c) => { if (c.querySelector('[data-mood]')) c.remove(); });
     const low = /плох|устал|груст|не очень|так себе|ужас|болит|не выспал|скучн/i.test(mood);
     say(low ? 'Понимаю. Тогда идём маленькими шагами, без спешки. Если что-то будет непонятно, нажми «Спросить учителя».' : 'Это хорошо! Тогда начинаем. Если что-то будет непонятно, нажми «Спросить учителя».');
   }
