@@ -110,21 +110,28 @@
 
 .cr-exp{display:grid;gap:8px;margin-top:8px}.cr-exp textarea{width:100%;border-radius:16px;border:1px solid var(--line);background:rgba(15,26,56,.6);color:var(--ink);font:inherit;padding:10px 14px;resize:vertical}.cr-exp textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px rgba(94,231,255,.18)}.cr-exp .cr-btn{justify-self:start}
 
-/* Лента разговора: реплики учителя слева, ученика справа, внизу одна строка для ответа */
+/* Левая колонка: цифровой учитель и живой разговор; справа доска с правилом и заданиями */
 .cr-bubble{display:none}
-.cr-board.cr-feed{display:flex;flex-direction:column;gap:12px;align-content:start;padding-bottom:clamp(22px,3.4vw,38px)}
-.cr-msg{display:flex;max-width:100%}
-.cr-msg.t{justify-content:flex-start}.cr-msg.c{justify-content:flex-end}
-.cr-mb{max-width:min(620px,88%);padding:12px 16px;border-radius:20px;font-size:18px;line-height:1.5;border:1px solid var(--line);background:var(--card);color:var(--ink);overflow-wrap:anywhere}
-.cr-msg.t .cr-mb{border-top-left-radius:6px;border-left:3px solid var(--acc)}
-.cr-msg.c .cr-mb{border-top-right-radius:6px;background:var(--acc);border-color:var(--acc);color:var(--acf)}
-.cr-mb small{display:block;color:var(--muted);font:12.5px var(--mono);margin-bottom:4px}
+.cr-say{min-height:0}
+.cr-scene{align-items:stretch;grid-template-columns:minmax(300px,360px) minmax(0,1fr)}
+.cr-teacher{top:78px;height:calc(100vh - 100px);max-height:760px;grid-template-rows:auto auto auto minmax(0,1fr) auto;align-content:start}
+.cr-stage .fx,.cr-stage .ob,.cr-char{width:min(150px,40vw)}
+.cr-chat{width:100%;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:10px;border:1px solid var(--line);border-radius:20px;background:var(--card);scroll-behavior:smooth;min-height:0}
+.cr-msg{display:flex}.cr-msg.t{justify-content:flex-start}.cr-msg.c{justify-content:flex-end}
+.cr-mb{max-width:92%;padding:9px 13px;border-radius:16px;font-size:15.5px;line-height:1.45;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);overflow-wrap:anywhere}
+.cr-msg.t .cr-mb{border-top-left-radius:5px;border-left:3px solid var(--acc)}
+.cr-msg.c .cr-mb{border-top-right-radius:5px;background:var(--acc);border-color:var(--acc);color:var(--acf)}
+.cr-mb small{display:block;color:var(--muted);font:11.5px var(--mono);margin-bottom:3px}
 .cr-msg.c .cr-mb small{color:inherit;opacity:.8}
-.cr-card{border:1px dashed var(--line);border-radius:20px;padding:16px 18px;display:grid;gap:12px;background:color-mix(in srgb,var(--card) 70%,transparent)}
-.cr-card>*{min-width:0}
-.cr-bar{position:sticky;bottom:0;z-index:5;display:flex;gap:10px;align-items:center;max-width:1200px;width:100%;margin:0 auto;padding:12px max(16px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);box-sizing:border-box}
-.cr-bar input{flex:1;min-width:0;min-height:52px;border:2px solid var(--line);border-radius:99px;padding:0 20px;font:500 19px var(--font,Inter,system-ui,sans-serif);background:var(--card);color:var(--ink)}
-.cr-bar input:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 22%,transparent)}
-.cr-bar .cr-btn{min-height:52px;white-space:nowrap}.cr-bar .cr-btn:disabled{opacity:.5;cursor:default}
-@media (max-width:820px){.cr-bar{flex-wrap:wrap}.cr-bar input{flex-basis:100%}.cr-bar .cr-btn{flex:1}}
-.cr-feed>*{scroll-margin-bottom:96px}
+.cr-chips{display:flex;flex-wrap:wrap;gap:6px}.cr-chips .cr-btn{min-height:40px;padding:0 14px;font-size:14px}
+.cr-chatf{width:100%;display:flex;gap:8px;align-items:center}
+.cr-chatf input{flex:1;min-width:0;min-height:46px;border:2px solid var(--line);border-radius:99px;padding:0 16px;font:500 16px var(--font,Inter,system-ui,sans-serif);background:var(--card);color:var(--ink)}
+.cr-chatf input:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+.cr-chatf .cr-btn{min-height:46px;white-space:nowrap;padding:0 14px}
+@media (max-width:820px){
+  .cr-scene{grid-template-columns:minmax(0,1fr)}
+  .cr-teacher{height:auto;max-height:none;grid-template-columns:90px minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"stage name" "chat chat" "form form"}
+  .cr-chat{grid-area:chat;max-height:42vh}.cr-chatf{grid-area:form}.cr-stage .fx,.cr-stage .ob,.cr-char{width:90px}
+  .cr-wave{display:none}
+}
+.cr-chat{margin-top:16px}

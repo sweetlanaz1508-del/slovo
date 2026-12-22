@@ -25,9 +25,8 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
 
   root.className = 'cr';
   root.innerHTML = `<header class="cr-top"><span class="cr-mark"><i></i>SLOVO</span><div class="cr-who"><b id="cr-who"></b><span id="cr-topic"></span></div><div class="cr-prog"><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><small id="cr-plabel"></small></div><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
-  <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-wave" id="cr-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cr-name">учитель · ${esc(charName)}</div></aside>
-  <main class="cr-board cr-feed" id="cr-board" aria-live="polite"></main></div>
-  <form class="cr-bar" id="cr-bar" autocomplete="off"><input id="cr-in" maxlength="400" autocomplete="off" aria-label="Твоё сообщение" placeholder="Напиши здесь"><button class="cr-btn" id="cr-mic" type="button" aria-label="Сказать голосом" hidden>🎤</button><button class="cr-btn" id="cr-askbtn" type="button">Спросить учителя</button><button class="cr-btn main" id="cr-chk" type="submit" disabled>Ответить</button></form>`;
+  <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-wave" id="cr-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cr-name">учитель · ${esc(charName)}</div><div class="cr-chat" id="cr-chat" aria-live="polite"></div><form class="cr-chatf" id="cr-askf" autocomplete="off"><input id="cr-ask" maxlength="400" autocomplete="off" aria-label="Сообщение учителю" placeholder="Напиши учителю"><button class="cr-btn" id="cr-mic" type="button" aria-label="Сказать голосом" hidden>🎤</button><button class="cr-btn main" type="submit">Отправить</button></form></aside>
+  <main class="cr-board" id="cr-board"></main></div>`;
   const $ = (s) => root.querySelector(s);
   // «Актёр» — единый разъём персонажа. Сейчас это простой SVG. Когда появится анимация
   // (Rive, см. docs/CHARACTER_BRIEF.md), модуль положит свой фабрику в window.SLOVO_ACTORS[вид]
@@ -39,10 +38,11 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   // речь персонажа: печатается в облачке, рот двигается, по желанию озвучивается
   const setTalk = (on) => { actor.talk(on); const w = $('#cr-wave'); if (w) w.classList.toggle('on', !!on); };
   // лента разговора: реплики учителя и ученика остаются на экране
-  const feedEl = () => $('#cr-board');
-  const toEnd = () => { const f = feedEl(); const last = f && f.lastElementChild; if (last && last.scrollIntoView) last.scrollIntoView({ block: 'end', behavior: reduce ? 'auto' : 'smooth' }); };
+  // разговор с учителем слева: все реплики учителя и ученика остаются в ленте
+  const chatEl = () => $('#cr-chat');
+  const toEnd = () => { const c = chatEl(); if (c) c.scrollTop = c.scrollHeight; };
   function logMsg(who, text, note = '') {
-    const f = feedEl(); if (!f) return;
+    const f = chatEl(); if (!f) return;
     f.insertAdjacentHTML('beforeend', `<div class="cr-msg ${who}"><div class="cr-mb">${note ? `<small>${esc(note)}</small>` : ''}${esc(text)}</div></div>`);
     toEnd();
   }
@@ -90,18 +90,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     $('#cr-plabel').textContent = S.mode === 'check' ? 'Проверочная работа' : `Ответов: ${S.results.length} из ${need}`;
   }
 
-  function setBoard(html) {
-    const f = $('#cr-board');
-    f.querySelectorAll('[id]').forEach((e) => e.removeAttribute('id')); // у прошлых карточек ids снимаем, чтобы не путать с текущей
-    f.querySelectorAll('button,textarea').forEach((x) => { x.disabled = true; });
-    f.insertAdjacentHTML('beforeend', `<section class="cr-card">${html}</section>`);
-    toEnd();
-  }
-  // нижняя строка: ответ на задание или обычное сообщение; «Спросить учителя» шлёт вопрос
-  let onSend = null;
-  const setBar = (ph) => { onSend = null; const i = $('#cr-in'); i.placeholder = ph || 'Напиши здесь'; $('#cr-chk').disabled = true; $('#cr-chk').textContent = 'Ответить'; };
-  const waitSend = (ph, fn) => { onSend = fn; $('#cr-in').placeholder = ph; $('#cr-chk').disabled = false; $('#cr-in').focus(); };
-  const waitText = (ph) => new Promise((ok) => { waitSend(ph, (text) => { onSend = null; $('#cr-chk').disabled = true; ok(text); }); });
+  function setBoard(html) { $('#cr-board').innerHTML = html; }
   const mainBtn = (id, label) => `<div><button class="cr-btn main" id="${id}" type="button">${label}</button></div>`;
 
   // ---- сценарий урока ----
@@ -140,32 +129,39 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     const miss3 = S.mode !== 'check' && S.results.length >= 3 && S.results.slice(-3).every((r) => !r) && S.backAt !== S.results.length;
     if (miss3) S.backAt = S.results.length;
     say((miss3 ? 'Давай не будем спешить и сначала вспомним правило темы. ' : '') + it.instr, S.mode === 'check' ? 'Проверочная работа' : S.cur.title);
-    const t0 = Date.now(); clearTimeout(S.idle);
-    if (S.mode !== 'check') S.idle = setTimeout(() => { const i = $('#cr-in'); if (i && !i.value) say('Я рядом. Что в этом задании нужно выбрать? Можно сказать своими словами: нажми «Спросить учителя».', 'Я рядом'); }, 60000);
+    const t0 = Date.now(); clearTimeout(S.idle); clearTimeout(S.idle2);
+    // учитель сам заговаривает, если ученик молчит: сначала мягко (25 с), затем предлагает начать с малого (70 с)
+    if (S.mode !== 'check') {
+      const quiet = () => { const i = $('#cr-in'); return i && !i.value; };
+      S.idle = setTimeout(() => {
+        if (quiet()) say('Я рядом. Читаешь, думаешь? Это нормально. Посмотри на слово и скажи мне, что в нём вызывает сомнение.', 'Я рядом');
+        S.idle2 = setTimeout(() => { if (quiet()) say('Давай начнём с малого. Прочитай задание вслух и напиши мне, о чём оно. Дальше я помогу.', 'Давай вместе'); }, 45000);
+      }, 25000);
+    }
     const num = String(S.results.length + 1).padStart(2, '0');
     setBoard(`<div class="cr-meta"><span class="cr-chip live"><i></i>задание ${num}</span><span class="cr-chip">${esc(S.mode === 'check' ? 'проверочная' : S.cur.title)}</span></div><p class="cr-instr">${esc(it.fmtLabel || '')}${it.wasWrong ? ' · здесь мы раньше ошибались' : ''}</p><p class="cr-task">${blank(it.text)}</p>
-      ${auto ? ''
+      ${auto ? '<div class="cr-ans"><span class="cr-inw"><b class="cr-prompt" aria-hidden="true">›</b><input id="cr-in" autocomplete="off" aria-label="Твой ответ"></span><button class="cr-btn main" id="cr-chk" type="button">Проверить <kbd>Enter</kbd></button></div>'
     : '<p class="cr-instr">Выполни задание устно или в тетради. Потом честно отметь, получилось ли.</p><div class="cr-verdict"><button class="cr-btn main" data-v="right" type="button">Верно</button><button class="cr-btn" data-v="partial" type="button">Частично</button><button class="cr-btn" data-v="wrong" type="button">Неверно</button></div>'}
       <div id="cr-res" aria-live="polite"></div><div id="cr-rulebox"></div>`);
     let tries = 0; let helped = false;
     const send = async (verdict) => {
-      clearTimeout(S.idle);
+      clearTimeout(S.idle); clearTimeout(S.idle2);
       const answer = auto ? $('#cr-in').value : '';
       if (auto && !answer.trim()) return;
-      if (auto) { cmsg(answer.trim()); $('#cr-in').value = ''; }
+      if (auto) cmsg(answer.trim());
       try {
         const res = await post('check', { n: S.cur.n, ex: S.item.ex, i: S.item.i, answer, verdict, guided: auto && S.mode !== 'check', attempt: tries + 1 });
         if (res.retry) { // первая ошибка: учитель задаёт вопрос, ответ не показывает
           tries += 1; S.errKind = res.kind; helped = true; if (tries === 1) { S.stat.answered += 1; S.results.push(false); S.item.wasWrong = true; }
           say((tries === 1 && Date.now() - t0 < 4000 ? 'Ты ответил(а) очень быстро. Давай притормозим и подумаем. ' : '') + res.question, tries === 1 ? 'Подумай' : 'Ещё подумай'); $('#cr-res').innerHTML = `<div class="cr-res bad"><b>Пока не то.</b> ${tries === 1 ? 'Подумай над вопросом и попробуй ещё раз.' : 'Последняя попытка. Потом я покажу, как проверить.'}</div>`;
-          $('#cr-chk').textContent = 'Ещё раз'; $('#cr-in').focus(); return;
+          $('#cr-chk').textContent = 'Ещё раз'; const inp = $('#cr-in'); inp.focus(); inp.select(); return;
         }
         if (S.pend && S.pend.n === S.cur.n) { fetch('/api/student/learn/outcome', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ context: S.pend.context, style: S.pend.style, success: !!res.correct }) }).catch(() => {}); S.pend = null; }
         if (!res.retried) { S.stat.answered += 1; if (res.correct) S.stat.correct += 1; S.results.push(!!res.correct); }
         if (res.mastery != null) S.cur.mastery = res.mastery;
         S.shown.add(`${S.item.ex}:${S.item.i}`); pips();
         $('#cr-board').querySelectorAll('button:not(#cr-showrule), input').forEach((x) => { x.disabled = true; });
-        setBar();
+        const chk = $('#cr-chk'); if (chk) { chk.textContent = 'Проверить'; chk.hidden = true; }
         const showKey = !(res.correct && auto) && res.key;
         const was = (S.item.wasWrong || res.retried) && res.correct;
         say(res.correct ? (was ? 'Вот! Здесь мы спотыкались, а теперь получилось. Это и есть прогресс.' : lineOf('right', PRAISE)) : (S.mode === 'check' ? 'Спасибо, это мне поможет.' : lineOf('wrong', MISS)), res.correct ? '' : 'Разбор');
@@ -190,7 +186,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
         $('#cr-next').onclick = advance; $('#cr-next').focus();
       } catch (e) { say(e.message || 'Не получилось проверить. Попробуй ещё раз.'); }
     };
-    if (auto) { waitSend('Твой ответ', () => send()); }
+    if (auto) { $('#cr-chk').onclick = () => send(); const inp = $('#cr-in'); inp.focus(); inp.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); send(); } }; }
     else $('#cr-board').querySelectorAll('[data-v]').forEach((b) => { b.onclick = () => send(b.dataset.v); });
   }
 
@@ -233,37 +229,34 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   const paintVoice = () => { const v = $('#cr-voice'); v.setAttribute('aria-pressed', voice); v.textContent = engine.supported ? `Голос: ${voice ? 'вкл' : 'выкл'}` : 'Голоса нет'; v.disabled = !engine.supported; };
   $('#cr-voice').onclick = () => { voice = !voice; store.set('slovo_voice', voice ? 'on' : 'off'); if (!voice) { engine.stop(); actor.talk(false); } else if (lastSaid) say(lastSaid, '', { log: false }); paintVoice(); };
   paintVoice();
-  if (mic) { const mb = $('#cr-mic'); mb.hidden = false; mb.onclick = async () => { mb.classList.add('rec'); try { const t = await mic(); $('#cr-in').value = t; $('#cr-in').focus(); } catch { say('Не расслышал. Попробуй ещё раз или напиши.', '', { log: false }); } mb.classList.remove('rec'); }; }
+  if (mic) { const mb = $('#cr-mic'); mb.hidden = false; mb.onclick = async () => { mb.classList.add('rec'); try { const t = await mic(); $('#cr-ask').value = t; $('#cr-ask').focus(); } catch { say('Не расслышал. Попробуй ещё раз или напиши.', '', { log: false }); } mb.classList.remove('rec'); }; }
   $('#cr-repeat').onclick = () => { if (lastSaid) { const was = voice; voice = engine.supported; say(lastSaid, '', { log: false }); voice = was; } };
-  $('#cr-bar').onsubmit = (e) => {
+  // ожидание ответа в разговоре (знакомство в начале урока); обычно форма отправляет вопрос учителю
+  let chatWaiter = null;
+  $('#cr-askf').onsubmit = async (e) => {
     e.preventDefault();
-    const text = $('#cr-in').value.trim(); if (!text || !onSend) return;
-    const fn = onSend; fn(text);
-    // ответ на задание берёт значение из строки сам; приветственные реплики очищают строку здесь
-    if (!$('#cr-bar').dataset.keep) $('#cr-in').value = '';
-  };
-  // когда ждём не ответ, а свободное сообщение: Enter отправляет вопрос учителю (форма с неактивной кнопкой Enter не принимает)
-  $('#cr-in').addEventListener('keydown', (e) => { if (e.key === 'Enter' && !onSend) { e.preventDefault(); $('#cr-askbtn').click(); } });
-  $('#cr-askbtn').onclick = async () => {
-    const text = $('#cr-in').value.trim(); if (!text) { $('#cr-in').focus(); return; }
-    $('#cr-in').value = ''; cmsg(text); say('Секунду, думаю…', '', { log: false });
+    const text = $('#cr-ask').value.trim(); if (!text) return;
+    $('#cr-ask').value = ''; cmsg(text);
+    if (chatWaiter) { const w = chatWaiter; chatWaiter = null; w(text); return; }
+    say('Секунду, думаю…', '', { log: false });
     try { const r = await api('/api/student/tutor/message', { method: 'POST', body: { text, task: curTask } }); say(r.reply, 'Отвечает учитель'); }
     catch (err) { say(err.message || 'Не получилось ответить. Попробуй ещё раз.'); }
   };
 
   // живое знакомство: учитель здоровается, спрашивает про настроение и отвечает; урок за это время собирается
   async function greet() {
+    setBoard('<h2>Готовлю урок</h2><p class="cr-instr">Смотрю, что ты уже умеешь и что стоит повторить.</p>');
     say(`${persona.hello || `Здравствуй! Я ${charName}, твой цифровой учитель.`} Как ты сегодня? Как настроение?`);
-    const chipsHtml = ['Хорошо', 'Нормально', 'Так себе', 'Устал(а)'].map((t) => `<button class="cr-btn" type="button" data-mood="${esc(t)}">${esc(t)}</button>`).join('');
-    setBoard(`<div class="cr-verdict">${chipsHtml}</div>`);
-    const mood = await Promise.race([
-      waitText('Расскажи своими словами или выбери'),
-      new Promise((ok) => { $('#cr-board').querySelectorAll('[data-mood]').forEach((b) => { b.onclick = () => { cmsg(b.dataset.mood); ok(b.dataset.mood); }; }); }),
-    ]);
-    setBar();
-    $('#cr-board').querySelectorAll('.cr-card').forEach((c) => { if (c.querySelector('[data-mood]')) c.remove(); });
+    const chat = chatEl();
+    chat.insertAdjacentHTML('beforeend', `<div class="cr-chips" id="cr-chips">${['Хорошо', 'Нормально', 'Так себе', 'Устал(а)'].map((t) => `<button class="cr-btn" type="button" data-mood="${esc(t)}">${esc(t)}</button>`).join('')}</div>`); toEnd();
+    const mood = await new Promise((ok) => {
+      chatWaiter = ok;
+      chat.querySelectorAll('[data-mood]').forEach((b) => { b.onclick = () => { chatWaiter = null; cmsg(b.dataset.mood); ok(b.dataset.mood); }; });
+      $('#cr-ask').focus();
+    });
+    const chips = $('#cr-chips'); if (chips) chips.remove();
     const low = /плох|устал|груст|не очень|так себе|ужас|болит|не выспал|скучн/i.test(mood);
-    say(low ? 'Понимаю. Тогда идём маленькими шагами, без спешки. Если что-то будет непонятно, нажми «Спросить учителя».' : 'Это хорошо! Тогда начинаем. Если что-то будет непонятно, нажми «Спросить учителя».');
+    say(low ? 'Понимаю. Тогда идём маленькими шагами, без спешки. Если что-то будет непонятно, напиши мне в строке внизу.' : 'Это хорошо! Тогда начинаем. Если что-то будет непонятно, просто напиши мне в строке внизу.');
   }
 
   async function start() {
