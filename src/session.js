@@ -146,11 +146,13 @@ export function sessionItems(studentId, n, query = {}) {
       const ref = `ref:${s.grade}:${t.n}:${ex}:${i}`;
       if (skip.has(`${ex}:${i}`)) return;
       const h = hist.has(ref) ? hist.get(ref) : -1;
-      const md = modeOf(raw, (e.answers || [])[i]); out.push({ ex, i, text, teacher, instr: e.instr, kind: e.kind, mode: md, fmt: formatOf(e, md), rank: (h === 0 ? 0 : h === -1 ? 1 : 2) + (dict ? 0.5 : 0) + (e.levelId === 'basic' || !e.levelId ? 0 : 0.1) });
+      const md = modeOf(raw, (e.answers || [])[i]);
+      if (md === 'self' && query.self !== '1') return; // ученик сам себя не оценивает: только задания, которые проверяет учитель
+      out.push({ ex, i, text, teacher, instr: e.instr, kind: e.kind, mode: md, fmt: formatOf(e, md), rank: ((h === 0 ? 0 : h === -1 ? 1 : 2) - (Number(query.like) === ex && h !== 0 ? 0.6 : 0)) + (dict ? 0.5 : 0) + (e.levelId === 'basic' || !e.levelId ? 0 : 0.1) });
     });
   });
   // Устные и письменные задания по правилам темы (из данных базы, без выдуманных фактов)
-  synth(t).forEach((x, k) => {
+  (query.self === '1' ? synth(t) : []).forEach((x, k) => {
     const ref = `ref:${s.grade}:${t.n}:${x.ex}:${x.i}`;
     if (skip.has(`${x.ex}:${x.i}`)) return;
     const h = hist.has(ref) ? hist.get(ref) : -1;

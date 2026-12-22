@@ -117,7 +117,9 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   // ---- сценарий урока ----
   async function openBlock(b) {
     S.cur = b; S.stat = { answered: 0, correct: 0 }; S.results = []; S.shown = new Set(); S.items = []; S.item = null;
+    S.errors = []; S.carry = []; S.streak = 0; S.sinceErr = 0; S.like = null;
     pips();
+    if (S.mode !== 'check') { await loadItems(); if (!S.items.length) return nextBlock(); } // темы без заданий, которые проверяет учитель, пропускаем
     if (S.mode === 'check') {
       hideRule();
       if (!S.checkIntro) { S.checkIntro = true; say('Сначала короткая проверочная работа. По ней я пойму, с чего лучше начать. Ошибаться можно: так я лучше пойму, что тебе повторить.'); setBoard(`<h2>Проверочная работа</h2><p class="cr-instr">Отвечай, как получится. Подсказок не будет.</p>${mainBtn('cr-go', 'Начнём')}`); await new Promise((ok) => { $('#cr-go').onclick = ok; }); }
@@ -140,11 +142,12 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
 
   async function loadItems() {
     const q = new URLSearchParams({ limit: S.mode === 'check' ? '2' : '10', skip: [...S.shown].join(',') });
+    if (S.like != null) q.set('like', String(S.like)); // после ошибки берём похожие задания из того же упражнения
     const d = await api(`/api/student/session/topics/${S.cur.n}/items?${q}`);
-    S.items = d.items;
+    S.items = d.items.filter((x) => x.mode !== 'self'); // ученик сам себя не оценивает
   }
   async function firstTask() {
-    await loadItems();
+    if (!S.items.length) await loadItems();
     if (!S.items.length) return nextBlock();
     S.item = S.items.shift(); return paintTask();
   }
@@ -158,7 +161,10 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     S.guide = null;
     let lead = miss3 ? 'Давай не будем спешить и сначала посмотрим на правило на доске. ' : '';
     let tail = '';
-    if (S.mode !== 'check' && auto && S.guidedLeft > 0 && it.guide && it.guide.length) {
+    if (S.mode !== 'check' && auto && it.redo && it.guide && it.guide.length) {
+      S.guide = { steps: it.guide, k: 0 };
+      lead = `Работа над ошибками. Вернёмся к заданию, где мы споткнулись. Правило перед тобой. ${lead}`; tail = ` Начнём с вопроса. ${it.guide[0]}`;
+    } else if (S.mode !== 'check' && auto && S.guidedLeft > 0 && it.guide && it.guide.length) {
       S.guidedLeft -= 1; S.guidedUsed = true; S.guide = { steps: it.guide, k: 0 };
       lead = `${S.guidedLeft === 1 ? 'Делаем вместе. ' : 'Ещё одно вместе. '}${lead}`; tail = ` Начнём с вопроса. ${it.guide[0]}`;
     } else if (S.mode !== 'check' && S.guidedUsed && !S.soloSaid) {
@@ -196,6 +202,13 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
         if (!res.retried) { S.stat.answered += 1; if (res.correct) S.stat.correct += 1; S.results.push(!!res.correct); }
         if (res.mastery != null) S.cur.mastery = res.mastery;
         S.shown.add(`${S.item.ex}:${S.item.i}`); pips();
+        if (S.mode !== 'check') { // работа над ошибками: ошибка возвращается позже, пока не будет сделано верно с первого раза
+          const clean = !S.item.wasWrong && !!res.correct;
+          S.streak = clean ? (S.streak || 0) + 1 : 0;
+          if (S.item.redo) {
+            if (!clean) { const n = (S.item.redoCount || 0) + 1; if (n < 3) S.errors.push({ ...S.item, wasWrong: false, redoCount: n }); else S.carry.push(S.item.text); }
+          } else if (S.item.wasWrong) { S.errors.push({ ...S.item, wasWrong: false, redo: true, redoCount: 0 }); S.like = S.item.ex; S.sinceErr = 0; }
+        }
         $('#cr-board').querySelectorAll('button:not(#cr-showrule), input').forEach((x) => { x.disabled = true; });
         const chk = $('#cr-chk'); if (chk) { chk.textContent = 'Проверить'; chk.hidden = true; }
         const showKey = !(res.correct && auto) && res.key;
@@ -226,18 +239,28 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     else $('#cr-board').querySelectorAll('[data-v]').forEach((b) => { b.onclick = () => send(b.dataset.v); });
   }
 
+  const AUTO_STREAK = 5; // тема закрывается, когда ошибки отработаны и пять заданий подряд сделаны верно с первой попытки
   async function advance() {
     const a = S.stat.answered; const acc = a ? S.stat.correct / a : 0;
     if (S.mode === 'check') { if (a >= 2 || !S.items.length) return nextBlock(); }
-    else if (a >= S.rules.doneMin && acc * 100 >= S.rules.donePct) {
-      S.done.push(S.cur.n);
-      say(`Тема «${S.cur.title}» пройдена: ${Math.round(acc * 100)}% верных. У тебя получилось!`, 'Тема закрыта'); cheer();
-      setBoard(`<h2>Тема пройдена</h2><p class="cr-instr">«${esc(S.cur.title)}»: ${S.stat.correct} верных из ${a}.</p>${mainBtn('cr-go', 'Идём дальше')}`);
-      await new Promise((ok) => { $('#cr-go').onclick = ok; });
-      return nextBlock();
+    else {
+      const clear = !S.errors.length && S.streak >= AUTO_STREAK;
+      if (a >= S.rules.doneMin && acc * 100 >= S.rules.donePct && clear) {
+        S.done.push(S.cur.n);
+        say(`Тема «${S.cur.title}» пройдена. Пять заданий подряд ты сделал(а) верно с первой попытки, а ошибки мы разобрали. Это уже почти автоматизм!`, 'Тема закрыта'); cheer();
+        setBoard(`<h2>Тема пройдена</h2><p class="cr-instr">«${esc(S.cur.title)}»: ${S.stat.correct} верных из ${a}.</p>${mainBtn('cr-go', 'Идём дальше')}`);
+        await new Promise((ok) => { $('#cr-go').onclick = ok; });
+        return nextBlock();
+      }
+      // ошибка возвращается через два задания (или сразу, если новых заданий не осталось)
+      if (S.errors.length && (S.sinceErr >= 2 || !S.items.length)) { S.item = S.errors.shift(); S.sinceErr = 0; return paintTask(); }
+      S.sinceErr = (S.sinceErr || 0) + 1;
     }
     if (!S.items.length) { await loadItems(); if (!S.items.length) { S.shown.clear(); await loadItems(); } }
-    if (!S.items.length) { S.done.push(S.cur.n); return nextBlock(); }
+    if (!S.items.length) {
+      if (S.errors.length) { S.item = S.errors.shift(); S.sinceErr = 0; return paintTask(); }
+      S.done.push(S.cur.n); return nextBlock();
+    }
     S.item = S.items.shift(); return paintTask();
   }
 
