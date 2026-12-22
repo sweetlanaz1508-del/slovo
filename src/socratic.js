@@ -62,9 +62,21 @@ export function questionFor(kind, level = 0, topic = '', ctx = null) {
   const generic = Q[kind] || Q.other;
   const pickGeneric = generic[Math.max(0, Math.min(generic.length - 1, Number(level) || 0))];
   const precise = ['empty', 'form', 'spacing', 'count'].includes(kind);
-  const q = level >= 1 ? (fam?.q1 || pickGeneric) : (precise ? pickGeneric : (fam?.q0 || pickGeneric));
+  // лестница наводящих вопросов: 0 «что видишь», 1 «какой признак», 2 «как проверить», 3 «что из этого следует»
+  const lad = Array.isArray(fam?.ladder) && fam.ladder.length ? fam.ladder : null;
+  const step = lad ? lad[Math.min(lad.length - 1, level >= 1 ? level + 1 : 0)] : null;
+  const q = precise && level < 1 ? pickGeneric : (step || (level >= 1 ? (fam?.q1 || pickGeneric) : (precise ? pickGeneric : (fam?.q0 || pickGeneric))));
   // вторая ступень привязана к теме урока: напоминает, где искать опору, но правило не называет
   return level >= 1 && topic ? `Мы сейчас в теме «${topic}». ${q}` : q;
 }
 export const restateFor = (ctx) => classify(ctx)?.restate || 'Скажи правило своими словами. От чего зависит выбор?';
 export const ERROR_KINDS = Object.keys(Q);
+
+/** Следующий наводящий вопрос в свободном разговоре: берём ту ступень лестницы, которую учитель ещё не задавал. */
+export function nextQuestion(ctx = {}, recent = []) {
+  const fam = classify(ctx);
+  const steps = (Array.isArray(fam?.ladder) && fam.ladder.length ? fam.ladder : [fam?.q0, fam?.q1]).filter(Boolean);
+  if (!steps.length) return 'Что ты замечаешь в этом слове?';
+  const said = (st) => recent.some((x) => String(x).includes(String(st).slice(0, 30)));
+  return steps.find((st) => !said(st)) || steps[steps.length - 1];
+}

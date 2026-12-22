@@ -1,7 +1,7 @@
 // Запрограммированные реакции на свободные слова ребёнка. Работают без нейросети.
 // Правило то же, что у всего учителя: ответ и правило не раскрываются, учитель возвращает к мышлению.
 import { stem, sameStem } from './ru.js';
-import { classify } from './socratic.js';
+import { nextQuestion } from './socratic.js';
 // выбор реплики: по тексту ребёнка, но не повторяем то, что учитель только что сказал
 const pick = (arr, seed, recent = []) => { const fresh = arr.filter((r) => !recent.some((x) => String(x).startsWith(String(r).slice(0, 24)))); return pickRaw(fresh.length ? fresh : arr, seed); };
 const pickRaw = (arr, seed) => arr[Math.abs([...String(seed)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7)) % arr.length];
@@ -89,8 +89,8 @@ const fuzzy = (t) => {
 };
 
 /** Реакция учителя на свободную реплику или null, если ни одна не подошла. */
-const fill = (r, task) => r
-  .replace('{ВОПРОС}', (classify({ instr: task?.instr, topic: task?.topic, kind: task?.kind })?.q0) || 'Что ты замечаешь в этом слове?')
+const fill = (r, task, recent = []) => r
+  .replace('{ВОПРОС}', () => nextQuestion({ instr: task?.instr, topic: task?.topic, kind: task?.kind }, recent))
   .replace('{ТЕМА}', task?.topic ? `У нас тема «${task.topic}». ` : '')
   .replace(/ «\{задание\}»/g, task?.text ? ` «${String(task.text).slice(0, 80)}»` : '')
   .replace('{тема}', task?.topic || 'этой темы');
@@ -101,7 +101,7 @@ export function smallTalk(text, { teacherName = 'Учитель SLOVO', task = n
   for (const [id, rx, replies] of INTENTS) {
     if (!rx.test(t) && id !== fz) continue;
     const r = pick(replies, t, recent);
-    return { id, reply: r === 'NAME' ? `Я цифровой учитель, меня зовут ${teacherName}. Продолжим урок?` : fill(r, task) };
+    return { id, reply: r === 'NAME' ? `Я цифровой учитель, меня зовут ${teacherName}. Продолжим урок?` : fill(r, task, recent) };
   }
   return null;
 }

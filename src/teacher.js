@@ -5,7 +5,7 @@ import { badRequest, notFound } from './util.js';
 import { readOverrides } from './scripts.js';
 import { smallTalk } from './dialog.js';
 import { taughtReply, recordUnknown } from './unknown.js';
-import { classify } from './socratic.js';
+import { classify, nextQuestion } from './socratic.js';
 import { activeMemory, logMessage, recentMessages, raiseAlert, getCommSettings } from './family.js';
 
 // Цифровой учитель. Источник знаний: проверенная база SLOVO. Нейросеть только ведёт диалог.
@@ -137,14 +137,13 @@ export function scriptReply(text, task, ctx, out = {}) {
   if (/ответ|(?<![а-я])скажи|подскажи|не знаю|не понима|помоги/.test(t)) {
     const asks = ch.lines && ch.lines.ask;
     return task && task.text
-      ? 'Ответ ты найдёшь сам, а я помогу думать. ' + (asks && asks.length ? asks[Math.floor(Math.random() * asks.length)] : 'Что ты замечаешь в этом слове?')
+      ? 'Ответ ты найдёшь сам, а я помогу думать. ' + (classify({ instr: task.instr, topic: task.topic })?.ladder ? nextQuestion({ instr: task.instr, topic: task.topic }, ctx.recent || []) : (asks && asks.length ? asks[Math.floor(Math.random() * asks.length)] : 'Что ты замечаешь в этом слове?'))
       : 'Давай начнём с урока: нажми «Начать урок», и я помогу с первым заданием.';
   }
   if (/спасибо/.test(t)) return 'Пожалуйста! Продолжим?';
   out.unknown = true;
   if (task && task.text) {
-    const fam = classify({ instr: task.instr, topic: task.topic });
-    const q = fam?.q0 || 'Что ты в нём замечаешь? Мне важно понять твою мысль.';
+    const q = nextQuestion({ instr: task.instr, topic: task.topic }, ctx.recent || []);
     const openers = ['Давай вернёмся к заданию.', 'Я тебя слышу. Давай посмотрим на задание ещё раз.', 'Понял(а) тебя. Вернёмся к слову из задания.', 'Хорошо. А теперь к заданию.'];
     const fresh = openers.filter((o) => !(ctx.recent || []).some((x) => String(x).startsWith(o.slice(0, 14))));
     return `${(fresh.length ? fresh : openers)[Math.floor(Math.random() * (fresh.length || openers.length))]} ${q}`;
