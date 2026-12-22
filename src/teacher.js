@@ -126,13 +126,13 @@ export function scriptReply(text, task, ctx, out = {}) {
   const t = String(text || '').toLowerCase();
   const ch = persona(ctx.character);
   if (/привет|здравств|добрый/.test(t)) return ch.hello;
-  if (/ты\s+(человек|робот|живой|настоящий)|кто\s+ты/.test(t)) return 'Я цифровой учитель SLOVO: программа, меня создала живая учительница, а не человек в экране. Зато я помню, что у тебя получается, и помогаю заниматься. А если нужен живой репетитор, скажи родителям.';
+  if (/ты\s+(человек|робот|живой|настоящий)|кто\s+ты|ты\s+кто/.test(t)) return 'Я цифровой учитель SLOVO: программа, меня создала живая учительница, а не человек в экране. Зато я помню, что у тебя получается, и помогаю заниматься. А если нужен живой репетитор, скажи родителям.';
   if (/устал|не\s+хочу\s+(больше|занима)|надоело|хватит/.test(t)) { const e = ch.lines && ch.lines.tired; return e && e.length ? (task && task.text ? `${e[0]} Мы уже заканчиваем, осталось совсем чуть-чуть.` : e[0]) : 'Давай сделаем паузу. Можно закончить урок и вернуться позже.'; }
   if (/правил/.test(t) && !(task && task.rule)) return 'Этого правила нет в моей базе, и выдумывать я не буду. Лучше уточнить у репетитора. А пока давай вернёмся к заданию.';
   if (/(всегда|никогда)\s+(пишется|пишут)|я\s+(думаю|считаю)|по-моему/.test(t)) return 'Интересная мысль. На что ты опираешься? Как это можно проверить?';
   const tr = taughtReply(text);
   if (tr) return tr;
-  const st = smallTalk(text, { teacherName: ch.name, task });
+  const st = smallTalk(text, { teacherName: ch.name, task, recent: ctx.recent || [] });
   if (st) return st.reply;
   if (/ответ|(?<![а-я])скажи|подскажи|не знаю|не понима|помоги/.test(t)) {
     const asks = ch.lines && ch.lines.ask;
@@ -142,7 +142,13 @@ export function scriptReply(text, task, ctx, out = {}) {
   }
   if (/спасибо/.test(t)) return 'Пожалуйста! Продолжим?';
   out.unknown = true;
-  if (task && task.text) { const fam = classify({ instr: task.instr, topic: task.topic }); return `Давай вернёмся к заданию. ${fam?.q0 || 'Что ты в нём замечаешь? Мне важно понять твою мысль.'}`; }
+  if (task && task.text) {
+    const fam = classify({ instr: task.instr, topic: task.topic });
+    const q = fam?.q0 || 'Что ты в нём замечаешь? Мне важно понять твою мысль.';
+    const openers = ['Давай вернёмся к заданию.', 'Я тебя слышу. Давай посмотрим на задание ещё раз.', 'Понял(а) тебя. Вернёмся к слову из задания.', 'Хорошо. А теперь к заданию.'];
+    const fresh = openers.filter((o) => !(ctx.recent || []).some((x) => String(x).startsWith(o.slice(0, 14))));
+    return `${(fresh.length ? fresh : openers)[Math.floor(Math.random() * (fresh.length || openers.length))]} ${q}`;
+  }
   return task && task.text
     ? 'Давай вернёмся к заданию. Что ты в нём замечаешь? Мне важно понять твою мысль.'
     : 'Расскажи, что у тебя получается хуже всего, и я предложу, с чего начать.';
@@ -178,6 +184,7 @@ export async function teacherReply(studentId, body = {}) {
   const task = body.task && typeof body.task === 'object'
     ? { topic: String(body.task.topic || '').slice(0, 120), text: String(body.task.text || '').slice(0, 400), instr: String(body.task.instr || '').slice(0, 200), rule: redact(String(body.task.rule || '')).slice(0, 700) } : null;
   const history = recentMessages(studentId, 8).filter((m) => m.role !== 'system');
+  ctx.recent = history.filter((m) => m.role !== 'child').map((m) => m.text).slice(-4);
   const messages = [
     { role: 'system', content: buildSystemPrompt(ctx, activeMemory(studentId), task) },
     ...history.map((m) => ({ role: m.role === 'child' ? 'user' : 'assistant', content: m.text })),
