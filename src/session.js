@@ -7,7 +7,7 @@ import { teacherId } from './repo.js';
 import { planDoc } from './base.js';
 import { recordAttempt, studentSkillProfile } from './intellect.js';
 import { modeOf, matchAnswer } from './practice.js';
-import { diagnose, questionFor, restateFor } from './socratic.js';
+import { diagnose, questionFor, restateFor, guideSteps } from './socratic.js';
 
 export const DONE_PCT = 90;
 export const DONE_MIN = 10;
@@ -53,7 +53,7 @@ function stats(studentId) {
   return m;
 }
 
-const ruleOut = (r) => ({ title: r.title, text: r.text, example: r.example || '', trick: r.trick || '' });
+const ruleOut = (r) => ({ title: r.title, text: r.text, example: r.example || '', trick: r.trick || '', src: String(r.src || ''), quote: r.verbatim === true && r.sourceType !== 'slovo-original' });
 function blockFor(t, st) {
   const s = st.get(norm(t.title));
   return {
@@ -169,6 +169,8 @@ export function sessionItems(studentId, n, query = {}) {
   }
   void first;
   items.forEach((it, k) => { items[k] = { ex: it.ex, i: it.i, text: it.text, teacher: it.teacher || '', instr: it.instr, kind: it.kind, mode: it.mode, fmt: it.fmt, fmtLabel: FORMAT_LABEL[it.fmt], wasWrong: it.rank < 1 }; });
+  // ступени наводящих вопросов для урока «вместе»: без ответов, только вопросы по теме задания
+  items.forEach((it) => { it.guide = guideSteps({ kind: it.kind, instr: it.instr, topic: t.title }); });
   return { n: t.n, title: t.title, items, left: Math.max(0, out.length - items.length) };
 }
 

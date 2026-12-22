@@ -80,3 +80,9 @@ export function nextQuestion(ctx = {}, recent = []) {
   const said = (st) => recent.some((x) => String(x).includes(String(st).slice(0, 30)));
   return steps.find((st) => !said(st)) || steps[steps.length - 1];
 }
+
+/** Все ступени наводящих вопросов для задания (для режима «делаем вместе»). */
+export function guideSteps(ctx = {}) {
+  const fam = classify(ctx);
+  return (Array.isArray(fam?.ladder) && fam.ladder.length ? fam.ladder : [fam?.q0, fam?.q1]).filter(Boolean);
+}

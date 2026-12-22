@@ -26,7 +26,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   root.className = 'cr';
   root.innerHTML = `<header class="cr-top"><span class="cr-mark"><i></i>SLOVO</span><div class="cr-who"><b id="cr-who"></b><span id="cr-topic"></span></div><div class="cr-prog"><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><small id="cr-plabel"></small></div><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
   <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-wave" id="cr-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cr-name">учитель · ${esc(charName)}</div><div class="cr-chat" id="cr-chat" aria-live="polite"></div><form class="cr-chatf" id="cr-askf" autocomplete="off"><input id="cr-ask" maxlength="400" autocomplete="off" aria-label="Сообщение учителю" placeholder="Напиши учителю"><button class="cr-btn" id="cr-mic" type="button" aria-label="Сказать голосом" hidden>🎤</button><button class="cr-btn main" type="submit">Отправить</button></form></aside>
-  <main class="cr-board" id="cr-board"></main></div>`;
+  <main class="cr-board" id="cr-board"><section class="cr-pin" id="cr-rule" hidden></section><div class="cr-work" id="cr-work"></div></main></div>`;
   const $ = (s) => root.querySelector(s);
   // «Актёр» — единый разъём персонажа. Сейчас это простой SVG. Когда появится анимация
   // (Rive, см. docs/CHARACTER_BRIEF.md), модуль положит свой фабрику в window.SLOVO_ACTORS[вид]
@@ -66,7 +66,8 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
 
   function ruleHtml(b) {
     if (!b.rules || !b.rules.length) return '<p class="cr-instr">Правила по этой теме в базе пока нет.</p>';
-    return b.rules.slice(0, 3).map((r) => `<section class="cr-rule"><h3>${esc(r.title)}</h3><ul>${sentences(r.text).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${chips(r.example).length ? `<div class="cr-chips">${chips(r.example).map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}${r.trick ? `<p class="cr-trick"><b>Запомни:</b> ${esc(r.trick)}</p>` : ''}</section>`).join('');
+    const srcLine = (r) => (r.src ? `<p class="cr-src">${r.quote ? 'Цитата' : 'Формулировка SLOVO'} · ${esc(String(r.src).slice(0, 110))}</p>` : '');
+    return b.rules.slice(0, 3).map((r) => `<section class="cr-rule" data-rule><h3>${esc(r.title)}</h3><ul>${sentences(r.text).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${chips(r.example).length ? `<div class="cr-chips">${chips(r.example).map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}${r.trick ? `<p class="cr-trick"><b>Запомни:</b> ${esc(r.trick)}</p>` : ''}${srcLine(r)}</section>`).join('');
   }
   // Четыре формы показа одного и того же проверенного правила; какую показать, решает самообучение.
   function styledRule(b, style) {
@@ -80,6 +81,14 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     };
     return rs.map((r) => `<section class="cr-rule"><h3>${esc(r.title)}</h3>${body(r)}${r.trick ? `<p class="cr-trick"><b>Запомни:</b> ${esc(r.trick)}</p>` : ''}</section>`).join('');
   }
+  // правило висит на доске всё время, пока изучаем тему
+  function showRule(b) {
+    const box = $('#cr-rule');
+    if (!b || !b.rules || !b.rules.length) { box.hidden = true; box.innerHTML = ''; return; }
+    box.hidden = false;
+    box.innerHTML = `<div class="cr-pin-h"><b>Правило</b><span>${esc(b.title)}</span></div><div class="cr-pin-b">${ruleHtml(b)}</div>`;
+  }
+  const hideRule = () => { const box = $('#cr-rule'); if (box) { box.hidden = true; box.innerHTML = ''; } };
   const ruleVisible = () => S.mode !== 'check' && S.cur.mastery < S.rules.hideRuleAt;
 
   function pips() {
@@ -90,23 +99,41 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     $('#cr-plabel').textContent = S.mode === 'check' ? 'Проверочная работа' : `Ответов: ${S.results.length} из ${need}`;
   }
 
-  function setBoard(html) { $('#cr-board').innerHTML = html; }
+  function setBoard(html) { $('#cr-work').innerHTML = html; }
   const mainBtn = (id, label) => `<div><button class="cr-btn main" id="${id}" type="button">${label}</button></div>`;
+
+  // ждём реплику ребёнка в разговоре слева или нажатие быстрого ответа
+  function askChat(labels) {
+    const chat = chatEl();
+    chat.insertAdjacentHTML('beforeend', `<div class="cr-chips" id="cr-chips2">${labels.map((t) => `<button class="cr-btn" type="button" data-q="${esc(t)}">${esc(t)}</button>`).join('')}</div>`); toEnd();
+    return new Promise((ok) => {
+      const done = (t) => { chatWaiter = null; const c = $('#cr-chips2'); if (c) c.remove(); ok(t); };
+      chatWaiter = (t) => done(t);
+      chat.querySelectorAll('[data-q]').forEach((b) => { b.onclick = () => { cmsg(b.dataset.q); done(b.dataset.q); }; });
+      $('#cr-ask').focus();
+    });
+  }
 
   // ---- сценарий урока ----
   async function openBlock(b) {
     S.cur = b; S.stat = { answered: 0, correct: 0 }; S.results = []; S.shown = new Set(); S.items = []; S.item = null;
     pips();
     if (S.mode === 'check') {
+      hideRule();
       if (!S.checkIntro) { S.checkIntro = true; say('Сначала короткая проверочная работа. По ней я пойму, с чего лучше начать. Ошибаться можно: так я лучше пойму, что тебе повторить.'); setBoard(`<h2>Проверочная работа</h2><p class="cr-instr">Отвечай, как получится. Подсказок не будет.</p>${mainBtn('cr-go', 'Начнём')}`); await new Promise((ok) => { $('#cr-go').onclick = ok; }); }
       return firstTask();
     }
-    if (ruleVisible()) {
-      say(`Тема сегодня: «${b.title}». Давай сначала посмотрим на правило. Читай не торопясь.`, 'Новая тема');
-      setBoard(`<h2>${esc(b.title)}</h2>${ruleHtml(b)}${mainBtn('cr-go', 'Понятно, к заданиям')}`);
-      await new Promise((ok) => { $('#cr-go').onclick = ok; });
+    showRule(b);
+    const fresh = ruleVisible() && (b.rules || []).length > 0;
+    S.guidedLeft = fresh ? 2 : 0; S.guidedUsed = false; S.soloSaid = false; S.guide = null;
+    if (fresh) {
+      const r0 = b.rules[0]; const read = sentences(r0.text).slice(0, 3).join(' ');
+      say(`Сегодня у нас тема «${b.title}». Правило перед тобой на доске, оно будет здесь весь урок. Читаем вместе: ${read} Посмотри на примеры. Что ты в них замечаешь?`, 'Новая тема');
+      setBoard('<p class="cr-instr">Читаем правило вместе. Задания появятся, когда договоримся.</p>');
+      const ans = await askChat(['Понятно, дальше', 'Не вижу']);
+      say(ans === 'Не вижу' ? 'Ничего страшного, так бывает. Правило на доске и есть подсказка к примерам. Первое задание сделаем вместе, я помогу.' : ans === 'Понятно, дальше' ? 'Хорошо, идём к заданиям. Первые два делаем вместе.' : 'Спасибо, что поделился(лась) мыслью. Проверим её на практике: первые задания делаем вместе.');
     } else {
-      say(`Тема «${b.title}» у тебя уже неплохо получается. Сразу к заданиям!`);
+      say(`Сегодня у нас тема «${b.title}». Она у тебя уже неплохо получается. Правило на доске, смотри на него, если нужно. Сразу к заданиям!`, 'Новая тема');
     }
     return firstTask();
   }
@@ -128,7 +155,16 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     curTask = { topic: S.cur.title, text: it.text, instr: it.instr, rule: (S.cur.rules || []).slice(0, 2).map((r) => `${r.title}: ${r.text}`).join('\n') };
     const miss3 = S.mode !== 'check' && S.results.length >= 3 && S.results.slice(-3).every((r) => !r) && S.backAt !== S.results.length;
     if (miss3) S.backAt = S.results.length;
-    say((miss3 ? 'Давай не будем спешить и сначала вспомним правило темы. ' : '') + it.instr, S.mode === 'check' ? 'Проверочная работа' : S.cur.title);
+    S.guide = null;
+    let lead = miss3 ? 'Давай не будем спешить и сначала посмотрим на правило на доске. ' : '';
+    let tail = '';
+    if (S.mode !== 'check' && auto && S.guidedLeft > 0 && it.guide && it.guide.length) {
+      S.guidedLeft -= 1; S.guidedUsed = true; S.guide = { steps: it.guide, k: 0 };
+      lead = `${S.guidedLeft === 1 ? 'Делаем вместе. ' : 'Ещё одно вместе. '}${lead}`; tail = ` Начнём с вопроса. ${it.guide[0]}`;
+    } else if (S.mode !== 'check' && S.guidedUsed && !S.soloSaid) {
+      S.soloSaid = true; lead = `Теперь попробуй сам(а). Я рядом: если застрянешь, напиши мне. ${lead}`;
+    }
+    say(lead + it.instr + tail, S.mode === 'check' ? 'Проверочная работа' : S.cur.title);
     const t0 = Date.now(); clearTimeout(S.idle); clearTimeout(S.idle2);
     // учитель сам заговаривает, если ученик молчит: сначала мягко (25 с), затем предлагает начать с малого (70 с)
     if (S.mode !== 'check') {
@@ -238,6 +274,13 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     const text = $('#cr-ask').value.trim(); if (!text) return;
     $('#cr-ask').value = ''; cmsg(text);
     if (chatWaiter) { const w = chatWaiter; chatWaiter = null; w(text); return; }
+    // «делаем вместе»: ответ на наводящий вопрос ведёт к следующему вопросу, а настоящие вопросы уходят учителю
+    if (S && S.guide && !/\?\s*$/.test(text) && !/^(почему|зачем|как |что |а |можно|не понимаю|не знаю|помоги|подскаж)/i.test(text)) {
+      S.guide.k += 1; const st = S.guide.steps[S.guide.k];
+      if (st) say(`Принято. Следующий вопрос: ${st}`, 'Делаем вместе');
+      else { S.guide = null; say('Теперь у тебя есть всё, чтобы ответить. Впиши ответ на доске.', 'Делаем вместе'); }
+      return;
+    }
     say('Секунду, думаю…', '', { log: false });
     try { const r = await api('/api/student/tutor/message', { method: 'POST', body: { text, task: curTask } }); say(r.reply, 'Отвечает учитель'); }
     catch (err) { say(err.message || 'Не получилось ответить. Попробуй ещё раз.'); }

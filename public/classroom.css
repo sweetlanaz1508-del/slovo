@@ -135,3 +135,12 @@
   .cr-wave{display:none}
 }
 .cr-chat{margin-top:16px}
+
+/* Правило висит на доске весь урок */
+.cr-board{display:flex;flex-direction:column;gap:14px;align-content:start}
+.cr-work{min-width:0;display:grid;gap:14px;align-content:start}
+.cr-pin{position:sticky;top:0;z-index:2;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:16px;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);padding:12px 16px;max-height:34vh;overflow-y:auto}
+.cr-pin-h{display:flex;gap:10px;align-items:baseline;font:12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.cr-pin-h b{color:var(--acc)}
+.cr-pin .cr-rule{margin:0 0 8px}.cr-pin .cr-rule h3{font-size:16px;margin:0 0 4px}.cr-pin li,.cr-pin p{font-size:15px;line-height:1.45}
+.cr-src{font:11.5px var(--mono);color:var(--muted);margin:4px 0 0}
