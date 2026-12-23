@@ -726,6 +726,18 @@ function migrate(conn) {
         PRIMARY KEY (context, style)
       );
     `)],
+    // Подготовка к контрольной, самостоятельной, диктанту: ученик, дата работы, темы
+    ['0022_exam_prep', () => conn.exec(`
+      CREATE TABLE IF NOT EXISTS exam_prep (
+        id TEXT PRIMARY KEY,
+        student_id TEXT NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+        title TEXT NOT NULL DEFAULT '',
+        due_date TEXT NOT NULL,
+        topics TEXT NOT NULL DEFAULT '[]',
+        created_at TEXT NOT NULL
+      );
+      CREATE INDEX IF NOT EXISTS idx_exam_prep_student ON exam_prep(student_id, due_date);
+    `)],
   ];
 
   for (const [id, run] of migrations) {

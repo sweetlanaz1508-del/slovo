@@ -74,6 +74,10 @@ export function sessionStart(studentId, body = {}) {
   const base = { student: s.full_name, grade: s.grade, exam, examNote: exam ? `Цель — ${exam}: задания КИМ ФИПИ в базе пока не загружены, идут задания по программе.` : '' };
   const hasHistory = [...st.values()].some((x) => x.attempts > 0);
 
+  if (Array.isArray(body.topicNs) && body.topicNs.length) {
+    const want = new Set(body.topicNs.map(Number));
+    return { ...base, mode: 'topics', blocks: topics.filter((t) => want.has(t.n)).map((t) => blockFor(t, st)), missing: [] };
+  }
   if (asked.length) {
     const found = []; const missing = [];
     for (const a of asked) {

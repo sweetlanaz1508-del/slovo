@@ -1,0 +1,66 @@
+import { test, before, after } from 'node:test';
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+
+const PORT = 5750 + Math.floor(Math.random() * 200);
+const BASE = `http://127.0.0.1:${PORT}`;
+let child; let dir;
+const call = async (path, o = {}) => {
+  const headers = {};
+  if (o.body) headers['content-type'] = 'application/json';
+  if (o.cookie) headers.cookie = o.cookie;
+  const res = await fetch(BASE + path, { method: o.method || 'GET', headers, body: o.body ? JSON.stringify(o.body) : undefined });
+  const setc = res.headers.get('set-cookie');
+  return { status: res.status, data: await res.json().catch(() => null), cookie: setc ? setc.split(';')[0] : undefined };
+};
+before(async () => {
+  dir = mkdtempSync(join(tmpdir(), 'slovo-prep-'));
+  child = spawn(process.execPath, ['src/server.js'], { cwd: process.cwd(), env: { ...process.env, PORT: String(PORT), SLOVO_DB: join(dir, 't.db') }, stdio: 'pipe' });
+  await new Promise((ok, bad) => {
+    const t = setTimeout(() => bad(new Error('сервер не поднялся')), 15000);
+    child.stdout.on('data', (c) => { if (String(c).includes('запущена')) { clearTimeout(t); ok(); } });
+    child.on('exit', (c) => bad(new Error(`сервер завершился: ${c}`)));
+  });
+});
+after(() => { child?.kill(); rmSync(dir, { recursive: true, force: true }); });
+
+
+test('подготовка к работе: назначение, план по дням, слабое первым, урок по темам подготовки', async () => {
+  const st = await call('/api/students', { method: 'POST', body: { fullName: 'Прохор Тестов', grade: 6 } });
+  const sid = st.data.id;
+  const day = (n) => new Date(Date.now() + 3 * 3600e3 + n * 86400e3).toISOString().slice(0, 10);
+  assert.equal((await call(`/api/students/${sid}/exam-prep`, { method: 'POST', body: { dueDate: day(-2), topics: 'безударные гласные' } })).status, 400);
+  assert.equal((await call(`/api/students/${sid}/exam-prep`, { method: 'POST', body: { dueDate: day(5), topics: '' } })).status, 400);
+  const ok = await call(`/api/students/${sid}/exam-prep`, { method: 'POST', body: { title: 'Диктант', dueDate: day(5), topics: 'безударные гласные в корне; правописание приставок' } });
+  assert.equal(ok.status, 200);
+  assert.ok(ok.data.topics.length >= 1);
+  const list = await call(`/api/students/${sid}/exam-prep`);
+  assert.equal(list.data.length, 1);
+  const p = list.data[0];
+  assert.equal(p.daysLeft, 5);
+  assert.ok(p.todayTopics.length >= 1 && p.todayTopics.length <= 2);
+  assert.ok(p.topics.every((t) => /занимались|плавает|получается|уверенно/.test(t.state)));
+  assert.ok(!JSON.stringify(p.topics.map((t) => t.state)).match(/\d/), 'без цифр на человеческом языке');
+  assert.equal((await call(`/api/students/${sid}/exam-prep/${p.id}`, { method: 'DELETE' })).status, 200);
+  assert.equal((await call(`/api/students/${sid}/exam-prep`)).data.length, 0);
+});
+test('ребёнок видит подготовку в кабинете и начинает урок по её темам', async () => {
+  const reg = await call('/api/parent/register', { method: 'POST', body: { contact: 'pp@x.ru', password: '12345678', consent: true } });
+  const kid = await call('/api/parent/children', { method: 'POST', cookie: reg.cookie, body: { alias: 'Рысь', grade: 6 } });
+  const setup = await call('/api/student/setup', { method: 'POST', body: { invite: kid.data.inviteCode, login: 'rys6', password: 'secret12' } });
+  const ov0 = await call('/api/student/overview', { cookie: setup.cookie });
+  assert.deepEqual(ov0.data.preps, []);
+  const sid = ov0.data.profile.id ?? (await call('/api/students')).data.find((s) => /Рысь/.test(s.fullName))?.id;
+  const due = new Date(Date.now() + 3 * 3600e3 + 3 * 86400e3).toISOString().slice(0, 10);
+  const mk = await call(`/api/students/${sid}/exam-prep`, { method: 'POST', body: { dueDate: due, topics: 'правописание приставок' } });
+  assert.equal(mk.status, 200);
+  const ov = await call('/api/student/overview', { cookie: setup.cookie });
+  assert.equal(ov.data.preps.length, 1);
+  const s = await call('/api/student/session/start', { method: 'POST', cookie: setup.cookie, body: { prep: ov.data.preps[0].id } });
+  assert.equal(s.data.mode, 'topics');
+  assert.ok(s.data.blocks.length >= 1);
+  assert.equal((await call('/api/student/session/start', { method: 'POST', cookie: setup.cookie, body: { prep: 'prp_нет' } })).status, 404);
+});

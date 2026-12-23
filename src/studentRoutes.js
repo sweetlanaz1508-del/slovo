@@ -18,6 +18,7 @@ import {
   getSubmissionFile,
 } from './assignments.js';
 import { sessionStart, sessionItems, sessionCheck, sessionNext, DONE_PCT, DONE_MIN, HIDE_RULE_AT } from './session.js';
+import { activePreps, prepTopicNs } from './prep.js';
 import { subscriptionState } from './family.js';
 import { teacherReply, teacherHistory, chooseTeacher } from './teacher.js';
 import { studentBoard, studentBoards, studentSaveBoard } from './boards.js';
@@ -131,6 +132,7 @@ export function registerStudentRoutes(api) {
       assignments,
       openCount: open.length,
       upcomingLessons: lessons,
+      preps: activePreps(studentId),
       boards,
       payment: (() => {
         const r = db.prepare('SELECT s.default_rate AS rate, t.pay_info AS info, t.pay_link AS link, t.pay_qr AS qr FROM students s JOIN teachers t ON t.id = s.teacher_id WHERE s.id = ?').get(studentId);
@@ -207,7 +209,10 @@ export function registerStudentRoutes(api) {
     return studentId;
   };
   api.post('/api/student/session/start', (req, { body }) => ({
-    ...sessionStart(requireLearner(req), { topics: body?.topics ?? '' }),
+    ...(() => {
+      const sid = requireLearner(req);
+      return body?.prep ? sessionStart(sid, { topicNs: prepTopicNs(sid, String(body.prep)) }) : sessionStart(sid, { topics: body?.topics ?? '' });
+    })(),
     rules: { donePct: DONE_PCT, doneMin: DONE_MIN, hideRuleAt: HIDE_RULE_AT },
   }));
   api.get('/api/student/session/topics/:n/items', (req, { params, query }) => {

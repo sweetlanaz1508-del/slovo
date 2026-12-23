@@ -329,7 +329,8 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     try { return await run(); } catch (e) { say(e.message || 'Что-то пошло не так. Обнови страницу.'); }
   }
   async function run() {
-    const pending = post('start', {}); pending.catch(() => {});
+    const prepId = new URLSearchParams(location.search).get('prep');
+    const pending = post('start', prepId ? { prep: prepId } : {}); pending.catch(() => {});
     await greet();
     const d = await pending;
     $('#cr-who').textContent = `${d.student} · ${d.grade} класс`;

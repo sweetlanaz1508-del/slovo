@@ -345,6 +345,7 @@ function paintTasks(body) {
 
   body.innerHTML = `
     <section class="w-hello"><h1>Домашняя работа</h1><p>Здесь всё, что нужно сделать, и то, что ты уже сдал.</p><p><a class="btn primary" href="/urok">Заниматься самостоятельно</a></p></section>
+    <div id="tk-prep"></div>
     <div class="sheet">
       <h3>К выполнению</h3>
       <div id="tk-open"></div>
@@ -354,6 +355,16 @@ function paintTasks(body) {
       <div id="tk-done"></div>
     </div>
   `;
+  body.querySelector('#tk-prep').innerHTML = (o.preps || []).map((p) => {
+    const when = p.daysLeft <= 0 ? 'работа сегодня' : p.daysLeft === 1 ? 'работа завтра' : `до работы дней: ${p.daysLeft}`;
+    const dt = p.dueDate.split('-').reverse().join('.');
+    const body2 = p.ready
+      ? '<p class="small">Все темы усвоены. Можно спокойно повторить перед работой.</p>'
+      : `<p class="small">Сегодня повторяем: <b>${esc(p.todayTopics.join('; '))}</b></p>`;
+    return `<div class="sheet"><h3>${esc(p.title)} · ${esc(dt)}</h3><p class="small">${when}</p>${body2}
+      <p class="small">${p.topics.map((t) => `${esc(t.title)}: ${esc(t.state)}`).join('<br>')}</p>
+      <a class="btn primary" href="/urok?prep=${encodeURIComponent(p.id)}">Готовиться с учителем</a></div>`;
+  }).join('');
   const openBox = body.querySelector('#tk-open');
   openBox.innerHTML = open.length
     ? `<div class="list">${open

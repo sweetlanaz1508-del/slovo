@@ -191,6 +191,7 @@ export function createAiView(ctx) {
         <button class="btn sm" id="ai-before">Подсказки к занятию</button>
         <button class="btn sm primary" id="ai-draft">Составить черновик занятия</button>
         <button class="btn sm" id="ai-tasks">Подобрать задания</button>
+        <button class="btn sm" id="ai-prep">Подготовка к работе</button>
       </div>
       <div id="ai-out" class="ai-box"></div>`;
     const out = box.querySelector('#ai-out');
@@ -198,7 +199,43 @@ export function createAiView(ctx) {
     box.querySelector('#ai-before').onclick = () => showCopilot(studentId, 'before', out);
     box.querySelector('#ai-draft').onclick = () => openDraftDialog(studentId, onPlan).catch((e) => toast(e.message));
     box.querySelector('#ai-tasks').onclick = () => openTasksDialog(studentId).catch((e) => toast(e.message));
+    box.querySelector('#ai-prep').onclick = () => openPrepDialog(studentId).catch((e) => toast(e.message));
   }
 
-  return { renderAiBox, openDraftDialog, openTasksDialog, showCopilot, copilotHtml };
+  async function openPrepDialog(studentId) {
+    const student = await api(`/api/students/${studentId}`);
+    const topicList = await api(`/api/topics?grade=${student.grade || ''}`).catch(() => []);
+    const draw = (list) => (list.length ? `<div class="list">${list.map((p) => `
+      <div class="row"><div class="row-main"><div class="row-title">${esc(p.title)} · ${esc(p.dueDate.split('-').reverse().join('.'))}${p.past ? ' (прошла)' : ''}</div>
+        <div class="row-sub">${p.topics.map((t) => `${esc(t.title)}: ${esc(t.state)}`).join('; ')}</div></div>
+        <button class="btn sm" data-pdel="${esc(p.id)}">Убрать</button></div>`).join('')}</div>` : '<div class="empty">Подготовок пока нет.</div>');
+    const html = `<div id="p-list"></div>
+      <datalist id="p-topics">${topicList.map((t) => `<option value="${esc(t.name)}"></option>`).join('')}</datalist>
+      <div class="field"><label>Что за работа</label><input class="input" id="p-title" placeholder="Контрольная, самостоятельная, диктант…"></div>
+      <div class="field"><label>Дата работы</label><input class="input" id="p-date" type="date"></div>
+      <div class="field"><label>Темы (по одной в строке)</label><textarea class="input" id="p-topics-in" rows="3" placeholder="Например: безударные гласные в корне"></textarea></div>
+      <p class="small">Платформа каждый день сама раскладывает ещё не усвоенное на оставшиеся дни, слабое идёт первым. Ученик увидит это в разделе «Домашняя работа» и позанимается с цифровым учителем.</p>
+      <div id="p-out" class="ai-box"></div>
+      <div class="modal-actions"><button class="btn" id="p-cancel">Закрыть</button><button class="btn primary" id="p-go">Назначить подготовку</button></div>`;
+    modal('Подготовка к работе', html, (dialog, close) => {
+      dialog.querySelector('#p-cancel').onclick = close;
+      const out = dialog.querySelector('#p-out');
+      const paint = async () => {
+        const list = await api(`/api/students/${studentId}/exam-prep`).catch(() => []);
+        dialog.querySelector('#p-list').innerHTML = draw(list);
+        dialog.querySelectorAll('[data-pdel]').forEach((b) => { b.onclick = async () => { await api(`/api/students/${studentId}/exam-prep/${b.dataset.pdel}`, { method: 'DELETE' }); paint(); }; });
+      };
+      paint();
+      dialog.querySelector('#p-go').onclick = async () => {
+        try {
+          const r = await api(`/api/students/${studentId}/exam-prep`, { method: 'POST', body: { title: dialog.querySelector('#p-title').value, dueDate: dialog.querySelector('#p-date').value, topics: dialog.querySelector('#p-topics-in').value } });
+          out.innerHTML = r.missing?.length ? `<div class="small">Не нашла в базе: ${esc(r.missing.join('; '))}. Остальное назначено.</div>` : '<div class="small">Назначено.</div>';
+          dialog.querySelector('#p-topics-in').value = '';
+          paint();
+        } catch (e) { out.innerHTML = `<div class="small">${esc(e.message)}</div>`; }
+      };
+    });
+  }
+
+  return { renderAiBox, openDraftDialog, openTasksDialog, openPrepDialog, showCopilot, copilotHtml };
 }
