@@ -191,7 +191,7 @@ export function createAiView(ctx) {
         <button class="btn sm" id="ai-before">Подсказки к занятию</button>
         <button class="btn sm primary" id="ai-draft">Составить черновик занятия</button>
         <button class="btn sm" id="ai-tasks">Подобрать задания</button>
-        <button class="btn sm" id="ai-prep">Подготовка к работе</button>
+        <button class="btn sm" id="ai-prep">Домашка и подготовка</button>
       </div>
       <div id="ai-out" class="ai-box"></div>`;
     const out = box.querySelector('#ai-out');
@@ -211,13 +211,13 @@ export function createAiView(ctx) {
         <button class="btn sm" data-pdel="${esc(p.id)}">Убрать</button></div>`).join('')}</div>` : '<div class="empty">Подготовок пока нет.</div>');
     const html = `<div id="p-list"></div>
       <datalist id="p-topics">${topicList.map((t) => `<option value="${esc(t.name)}"></option>`).join('')}</datalist>
-      <div class="field"><label>Что за работа</label><input class="input" id="p-title" placeholder="Контрольная, самостоятельная, диктант…"></div>
+      <div class="field"><label>Что за работа</label><input class="input" id="p-title" list="p-kinds" placeholder="Домашняя работа, контрольная, диктант…"><datalist id="p-kinds"><option value="Домашняя работа"></option><option value="Контрольная работа"></option><option value="Самостоятельная работа"></option><option value="Диктант"></option></datalist></div>
       <div class="field"><label>Дата работы</label><input class="input" id="p-date" type="date"></div>
       <div class="field"><label>Темы (по одной в строке)</label><textarea class="input" id="p-topics-in" rows="3" placeholder="Например: безударные гласные в корне"></textarea></div>
       <p class="small">Платформа каждый день сама раскладывает ещё не усвоенное на оставшиеся дни, слабое идёт первым. Ученик увидит это в разделе «Домашняя работа» и позанимается с цифровым учителем.</p>
       <div id="p-out" class="ai-box"></div>
       <div class="modal-actions"><button class="btn" id="p-cancel">Закрыть</button><button class="btn primary" id="p-go">Назначить подготовку</button></div>`;
-    modal('Подготовка к работе', html, (dialog, close) => {
+    modal('Домашка и подготовка к работе', html, (dialog, close) => {
       dialog.querySelector('#p-cancel').onclick = close;
       const out = dialog.querySelector('#p-out');
       const paint = async () => {

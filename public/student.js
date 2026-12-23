@@ -363,7 +363,7 @@ function paintTasks(body) {
       : `<p class="small">Сегодня повторяем: <b>${esc(p.todayTopics.join('; '))}</b></p>`;
     return `<div class="sheet"><h3>${esc(p.title)} · ${esc(dt)}</h3><p class="small">${when}</p>${body2}
       <p class="small">${p.topics.map((t) => `${esc(t.title)}: ${esc(t.state)}`).join('<br>')}</p>
-      <a class="btn primary" href="/urok?prep=${encodeURIComponent(p.id)}">Готовиться с учителем</a></div>`;
+      <a class="btn primary" href="/urok?prep=${encodeURIComponent(p.id)}">${/домаш/i.test(p.title) ? 'Делать с учителем' : 'Готовиться с учителем'}</a></div>`;
   }).join('');
   const openBox = body.querySelector('#tk-open');
   openBox.innerHTML = open.length
