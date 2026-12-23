@@ -63,7 +63,10 @@ export function createAiView(ctx) {
     const [student, skills, status] = await Promise.all([
       api(`/api/students/${studentId}`), api('/api/skills').catch(() => []), api('/api/ai/status').catch(() => ({ frames: {} })),
     ]);
-    const topicList = await api(`/api/topics?grade=${student.grade || ''}`).catch(() => []);
+    const topicList = [
+      ...(await api(`/api/students/${studentId}/exam-prep/topics`).catch(() => [])).map((t) => ({ name: t.title })),
+      ...(await api(`/api/topics?grade=${student.grade || ''}`).catch(() => [])),
+    ].filter((t, i, a) => a.findIndex((x) => x.name === t.name) === i);
     const next = await api(`/api/students/${studentId}/next-steps`).catch(() => null);
     const sug = next?.lessonTopics?.suggestions ?? [];
     const sugHtml = sug.length
@@ -79,7 +82,7 @@ export function createAiView(ctx) {
       <div class="field"><label>Критерий достижения (как поймём, что получилось)</label>
         <input class="input" id="d-crit" placeholder="например: верно выполняет 2 новых задания без подсказок и объясняет ход" /></div>
       <div class="form-row">
-        <div class="field"><label>Тема</label><input class="input" id="d-topic" list="d-topics" placeholder="выберите из базы тем или впишите свою" /></div>
+        <div class="field"><label>Тема</label><input class="input" id="d-topic" list="d-topics" placeholder="выберите тему из программы класса или впишите свою" /></div>
         <div class="field"><label>Длительность</label>
           <select class="select" id="d-dur"><option>30</option><option selected>45</option><option>60</option><option>90</option></select></div>
       </div>
@@ -114,7 +117,10 @@ export function createAiView(ctx) {
             frame: dialog.querySelector('#d-frame').value || undefined,
           } });
           if (r.status !== 'draft_ready') {
-            out.innerHTML = `<p>${esc(r.message || 'Данных недостаточно.')}</p>${list(r.teacherQuestions || [], (q) => `<li>${esc(q)}</li>`)}${list(r.probes || [], (p) => `<li>${esc(p.prompt)}</li>`)}`;
+            const fl = r.firstLesson;
+            const mat = (m) => `<li class="small"><b>${esc(m.title || m.kind || '')}</b> ${esc(String(m.text || m.instr || m.body || '').slice(0, 200))}</li>`;
+            out.innerHTML = `<p>${esc(r.message || 'Данных недостаточно.')}</p>${list(r.teacherQuestions || [], (q) => `<li>${esc(q)}</li>`)}${list(r.probes || [], (p) => `<li>${esc(p.prompt)}</li>`)}
+              ${fl ? `<div class="ai-label">Для первой диагностики · тема № ${esc(String(fl.topicN))} «${esc(fl.topicTitle)}»</div><p class="small">${esc(fl.note)}</p>${fl.rules.length ? `<div class="ai-label">Правило</div>${list(fl.rules, mat)}` : ''}${fl.tasks.length ? `<div class="ai-label">Задания</div>${list(fl.tasks, mat)}` : ''}` : ''}`;
             return;
           }
           out.innerHTML = `
@@ -135,7 +141,10 @@ export function createAiView(ctx) {
      Ничего не уходит ученику: «Сохранить» создаёт ЧЕРНОВИК задания, публикуете вы сами. */
   async function openTasksDialog(studentId) {
     const student = await api(`/api/students/${studentId}`);
-    const topicList = await api(`/api/topics?grade=${student.grade || ''}`).catch(() => []);
+    const topicList = [
+      ...(await api(`/api/students/${studentId}/exam-prep/topics`).catch(() => [])).map((t) => ({ name: t.title })),
+      ...(await api(`/api/topics?grade=${student.grade || ''}`).catch(() => [])),
+    ].filter((t, i, a) => a.findIndex((x) => x.name === t.name) === i);
     const next = await api(`/api/students/${studentId}/next-steps`).catch(() => null);
     const sug = (next?.lessonTopics?.suggestions ?? []).filter((x) => x.inBase);
     const sugHtml = sug.length

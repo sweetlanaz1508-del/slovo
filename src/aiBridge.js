@@ -181,7 +181,14 @@ export async function designLessonDraft(studentId, body = {}) {
   const designed = await run(studentId, 'design_lesson', { goal, grade: student.grade, topic, durationMin, observations, materials });
   if (designed.status !== 'draft_ready') {
     // Недостаточно данных/цели: возвращаем вопросы преподавателю, ничего не выдумывая.
-    return { status: designed.status, message: designed.message, probes: designed.probes ?? [], teacherQuestions: designed.teacherQuestions ?? [] };
+    // Новому ученику без записей всё равно нужна опора: из базы берём правило и задания для первой диагностики.
+    const probeSteps = [{ ai: { stageKind: 'teacher_explanation' }, description: '', materials: [] }, { ai: { stageKind: 'diagnostic_probe' }, description: '', materials: [] }];
+    let firstLesson = null;
+    if (designed.status === 'needs_data' && (topic || body.topicN)) {
+      const bi = attachBaseMaterials(student, studentId, probeSteps, { hint: [topic, goalText].filter(Boolean).join(' '), topicN: body.topicN, profile: body.profile });
+      if (bi.found) firstLesson = { topicN: bi.topicN, topicTitle: bi.topicTitle, rules: probeSteps[0].materials, tasks: probeSteps[1].materials, note: 'Записей об ученике по этому умению пока нет. Вот что из учебной базы можно дать для первой диагностики; сценарий построится после первых ответов.' };
+    }
+    return { status: designed.status, message: designed.message, probes: designed.probes ?? [], teacherQuestions: designed.teacherQuestions ?? [], firstLesson };
   }
 
   const lesson = designed.lesson;
