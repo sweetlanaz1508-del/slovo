@@ -64,6 +64,12 @@ function blockFor(t, st) {
   };
 }
 
+/** Темы программы класса ученика, по которым есть задания: для выбора учителем. */
+export function planTopics(studentId) {
+  const s = student(studentId);
+  return docFor(s.grade).topics.map((t) => ({ n: t.n, title: t.title }));
+}
+
 /** Что предложить, когда тема не названа, и с чего начать. */
 export function sessionStart(studentId, body = {}) {
   const s = student(studentId);

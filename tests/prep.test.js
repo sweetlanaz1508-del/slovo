@@ -34,7 +34,7 @@ test('подготовка к работе: назначение, план по 
   const day = (n) => new Date(Date.now() + 3 * 3600e3 + n * 86400e3).toISOString().slice(0, 10);
   assert.equal((await call(`/api/students/${sid}/exam-prep`, { method: 'POST', body: { dueDate: day(-2), topics: 'безударные гласные' } })).status, 400);
   assert.equal((await call(`/api/students/${sid}/exam-prep`, { method: 'POST', body: { dueDate: day(5), topics: '' } })).status, 400);
-  const ok = await call(`/api/students/${sid}/exam-prep`, { method: 'POST', body: { title: 'Диктант', dueDate: day(5), topics: 'безударные гласные в корне; правописание приставок' } });
+  const ok = await call(`/api/students/${sid}/exam-prep`, { method: 'POST', body: { title: 'Диктант', dueDate: day(5), topicNs: (await call(`/api/students/${sid}/exam-prep/topics`)).data.slice(0, 2).map((t) => t.n) } });
   assert.equal(ok.status, 200);
   assert.ok(ok.data.topics.length >= 1);
   const list = await call(`/api/students/${sid}/exam-prep`);
@@ -55,7 +55,7 @@ test('ребёнок видит подготовку в кабинете и на
   assert.deepEqual(ov0.data.preps, []);
   const sid = ov0.data.profile.id ?? (await call('/api/students')).data.find((s) => /Рысь/.test(s.fullName))?.id;
   const due = new Date(Date.now() + 3 * 3600e3 + 3 * 86400e3).toISOString().slice(0, 10);
-  const mk = await call(`/api/students/${sid}/exam-prep`, { method: 'POST', body: { dueDate: due, topics: 'правописание приставок' } });
+  const mk = await call(`/api/students/${sid}/exam-prep`, { method: 'POST', body: { dueDate: due, topicNs: [(await call(`/api/students/${sid}/exam-prep/topics`)).data[0].n] } });
   assert.equal(mk.status, 200);
   const ov = await call('/api/student/overview', { cookie: setup.cookie });
   assert.equal(ov.data.preps.length, 1);

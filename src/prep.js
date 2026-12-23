@@ -4,7 +4,7 @@
 import { getDb } from './db.js';
 import { badRequest, id, notFound } from './util.js';
 import { teacherId } from './repo.js';
-import { sessionStart, DONE_PCT, DONE_MIN } from './session.js';
+import { sessionStart, planTopics, DONE_PCT, DONE_MIN } from './session.js';
 
 const MAX_DAYS = 14;
 const PER_DAY = 2;
@@ -27,9 +27,10 @@ export function createPrep(studentId, body = {}) {
   const due = String(body.dueDate ?? '').slice(0, 10);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(due) || Number.isNaN(Date.parse(due))) throw badRequest('Укажите дату работы');
   if (dayNum(due) < dayNum(todayMsk())) throw badRequest('Эта дата уже прошла');
-  const names = (Array.isArray(body.topics) ? body.topics : String(body.topics ?? '').split(/[\n;]+/)).map((x) => String(x).trim()).filter(Boolean).slice(0, 8);
-  if (!names.length) throw badRequest('Укажите хотя бы одну тему');
-  const r = sessionStart(studentId, { topics: names.join(';') });
+  const ns = Array.isArray(body.topicNs) ? body.topicNs.map(Number).filter(Boolean).slice(0, 8) : [];
+  const names = ns.length ? [] : (Array.isArray(body.topics) ? body.topics : String(body.topics ?? '').split(/[\n;]+/)).map((x) => String(x).trim()).filter(Boolean).slice(0, 8);
+  if (!names.length && !ns.length) throw badRequest('Выберите хотя бы одну тему');
+  const r = ns.length ? sessionStart(studentId, { topicNs: ns }) : sessionStart(studentId, { topics: names.join(';') });
   const found = (r.blocks || []).map((b) => ({ n: b.n, title: b.title }));
   if (!found.length) throw badRequest('Таких тем нет в учебной базе класса. Выберите тему из подсказки.');
   const pid = id('prp');
@@ -44,6 +45,8 @@ function getPrep(pid) {
   if (!row) throw notFound('Подготовка не найдена');
   return parse(row);
 }
+
+export const examTopics = (studentId) => { ownStudent(studentId); return planTopics(studentId); };
 
 export function deletePrep(studentId, pid) {
   ownStudent(studentId);

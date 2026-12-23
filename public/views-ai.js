@@ -204,16 +204,15 @@ export function createAiView(ctx) {
 
   async function openPrepDialog(studentId) {
     const student = await api(`/api/students/${studentId}`);
-    const topicList = await api(`/api/topics?grade=${student.grade || ''}`).catch(() => []);
+    const planT = await api(`/api/students/${studentId}/exam-prep/topics`).catch(() => []);
     const draw = (list) => (list.length ? `<div class="list">${list.map((p) => `
       <div class="row"><div class="row-main"><div class="row-title">${esc(p.title)} · ${esc(p.dueDate.split('-').reverse().join('.'))}${p.past ? ' (прошла)' : ''}</div>
         <div class="row-sub">${p.topics.map((t) => `${esc(t.title)}: ${esc(t.state)}`).join('; ')}</div></div>
         <button class="btn sm" data-pdel="${esc(p.id)}">Убрать</button></div>`).join('')}</div>` : '<div class="empty">Подготовок пока нет.</div>');
     const html = `<div id="p-list"></div>
-      <datalist id="p-topics">${topicList.map((t) => `<option value="${esc(t.name)}"></option>`).join('')}</datalist>
       <div class="field"><label>Что за работа</label><input class="input" id="p-title" list="p-kinds" placeholder="Домашняя работа, контрольная, диктант…"><datalist id="p-kinds"><option value="Домашняя работа"></option><option value="Контрольная работа"></option><option value="Самостоятельная работа"></option><option value="Диктант"></option></datalist></div>
       <div class="field"><label>Дата работы</label><input class="input" id="p-date" type="date"></div>
-      <div class="field"><label>Темы (по одной в строке)</label><textarea class="input" id="p-topics-in" rows="3" placeholder="Например: безударные гласные в корне"></textarea></div>
+      <div class="field"><label>Темы работы (отметьте)</label>${planT.length ? `<div class="list" style="max-height:220px;overflow:auto">${planT.map((t) => `<label class="row" style="cursor:pointer"><input type="checkbox" data-pt="${t.n}"> <span class="row-main">${esc(t.title)}</span></label>`).join('')}</div>` : '<div class="empty">Для класса ученика нет тем в базе.</div>'}</div>
       <p class="small">Платформа каждый день сама раскладывает ещё не усвоенное на оставшиеся дни, слабое идёт первым. Ученик увидит это в разделе «Домашняя работа» и позанимается с цифровым учителем.</p>
       <div id="p-out" class="ai-box"></div>
       <div class="modal-actions"><button class="btn" id="p-cancel">Закрыть</button><button class="btn primary" id="p-go">Назначить подготовку</button></div>`;
@@ -228,9 +227,9 @@ export function createAiView(ctx) {
       paint();
       dialog.querySelector('#p-go').onclick = async () => {
         try {
-          const r = await api(`/api/students/${studentId}/exam-prep`, { method: 'POST', body: { title: dialog.querySelector('#p-title').value, dueDate: dialog.querySelector('#p-date').value, topics: dialog.querySelector('#p-topics-in').value } });
+          const r = await api(`/api/students/${studentId}/exam-prep`, { method: 'POST', body: { title: dialog.querySelector('#p-title').value, dueDate: dialog.querySelector('#p-date').value, topicNs: [...dialog.querySelectorAll('[data-pt]:checked')].map((x) => Number(x.dataset.pt)) } });
           out.innerHTML = r.missing?.length ? `<div class="small">Не нашла в базе: ${esc(r.missing.join('; '))}. Остальное назначено.</div>` : '<div class="small">Назначено.</div>';
-          dialog.querySelector('#p-topics-in').value = '';
+          dialog.querySelectorAll('[data-pt]').forEach((x) => { x.checked = false; });
           paint();
         } catch (e) { out.innerHTML = `<div class="small">${esc(e.message)}</div>`; }
       };

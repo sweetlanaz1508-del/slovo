@@ -157,7 +157,7 @@ import { registerStudentConnectRoutes } from './studentConnect.js';
 import { registerExtraRoutes, setupExtras } from './extras.js';
 import { suggestLessonTopics } from './aiBridge.js';
 import { variantFor } from './taskGenerator.js';
-import { createPrep, deletePrep, teacherPreps } from './prep.js';
+import { createPrep, deletePrep, teacherPreps, examTopics } from './prep.js';
 import { reviewDraft } from './reviewHelper.js';
 
 // Хостинг: первый код доступа можно задать переменной SLOVO_ACCESS_CODE (только если кода ещё нет).
@@ -291,6 +291,7 @@ api.delete('/api/intellect/material-links/:id', (req, { params }) => unlinkMater
 api.get('/api/students/:id/skills', (req, { params }) => studentSkillProfile(params.id));
 api.get('/api/students/:id/skill-gaps', (req, { params }) => skillGaps(params.id));
 api.post('/api/students/:id/attempts', (req, { params, body }) => recordAttempt(params.id, body ?? {}));
+api.get('/api/students/:id/exam-prep/topics', (req, { params }) => examTopics(params.id));
 api.get('/api/students/:id/exam-prep', (req, { params }) => teacherPreps(params.id));
 api.post('/api/students/:id/exam-prep', (req, { params, body }) => createPrep(params.id, body ?? {}));
 api.delete('/api/students/:id/exam-prep/:pid', (req, { params }) => deletePrep(params.id, params.pid));
