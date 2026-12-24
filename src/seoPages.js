@@ -1,6 +1,7 @@
 // Публичные страницы для поиска и нейросетей: «Родителям» и по странице на каждый класс.
 // Тексты — только то, что есть на самом деле: списки тем и число правил и упражнений берутся из учебной базы.
 // Выдуманных отзывов, цен, результатов и цитат из учебников здесь нет.
+import { readFileSync } from 'node:fs';
 import { planDoc } from './base.js';
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -8,7 +9,8 @@ const SITE = 'Слово';
 const WHO = { 1: 'начальной школы', 2: 'начальной школы', 3: 'начальной школы', 4: 'начальной школы' };
 
 export const GRADE_PATHS = Array.from({ length: 11 }, (_, i) => `/russkiy-yazyk/${i + 1}-klass`);
-export const SEO_PATHS = ['/roditelyam', ...GRADE_PATHS];
+export const EXAM_PATHS = ['/oge-russkiy-yazyk', '/ege-russkiy-yazyk'];
+export const SEO_PATHS = ['/roditelyam', ...EXAM_PATHS, ...GRADE_PATHS];
 
 function gradeFacts(grade) {
   const doc = planDoc(grade);
@@ -107,6 +109,53 @@ export function renderGrade(grade, siteUrl = '') {
 <div><h3>Работа над ошибками</h3><p>Тема закрывается, когда ребёнок справляется без подсказок несколько раз подряд.</p></div></div></section>
 ${faqHtml(qa)}
 <nav class="pager" aria-label="Другие классы" style="display:flex;justify-content:space-between;margin:28px 0">${prev}${next}</nav>
+${n === 9 ? '<p>Готовитесь к экзамену? <a href="/oge-russkiy-yazyk">ОГЭ по русскому языку: структура и баллы</a>.</p>' : n >= 10 ? '<p>Готовитесь к экзамену? <a href="/ege-russkiy-yazyk">ЕГЭ по русскому языку: структура и баллы</a>.</p>' : ''}
 <div class="cta"><p>Не знаете, с чего начать? Диагностика покажет, какие темы стоит подтянуть.</p><a class="btn" href="/diagnostika">Диагностика по русскому языку</a></div>
+${foot}`;
+}
+
+// ---- ОГЭ и ЕГЭ: структура, баллы и критерии из официальных спецификаций ФИПИ (файлы content/exams) ----
+const EXAM = {
+  '/oge-russkiy-yazyk': { id: 'oge', name: 'ОГЭ', grade: 9, link: '/russkiy-yazyk/9-klass', who: '9 класса' },
+  '/ege-russkiy-yazyk': { id: 'ege', name: 'ЕГЭ', grade: 11, link: '/russkiy-yazyk/11-klass', who: '11 класса' },
+};
+const loadExam = (id) => { try { return JSON.parse(readFileSync(new URL(`../content/exams/${id}.json`, import.meta.url), 'utf8')); } catch { return null; } };
+
+export function renderExam(path, siteUrl = '') {
+  const cfg = EXAM[path];
+  const d = cfg && loadExam(cfg.id);
+  if (!d || !d.structure) return null;
+  const total = d.criteria?.total;
+  const facts = d.facts || [];
+  const title = `${cfg.name} по русскому языку ${d.year}: структура и подготовка — Слово`;
+  const description = `${cfg.name} ${d.year} по русскому языку: ${facts[0] || ''} Структура, баллы, критерии и подготовка с цифровым учителем.`.replace(/\s+/g, ' ').slice(0, 158).replace(/\s+\S*$/, '').replace(/[,;:]$/, '') + '.';
+  const qa = [
+    [`Сколько заданий и баллов в ${cfg.name} по русскому языку?`, facts[0] || ''],
+    [`Кто проверяет сочинение или изложение при подготовке в Слове?`, 'Работы с развёрнутым ответом проверяет репетитор по критериям ФИПИ. Короткие ответы проверяются автоматически.'],
+    [`Можно ли готовиться к ${cfg.name} по дням?`, 'Да. Репетитор или родитель указывает дату работы и темы, платформа раскладывает повторение по дням, а ребёнок занимается с цифровым учителем.'],
+    [`Откуда взята структура ${cfg.name}?`, `Из официальных спецификации, кодификатора и демоверсии ФИПИ ${d.year} года. Мы сверили их ${d.checked ? d.checked.split('-').reverse().join('.') : ''} и обновляем при выходе новых документов.`],
+  ];
+  const base = siteUrl || 'https://example.invalid';
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'WebPage', name: title, description, inLanguage: 'ru', about: `${cfg.name} по русскому языку` },
+    faqLd(qa), ...(siteUrl ? [crumbs([['Главная', '/home'], ['Родителям', '/roditelyam'], [`${cfg.name} по русскому`, path]], base)] : []),
+  ] };
+  const parts = (d.structure.parts || []).map((p) => `<div><h3>${esc(p.name)}</h3><p>Задания ${esc(p.tasks)}: ${esc(p.kind)}. Баллов: ${esc(p.points)}.</p></div>`).join('');
+  const tasks = (d.structure.tasks || []).map((t) => `<li>${esc(t[1])}</li>`).join('');
+  const groups = (d.criteria?.groups || []).map((g) => `<div><h3>${esc(g.name)}</h3><p>${(g.items || []).map((i) => `${esc(i.code)}: ${esc(i.title)}`).join('; ')}. Максимум: ${esc(g.max)}.</p></div>`).join('');
+  return `${head({ title, description, path, siteUrl, ld })}
+<div class="hero"><h1>${cfg.name} по русскому языку ${d.year}: структура, баллы и подготовка</h1>
+<p class="lead">Как устроена работа, за что дают баллы и как готовиться с цифровым учителем и репетитором. Данные взяты из официальных документов ФИПИ.</p>
+<ul class="facts">${facts.slice(0, 3).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>
+<section><h2>Из каких частей состоит работа</h2><div class="feat">${parts}</div></section>
+<section><h2>Какие задания в работе</h2><ol class="topics">${tasks}</ol></section>
+${groups ? `<section><h2>Как оцениваются развёрнутые ответы</h2><div class="feat">${groups}</div><p>Общий максимум по критериям: ${esc(total)}.</p></section>` : ''}
+<section><h2>Как готовиться в «Слове»</h2><div class="feat">
+<div><h3>По темам программы</h3><p>Темы ${cfg.who} разобраны с цифровым учителем: правило на доске, вопросы вместо готовых ответов, работа над ошибками. <a href="${cfg.link}">Темы ${cfg.grade} класса</a>.</p></div>
+<div><h3>По дням до даты работы</h3><p>Платформа раскладывает повторение, слабые темы идут первыми.</p></div>
+<div><h3>Развёрнутые ответы</h3><p>Сочинение и изложение проверяет репетитор по критериям. Материалы для подготовки к ${cfg.name} постепенно дополняются.</p></div></div></section>
+${faqHtml(qa)}
+<p class="small">Источник: ФИПИ, спецификация, кодификатор и демоверсия ${d.year}. Подробнее на сайте fipi.ru.</p>
+<div class="cta"><p>Не знаете, с каких тем начать? Диагностика покажет слабые места.</p><a class="btn" href="/diagnostika">Диагностика по русскому языку</a></div>
 ${foot}`;
 }

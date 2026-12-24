@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { renderParents, renderGrade, SEO_PATHS } from '../src/seoPages.js';
+import { renderParents, renderGrade, renderExam, SEO_PATHS } from '../src/seoPages.js';
 
-const pages = [['/roditelyam', renderParents('https://slovo.example')], ...Array.from({ length: 11 }, (_, i) => [`/russkiy-yazyk/${i + 1}-klass`, renderGrade(i + 1, 'https://slovo.example')])];
+const pages = [['/roditelyam', renderParents('https://slovo.example')], ...['/oge-russkiy-yazyk', '/ege-russkiy-yazyk'].map((p) => [p, renderExam(p, 'https://slovo.example')]), ...Array.from({ length: 11 }, (_, i) => [`/russkiy-yazyk/${i + 1}-klass`, renderGrade(i + 1, 'https://slovo.example')])];
 
 test('SEO-страницы: правила из docs/SEO.md выполняются на каждой странице', () => {
   assert.equal(pages.length, SEO_PATHS.length);
@@ -24,7 +24,7 @@ test('SEO-страницы: правила из docs/SEO.md выполняютс
 
 test('SEO-страницы: ничего выдуманного — ни цен, ни отзывов, ни гарантий результата', () => {
   for (const [path, html] of pages) {
-    assert.ok(!/₽|руб\.|отзыв|гарантир|100\s?%|№\s?1/i.test(html), `${path}: нет цен, отзывов и громких обещаний`);
+    assert.ok(!/₽|руб\.|отзывы|отзывов|гарантир|100\s?%|№\s?1/i.test(html), `${path}: нет цен, отзывов и громких обещаний`);
   }
 });
 

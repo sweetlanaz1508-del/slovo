@@ -150,7 +150,7 @@ import { cleanupExpiredSessions, registerStudentRoutes } from './studentRoutes.j
 import { registerParentRoutes } from './parentRoutes.js';
 import { listScripts, saveFamily, addFamily, resetFamily, savePersona, resetPersona, suggest } from './teacherScripts.js';
 import { lintText } from './scripts.js';
-import { renderParents, renderGrade, SEO_PATHS } from './seoPages.js';
+import { renderParents, renderGrade, renderExam, SEO_PATHS } from './seoPages.js';
 import { ownerFamilies, ownerRequests, ownerGrantPeriod, setRequestStatus } from './family.js';
 import { registerStudentCabinetRoutes } from './studentCabinet.js';
 import { registerBaseRoutes } from './base.js';
@@ -602,7 +602,7 @@ const server = createServer(async (req, res) => {
       const siteUrl0 = String(process.env.SLOVO_SITE_URL || '').replace(/\/+$/, '');
       const su = /^https?:\/\//.test(siteUrl0) ? siteUrl0 : '';
       const gm = /^\/russkiy-yazyk\/(\d{1,2})-klass\/?$/.exec(pathname);
-      const html = pathname === '/roditelyam' ? renderParents(su) : gm ? renderGrade(gm[1], su) : null;
+      const html = pathname === '/roditelyam' ? renderParents(su) : gm ? renderGrade(gm[1], su) : renderExam(pathname, su);
       if (html) { res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'cache-control': 'no-cache' }); return res.end(html); }
     }
     if (pathname === '/sitemap.xml') {
