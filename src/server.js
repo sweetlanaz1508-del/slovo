@@ -150,6 +150,7 @@ import { cleanupExpiredSessions, registerStudentRoutes } from './studentRoutes.j
 import { registerParentRoutes } from './parentRoutes.js';
 import { listScripts, saveFamily, addFamily, resetFamily, savePersona, resetPersona, suggest } from './teacherScripts.js';
 import { lintText } from './scripts.js';
+import { renderParents, renderGrade, SEO_PATHS } from './seoPages.js';
 import { ownerFamilies, ownerRequests, ownerGrantPeriod, setRequestStatus } from './family.js';
 import { registerStudentCabinetRoutes } from './studentCabinet.js';
 import { registerBaseRoutes } from './base.js';
@@ -596,10 +597,18 @@ const server = createServer(async (req, res) => {
       res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8' });
       return res.end(/^https?:\/\//.test(base) ? `${txt.trimEnd()}\nSitemap: ${base}/sitemap.xml\n` : txt);
     }
+    // Публичные страницы для поиска: «Родителям» и по странице на каждый класс (тексты из учебной базы)
+    {
+      const siteUrl0 = String(process.env.SLOVO_SITE_URL || '').replace(/\/+$/, '');
+      const su = /^https?:\/\//.test(siteUrl0) ? siteUrl0 : '';
+      const gm = /^\/russkiy-yazyk\/(\d{1,2})-klass\/?$/.exec(pathname);
+      const html = pathname === '/roditelyam' ? renderParents(su) : gm ? renderGrade(gm[1], su) : null;
+      if (html) { res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'cache-control': 'no-cache' }); return res.end(html); }
+    }
     if (pathname === '/sitemap.xml') {
       const base = String(process.env.SLOVO_SITE_URL || '').replace(/\/+$/, '');
       if (!/^https?:\/\//.test(base)) { res.writeHead(404); return res.end(); }
-      const urls = ['/home', '/diagnostika', '/repetitoram'].map((u) => `<url><loc>${base}${u}</loc></url>`).join('');
+      const urls = ['/home', '/roditelyam', '/diagnostika', '/repetitoram', ...SEO_PATHS.filter((p) => p !== '/roditelyam')].map((u) => `<url><loc>${base}${u}</loc></url>`).join('');
       res.writeHead(200, { 'Content-Type': 'application/xml; charset=utf-8' });
       return res.end(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
     }
