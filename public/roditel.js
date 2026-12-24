@@ -82,6 +82,14 @@
       var k=$('#kids');k.textContent='';
       if(!m.children.length)k.appendChild(el('p','small','Пока нет детей. Добавьте первого ниже.'));
       m.children.forEach(function(c){k.appendChild(card(c))});
+      var oldp=document.getElementById('plans');if(oldp)oldp.remove();
+      if(m.plans&&m.children.length){var pl=el('section','how');pl.id='plans';pl.appendChild(el('h3','','Занятия с репетитором в подписке'));
+        pl.appendChild(el('p','small','Цифровой учитель с ребёнком каждый день, а живые занятия с репетитором по сниженной цене. Оплата вручную: репетитор свяжется с вами.'));
+        if(sub.lessonsIncluded)pl.appendChild(el('p','small','Сейчас у вас пакет: '+sub.lessonsIncluded+' занятий в месяц, осталось: '+sub.lessonsLeft+'.'));
+        m.plans.packages.forEach(function(pk){var row=el('div','adv');row.appendChild(el('b','',pk.lessons+' занятий в месяц · '+pk.priceRub+' ₽'));
+          row.appendChild(el('span','small','Занятие выходит по '+pk.perLessonRub+' ₽ вместо '+m.plans.rate+' ₽. Выгода '+pk.savePct+'% к отдельной оплате, цифровой учитель включён.'));
+          var b=el('button','btn ghost','Хочу этот пакет');b.type='button';b.onclick=function(){b.disabled=true;api('/api/parent/children/'+m.children[0].studentId+'/plan-request','POST',{lessons:pk.lessons}).then(function(){b.textContent='Заявка отправлена'}).catch(function(e){b.disabled=false;alert(e.message)})};row.appendChild(b);pl.appendChild(row)});
+        k.parentNode.insertBefore(pl,k.nextSibling)}
       var old=document.getElementById('how');if(old)old.remove();if(m.criteria){var hw=el('details','how');hw.id='how';hw.appendChild(el('summary','','Как мы считаем'));['mastered','review','recommend'].forEach(function(key){hw.appendChild(el('p','',m.criteria[key]))});hw.appendChild(el('p','','Мы не показываем «процент знаний»: только числа верных ответов и понятные правила выше. Ошибки определяются автоматически и могут быть неточными.'));k.parentNode.insertBefore(hw,k.nextSibling)}
       if(!timer)timer=setInterval(function(){if(!document.hidden&&!document.activeElement.closest('form'))load()},15000);
     }).catch(function(){});

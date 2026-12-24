@@ -1,3 +1,4 @@
+import { planCatalog, tutorPlanName, lessonsInPlan } from './plans.js';
 import { getDb } from './db.js';
 import { badRequest, id, now, notFound } from './util.js';
 import { hashPassword, verifyPassword } from './studentAuth.js';
@@ -86,7 +87,13 @@ export function subscriptionState(parentId) {
   const sub = getDb().prepare('SELECT * FROM family_subscriptions WHERE parent_id = ? ORDER BY period_end DESC LIMIT 1').get(parentId);
   if (!sub) return { state: 'none' };
   const live = new Date(sub.period_end).getTime() > Date.now();
-  return { state: live ? sub.status : 'expired', periodEnd: sub.period_end, id: sub.id };
+  const included = lessonsInPlan(sub.plan);
+  let used = 0;
+  if (included) {
+    used = getDb().prepare(`SELECT COUNT(*) AS n FROM lessons l JOIN family_children c ON c.student_id = l.student_id
+      WHERE c.parent_id = ? AND l.status IN ('planned','done') AND l.starts_at >= ? AND l.starts_at < ?`).get(parentId, sub.period_start, sub.period_end).n;
+  }
+  return { state: live ? sub.status : 'expired', periodEnd: sub.period_end, id: sub.id, plan: sub.plan, lessonsIncluded: included, lessonsLeft: included ? Math.max(0, included - used) : 0 };
 }
 
 export function requestLesson(parentId, studentId, { topic = '', tried = '' } = {}) {
@@ -153,11 +160,15 @@ export function ownerRequests(status = 'new') {
 }
 
 // Владелец отметила оплату: новый оплаченный период (продлевает действующий).
-export function ownerGrantPeriod(parentId, { days = 30, priceRub = 0, note = '' } = {}) {
+export function ownerGrantPeriod(parentId, { days = 30, priceRub = 0, note = '', lessons = 0 } = {}) {
+  const n = Number(lessons) || 0;
+  if (n && !planCatalog().packages.some((p) => p.lessons === n)) throw badRequest('Такого пакета занятий нет');
+  const plan = n ? tutorPlanName(n) : 'base';
   const d = Math.min(Math.max(Number(days) || 30, 1), 366);
   const sub = getDb().prepare('SELECT id FROM family_subscriptions WHERE parent_id = ? ORDER BY period_end DESC LIMIT 1').get(parentId);
-  if (!sub) return startSubscription(parentId, { days: d, status: 'active', priceRub: Number(priceRub) || 0, note });
+  if (!sub) return startSubscription(parentId, { plan, days: d, status: 'active', priceRub: Number(priceRub) || 0, note });
   const r = markPaid(sub.id, { days: d, note });
+  getDb().prepare('UPDATE family_subscriptions SET plan = ? WHERE id = ?').run(plan, sub.id);
   if (priceRub) getDb().prepare('UPDATE family_subscriptions SET price_rub = ? WHERE id = ?').run(Number(priceRub) || 0, sub.id);
   return r;
 }

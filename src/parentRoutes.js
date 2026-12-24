@@ -1,3 +1,4 @@
+import { planCatalog } from './plans.js';
 import { createHash, randomBytes } from 'node:crypto';
 import { getDb } from './db.js';
 import { HttpError, badRequest, id, notFound, now } from './util.js';
@@ -153,7 +154,7 @@ export function registerParentRoutes(api) {
   api.get('/api/parent/me', (req) => {
     const p = readParent(req);
     if (!p) return { authorized: false, registrationOpen: registrationOpen(req) };
-    return { authorized: true, contact: p.contact, subscription: fam.subscriptionState(p.id), criteria: CRITERIA, children: fam.listChildren(p.id).map((c) => childView(p.id, c)) };
+    return { authorized: true, contact: p.contact, subscription: fam.subscriptionState(p.id), plans: planCatalog(), criteria: CRITERIA, children: fam.listChildren(p.id).map((c) => childView(p.id, c)) };
   });
 
   api.post('/api/parent/children', (req, { body }) => {
@@ -170,6 +171,12 @@ export function registerParentRoutes(api) {
     return { inviteCode: createInvite(params.id).code };
   });
 
+  api.post('/api/parent/children/:id/plan-request', (req, { params, body }) => {
+    const p = requireParent(req);
+    const pkg = planCatalog().packages.find((x) => x.lessons === Number(body?.lessons));
+    if (!pkg) throw new HttpError(400, 'Выберите пакет занятий');
+    return fam.requestLesson(p.id, params.id, { topic: `Подписка «С репетитором»: ${pkg.lessons} занятий в месяц, ${pkg.priceRub} ₽`, tried: 'Пакет выбран родителем в кабинете' });
+  });
   api.post('/api/parent/children/:id/lesson-request', (req, { params, body }) => {
     const p = requireParent(req);
     return fam.requestLesson(p.id, params.id, { topic: body?.topic, tried: body?.tried });

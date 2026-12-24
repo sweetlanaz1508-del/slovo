@@ -77,3 +77,28 @@ test('«Позвать репетитора»: сигнал попадает в�
   assert.equal(rem.length, 1);
   assert.match(rem[0].text, /просит помощи по теме «Предлог»/);
 });
+
+test('подписка с репетитором: пакеты выгоднее разовых занятий, заявка родителя, выдача пакета владельцем', async () => {
+  const { planCatalog } = await import('../src/plans.js');
+  const cat = planCatalog({});
+  assert.deepEqual(cat.packages.map((p) => p.lessons), [2, 4, 8]);
+  for (const p of cat.packages) { assert.ok(p.perLessonRub < cat.rate); assert.ok(p.priceRub < p.regularRub); assert.ok(p.savePct > 0); }
+  assert.ok(cat.packages[2].perLessonRub < cat.packages[0].perLessonRub, 'чем больше пакет, тем дешевле занятие');
+  const reg = await call('/api/parent/register', { method: 'POST', body: { contact: 'plan@x.ru', password: '12345678', consent: true } });
+  const kid = await call('/api/parent/children', { method: 'POST', cookie: reg.cookie, body: { alias: 'Лиса', grade: 6 } });
+  const me = await call('/api/parent/me', { cookie: reg.cookie });
+  assert.equal(me.data.plans.packages.length, 3);
+  const cid = me.data.children[0].studentId;
+  const bad = await call(`/api/parent/children/${cid}/plan-request`, { method: 'POST', cookie: reg.cookie, body: { lessons: 3 } });
+  assert.equal(bad.status, 400);
+  const ok = await call(`/api/parent/children/${cid}/plan-request`, { method: 'POST', cookie: reg.cookie, body: { lessons: 4 } });
+  assert.equal(ok.status, 200);
+  const fams = (await call('/api/admin/families')).data.families;
+  const pid = (fams.find((f) => f.contact === 'plan@x.ru') || {}).id;
+  assert.ok(pid);
+  assert.equal((await call(`/api/admin/families/${pid}/paid`, { method: 'POST', body: { days: 30, priceRub: cat.packages[1].priceRub, lessons: 5 } })).status, 400);
+  assert.equal((await call(`/api/admin/families/${pid}/paid`, { method: 'POST', body: { days: 30, priceRub: cat.packages[1].priceRub, lessons: 4 } })).status, 200);
+  const me2 = await call('/api/parent/me', { cookie: reg.cookie });
+  assert.equal(me2.data.subscription.lessonsIncluded, 4);
+  assert.equal(me2.data.subscription.lessonsLeft, 4);
+});
