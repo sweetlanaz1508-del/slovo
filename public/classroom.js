@@ -52,7 +52,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     if (typing) clearInterval(typing);
     engine.stop(); setTalk(false);
     const b = $('#cr-bubble');
-    const full = String(text); lastSaid = full;
+    const full = String(opts.speak || text); lastSaid = full;
     const render = (s) => { b.innerHTML = `${note ? `<small>${esc(note)}</small>` : ''}${esc(s)}`; };
     const speaking = voice && engine.supported;
     if (speaking) engine.speak(full, { onStart: () => setTalk(true), onEnd: () => setTalk(false) }).then((ok) => { if (!ok) setTalk(false); });
@@ -66,7 +66,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
 
   function ruleHtml(b) {
     if (!b.rules || !b.rules.length) return '<p class="cr-instr">Правила по этой теме в базе пока нет.</p>';
-    const srcLine = (r) => (r.src ? `<p class="cr-src">${r.quote ? 'Цитата' : 'Формулировка SLOVO'} · ${esc(String(r.src).slice(0, 110))}</p>` : '');
+    const srcLine = (r) => (r.src ? `<p class="cr-src">${r.quote ? `Цитата · ${esc(String(r.src).slice(0, 110))}` : 'Формулировка SLOVO'}</p>` : '');
     return b.rules.slice(0, 3).map((r) => `<section class="cr-rule" data-rule><h3>${esc(r.title)}</h3><ul>${sentences(r.text).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${chips(r.example).length ? `<div class="cr-chips">${chips(r.example).map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}${r.trick ? `<p class="cr-trick"><b>Запомни:</b> ${esc(r.trick)}</p>` : ''}${srcLine(r)}</section>`).join('');
   }
   // Четыре формы показа одного и того же проверенного правила; какую показать, решает самообучение.
@@ -130,7 +130,10 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
     S.guidedLeft = fresh ? 2 : 0; S.guidedUsed = false; S.soloSaid = false; S.guide = null;
     if (fresh) {
       const r0 = b.rules[0]; const read = sentences(r0.text).slice(0, 3).join(' ');
-      say(`Сегодня у нас тема «${b.title}». Правило перед тобой на доске, оно будет здесь весь урок. Читаем вместе: ${read} Посмотри на примеры. Что ты в них замечаешь?`, 'Новая тема');
+      const intro = `Сегодня у нас тема «${b.title}». Правило перед тобой на доске, оно будет здесь весь урок.`;
+      const ask = 'Посмотри на примеры под правилом. Что ты в них замечаешь?';
+      say(intro, 'Новая тема', { speak: `${intro} Читаем вместе: ${read} ${ask}` });
+      logMsg('t', ask, '');
       setBoard('<p class="cr-instr">Читаем правило вместе. Задания появятся, когда договоримся.</p>');
       const ans = await askChat(['Понятно, дальше', 'Не вижу']);
       say(ans === 'Не вижу' ? 'Ничего страшного, так бывает. Правило на доске и есть подсказка к примерам. Первое задание сделаем вместе, я помогу.' : ans === 'Понятно, дальше' ? 'Хорошо, идём к заданиям. Первые два делаем вместе.' : 'Спасибо, что поделился(лась) мыслью. Проверим её на практике: первые задания делаем вместе.');
