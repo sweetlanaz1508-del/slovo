@@ -132,7 +132,7 @@ export function createSignalView(ctx, opts = {}) {
     const stepObj = steps[c];
     view.innerHTML = `<div class="sg"><div class="sg-wrap">${bar}
       <section class="sg-hero"><div><div class="sg-eye" id="sg-eye"></div><div class="sg-cd" id="sg-cd" role="timer" aria-label="До начала урока">--:--</div>
-        <h1 class="sg-h">${esc(first(l.studentName))}: ${esc(l.topic || 'тема не задана')}</h1>
+        <h1 class="sg-h">${esc(first(l.studentName))}: ${esc(l.topic || 'тема ещё не выбрана')}</h1>
         <div class="sg-chips"><span>${esc(dayShort(offOf(l.startsAt)))}, ${hm(st)} · ${l.durationMin || 60} мин</span><span class="${l.status === 'planned' ? '' : 'ac'}">${esc(stat)}</span>${l.grade ? `<span>${l.grade} класс</span>` : ''}${money(l.price) ? `<span>${money(l.price)}</span>` : ''}</div>
         <div class="sg-row"><button class="sg-b1" data-room="${l.id}" ${l.status === 'cancelled' ? 'disabled' : ''}>${l.status === 'done' ? 'Открыть урок' : 'Начать урок'}</button>${l.status === 'planned' || l.status === 'done' ? `<button class="sg-b2" data-close="${l.id}">${l.status === 'done' ? 'Итоги урока' : 'Закрыть урок'}</button>` : ''}${plan ? `<button class="sg-b2" data-approve ${plan.status === 'approved' ? 'disabled' : ''}>${plan.status === 'approved' ? '✓ Ход утверждён' : 'Утвердить ход'}</button>` : ''}</div>
         <div class="sg-row sub"><button class="sg-tx" data-mv>Перенести</button><button class="sg-tx" data-cn>${l.status === 'cancelled' ? 'Вернуть урок' : 'Отменить урок'}</button>${l.studentId ? `<button class="sg-tx" data-copy="${l.studentId}">Скопировать ссылку для ученика</button>` : ''}</div></div>

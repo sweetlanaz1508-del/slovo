@@ -63,7 +63,7 @@ export async function paintGameHome(body, c) {
     <section class="gm-scene">${scene()}
       <div class="gm-scene-in">
         ${next ? `<small>${roomOpen ? 'Урок идёт' : 'Следующий урок'}</small>
-          <h2>${esc(next.topic || 'Тема скажет преподаватель')}</h2>
+          <h2>${esc(next.topic || 'Тему назначит преподаватель')}</h2>
           <p>${esc(fmtDateTime(next.startsAt))}</p>
           <button class="gm-btn" id="gm-play" type="button" ${roomOpen ? '' : 'data-wait="1"'}>${roomOpen ? 'Войти в урок' : `Через <span id="next-until">${esc(cabinet.untilShort(next.startsAt))}</span>`}</button>`
         : `<small>Пока тихо</small><h2>Занятий пока нет</h2><p>Когда преподаватель назначит урок, он появится здесь.</p>`}
