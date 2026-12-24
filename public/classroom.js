@@ -24,7 +24,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   let S = null; let typing = null; let curTask = null;
 
   root.className = 'cr';
-  root.innerHTML = `<header class="cr-top"><span class="cr-mark"><i></i>SLOVO</span><div class="cr-who"><b id="cr-who"></b><span id="cr-topic"></span></div><div class="cr-prog"><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><small id="cr-plabel"></small></div><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
+  root.innerHTML = `<header class="cr-top"><span class="cr-mark"><i></i>SLOVO</span><div class="cr-who"><b id="cr-who"></b><span id="cr-topic"></span></div><div class="cr-prog"><div class="cr-pips" id="cr-pips" aria-label="Прогресс темы"></div><small id="cr-plabel"></small></div><button class="cr-btn" id="cr-voice" type="button" aria-pressed="false">Озвучка: выкл</button><button class="cr-btn" id="cr-call" type="button" hidden>Позвать репетитора</button><button class="cr-btn" id="cr-end" type="button">Закончить урок</button></header>
   <div class="cr-scene"><aside class="cr-teacher"><div class="cr-say"><div class="cr-bubble" id="cr-bubble" aria-live="polite"></div><button class="cr-link" id="cr-repeat" type="button">Повторить</button></div><div class="cr-stage"><div id="cr-charwrap"></div></div><div class="cr-wave" id="cr-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cr-name">учитель · ${esc(charName)}</div><div class="cr-chat" id="cr-chat" aria-live="polite"></div><form class="cr-chatf" id="cr-askf" autocomplete="off"><input id="cr-ask" maxlength="400" autocomplete="off" aria-label="Сообщение учителю" placeholder="Напиши учителю"><button class="cr-btn" id="cr-mic" type="button" aria-label="Сказать голосом" hidden>🎤</button><button class="cr-btn main" type="submit">Отправить</button></form></aside>
   <main class="cr-board" id="cr-board"><section class="cr-pin" id="cr-rule" hidden></section><div class="cr-work" id="cr-work"></div></main></div>`;
   const $ = (s) => root.querySelector(s);
@@ -202,7 +202,7 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
           $('#cr-chk').textContent = 'Ещё раз'; const inp = $('#cr-in'); inp.focus(); inp.select(); return;
         }
         if (S.pend && S.pend.n === S.cur.n) { fetch('/api/student/learn/outcome', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ context: S.pend.context, style: S.pend.style, success: !!res.correct }) }).catch(() => {}); S.pend = null; }
-        if (!res.retried) { S.stat.answered += 1; if (res.correct) S.stat.correct += 1; S.results.push(!!res.correct); }
+        if (!res.retried) { S.stat.answered += 1; if (res.correct) S.stat.correct += 1; S.results.push(!!res.correct); suggestTutor(); }
         if (res.mastery != null) S.cur.mastery = res.mastery;
         S.shown.add(`${S.item.ex}:${S.item.i}`); pips();
         if (S.mode !== 'check') { // работа над ошибками: ошибка возвращается позже, пока не будет сделано верно с первого раза
@@ -287,6 +287,21 @@ export function startClassroom({ api, root, character = '', fallbackName = 'Уч
   }
 
   // ---- управление ----
+  // Учитель сам замечает, что тема не идёт, и только тогда предлагает позвать репетитора
+  const suggestTutor = () => {
+    const wrong = S.stat.answered - S.stat.correct;
+    if (wrong < 5 || S.stat.answered < 8 || S.tutorOffered === S.cur.n) return;
+    S.tutorOffered = S.cur.n; $('#cr-call').hidden = false;
+    say(`Похоже, тема «${S.cur.title}» даётся непросто, и это нормально. Её полезно один-два раза разобрать вместе с репетитором. Если хочешь, нажми «Позвать репетитора» вверху. А пока мы продолжим вместе.`);
+  };
+  $('#cr-call').onclick = async () => {
+    const btn = $('#cr-call'); btn.disabled = true;
+    try {
+      const topic = (S && S.cur && S.cur.title) || '';
+      await api('/api/student/call-tutor', { method: 'POST', body: { topic } });
+      say('Я сообщил(а) репетитору, что тебе нужна помощь. Он увидит это и подключится. А пока давай попробуем ещё один шаг вместе.');
+    } catch { say('Не получилось отправить сообщение репетитору. Попробуй ещё раз чуть позже.'); btn.disabled = false; }
+  };
   $('#cr-end').onclick = finish;
   const paintVoice = () => { const v = $('#cr-voice'); v.setAttribute('aria-pressed', voice); v.textContent = engine.supported ? `Голос: ${voice ? 'вкл' : 'выкл'}` : 'Голоса нет'; v.disabled = !engine.supported; };
   $('#cr-voice').onclick = () => { voice = !voice; store.set('slovo_voice', voice ? 'on' : 'off'); if (!voice) { engine.stop(); actor.talk(false); } else if (lastSaid) say(lastSaid, '', { log: false }); paintVoice(); };

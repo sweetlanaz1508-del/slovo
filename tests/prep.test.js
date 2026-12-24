@@ -64,3 +64,16 @@ test('ребёнок видит подготовку в кабинете и на
   assert.ok(s.data.blocks.length >= 1);
   assert.equal((await call('/api/student/session/start', { method: 'POST', cookie: setup.cookie, body: { prep: 'prp_нет' } })).status, 404);
 });
+
+test('«Позвать репетитора»: сигнал попадает во входящие репетитора один раз, текста переписки в нём нет', async () => {
+  const reg = await call('/api/parent/register', { method: 'POST', body: { contact: 'call@x.ru', password: '12345678', consent: true } });
+  const kid = await call('/api/parent/children', { method: 'POST', cookie: reg.cookie, body: { alias: 'Белка', grade: 6 } });
+  const setup = await call('/api/student/setup', { method: 'POST', body: { invite: kid.data.inviteCode, login: 'belka6', password: 'secret12' } });
+  const r1 = await call('/api/student/call-tutor', { method: 'POST', cookie: setup.cookie, body: { topic: 'Предлог' } });
+  assert.equal(r1.status, 200);
+  const r2 = await call('/api/student/call-tutor', { method: 'POST', cookie: setup.cookie, body: { topic: 'Предлог' } });
+  assert.equal(r2.data.sent, false, 'повтор в течение 15 минут не дублируется');
+  const rem = (await call('/api/reminders')).data.filter((x) => x.kind === 'call');
+  assert.equal(rem.length, 1);
+  assert.match(rem[0].text, /просит помощи по теме «Предлог»/);
+});

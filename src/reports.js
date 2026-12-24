@@ -28,6 +28,7 @@ export function humanMessage({ name, topics = [], learned = [], strong = [], sha
   if (topics.length) parts.push(`Что разбирали: ${list(topics)}.`);
   if (got.length) parts.push(`Что уже получается уверенно: ${list(got)}.`);
   if (shaky.length) parts.push(`Где пока «плавает»: ${list(shaky)}. Здесь ещё бывают ошибки, поэтому будем возвращаться к этим темам и повторять.`);
+  if (shaky.length) parts.push(`Цифровой учитель советует: тему «${shaky[0]}» полезно один-два раза спокойно проработать с репетитором вживую. Если захотите, можно позвать репетитора прямо из кабинета родителя.`);
   if (focus.length) parts.push(`Дальше займёмся: ${list(focus)}.`);
   return parts.join('\n\n');
 }

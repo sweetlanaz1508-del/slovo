@@ -44,7 +44,7 @@
       if(c.review.length){var rv=sec(d,'Нужно закрепить');var ul=el('ul','small');c.review.forEach(function(w){ul.appendChild(el('li','',w.skill+': верных '+w.correct+' из '+w.attempts+' ('+w.reason+')'))});rv.appendChild(ul)}
       if(c.dynamics.length){var dy=sec(d,'Динамика (первые 3 ответа и последние 3)');var u2=el('ul','small');c.dynamics.forEach(function(x){u2.appendChild(el('li','',x.skill+': было '+x.from+', стало '+x.to+(x.better?' ✓':'')))});dy.appendChild(u2)}
       if(c.errorTypes.length){chips(sec(d,'Какие бывают ошибки (по последним ответам)'),c.errorTypes,function(e){return e.label+': '+e.n})}
-      if(c.advice.length){var ad=sec(d,'Рекомендации');c.advice.forEach(function(x){var q=el('div','adv '+x.kind);q.appendChild(el('b','',x.text));q.appendChild(el('span','small','Почему: '+x.why));ad.appendChild(q)})}
+      if(c.advice.length){var ad=sec(d,'Рекомендации');c.advice.forEach(function(x){var q=el('div','adv '+x.kind);q.appendChild(el('b','',x.text));q.appendChild(el('span','small','Почему: '+x.why));if(x.kind==='live'){var cb=el('button','btn','Позвать репетитора');cb.type='button';cb.onclick=function(){cb.disabled=true;api('/api/parent/children/'+c.studentId+'/lesson-request','POST',{topic:x.skill,tried:'Рекомендация цифрового учителя'}).then(function(){cb.textContent='Заявка отправлена. Репетитор свяжется с вами'}).catch(function(e){cb.disabled=false;alert(e.message)})};q.appendChild(cb)}ad.appendChild(q)})}
       if(c.recent.length){var dots=el('div','dots');dots.setAttribute('aria-label','Последние ответы');c.recent.forEach(function(r){var i=el('i');i.style.background=r.correct?'var(--ok)':'var(--bad)';i.title=(r.correct?'Верно':'Ошибка')+(r.topic?': '+r.topic:'');dots.appendChild(i)});var rc=sec(d,'Последние ответы');rc.appendChild(dots)}
     }
     if(c.lessons.length){var ls=sec(d,'Занятия с репетитором');var u3=el('ul','small');c.lessons.forEach(function(l){u3.appendChild(el('li','',(l.topic||'без темы')+' — '+(STATUS[l.status]||l.status)))});ls.appendChild(u3)}
@@ -59,7 +59,7 @@
     b1.onclick=function(){api('/api/parent/children/'+c.studentId+'/invite','POST',{}).then(function(r){codes[c.studentId]=r.inviteCode;show()}).catch(function(x){out.textContent=x.message})};
     function show(){out.textContent='';if(codes[c.studentId]){out.appendChild(el('div','small','Ребёнок вводит этот код на странице /student (действует 72 часа):'));out.appendChild(el('div','code',codes[c.studentId]))}}
     show();
-    var b2=el('button','btn ghost','Нужно занятие с репетитором');b2.type='button';
+    var b2=el('button','btn ghost','Позвать репетитора');b2.type='button';
     var form=el('form','pf');form.hidden=true;
     var ti=el('input');ti.placeholder='Тема, на которой застряли';ti.maxLength=200;var tr=el('textarea');tr.placeholder='Что уже пробовали (по желанию)';tr.rows=2;
     var send=el('button','btn','Отправить заявку');send.type='submit';var msg=el('div','small');

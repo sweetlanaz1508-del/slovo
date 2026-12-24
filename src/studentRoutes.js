@@ -19,6 +19,7 @@ import {
 } from './assignments.js';
 import { sessionStart, sessionItems, sessionCheck, sessionNext, DONE_PCT, DONE_MIN, HIDE_RULE_AT } from './session.js';
 import { activePreps, prepTopicNs } from './prep.js';
+import { callTutor } from './callTutor.js';
 import { subscriptionState } from './family.js';
 import { teacherReply, teacherHistory, chooseTeacher } from './teacher.js';
 import { studentBoard, studentBoards, studentSaveBoard } from './boards.js';
@@ -222,6 +223,7 @@ export function registerStudentRoutes(api) {
   api.post('/api/student/session/check', (req, { body }) => sessionCheck(requireLearner(req), body ?? {}));
   api.post('/api/student/session/next', (req, { body }) => sessionNext(requireLearner(req), body ?? {}));
 
+  api.post('/api/student/call-tutor', (req, { body }) => callTutor(requireLearner(req), { topic: body?.topic }));
   api.post('/api/student/tutor/message', async (req, { body }) => teacherReply(requireLearner(req), body ?? {}));
   api.post('/api/student/tutor/choose', (req, { body }) => chooseTeacher(requireLearner(req), String(body?.character || '')));
   api.post('/api/student/learn/explain', (req, { body }) => { requireLearner(req); const rules = Array.isArray(body?.rules) ? body.rules.slice(0, 3).map((r) => ({ title: String(r?.title || '').slice(0, 160), text: String(r?.text || '').slice(0, 1500) })) : []; return assessExplanation(String(body?.text || ''), rules, String(body?.topic || '').slice(0, 160)); });

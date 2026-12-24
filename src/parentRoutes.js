@@ -104,7 +104,7 @@ function childView(parentId, c) {
   prof.skills.forEach((s) => {
     const seq = bySkill.get(s.skillId) || [];
     if (seq.length >= 6 && s.accuracy < 50) {
-      advice.push({ kind: 'live', skill: s.skill, text: `Навык «${s.skill}» не поддаётся.`, why: `Верных ответов ${s.correct} из ${s.attempts}. Можно подождать и позаниматься ещё или записаться на занятие с репетитором. Решение за вами.` });
+      advice.push({ kind: 'live', skill: s.skill, text: `Тему «${s.skill}» лучше один-два раза проработать с репетитором.`, why: 'Ребёнок заходит на неё снова и снова, и самому ему пока не удаётся её закрепить. Живой разбор обычно быстро сдвигает такое с места. Решение за вами.' });
     }
   });
   if (!advice.length && prof.skills.length) advice.push({ kind: 'ok', text: 'Всё идёт по плану. Дополнительная помощь сейчас не нужна.', why: 'Нет повторяющихся ошибок и длительных перерывов.' });
